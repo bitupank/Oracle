@@ -1,0 +1,198 @@
+{
+  "batch": "2026-11-24",
+  "agent": "upd-sg",
+  "scope": "Singapore: SORA and lender package rates, MAS, HDB, MND, IRAS, URA, CEA, PDPC and online-harms rules, market releases since 3 November 2026, and the mortgage broker and lender landscape.",
+  "entries": [
+    {
+      "id": "sg-sora-compounded-rates-rise",
+      "kind": "update",
+      "area": "lending-rates",
+      "countries": ["SG"],
+      "date": "2026-11-24",
+      "title": "Singapore compounded SORA rises: 3-month rate 1.30% to 1.38% by 24 November 2026",
+      "plain": "MAS's 3-month compounded SORA was 1.3034% on 2 November and 1.3791% when published on 24 November 2026. The 1-month rate rose from 1.3508% to 1.5527% and the 6-month rate from 1.2212% to 1.2651%. SORA-linked packages follow: UOB's promotional tranche is now about 2.08% to 2.38% (was 2.00% to 2.30%), and DBS's green large-loan SORA package 1.66% to 1.98% (was 1.58% to 1.90%).",
+      "why": "Floating instalments creep up as SORA rises. Inference: the gap between bank packages and HDB's 2.60% loan narrows. Rate tables and calculators now use the 24 November values; SORA is read from two mirrors of MAS data because MAS's own page would not load.",
+      "pages": ["lending/singapore-mortgage-market-and-lenders", "lending/singapore-tracking-and-after-completion", "countries/singapore", "lending/rates-and-benchmarks", "lending/calculators", "regulations/mortgage-lending-rules-compared", "countries/market-trends-2025-2027"],
+      "sources": [
+        { "title": "SORA today: SORA for 23 Nov 2026 and compounded SORA published by MAS on 24 Nov 2026 (mirror of MAS data)", "publisher": "liddat.com", "url": "https://liddat.com/sora/", "date": "2026-11-24" },
+        { "title": "SORA today: 1-month and 3-month Compounded SORA (checked against MAS at 11:20 SGT on 24 Nov 2026)", "publisher": "numbers.sg", "url": "https://numbers.sg/rates/sora/", "date": "2026-11-24" },
+        { "title": "About SORA home loans (UOB; spreads unchanged)", "publisher": "United Overseas Bank", "url": "https://www.uob.com.sg/personal/borrow/property-loans/about-sora.page", "date": "2026-11-24" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "sg-dbs-green-fhr6-spread-up",
+      "kind": "update",
+      "area": "lending-rates",
+      "countries": ["SG"],
+      "date": "2026-11-24",
+      "title": "DBS Green Home Loan board-rate package for large loans rises from 1.48% to 1.60%",
+      "plain": "DBS's FHR6 package for green-certified projects (loans of S$1,000,000 and above) moved from FHR6 + 0.68% (1.48%) in years 1 to 4 and FHR6 + 0.70% (1.50%) after, to FHR6 + 0.80% (1.60%) in both phases. Wayback captures of 4, 7, 14 and 15 November show the old spreads; DBS's live page on 24 November shows the new ones. The pre-set SORA package is unchanged.",
+      "why": "This is the lowest-priced large-loan package the Oracle tracks, so the bottom of its indicative range moves up. It is a bank-set board rate, so DBS can change it without notice.",
+      "pages": ["lending/singapore-mortgage-market-and-lenders", "lending/rates-and-benchmarks", "lending/calculators"],
+      "sources": [
+        { "title": "DBS Green Home Loan (live page read 24 Nov 2026)", "publisher": "DBS Bank", "url": "https://www.dbs.com.sg/personal/loans/home-loans/dbs-green-home-loan", "date": "2026-11-24" },
+        { "title": "DBS Green Home Loan (Wayback Machine capture of 15 Nov 2026, old spreads)", "publisher": "DBS Bank via Internet Archive", "url": "https://web.archive.org/web/20261115041933/https://www.dbs.com.sg/personal/loans/home-loans/dbs-green-home-loan", "date": "2026-11-15" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "sg-hsbc-premier-rate-up",
+      "kind": "update",
+      "area": "lending-rates",
+      "countries": ["SG"],
+      "date": "2026-11-24",
+      "title": "HSBC Premier home-loan headline rate rises from 1.54% to 1.60%; refinance cash incentive falls",
+      "plain": "HSBC Singapore's Premier home-loan offer (loans of at least S$900,000 and S$200,000 in relationship balances) said 'as low as 1.54%', with up to S$3,500 cash for refinancing, in a capture of 2 November. On 24 November the page says 'as low as 1.60%' with up to S$3,000.",
+      "why": "This is a headline rate for a narrow customer group, not a market rate. Inference: it moved with SORA, which rose over the same weeks.",
+      "pages": ["lending/singapore-mortgage-market-and-lenders"],
+      "sources": [
+        { "title": "HSBC Home Loans (live page read 24 Nov 2026)", "publisher": "HSBC Singapore", "url": "https://www.hsbc.com.sg/loans/products/home/", "date": "2026-11-24" },
+        { "title": "HSBC Home Loans (Wayback Machine capture of 2 Nov 2026)", "publisher": "HSBC Singapore via Internet Archive", "url": "https://web.archive.org/web/20261102102151/https://www.hsbc.com.sg/loans/products/home/", "date": "2026-11-02" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "sg-advertised-bank-rates-nov",
+      "kind": "update",
+      "area": "lending-rates",
+      "countries": ["SG"],
+      "date": "2026-11-07",
+      "title": "Lowest advertised Singapore floating home-loan rate in a broker's list moves from 1.44% to 1.51%",
+      "plain": "PropertyNet.SG's list of 7 November shows the lowest floating package for a completed private condo at 1.51% (3M SORA 1.31% plus 0.20%, HSBC and Maybank), up from 1.44% on 20 October. New-launch floating is 1.47% (UOB). Two-year fixed starts at 1.65% for HDB flats and 1.90% for private homes (was 1.85%). Broker-compiled, not an official average.",
+      "why": "The Oracle's 'typical advertised rate' for Singapore is now 1.51%. At the 24 November SORA the same spread is about 1.58% (my arithmetic). Regional comparison pages still quote 1.44%.",
+      "pages": ["countries/singapore", "countries/data-explorer", "regulations/mortgage-lending-rules-compared", "countries/regional-overview", "start/executive-summary"],
+      "sources": [
+        { "title": "Latest bank mortgage loan rates across Singapore (page updated 7 Nov 2026)", "publisher": "PropertyNet.SG", "url": "https://propertynet.sg/latest-bank-mortgage-loan-rates-across-singapore/", "date": "2026-11-07" },
+        { "title": "Home loan rates in Singapore: your loan against every published package (updated 20 Nov 2026; UOB 2.08% in year 1 at today's SORA)", "publisher": "numbers.sg", "url": "https://numbers.sg/home-loans/", "date": "2026-11-20" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "sg-bank-housing-loans-3q-2026",
+      "kind": "new",
+      "area": "market",
+      "countries": ["SG"],
+      "date": "2026-11-24",
+      "title": "Singapore bank housing and bridging loans reach S$258.38 billion at end-September 2026",
+      "plain": "The SingStat and MAS series on bank housing and bridging loans now includes 3Q 2026: S$258,381 million, up 2.2% from S$252,834.7 million at end-June and 10.6% from S$233,618.9 million at end-March 2025 (my arithmetic). Read through the data.gov.sg API on 24 November; the table does not show its publication date.",
+      "why": "Home-loan balances keep growing by about 2% a quarter, so the lending market a portal could serve is still expanding. The Oracle's non-performing figure (0.3%, early 2025) is older; a newer MAS table may show 0.2% (see notConfirmed).",
+      "pages": ["lending/singapore-mortgage-market-and-lenders"],
+      "sources": [
+        { "title": "Commercial Banks: Loans and Advances to Residents by Industry (End of Period), Quarterly", "publisher": "Singapore Department of Statistics via data.gov.sg (source: MAS)", "url": "https://data.gov.sg/datasets/d_0396bc943075a37d44c720ceb5be660a/view", "date": "2026-11-24" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "sg-property-tax-rebate-2027",
+      "kind": "new",
+      "area": "regulation",
+      "countries": ["SG"],
+      "date": "2026-11-23",
+      "title": "Singapore sets a 2027 property tax rebate: 15% for HDB flats, 10% (capped at S$100) for private homes",
+      "plain": "MOF and IRAS announced on 23 November 2026 a one-off 2027 rebate for owner-occupiers: 15% of property tax for HDB flats and 10%, capped at S$100, for private homes. The 2026 private-home cap was S$500. 2027 bills are issued from December 2026 and are due on 31 January 2027.",
+      "why": "The private cap is five times lower than in 2026, so private owner-occupiers will see a bigger rise (MOF: about S$6 a month on average). The costs page and the calculator data now show the 2027 rebate.",
+      "pages": ["lending/singapore-costs-taxes-and-fees", "countries/singapore", "lending/fees-and-taxes-explorer"],
+      "sources": [
+        { "title": "Government Will Grant One-Off Property Tax Rebate for All Owner-Occupied Residential Properties in 2027", "publisher": "Ministry of Finance and IRAS", "url": "https://www.mof.gov.sg/news-resources/newsroom/government-will-grant-one-off-property-tax-rebate-for-all-owner-occupied-residential-properties-in-2027/", "date": "2026-11-23" },
+        { "title": "2027 Property Tax Bill", "publisher": "Inland Revenue Authority of Singapore", "url": "https://www.iras.gov.sg/taxes/property-tax/property-owners/2027-property-tax-bill", "date": "2026-11-24" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "sg-housing-developers-rules-2026",
+      "kind": "correction",
+      "area": "regulation",
+      "countries": ["SG"],
+      "date": "2026-10-30",
+      "title": "New-launch buyers get stronger protections from 31 December 2026: Housing Developers Rules amended",
+      "plain": "A URA and BCA circular dated 30 October 2026 says the amended Housing Developers Rules start on 31 December 2026. Projects launched for sale from then must use new option and sale agreement forms, and developers must give more information before the booking fee (plans, CONQUAS record, maximum maintenance charges). The defects period starts on possession or day 35 after the TOP payment notice. The Oracle had not covered this.",
+      "why": "Buyers of new launches, and any loan tool that sets out off-plan steps, will see new disclosure documents from the first launches after 31 December 2026. The circular does not change the progress-payment schedule.",
+      "pages": ["regulations/singapore-property-rules", "countries/singapore", "lending/singapore-home-loan-journeys", "lending/journeys", "regulations/regulatory-watchlist"],
+      "sources": [
+        { "title": "Strengthening the Housing Developers Rules to enhance protection of home buyers' interests (Circular URA/COH/Circular-2026-03)", "publisher": "Urban Redevelopment Authority and Building and Construction Authority", "url": "https://www.ura.gov.sg/guidelines/circulars/coh26-03/", "date": "2026-10-30" },
+        { "title": "Amendments to Housing Developers Rules enhancing protection for home buyers to take effect on 31 December 2026", "publisher": "Allen & Gledhill", "url": "https://www.allenandgledhill.com/perspectives/publications/bulletins-singapore/legal-bulletin/amendments-to-housing-developers-rules-enhancing-protection-for-home-buyers-to-take-effect-on-31-december-2026/", "date": "2026-11-16" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "sg-oct-2026-new-home-sales",
+      "kind": "new",
+      "area": "market",
+      "countries": ["SG"],
+      "date": "2026-11-16",
+      "title": "Singapore new private home sales rebound to 1,716 in October 2026, from 296 in September",
+      "plain": "URA preliminary figures released on 16 November show developers sold 1,716 new private homes (excluding ECs) in October 2026, against 296 in September and 2,424 in October 2025 (29% lower). Developers launched 2,058 units; the launches of Thomson Reserve and Lucerne Grand drove sales. Realion counts 7,053 sold so far in 2026.",
+      "why": "October ends the Ghost Month lull (153 units in August). Monthly sales follow the launch calendar, so one month is a weak guide to demand.",
+      "pages": ["countries/singapore"],
+      "sources": [
+        { "title": "Thomson Reserve lifts October new private home sales to 12-month high", "publisher": "The Business Times", "url": "https://www.businesstimes.com.sg/property/thomson-reserve-lifts-october-new-private-home-sales-12-month-high", "date": "2026-11-16" },
+        { "title": "New launches lift October private home sales to 1,716, up more than fourfold from September", "publisher": "Lianhe Zaobao", "url": "https://www.zaobao.com.sg/en/finance/singapore/new-launches-lift-october-private-home-sales-1716-more-fourfold-september", "date": "2026-11-16" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "sg-nov-2026-bto-launch",
+      "kind": "new",
+      "area": "market",
+      "countries": ["SG"],
+      "date": "2026-11-03",
+      "title": "HDB's November 2026 BTO launch offers 7,964 flats; senior Community Care Apartments open from age 55",
+      "plain": "HDB's November 2026 sales launch covers 7,964 flats in seven projects across Bedok, Geylang, Sembawang, Tengah, Toa Payoh and Yishun, all with waiting times under four years. From this launch, Community Care Apartments are open from age 55 instead of 65. The income ceilings of S$16,000 (families) and S$8,000 (singles) apply.",
+      "why": "Eligibility keeps changing by launch date, so tools should store each rule with its start date. The launch moved from October to November so that buyers could apply under the higher income ceilings.",
+      "pages": ["countries/singapore"],
+      "sources": [
+        { "title": "November 2026 Sales Launch (last updated 4 Nov 2026)", "publisher": "MyNiceHome (HDB and MND)", "url": "https://www.mynicehome.gov.sg/get-started/hdb-bto-sales-launch/", "date": "2026-11-04" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "sg-singsaver-redbrick-home-loans",
+      "kind": "correction",
+      "area": "competitor",
+      "countries": ["SG"],
+      "date": "2026-09-29",
+      "title": "SingSaver launched a home loan comparison with Redbrick on 29 September 2026",
+      "plain": "SingSaver, part of Nasdaq-listed MoneyHero Group, launched a Home Loans comparison category on 29 September 2026 as an affiliate partner of Redbrick Mortgage Advisory. Redbrick manages the bank panel and broker relationships and handles the process from comparison to application. The Oracle had said SingSaver does not run a brokerage and white-labels Redbrick.",
+      "why": "A large comparison site now sends home-loan leads to the broker that already has an agent-app tie-up with OrangeTee. Inference: an affiliate link is the lightest way for a portal to enter this market.",
+      "pages": ["lending/singapore-mortgage-market-and-lenders", "lending/singapore-rules-for-a-lending-portal"],
+      "sources": [
+        { "title": "SingSaver, Singapore's Leading Personal Finance Platform, Launches Home Loans Segment (company announcement)", "publisher": "MoneyHero Group via GlobeNewswire (FT Markets)", "url": "https://markets.ft.com/data/announce/detail?dockey=1330-9835993en-7CROR4IBSGG5JH297277J52RUB", "date": "2026-09-29" }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "unchanged": [
+    { "item": "CPF Ordinary Account interest rate is still 2.5% a year for 1 October to 31 December 2026 (next review is announced in late December)", "checked": "2026-11-24", "source": { "title": "CPF interest rates (1 October 2026 to 31 December 2026)", "publisher": "CPF Board", "url": "https://www.cpf.gov.sg/member/growing-your-savings/earning-higher-returns/earning-attractive-interest", "date": "2026-11-24" } },
+    { "item": "HDB concessionary loan rate is still 2.60% a year for 1 October to 31 December 2026 (0.10 point above the CPF OA rate). HDB's page blocks automated access, so its text was read through a search extract and matches numbers.sg and interest.sg", "checked": "2026-11-24", "source": { "title": "Interest Rate for HDB Housing Loan", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/managing-my-home/finances/loan-matters/interest-rate", "date": "2026-11-24" } },
+    { "item": "DBS and POSB 3-Year CPF-OA HDB loan is still 1.78% (years 1 to 3), 2.20% (years 4 to 5) and 2.40% after, pegged below the 2.50% CPF OA rate", "checked": "2026-11-24", "source": { "title": "DBS HDB Loan", "publisher": "DBS Bank", "url": "https://www.dbs.com.sg/personal/loans/home-loans/hdb-loan", "date": "2026-11-24" } },
+    { "item": "UOB 3-month compounded SORA package spreads are still +0.70% (years 1 and 2), +0.80% (year 3) and +1.00% after, with a 2-year lock-in and S$250,000 minimum; only the all-in rate moved with SORA", "checked": "2026-11-24", "source": { "title": "About SORA home loans", "publisher": "United Overseas Bank", "url": "https://www.uob.com.sg/personal/borrow/property-loans/about-sora.page", "date": "2026-11-24" } },
+    { "item": "Hong Leong Finance HDB home loan is still 'from as low as' 2.15% for the two-year fixed package (rates published as of 27 October 2026)", "checked": "2026-11-24", "source": { "title": "HDB Home Loan", "publisher": "Hong Leong Finance", "url": "https://www.hlf.com.sg/personal/loans/hdb-home-loan.php", "date": "2026-10-27" } },
+    { "item": "MAS residential property loan notices: Notice 632 was last amended on 21 August 2025 and no 2026 amendment was found, so the 75%, 45% and 35% LTV tiers, 55% TDSR at a 4% stress rate and 30% MSR are unchanged. MAS's site did not load, so this rests on a search extract of its Notice 632 page and news searches", "checked": "2026-11-24", "source": { "title": "Notice 632 Residential Property Loans", "publisher": "Monetary Authority of Singapore", "url": "https://www.mas.gov.sg/regulation/notices/notice-632", "date": "2025-08-21" } },
+    { "item": "Seller's Stamp Duty is still 16%, 12%, 8% and 4% over four years for homes bought from 4 July 2025; no new ABSD, BSD or SSD change and no new cooling round was found after the 24 August 2026 income-ceiling change", "checked": "2026-11-24", "source": { "title": "Seller's Stamp Duty (SSD) for residential property", "publisher": "Inland Revenue Authority of Singapore", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/selling-or-disposing-property/seller's-stamp-duty-(ssd)-for-residential-property", "date": "2026-11-24" } },
+    { "item": "HDB income ceilings of S$16,000 (families) and S$8,000 (singles) for HFE applications from 24 August 2026 still apply on HDB's November 2026 launch page", "checked": "2026-11-24", "source": { "title": "November 2026 Sales Launch", "publisher": "MyNiceHome (HDB and MND)", "url": "https://www.mynicehome.gov.sg/get-started/hdb-bto-sales-launch/", "date": "2026-11-04" } },
+    { "item": "MAS third-party risk management guidelines are still only proposed (consultation of 6 March to 20 April 2026); no final guidelines were found. Notice 658 for banks still applies. MAS's page did not load; its text was read through a search extract that shows the page last updated 6 March 2026", "checked": "2026-11-24", "source": { "title": "Third-Party Risk Management", "publisher": "Monetary Authority of Singapore", "url": "https://www.mas.gov.sg/regulation/third-party-risk-management", "date": "2026-03-06" } },
+    { "item": "Online Criminal Harms Act e-commerce code of practice still took effect on 17 August 2026 with compliance due 31 January 2027; no property portal is named, and the Scams (Countermeasures) and Other Matters Act 2026 still starts on a date the Minister will gazette (no commencement notice found)", "checked": "2026-11-24", "source": { "title": "Scams (Countermeasures) and Other Matters Act 2026", "publisher": "Singapore Statutes Online", "url": "https://sso.agc.gov.sg/Acts-Supp/21-2026/Published/20260929?DocDate=20260929", "date": "2026-09-29" } },
+    { "item": "CEA reforms of 28 July 2026 are unchanged: three-year licence and registration cycles from 1 January 2027, three transactions or a refresher exam per cycle, and a listing-verification platform planned for 2027", "checked": "2026-11-24", "source": { "title": "Property agents need to complete minimum number of transactions for licence renewal from 2027: CEA", "publisher": "CNA", "url": "https://www.channelnewsasia.com/singapore/property-agents-minimum-transactions-licence-renewal-cea-6279891", "date": "2026-07-28" } },
+    { "item": "DBS Green Home Loan pre-set SORA package is still SORA + 0.28% (years 1 and 2), +0.30% (years 3 and 4) and +0.60% after, with no lock-in", "checked": "2026-11-24", "source": { "title": "DBS Green Home Loan", "publisher": "DBS Bank", "url": "https://www.dbs.com.sg/personal/loans/home-loans/dbs-green-home-loan", "date": "2026-11-24" } }
+  ],
+  "notConfirmed": [
+    { "item": "MAS data on housing and bridging loans for Q2 2026 appears to show a non-performing ratio of 0.2% and an average LTV near 43%, which would replace the 0.3% (early 2025) on the mortgage market page", "why": "Seen only in a search extract of the MAS PDF; the PDF and MAS site would not open, and the column headings were not visible. A Check note is on the page instead of a changed figure." },
+    { "item": "Total applications for HDB's November 2026 BTO launch (a blog sums 37,413 applications for 7,964 flats, about 4.7 per flat)", "why": "The total is one blog's own sum of HDB's table; HDB's application-rate page is script-rendered and its news page returned 403, so the figure was not used." },
+    { "item": "Current packages from OCBC, Standard Chartered, Citibank, Maybank, CIMB, SBI and HSBC's standard (non-Premier) packages", "why": "OCBC's page shows its rate table only through scripts, Maybank's page timed out, and the others were not reachable or not rechecked. Only the PropertyNet broker list of 7 November gives spreads for them, so no product was added or changed." },
+    { "item": "Hong Leong Finance private-home rate of 1.85% quoted on the mortgage market page", "why": "Only the HDB loan page was reread on 24 November; the private-property page was not checked." },
+    { "item": "Whether any digital bank (GXS, Trust, MariBank, ANEXT) launched a home loan since 3 November", "why": "Only secondary reviews were found (latest September 2026) and the banks' own sites were not reread; nothing suggests a launch." },
+    { "item": "Exact date DBS raised the Green Home Loan FHR6 spread", "why": "Captures of 15 November show the old spread and the live page on 24 November shows the new one; no capture in between was opened." }
+  ],
+  "followUps": [
+    { "page": "countries/regional-overview", "what": "Singapore 'typical advertised home-loan rate' row and two text lines quote 'from 1.44% floating; 2-year fixed 1.65-1.85%'. Use 1.51% floating (broker list of 7 Nov; about 1.58% at the 24 Nov SORA) and 1.65-1.90% fixed. The 'at least eightfold' claim (Vietnam 12% against Singapore 1.44%) becomes about 7.9 times at 1.51%; reword or compare 12-14% with 1.5%." },
+    { "page": "countries/market-trends-2025-2027", "what": "Update 'about 1.30% on 2 November 2026' for 3-month compounded SORA to 1.38% (1.3791%, published 24 Nov 2026; mirrors of MAS data now readable, so the 'MAS blocks automated access' caveat can stay as 'read through mirrors')." },
+    { "page": "regulations/mortgage-lending-rules-compared", "what": "Singapore row says 'Floating from 3M SORA + 0.20% (about 1.44%); 2-year fixed from 1.85% (Oct 2026)'. Update to about 1.51% (about 1.58% at the 24 Nov SORA) and fixed from 1.90% for private homes, 1.65% for HDB flats (PropertyNet, 7 Nov 2026)." },
+    { "page": "regulations/overview", "what": "Add to the Singapore recent-changes list: Housing Developers Rules amended from 31 Dec 2026 (URA/BCA circular of 30 Oct 2026); 2027 property tax rebate announced 23 Nov 2026. TPRM guidelines still only proposed." },
+    { "page": "regulations/regulatory-watchlist", "what": "Singapore watch items: Housing Developers Rules start 31 Dec 2026; MAS third-party risk management guidelines still pending; Scams (Countermeasures) and Other Matters Act 2026 start date not gazetted; OCHA e-commerce code compliance due 31 Jan 2027; CEA currency requirement and 3-year cycles from 1 Jan 2027." },
+    { "page": "regulations/listing-advertising-rules-compared", "what": "Singapore row may mention CEA's listing-verification platform planned for 2027 (unchanged) and, if needed, that the 1 Jul 2026 agent count is 38,162 (CNA)." },
+    { "page": "lending/overview", "what": "Check any Singapore headline rate or SORA figure; lending/rates-and-benchmarks and lending/country-comparison are built from lending-params-SG.json and now show SORA 1.3791% (3M), 1.5527% (1M), 1.2651% (6M)." },
+    { "page": "sales/customers-and-segments", "what": "Singapore agent counts quote 36,816 (1 Jan 2026). CNA reports 38,162 agents and 1,018 agencies at 1 Jul 2026; the same January figure appears in business/moats-and-flywheel, business/risks-and-weak-spots, users/overview-and-segmentation, users/needs-by-country, competitors/singapore-competitors and competitors/swot-and-five-forces. Fine if dated, but add July where a 'current' count is the point." },
+    { "page": "start/executive-summary", "what": "If it quotes Singapore SORA or the typical advertised rate, refresh with SORA 1.38% (24 Nov 2026) and 1.51% advertised floating." }
+  ]
+}

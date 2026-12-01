@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PropertyGuru overview video scenes</title>
+<style>
+@font-face{font-family:'Inter';font-weight:100 900;src:url('/src/assets/fonts/inter-latin.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:500;src:url('/src/assets/fonts/poppins-latin-500.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:600;src:url('/src/assets/fonts/poppins-latin-600.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:700;src:url('/src/assets/fonts/poppins-latin-700.woff2') format('woff2')}
+:root{--red:#c20000;--red-light:#fff0f0;--navy:#00113d;--ink:#1c1f22;--ink2:#3e4246;--muted:#5a6067;--grey:#eff1f5;--line:#dde1e7;--green:#008549;--orange:#cc4100;--purple:#9c24ff;--gold:#cc8100;--blue-light:#e5ecff}
+*{box-sizing:border-box}
+html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:#fff;font-family:'Inter',system-ui,sans-serif;color:var(--ink)}
+h1,h2,h3,.head{font-family:'Poppins','Inter',sans-serif;margin:0}
+#stage{position:relative;width:1280px;height:720px;overflow:hidden;background:#fff}
+.scene{position:absolute;inset:0;opacity:0;visibility:hidden}
+[data-a]{opacity:0}
+.brand{position:absolute;left:48px;top:28px;display:flex;align-items:center;gap:10px;font:600 20px 'Poppins',sans-serif;color:var(--ink)}
+.brand b{color:var(--red);font-weight:600}
+.slide-title{position:absolute;left:48px;top:78px;right:48px}
+.slide-title h2{font-size:40px;line-height:1.15;font-weight:700;letter-spacing:-.01em}
+.slide-title p{margin:8px 0 0;font-size:20px;color:var(--muted)}
+.body{position:absolute;left:48px;right:48px;top:176px;bottom:132px}
+.src{position:absolute;left:48px;bottom:118px;font-size:15px;color:var(--muted)}
+#caption{position:absolute;left:0;right:0;bottom:36px;display:flex;justify-content:center;pointer-events:none}
+#caption span{display:none;max-width:1020px;text-align:center;background:rgba(0,17,61,.94);color:#fff;font:600 26px/1.3 'Inter',sans-serif;padding:12px 24px;border-radius:14px}
+#progress{position:absolute;left:0;right:0;bottom:0;height:6px;background:var(--grey)}
+#progress i{display:block;height:100%;width:0;background:var(--red)}
+.chip{display:inline-flex;align-items:center;gap:8px;border-radius:100px;padding:8px 18px;font:600 20px 'Inter',sans-serif;background:var(--grey);color:var(--ink2)}
+.tile{display:grid;place-items:center;border-radius:20px}
+
+/* title */
+#sc-title .bg{position:absolute;inset:-30px;width:calc(100% + 60px);height:calc(100% + 60px);object-fit:cover}
+#sc-title .bg[data-a]{opacity:1}
+#sc-title .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,17,61,.95) 0%,rgba(0,17,61,.82) 52%,rgba(0,17,61,.25) 100%)}
+.title-wrap{position:absolute;left:72px;top:150px;width:720px;color:#fff}
+.title-wrap .logo-row{display:flex;align-items:center;gap:14px;font:600 26px 'Poppins',sans-serif;margin-bottom:34px}
+.title-wrap h1{font-size:92px;line-height:1.02;font-weight:700;letter-spacing:-.02em}
+.title-wrap h1 em{font-style:normal;color:#ff6b6b}
+.title-wrap p{margin:28px 0 0;font-size:28px;line-height:1.4;color:#dfe6ff;max-width:640px}
+
+/* marketplace */
+.mk{position:absolute;inset:0}
+.node{position:absolute;width:330px;height:230px;top:0;border:2px solid var(--line);border-radius:24px;background:#fff;text-align:center;padding:26px 18px}
+.node .tile{width:72px;height:72px;margin:0 auto 14px}
+.node h3{font-size:28px;font-weight:600;white-space:nowrap}
+.node p{margin:6px 0 0;font-size:21px;color:var(--muted)}
+.node.mid{background:var(--red);border-color:var(--red);color:#fff;width:280px;box-shadow:0 14px 40px rgba(194,0,0,.28)}
+.node.mid p{color:#ffd9d6}
+.node.mid .tile{background:#fff}
+.lnk{position:absolute;top:114px;height:6px}
+.lnk u{position:absolute;inset:0;border-radius:6px;background:var(--line);transform-origin:left;text-decoration:none}
+.lnk i{position:absolute;top:-7px;width:20px;height:20px;border-radius:50%;background:var(--red)}
+.lnk i.coin{background:var(--gold);color:#fff;font:700 11px/20px 'Inter';text-align:center}
+.lbl{position:absolute;font:600 22px 'Inter';padding:8px 16px;border-radius:12px}
+.lbl.green{background:#e5fff4;color:#005730}
+.lbl.navy{background:var(--blue-light);color:var(--navy)}
+
+/* markets */
+.cards5{display:flex;gap:20px;justify-content:center;margin-top:18px}
+.ccard{width:214px;border:2px solid var(--line);border-radius:22px;overflow:hidden;background:#fff;position:relative}
+.ccard .band{height:14px}
+.ccard .in{padding:30px 20px 30px}
+.ccard .code{font:700 66px 'Poppins';line-height:1}
+.ccard h3{font-size:30px;margin:14px 0 14px;font-weight:600}
+.ccard .br{font-size:22px;color:var(--ink2);line-height:1.4;min-height:94px}
+.ccard .tag{margin-top:18px;display:inline-block;font:600 17px 'Inter';padding:6px 14px;border-radius:100px}
+.ccard.off{background:#f6f7f9}
+.ccard.off .in{filter:grayscale(1);opacity:.7}
+.ccard .ribbon{position:absolute;right:-44px;top:24px;transform:rotate(38deg);background:var(--ink2);color:#fff;font:700 14px 'Inter';letter-spacing:.08em;padding:6px 54px}
+
+/* money */
+.big{display:flex;align-items:baseline;gap:20px}
+.big .n{font:700 84px/1 'Poppins';color:var(--red);letter-spacing:-.02em}
+.big .t{font-size:24px;color:var(--ink2);line-height:1.35}
+.stack-label{margin:20px 0 8px;font:600 21px 'Inter';color:var(--ink2)}
+.stack{display:flex;height:64px;border-radius:14px;overflow:hidden;background:var(--grey)}
+.seg{height:100%;color:#fff;display:flex;flex-direction:column;justify-content:center;padding:0 14px;overflow:hidden;white-space:nowrap}
+.seg b{font:700 28px 'Poppins';line-height:1.1}
+.seg span{font:500 16px 'Inter';opacity:.95}
+.seg.sm b{font-size:20px}.seg.sm span{font-size:13px}.seg.xs{padding:0 6px}.seg.xs b{font-size:15px}.seg.xs span{display:none}
+.legend-sm{margin-top:6px;font-size:15px;color:var(--muted)}
+
+/* story */
+.tl{position:absolute;left:0;right:0;top:150px;height:8px;border-radius:8px;background:var(--line)}
+.tl i{display:block;height:100%;background:var(--red);border-radius:8px}
+.ev{position:absolute;top:0;width:270px;text-align:left}
+.ev .yr{font:700 52px 'Poppins';color:var(--red);line-height:1;margin-top:60px}
+.ev .dot{position:absolute;left:0;top:140px;width:28px;height:28px;border-radius:50%;background:#fff;border:7px solid var(--red)}
+.ev .tx{margin-top:98px;font-size:26px;line-height:1.35;color:var(--ink2)}
+.ev .tx b{color:var(--ink);font-weight:700}
+
+/* competition */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.six{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.six .chip{border-radius:16px;padding:16px 18px;font-size:22px;background:var(--grey);justify-content:flex-start}
+.six .chip i{width:34px;height:34px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center;font:700 17px 'Poppins';flex:none;font-style:normal}
+.six .chip.ai i{background:var(--purple)}
+.panel{border:2px solid var(--line);border-radius:22px;padding:22px 24px;position:relative}
+.panel h3{font-size:22px;font-weight:600;margin-bottom:14px;line-height:1.25}
+.hb{display:grid;grid-template-columns:54px 1fr;gap:12px;align-items:center;margin:10px 0}
+.hb .k{font:600 20px 'Inter';color:var(--ink2)}
+.hb .track{height:36px;background:var(--grey);border-radius:10px;position:relative}
+.hb .fill{height:100%;border-radius:10px;display:flex;align-items:center;justify-content:flex-end;padding-right:12px;color:#fff;font:700 20px 'Poppins'}
+.stamp{position:absolute;right:20px;top:-18px;transform:rotate(-4deg);background:var(--gold);color:#fff;font:700 18px 'Inter';letter-spacing:.06em;padding:8px 16px;border-radius:10px}
+.note{margin-top:12px;font-size:18px;color:var(--muted)}
+
+/* design */
+.score{display:grid;grid-template-columns:270px 1fr 70px;gap:16px;align-items:center;margin:11px 0}
+.score .k{font:600 22px 'Inter';color:var(--ink2);text-align:right}
+.score .track{height:34px;background:var(--grey);border-radius:10px}
+.score .fill{height:100%;border-radius:10px}
+.score .v{font:700 24px 'Poppins'}
+.qw{position:absolute;right:0;top:336px;background:var(--navy);color:#fff;font:600 22px 'Inter';padding:14px 22px;border-radius:16px}
+
+/* people */
+.people{display:grid;grid-template-columns:repeat(11,76px);gap:12px 14px;justify-content:center;margin-top:6px}
+.pp{width:76px;height:76px;border-radius:50%;overflow:hidden;border:5px solid var(--c);background:var(--grey)}
+.pp img{width:100%;height:100%;object-fit:cover;display:block}
+.pcount{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.pcount b{font:700 64px/1 'Poppins';color:var(--red)}
+.pcount span{font-size:24px;color:var(--ink2)}
+.plegend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;justify-content:center}
+.plegend span{display:flex;align-items:center;gap:8px;font:600 17px 'Inter';color:var(--ink2)}
+.plegend i{width:16px;height:16px;border-radius:50%;background:var(--c)}
+
+/* loans */
+.loans{display:grid;grid-template-columns:1fr 440px;gap:36px}
+.cchips{display:flex;gap:8px;flex-wrap:nowrap;margin:6px 0 24px}
+.cchips .chip{background:#fff;border:2px solid var(--line);padding:6px 12px;font-size:18px;gap:6px}
+.cchips .chip i{width:12px;height:12px;border-radius:50%;background:var(--c)}
+.steps{display:flex;flex-direction:column;gap:10px}
+.step{display:flex;align-items:center;gap:14px;font:600 22px 'Inter';color:var(--ink2)}
+.step b{width:38px;height:38px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font:700 18px 'Poppins';flex:none}
+.calc{border:2px solid var(--line);border-radius:24px;padding:24px;box-shadow:0 12px 36px rgba(0,17,61,.1);background:#fff}
+.calc h3{font-size:22px;margin-bottom:14px}
+.row2{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:21px;color:var(--ink2)}
+.row2 b{color:var(--ink)}
+.calc .res{margin-top:16px;background:var(--red-light);border-radius:16px;padding:16px 18px}
+.calc .res small{display:block;font-size:16px;color:var(--muted)}
+.calc .res strong{font:700 46px 'Poppins';color:var(--red)}
+.kit{position:absolute;left:0;bottom:-6px;background:var(--navy);color:#fff;font:600 21px 'Inter';padding:12px 20px;border-radius:14px}
+
+/* close */
+.ask{margin:6px auto 0;width:860px}
+.searchbox{display:flex;align-items:center;gap:14px;border:3px solid var(--red);border-radius:100px;padding:16px 26px;font-size:28px;color:var(--ink);background:#fff;box-shadow:0 0 0 6px rgba(194,0,0,.12)}
+.searchbox svg{flex:none}
+.caret{display:inline-block;width:2px;height:30px;background:var(--ink);vertical-align:-5px;margin-left:2px}
+.answer{margin-top:22px;border:2px solid var(--line);border-radius:22px;padding:22px 26px;background:#fff}
+.answer h3{font-size:28px;font-weight:600}
+.answer p{margin:10px 0 14px;font-size:22px;line-height:1.4;color:var(--ink2)}
+.answer .chips{display:flex;gap:10px;flex-wrap:wrap}
+.answer .chips .chip{font-size:17px;padding:5px 14px}
+.three{display:flex;gap:14px;justify-content:center;margin-top:22px}
+.three .chip{background:var(--navy);color:#fff;font-size:22px;padding:12px 22px}
+.disc{margin-top:22px;text-align:center;font-size:23px;color:var(--ink2)}
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- 1. Title -->
+  <section class="scene" id="sc-title">
+    <img class="bg" data-a="kenburns" src="/assets/images/hero-skyline.jpg" alt="">
+    <div class="shade"></div>
+    <div class="title-wrap">
+      <div class="logo-row" data-a="up"><span id="logo-t"></span> PropertyGuru Oracle</div>
+      <h1 data-a="up" data-d=".15">PropertyGuru,<br><em>explained</em></h1>
+      <p data-a="up" data-s="1">The company, its markets, its design, and its next product: loans.</p>
+    </div>
+  </section>
+
+  <!-- 2. Marketplace -->
+  <section class="scene" id="sc-marketplace">
+    <div class="brand"><span class="logo"></span> PropertyGuru <b>Oracle</b></div>
+    <div class="slide-title"><h2 data-a="up">A marketplace with two sides</h2></div>
+    <div class="body"><div class="mk">
+      <div class="node" style="left:0" data-a="up" data-s="1">
+        <div class="tile" style="background:#e5fff4;color:#008549"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+        <h3>Home seekers</h3><p>Search for free</p>
+      </div>
+      <div class="node mid" style="left:452px" data-a="pop" data-s="0" data-d=".4">
+        <div class="tile" style="color:var(--red)"><svg width="44" height="44" viewBox="0 0 32 32" fill="none"><path d="M7.5 15.5 16 8.5l8.5 7V23a1.2 1.2 0 0 1-1.2 1.2H8.7A1.2 1.2 0 0 1 7.5 23z" stroke="#c20000" stroke-width="2.2" stroke-linejoin="round"/><circle cx="16" cy="17.2" r="2.4" fill="#c20000"/></svg></div>
+        <h3>PropertyGuru</h3><p>Listings and leads</p>
+      </div>
+      <div class="node" style="right:0" data-a="up" data-s="2">
+        <div class="tile" style="background:var(--blue-light);color:var(--navy)"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></div>
+        <h3>Agents &amp; developers</h3><p>Pay to reach them</p>
+      </div>
+      <div class="lnk" style="left:332px;width:120px"><u data-a="scalex" data-s="1"></u><i data-a="flow" data-s="1" data-from="0" data-to="100" data-speed=".7"></i></div>
+      <div class="lnk" style="left:732px;width:122px"><u data-a="scalex" data-s="2"></u><i class="coin" data-a="flow" data-s="2" data-from="100" data-to="0" data-speed=".7">S$</i></div>
+      <div class="lbl green" style="left:0;top:262px" data-a="up" data-s="1" data-d=".3">Free for seekers</div>
+      <div class="lbl navy" style="right:0;top:262px" data-a="up" data-s="2" data-d=".3">Paid by agents and developers</div>
+    </div></div>
+  </section>
+
+  <!-- 3. Markets -->
+  <section class="scene" id="sc-markets">
+    <div class="brand"><span class="logo"></span> PropertyGuru <b>Oracle</b></div>
+    <div class="slide-title"><h2 data-a="up">Four active markets, one exit</h2><p data-a="fade" data-s="0" data-d=".4">Brands by country</p></div>
+    <div class="body"><div class="cards5">
+      <div class="ccard" data-a="up" data-s="1"><div class="band" style="background:#c20000"></div><div class="in"><div class="code" style="color:#c20000">SG</div><h3>Singapore</h3><div class="br">PropertyGuru</div><span class="tag" style="background:#fff0f0;color:#940000">Biggest market</span></div></div>
+      <div class="ccard" data-a="up" data-s="1" data-d=".9"><div class="band" style="background:#00113d"></div><div class="in"><div class="code" style="color:#00113d">MY</div><h3>Malaysia</h3><div class="br">PropertyGuru<br>iProperty</div><span class="tag" style="background:#e5ecff;color:#00113d">Two brands</span></div></div>
+      <div class="ccard" data-a="up" data-s="2"><div class="band" style="background:#cc4100"></div><div class="in"><div class="code" style="color:#cc4100">TH</div><h3>Thailand</h3><div class="br">DDproperty</div><span class="tag" style="background:#ffeee5;color:#942f00">Narrow lead</span></div></div>
+      <div class="ccard" data-a="up" data-s="3"><div class="band" style="background:#008549"></div><div class="in"><div class="code" style="color:#008549">VN</div><h3>Vietnam</h3><div class="br">Batdongsan<br>.com.vn</div><span class="tag" style="background:#e5fff4;color:#005730">Pay per listing</span></div></div>
+      <div class="ccard off" data-a="up" data-s="4"><div class="band" style="background:#9c24ff"></div><div class="in"><div class="code" style="color:#9c24ff">ID</div><h3>Indonesia</h3><div class="br">Rumah.com</div><span class="tag" style="background:#f8f0ff;color:#5a00a3">Exited 2023</span></div><div class="ribbon">CLOSED</div></div>
+    </div></div>
+  </section>
+
+  <!-- 4. Money -->
+  <section class="scene" id="sc-money">
+    <div class="brand"><span class="logo"></span> PropertyGuru <b>Oracle</b></div>
+    <div class="slide-title"><h2 data-a="up">How it earns</h2></div>
+    <div class="body">
+      <div class="big" data-a="fade"><div class="n" data-a="count" data-w="150.1" data-dec="1" data-pre="S$" data-suf="m" data-t="1.8">S$0.0m</div><div class="t">revenue in FY2023<br>(year to 31 December 2023)</div></div>
+      <div class="stack-label" data-a="fade" data-s="1">Who pays</div>
+      <div class="stack" data-a="fade" data-s="1" data-t=".2">
+        <div class="seg" style="background:var(--navy)" data-a="bar" data-w="81.2" data-s="1" data-t="1.2"><b>81.2%</b><span>Agents</span></div>
+        <div class="seg" style="background:var(--red)" data-a="bar" data-w="14.7" data-s="1" data-t="1.2"><b>14.7%</b><span>Developers</span></div>
+        <div class="seg xs" style="background:#6b7480" data-a="bar" data-w="4.1" data-s="1" data-t="1.2"><b>4%</b><span>Fintech</span></div>
+      </div>
+      <div class="legend-sm" data-a="fade" data-s="1" data-d="1">Grey: fintech and data services, since closed.</div>
+      <div class="stack-label" data-a="fade" data-s="2">Where it comes from</div>
+      <div class="stack" data-a="fade" data-s="2" data-t=".2">
+        <div class="seg" style="background:var(--red)" data-a="bar" data-w="57.3" data-s="2" data-t="1.2"><b>57.3%</b><span>Singapore</span></div>
+        <div class="seg" style="background:var(--navy)" data-a="bar" data-w="18.5" data-s="2" data-t="1.2"><b>18.5%</b><span>Malaysia</span></div>
+        <div class="seg sm" style="background:var(--green)" data-a="bar" data-w="11.4" data-s="2" data-t="1.2"><b>11.4%</b><span>Vietnam</span></div>
+        <div class="seg sm" style="background:var(--orange)" data-a="bar" data-w="8.8" data-s="2" data-t="1.2"><b>8.8%</b><span>Other Asia</span></div>
+        <div class="seg xs" style="background:#6b7480" data-a="bar" data-w="4" data-s="2" data-t="1.2"><b>4%</b><span>Fintech</span></div>
+      </div>
+    </div>
+    <div class="src" data-a="fade" data-s="1">Source: PropertyGuru annual report (Form 20-F) for FY2023. Other Asia is Thailand plus Indonesia.</div>
+  </section>
+
+  <!-- 5. Story -->
+  <section class="scene" id="sc-story">
+    <div class="brand"><span class="logo"></span> PropertyGuru <b>Oracle</b></div>
+    <div class="slide-title"><h2 data-a="up">From a Singapore start-up to a private company</h2></div>
+    <div class="body"><div style="position:absolute;inset:0">
+      <div class="tl" data-a="fade" data-t=".2"><i data-a="bar" data-w="100" data-s="0" data-d=".2" data-t="11"></i></div>
+      <div class="ev" style="left:0" data-a="up" data-s="0" data-d=".2"><div class="yr">2007</div><div class="dot"></div><div class="tx"><b>Starts in Singapore</b></div></div>
+      <div class="ev" style="left:290px" data-a="up" data-s="1"><div class="yr">2022</div><div class="dot"></div><div class="tx"><b>Lists on the NYSE</b><br>(New York)</div></div>
+      <div class="ev" style="left:580px" data-a="up" data-s="2"><div class="yr">Dec 2024</div><div class="dot"></div><div class="tx"><b>EQT takes it private</b><br>US$6.70 a share, about US$1.1bn</div></div>
+      <div class="ev" style="left:870px" data-a="up" data-s="3"><div class="yr">2025</div><div class="dot"></div><div class="tx"><b>Refocus</b><br>174 jobs cut, 3 businesses closed</div></div>
+    </div></div>
+  </section>
+
+  <!-- 6. Competition -->
+  <section class="scene" id="sc-competition">
+    <div class="brand"><span class="logo"></span> PropertyGuru <b>Oracle</b></div>
+    <div class="slide-title"><h2 data-a="up">Six kinds of rival</h2></div>
+    <div class="body"><div class="cmp">
+      <div class="six" id="six"></div>
+      <div class="panel" data-a="up" data-s="1">
+        <div class="stamp" data-a="pop" data-s="2" data-t=".4">ITS OWN MEASURE</div>
+        <h3>PropertyGuru’s own “engagement share” claim, Jul to Dec 2023</h3>
+        <div id="share"></div>
+        <div class="note" data-a="fade" data-s="2" data-d=".5">Thailand: 54%, about 1.9 times its closest peer.</div>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- 7. Design audit -->
+  <section class="scene" id="sc-design">
+    <div class="brand"><span class="logo"></span> PropertyGuru <b>Oracle</b></div>
+    <div class="slide-title"><h2 data-a="up">Design audit: strong surface, weak foundations</h2><p data-a="fade" data-s="0" data-d=".4">Our scores out of 5, from archived pages, store listings and automated tests</p></div>
+    <div class="body"><div style="position:relative">
+      <div id="scores"></div>
+      <div class="qw" data-a="pop" data-s="2">8 quick wins</div>
+    </div></div>
+  </section>
+
+  <!-- 8. People -->
+  <section class="scene" id="sc-people">
+    <div class="brand"><span class="logo"></span> PropertyGuru <b>Oracle</b></div>
+    <div class="slide-title"><h2 data-a="up">Who uses it</h2></div>
+    <div class="body" style="top:150px">
+      <div class="pcount" data-a="fade" data-s="2"><b data-a="count" data-w="33" data-dec="0" data-s="2" data-t="1.2">0</b><span>personas, each with goals, fears and a loan scenario</span></div>
+      <div class="people" id="people"></div>
+      <div class="plegend" id="plegend" data-a="fade" data-s="1"></div>
+    </div>
+  </section>
+
+  <!-- 9. Loans -->
+  <section class="scene" id="sc-loans">
+    <div class="brand"><span class="logo"></span> PropertyGuru <b>Oracle</b></div>
+    <div class="slide-title"><h2 data-a="up">Loans and mortgages: the next product</h2></div>
+    <div class="body"><div class="loans">
+      <div style="position:relative">
+        <div class="cchips" data-a="fade" data-s="1">
+          <span class="chip" style="--c:#c20000"><i></i>Singapore</span><span class="chip" style="--c:#00113d"><i></i>Malaysia</span><span class="chip" style="--c:#cc4100"><i></i>Thailand</span><span class="chip" style="--c:#008549"><i></i>Vietnam</span><span class="chip" style="--c:#9c24ff"><i></i>Indonesia</span>
+        </div>
+        <div class="steps">
+          <div class="step" data-a="left" data-s="2" data-d="0"><b>1</b>Plan: how much can I borrow?</div>
+          <div class="step" data-a="left" data-s="2" data-d=".5"><b>2</b>Check the local rules and fees</div>
+          <div class="step" data-a="left" data-s="2" data-d="1"><b>3</b>Follow the steps, with a tracker</div>
+          <div class="step" data-a="left" data-s="2" data-d="1.5"><b>4</b>Repay, or check if refinancing pays</div>
+        </div>
+        <div class="kit" data-a="pop" data-s="3">Plus a design kit for the team building it</div>
+      </div>
+      <div class="calc" data-a="up" data-s="2" data-d=".2">
+        <h3>Example calculator</h3>
+        <div class="row2"><span>Loan</span><b>500,000</b></div>
+        <div class="row2"><span>Rate a year</span><b>3.5%</b></div>
+        <div class="row2"><span>Length</span><b>25 years</b></div>
+        <div class="res"><small>Monthly payment</small><strong data-a="count" data-w="2503.12" data-dec="0" data-s="2" data-d=".8" data-t="1.4">0</strong><small>Illustrative, not a lender’s offer</small></div>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- 10. Close -->
+  <section class="scene" id="sc-close">
+    <div class="brand"><span class="logo"></span> PropertyGuru <b>Oracle</b></div>
+    <div class="slide-title"><h2 data-a="up">Ask it anything</h2></div>
+    <div class="body"><div class="ask">
+      <div class="searchbox" data-a="fade"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#5a6067" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span data-a="type" data-s="0" data-d=".5" data-t="1.6" data-text="What does TDSR mean?"></span><span class="caret"></span></div>
+      <div class="answer" data-a="up" data-s="1">
+        <h3>TDSR: Total Debt Servicing Ratio</h3>
+        <p>The share of a borrower’s gross monthly income that goes to repaying all monthly debts, including the new loan. In Singapore, banks must keep it at or below 55% for new housing loans.</p>
+        <div class="chips"><span class="chip">Singapore</span><span class="chip">Lending</span><span class="chip">Regulation</span><span class="chip" style="background:var(--red-light);color:var(--red)">Source: MAS</span></div>
+      </div>
+      <div class="disc" data-a="up" data-s="2">A case study, not legal or financial advice.</div>
+    </div></div>
+  </section>
+
+  <div id="caption"><span></span></div>
+  <div id="progress"><i></i></div>
+</div>
+
+<script>
+const LOGO = (s) => `<svg width="${s}" height="${s}" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#c20000"/><path d="M7.5 15.5 16 8.5l8.5 7V23a1.2 1.2 0 0 1-1.2 1.2H8.7A1.2 1.2 0 0 1 7.5 23z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><circle cx="16" cy="17.2" r="2.4" fill="#fff"/><path d="M24.5 5.2v3.6M22.7 7h3.6" stroke="#ffc7c3" stroke-width="1.6" stroke-linecap="round"/></svg>`;
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const EASE = {
+  out: (t) => 1 - Math.pow(1 - t, 3),
+  back: (t) => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2); },
+};
+const GROUP = {
+  'home-seeker': ['Home seekers', '#c20000'], owner: ['Owners', '#9c24ff'], agent: ['Agents', '#00113d'],
+  developer: ['Developers', '#cc4100'], finance: ['Lender or broker', '#008549'], stakeholder: ['Regulator', '#cc8100'], internal: ['PropertyGuru staff', '#5a6067'],
+};
+let scenes = [];
+let TL = null;
+
+function build(data) {
+  document.querySelector('#logo-t').innerHTML = LOGO(44);
+  document.querySelectorAll('.logo').forEach((el) => (el.innerHTML = LOGO(30)));
+  // Six kinds of rival
+  const six = ['Other portals', 'Classifieds', 'Agency tools', 'Government data', 'Social platforms', 'AI search'];
+  document.getElementById('six').innerHTML = six
+    .map((t, i) => `<div class="chip ${i === 5 ? 'ai' : ''}" data-a="up" data-s="0" data-d="${0.25 * i}"><i>${i + 1}</i>${t}</div>`)
+    .join('');
+  const share = [['MY', 92, '#00113d'], ['SG', 82, '#c20000'], ['VN', 80, '#008549'], ['TH', 54, '#cc4100']];
+  document.getElementById('share').innerHTML = share
+    .map(([k, v, c], i) => `<div class="hb"><div class="k">${k}</div><div class="track"><div class="fill" style="background:${c}" data-a="bar" data-w="${v}" data-s="1" data-d="${0.12 * i}" data-t="1"><span>${v}%</span></div></div></div>`)
+    .join('');
+  // Design scorecard
+  const scores = [['Visual identity', 4.5], ['Search and listing cards', 4], ['Navigation', 4], ['SEO structure', 3.5], ['Mobile web', 3], ['Accessibility', 2], ['Page weight', 2]];
+  const col = (v) => (v >= 4 ? '#008549' : v >= 3 ? '#cc8100' : '#c20000');
+  document.getElementById('scores').innerHTML = scores
+    .map(([k, v], i) => `<div class="score"><div class="k">${k}</div><div class="track"><div class="fill" style="background:${col(v)}" data-a="bar" data-w="${(v / 5) * 100}" data-s="1" data-d="${0.18 * i}" data-t=".9"></div></div><div class="v" style="color:${col(v)}" data-a="fade" data-s="1" data-d="${0.18 * i + 0.5}">${v.toFixed(1)}</div></div>`)
+    .join('');
+  // Personas
+  const order = ['home-seeker', 'owner', 'agent', 'developer', 'finance', 'stakeholder', 'internal'];
+  const ps = [...data.personas].sort((a, b) => order.indexOf(a.group) - order.indexOf(b.group));
+  document.getElementById('people').innerHTML = ps
+    .map((p, i) => `<div class="pp" style="--c:${(GROUP[p.group] || ['', '#999'])[1]}" data-a="pop" data-s="0" data-d="${0.05 * i}" data-t=".35"><img src="/assets/images/personas/${p.id}.jpg" alt=""></div>`)
+    .join('');
+  const counts = {};
+  ps.forEach((p) => (counts[p.group] = (counts[p.group] || 0) + 1));
+  document.getElementById('plegend').innerHTML = order.filter((g) => counts[g]).map((g) => `<span style="--c:${GROUP[g][1]}"><i></i>${GROUP[g][0]} ${counts[g]}</span>`).join('');
+  scenes = [...document.querySelectorAll('.scene')];
+}
+
+function animate(el, S, local) {
+  const a = el.dataset.a;
+  const s = Math.min(+(el.dataset.s || 0), S.sents.length - 1);
+  const cue = S.sents[s].t;
+  const d = +(el.dataset.d || 0);
+  const dur = +(el.dataset.t || 0.6);
+  const p = clamp((local - cue - d) / dur);
+  const e = EASE.out(p);
+  switch (a) {
+    case 'fade': el.style.opacity = p; break;
+    case 'up': el.style.opacity = p; el.style.transform = `translateY(${(1 - e) * 28}px)`; break;
+    case 'left': el.style.opacity = p; el.style.transform = `translateX(${-(1 - e) * 40}px)`; break;
+    case 'pop': el.style.opacity = clamp(p * 3); el.style.transform = `scale(${0.6 + 0.4 * EASE.back(p)})`; break;
+    case 'bar': el.style.opacity = 1; el.style.width = `${parseFloat(el.dataset.w) * e}%`; break;
+    case 'scalex': el.style.opacity = 1; el.style.transform = `scaleX(${e})`; break;
+    case 'count': {
+      el.style.opacity = 1;
+      const v = parseFloat(el.dataset.w) * e;
+      const dec = +(el.dataset.dec || 0);
+      el.textContent = `${el.dataset.pre || ''}${v.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec })}${el.dataset.suf || ''}`;
+      break;
+    }
+    case 'type': {
+      el.style.opacity = 1;
+      const full = el.dataset.text;
+      el.textContent = full.slice(0, Math.floor(full.length * p));
+      break;
+    }
+    case 'kenburns': el.style.opacity = 1; el.style.transform = `scale(${1 + 0.07 * clamp(local / S.dur)})`; break;
+    case 'flow': {
+      const q = clamp(local - cue, 0, 1e9) * +(el.dataset.speed || 0.6);
+      const f = +el.dataset.from, t = +el.dataset.to;
+      el.style.opacity = local >= cue + d ? 1 : 0;
+      el.style.left = `calc(${f + (t - f) * (q % 1)}% - 10px)`;
+      break;
+    }
+    default: el.style.opacity = p;
+  }
+}
+
+window.setup = (timeline, data) => { TL = timeline; build(data); window.TL = TL; };
+
+window.seek = (t) => {
+  let si = TL.scenes.findIndex((s) => t >= s.start && t < s.start + s.dur);
+  if (si < 0) si = TL.scenes.length - 1;
+  scenes.forEach((el, i) => (el.style.visibility = i === si ? 'visible' : 'hidden'));
+  const S = TL.scenes[si];
+  const local = t - S.start;
+  const el = scenes[si];
+  const last = si === TL.scenes.length - 1;
+  el.style.opacity = Math.min(clamp(local / 0.35), last ? 1 : clamp((S.dur - local) / 0.35));
+  el.querySelectorAll('[data-a]').forEach((n) => animate(n, S, local));
+  const cap = document.querySelector('#caption span');
+  const k = S.sents.findIndex((x) => local >= x.t - 0.05 && local <= x.t + x.dur + 0.3);
+  if (k >= 0) { cap.textContent = S.sents[k].text; cap.style.display = 'block'; } else cap.style.display = 'none';
+  document.querySelector('#progress i').style.width = `${(t / TL.total) * 100}%`;
+};
+</script>
+</body>
+</html>

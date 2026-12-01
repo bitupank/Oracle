@@ -1,0 +1,329 @@
+{
+  "asOf": "2026-11",
+  "countries": [
+    {
+      "code": "SG",
+      "corporateIncomeTax": {
+        "rate": "17%",
+        "note": "Flat rate for local and foreign companies. For Year of Assessment 2026 the corporate income tax rebate was enhanced to 50% of tax payable plus a S$2,000 cash grant for eligible companies, capped at S$40,000 in total."
+      },
+      "vatGst": {
+        "name": "Goods and Services Tax (GST)",
+        "rate": "9%",
+        "note": "Rate since 1 Jan 2024."
+      },
+      "digitalServicesForeignProviders": "Business-to-consumer: GST-registered overseas vendors must charge GST on remote services supplied to customers in Singapore. Business-to-business: a GST-registered local business that cannot claim full input tax must account for GST on imported services through the reverse charge. Local electronic marketplace operators may also need to account for GST on remote services supplied through their platforms.",
+      "withholdingOnServices": "Withholding applies to listed payment types made to non-residents. IRAS lists: interest 15%; royalties and payments for technical or commercial knowledge 10%; rent of movable property 15%; technical assistance, service and management fees at the prevailing corporate rate (17%), with an option to be taxed on net income after deductions. Treaty relief may lower the rates.",
+      "propertyPurchaseDuty": "Buyer's Stamp Duty 1% to 6% (progressive, 6% above S$3 million). Additional Buyer's Stamp Duty from 27 Apr 2023: foreigners 60%; entities 65%; citizens 20% on the second and 30% on the third and later property; permanent residents 5% on the first, 30% on the second and 35% on the third and later.",
+      "propertyGainsTax": "No general capital gains tax; gains from buying and selling property as a trade can be taxed as income. Seller's Stamp Duty applies to residential resales within four years: 16% (year 1), 12% (year 2), 8% (year 3), 4% (year 4) for purchases on or after 4 Jul 2025.",
+      "sources": [
+        {
+          "title": "Corporate Income Tax Rates",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/quick-links/tax-rates/corporate-income-tax-rates",
+          "date": "2026"
+        },
+        {
+          "title": "Prevailing GST rate",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/basics-of-gst/current-gst-rates",
+          "date": "2026"
+        },
+        {
+          "title": "Local businesses importing services and importing or supplying low-value goods",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-and-digital-economy/local-businesses",
+          "date": "2026"
+        },
+        {
+          "title": "Types of Payment and the Applicable Withholding Tax Rates",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/withholding-tax/basics-of-withholding-tax/types-of-payment-and-withholding-tax-rates",
+          "date": "2026"
+        },
+        {
+          "title": "Stamp Duty (tax rates summary: BSD, ABSD, SSD)",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/quick-links/tax-rates/stamp-duty",
+          "date": "2026"
+        },
+        {
+          "title": "Seller's Stamp Duty (SSD) for Residential Property",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/selling-or-disposing-property/seller's-stamp-duty-(ssd)-for-residential-property",
+          "date": "2026"
+        },
+        {
+          "title": "Gains from sale of property, shares and financial instruments",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/what-is-taxable-what-is-not/gains-from-sale-of-property-shares-and-financial-instruments",
+          "date": "2026"
+        }
+      ]
+    },
+    {
+      "code": "MY",
+      "corporateIncomeTax": {
+        "rate": "24%",
+        "note": "Resident companies and non-residents with Malaysian business income. Qualifying small companies pay 15% on the first RM150,000, 17% on the next RM450,000 and 24% above that. Budget 2027 proposes 14% and 16% for the first two bands from the 2027 year of assessment; the Finance Bill 2026 carrying it was tabled on 16 November 2026 and was not confirmed as passed on 24 November 2026."
+      },
+      "vatGst": {
+        "name": "Service Tax (Sales and Service Tax, SST)",
+        "rate": "8%",
+        "note": "8% on most taxable services since 1 Mar 2024. Food and beverage and telecommunications stay at 6%, and PwC also lists construction, private healthcare and education at 6%. Scope widened on 1 Jul 2025 (rental or leasing, construction, fee-based financial services, private healthcare, education, beauty services). Sales tax of 5% or 10% applies separately to goods. PwC's list of Malaysian indirect taxes shows no general VAT or GST."
+      },
+      "digitalServicesForeignProviders": "Foreign service providers charge 8% service tax on digital services since 1 Mar 2024, under a dedicated Customs portal (MySToDS). The registration threshold and business-to-business scope were not confirmed in this research.",
+      "withholdingOnServices": "Payments to non-residents: advice, assistance or services performed in Malaysia 10%; royalties 10%; contract payments to non-resident contractors 13% (10% tax plus 3%); interest 15%. The Singapore-Malaysia treaty lowers royalties to 8%.",
+      "propertyPurchaseDuty": "Stamp duty on transfer: citizens and permanent residents 1% on the first RM100,000, 2% on the next RM400,000, 3% on the next RM500,000 and 4% above RM1 million. Non-citizens who are not permanent residents and foreign companies: 8% flat on residential property from 1 Jan 2026; 4% on other property. The Finance Bill 2026 (tabled 16 Nov 2026) carries the 8% into a restructured First Schedule of the Stamp Act, reported to start on 1 Jul 2027. Budget 2027 proposes a wider first-home exemption for citizens (up to RM750,000 for agreements from 1 Jan 2027 to 31 Dec 2030); it was not law on 24 Nov 2026.",
+      "propertyGainsTax": "Real property gains tax. Citizens and permanent residents: 30% within 3 years, 20% in year 4, 15% in year 5, 0% from year 6. Non-citizens and foreign companies: 30% within 5 years and 10% from year 6.",
+      "sources": [
+        {
+          "title": "Malaysia Corporate: Taxes on corporate income",
+          "publisher": "PwC Tax Summaries",
+          "url": "https://taxsummaries.pwc.com/malaysia/corporate/taxes-on-corporate-income",
+          "date": "2026"
+        },
+        {
+          "title": "Malaysia Corporate: Withholding taxes",
+          "publisher": "PwC Tax Summaries",
+          "url": "https://taxsummaries.pwc.com/malaysia/corporate/withholding-taxes",
+          "date": "2026"
+        },
+        {
+          "title": "Malaysia: Service tax rate increased and scope of tax expanded",
+          "publisher": "BDO",
+          "url": "https://www.bdo.global/en-gb/insights/tax/indirect-tax/malaysia-service-tax-rate-increased-and-scope-of-tax-expanded",
+          "date": "2024-03-26"
+        },
+        {
+          "title": "Malaysia Corporate: Other taxes",
+          "publisher": "PwC Tax Summaries",
+          "url": "https://taxsummaries.pwc.com/malaysia/corporate/other-taxes",
+          "date": "2026"
+        },
+        {
+          "title": "Targeted revision of sales tax rate and expansion of service tax scope effective 1 July 2025",
+          "publisher": "Ministry of Finance Malaysia",
+          "url": "https://www.mof.gov.my/portal/en/news/press-release/targeted-revision-of-sales-tax-rate-and-expansion-of-service-tax-scope-effective-1-july-2025",
+          "date": "2025-06-09"
+        },
+        {
+          "title": "MySToDS: Legislation and guides, Service Tax on Digital Services",
+          "publisher": "Royal Malaysian Customs Department",
+          "url": "https://mystods.customs.gov.my/legislations-guides",
+          "date": "2026"
+        },
+        {
+          "title": "Malaysian Tax Booklet 2026/2027: Stamp duty",
+          "publisher": "PwC Malaysia",
+          "url": "https://www.pwc.com/my/en/publications/mtb/stamp-duty.html",
+          "date": "2026"
+        },
+        {
+          "title": "Real Property Gains Tax (RPGT) Rates",
+          "publisher": "Inland Revenue Board of Malaysia (HASiL)",
+          "url": "https://www.hasil.gov.my/en/ckht/kadar-cukai-keuntungan-harta-tanah/",
+          "date": "2026"
+        },
+        {
+          "title": "Budget 2027 Tax Measures (Appendices 11, 16 and 17)",
+          "publisher": "Ministry of Finance Malaysia",
+          "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf",
+          "date": "2026-10-09"
+        },
+        {
+          "title": "Two MoF Bills Tabled For First Reading",
+          "publisher": "Bernama",
+          "url": "https://www.bernama.com/en/news.php?id=2635089",
+          "date": "2026-11-16"
+        },
+        {
+          "title": "Tax cuts, expanded reliefs mooted for Finance Bill 2026",
+          "publisher": "The Star",
+          "url": "https://www.thestar.com.my/news/nation/2026/11/17/tax-cuts-expanded-reliefs-mooted-forfinance-bill2026",
+          "date": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "code": "TH",
+      "corporateIncomeTax": {
+        "rate": "20%",
+        "note": "Standard rate. Small companies with paid-up capital up to THB 5 million are reported to pay 0% on the first THB 300,000 of profit, 15% up to THB 3 million and 20% above; a second revenue test is reported by secondary sources but not on the Revenue Department page."
+      },
+      "vatGst": {
+        "name": "Value-added tax (VAT)",
+        "rate": "7%",
+        "note": "Statutory rate 10%, reduced to 7% (including local tax) from 1 Oct 2026 to 30 Sep 2027 under Royal Decree No. 807. Sale of real estate is exempt from VAT."
+      },
+      "digitalServicesForeignProviders": "Non-resident providers of electronic services to Thai customers who are not VAT-registered (business-to-consumer) must register and charge Thai VAT, in force since 1 Sep 2021. For business-to-business services the Thai payer self-assesses VAT on Form PP.36 and can claim it as input VAT.",
+      "withholdingOnServices": "Thai payers withhold 3% on service fees (5% if paid to a foreign company with no Thai branch) and 2% on advertising fees. A foreign company not carrying on business in Thailand pays 15% on most Thai-source income and 10% on dividends. Under the Singapore treaty, service fees without a permanent establishment are business profits; royalties are capped at 5%, 8% or 10% by type.",
+      "propertyPurchaseDuty": "Transfer fee 2% of appraised value (0.01% for Thai individual buyers up to THB 7 million, to 30 Jun 2027). Seller side: specific business tax 3.3% or stamp duty 0.5% (reported by practitioner sources).",
+      "propertyGainsTax": "No dedicated gains-tax rate was found in the sources read. Seller-side taxes are reported as withholding income tax (mechanism reported inconsistently, so confirm with the Revenue Department) and specific business tax of 3.3%, or stamp duty of 0.5% as the alternative, where the seller held the property under five years or sells as a business. Annual Land and Building Tax is set by local authorities within statutory maximums of 0.15% to 3% by use.",
+      "sources": [
+        {
+          "title": "Thailand: Reduced 7% VAT rate extended through September 2027",
+          "publisher": "KPMG",
+          "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/09/thailand-reduced-7-percent-vat-rate-extended-through-september-2027.html",
+          "date": "2026-09-03"
+        },
+        {
+          "title": "Thailand Corporate: Other taxes",
+          "publisher": "PwC Tax Summaries",
+          "url": "https://taxsummaries.pwc.com/thailand/corporate/other-taxes",
+          "date": "2026-08-24"
+        },
+        {
+          "title": "Thailand Corporate: Taxes on corporate income",
+          "publisher": "PwC Tax Summaries",
+          "url": "https://taxsummaries.pwc.com/thailand/corporate/taxes-on-corporate-income",
+          "date": "2026-08-24"
+        },
+        {
+          "title": "Corporate Income Tax",
+          "publisher": "Revenue Department of Thailand",
+          "url": "https://www.rd.go.th/english/6044.html",
+          "date": "2026"
+        },
+        {
+          "title": "VAT on Imported Services Thailand 2025: PP36 Reverse Charge",
+          "publisher": "gentlelawibl",
+          "url": "https://www.gentlelawibl.com/post/vat-on-imported-services-thailand-2025-pp36-reverse-charge-due-dates-input-tax-credit-and-e-serv",
+          "date": "2025"
+        },
+        {
+          "title": "Thailand-Singapore Double Tax Treaty: Withholding Tax Rates",
+          "publisher": "Eksiam Tax",
+          "url": "https://eksiamtax.com/en/articles/thailand-singapore-double-tax-treaty.html",
+          "date": "2026-10-15"
+        },
+        {
+          "title": "Thailand Extends Reduced Property Transfer and Mortgage Registration Fees",
+          "publisher": "Tilleke & Gibbins",
+          "url": "https://www.tilleke.com/insights/thailand-extends-reduced-property-transfer-and-mortgage-registration-fees/",
+          "date": "2026-07-03"
+        },
+        {
+          "title": "Thailand Property Transfer Taxes and Fees",
+          "publisher": "Lord's Property Consultants",
+          "url": "https://lordspropconsult.com/guides/thailand-property-transfer-taxes-and-fees",
+          "date": "2026-07-26"
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "corporateIncomeTax": {
+        "rate": "20%",
+        "note": "Standard rate. The Law on Corporate Income Tax (No. 67/2025/QH15), applying from tax year 2025, adds tiered rates of 15% to 17% for qualifying small and medium enterprises."
+      },
+      "vatGst": {
+        "name": "Value-added tax (VAT)",
+        "rate": "10%",
+        "note": "A temporary 8% rate runs from 1 Jul 2025 to 31 Dec 2026 for many goods and services; real estate business, finance, telecommunications and some other sectors are excluded from the cut."
+      },
+      "digitalServicesForeignProviders": "For e-commerce and digital services supplied by foreign suppliers without a permanent establishment, the VAT rate is 10% since 1 Jul 2025 (it was 5%). The supplier pays, or the platform or Vietnamese payer withholds. A December 2025 decree confirms corporate income tax on Vietnam-source income of foreign digital suppliers without a physical presence.",
+      "withholdingOnServices": "Foreign contractor tax under Circular 103/2014: services carry deemed VAT of 5% and deemed corporate income tax of 5%. One 2026 note says a 2025 decree changed part of the corporate-tax table; this was not confirmed. Platforms must withhold VAT and personal income tax for individual and household sellers from 1 Jul 2025.",
+      "propertyPurchaseDuty": "Registration fee 0.5% of the price in the provincial land price table (or the actual price if higher). Annual land price tables apply from 1 Jan 2026.",
+      "propertyGainsTax": "Personal income tax of 2% of the transfer price (not of profit). The 2025 Personal Income Tax Law keeps the 2% rate from 1 Jul 2026. Decree 253/2026/NĐ-CP (in force 1 Jul 2026) sets floors: the provincial land price table for land and the provincial registration-fee price for buildings.",
+      "sources": [
+        {
+          "title": "Vietnam Corporate: Taxes on corporate income",
+          "publisher": "PwC Tax Summaries",
+          "url": "https://taxsummaries.pwc.com/vietnam/corporate/taxes-on-corporate-income",
+          "date": "2026-09-23"
+        },
+        {
+          "title": "Vietnam Corporate: Other taxes",
+          "publisher": "PwC Tax Summaries",
+          "url": "https://taxsummaries.pwc.com/vietnam/corporate/other-taxes",
+          "date": "2026-09-23"
+        },
+        {
+          "title": "Resolution No. 204/2025/QH15 on VAT reduction (official text mirror)",
+          "publisher": "LuatVietnam",
+          "url": "https://image3.luatvietnam.vn/uploaded/vietlawfile/2025/6/204_2025_qh15_incom_280625204418.pdf",
+          "date": "2025-06-17"
+        },
+        {
+          "title": "Circular on tax for foreign organizations and individuals in Vietnam",
+          "publisher": "Government Portal of Vietnam",
+          "url": "https://en.baochinhphu.vn/circular-on-tax-for-foreign-organizations-individuals-in-vn-11120845.htm",
+          "date": "2014-08-18"
+        },
+        {
+          "title": "Vietnam promulgates decree on tax administration for e-commerce and digital platforms of households and individuals",
+          "publisher": "EY",
+          "url": "https://www.ey.com/en_gl/technical/tax-alerts/vietnam-promulgates-decree-on-tax-administration-for-business-activities-on-e-commerce-and-digital-platforms-of-households-and-individuals",
+          "date": "2025-06-24"
+        },
+        {
+          "title": "Vietnam: New Corporate Income Tax Decree",
+          "publisher": "Baker McKenzie",
+          "url": "https://www.bakermckenzie.com/en/insight/publications/2026/01/vietnam-new-corporate-income-tax-decree",
+          "date": "2026-01-15"
+        },
+        {
+          "title": "Quy định về thuế thu nhập cá nhân khi chuyển nhượng bất động sản từ 01/7/2026",
+          "publisher": "ThuVienPhapLuat.vn",
+          "url": "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/103774/quy-dinh-ve-thue-thu-nhap-ca-nhan-khi-chuyen-nhuong-bat-dong-san-tu-01-7-2026",
+          "date": "2026-01-22"
+        },
+        {
+          "title": "Thuế thu nhập cá nhân đối với thu nhập từ chuyển nhượng bất động sản (Decree 253/2026/NĐ-CP)",
+          "publisher": "Government portal (xaydungchinhsach.chinhphu.vn)",
+          "url": "https://xaydungchinhsach.chinhphu.vn/thue-thu-nhap-ca-nhan-doi-voi-thu-nhap-tu-chuyen-nhuong-bat-dong-san-119260704103908616.htm",
+          "date": "2026-07-04"
+        },
+        {
+          "title": "New Land Price Table 2026: How Prices Are Set and the Tax and Fee Impact",
+          "publisher": "FLAT Law Firm",
+          "url": "https://flaw.vn/en/new-land-price-table-2026-tax-fee-impact/",
+          "date": "2026-09-29"
+        }
+      ]
+    },
+    {
+      "code": "ID",
+      "corporateIncomeTax": {
+        "rate": "22%",
+        "note": "Flat rate. A 3-point discount applies to qualifying listed companies and a 50% discount to small enterprises on part of their income."
+      },
+      "vatGst": {
+        "name": "Value-added tax (PPN)",
+        "rate": "11% effective (12% statutory)",
+        "note": "The 12% rate is applied to 11/12 of the price for most goods and services, so the effective rate is 11%. The full 12% effective rate applies only to certain luxury goods."
+      },
+      "digitalServicesForeignProviders": "Inbound use of foreign services and intangible goods is subject to VAT, self-assessed by the Indonesian customer; foreign intangible goods and services delivered through e-commerce systems to users in Indonesia are also subject to VAT.",
+      "withholdingOnServices": "Article 23: 2% on most services paid to Indonesian residents. Article 26: 20% on payments to non-residents unless a treaty lowers the rate. Designated marketplaces withhold 0.5% income tax on domestic sellers' transactions (PMK-37/2025).",
+      "propertyPurchaseDuty": "Acquisition duty (BPHTB) of up to 5% of the higher of the transaction value or the government-determined value, with tax-free thresholds set locally.",
+      "propertyGainsTax": "Seller's final income tax of 2.5% of the higher of the gross transfer value or the government-determined value.",
+      "sources": [
+        {
+          "title": "Indonesia Corporate: Taxes on corporate income",
+          "publisher": "PwC Tax Summaries",
+          "url": "https://taxsummaries.pwc.com/indonesia/corporate/taxes-on-corporate-income",
+          "date": "2026"
+        },
+        {
+          "title": "Indonesia Corporate: Other taxes",
+          "publisher": "PwC Tax Summaries",
+          "url": "https://taxsummaries.pwc.com/indonesia/corporate/other-taxes",
+          "date": "2026-06-11"
+        },
+        {
+          "title": "Indonesia Corporate: Withholding taxes",
+          "publisher": "PwC Tax Summaries",
+          "url": "https://taxsummaries.pwc.com/indonesia/corporate/withholding-taxes",
+          "date": "2026"
+        },
+        {
+          "title": "PMK-37/2025: marketplace withholding",
+          "publisher": "Directorate General of Taxes (Indonesia)",
+          "url": "https://www.pajak.go.id/en/node/120342",
+          "date": "2026-07-31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,425 @@
+{
+ "sg-home-desktop": {
+  "page": "sg-home",
+  "snapshot": "2026-10-22",
+  "label": "Singapore home",
+  "viewport": "desktop",
+  "width": 1440,
+  "height": 900,
+  "pins": [
+   {
+    "n": 1,
+    "x": 2.64,
+    "y": 4.89,
+    "label": "Mega menu",
+    "note": "Six top-level items; the DOM holds 6 level-1, 12 level-2 and 28 level-3 links. Wayfinding is rich but the labels (Buy / Rent / Sell / New Launch / Find Agent / Guides) mix intents and tools."
+   },
+   {
+    "n": 2,
+    "x": 83.61,
+    "y": 4.89,
+    "label": "Install app",
+    "note": "A persistent app-install call to action in the web header. App-install nudge configuration (QR code, attribution links) ships with every page."
+   },
+   {
+    "n": 3,
+    "x": 95.83,
+    "y": 4.89,
+    "label": "Login",
+    "note": "The only filled red button in the header, so login is the primary header action. Login unlocks shortlist, saved searches and notifications."
+   },
+   {
+    "n": 4,
+    "x": 50,
+    "y": 32,
+    "label": "Hero masthead",
+    "note": "The hero is a video masthead. It is blank in this render because scripts are blocked; treat the grey band as a placeholder, not a design flaw."
+   },
+   {
+    "n": 5,
+    "x": 30.9,
+    "y": 47.83,
+    "label": "Intent tabs",
+    "note": "Four intents in one card: Buy, Rent, Sell, Home Value. \"Home Value\" feeds the seller funnel that agents and the data business care about."
+   },
+   {
+    "n": 6,
+    "x": 33.96,
+    "y": 54.67,
+    "label": "Search field",
+    "note": "Localised placeholder (\"HDB Estates like Ang Mo Kio\"). Automated testing found no programmatic label on this input, which is a screen-reader gap."
+   },
+   {
+    "n": 7,
+    "x": 65.95,
+    "y": 54.67,
+    "label": "Search button",
+    "note": "Primary red pill with icon and label. Strong affordance and a good hit area."
+   },
+   {
+    "n": 8,
+    "x": 30.9,
+    "y": 61.33,
+    "label": "Quick filters",
+    "note": "Property type, Price and Bedroom as outlined pills. Grey placeholder-style text on white fails the contrast check on all three."
+   },
+   {
+    "n": 9,
+    "x": 63.63,
+    "y": 47.83,
+    "label": "Cross-brand link",
+    "note": "A text link hands commercial seekers to CommercialGuru, a separate group brand. A small link carries a large strategic split."
+   }
+  ]
+ },
+ "sg-srp-desktop": {
+  "page": "sg-search-sale",
+  "snapshot": "2026-04-19",
+  "label": "Singapore search results (buy)",
+  "viewport": "desktop",
+  "width": 1440,
+  "height": 900,
+  "pins": [
+   {
+    "n": 1,
+    "x": 21.53,
+    "y": 19,
+    "label": "Location search",
+    "note": "Single search field plus a \"Save Search\" button on the same row. Saving is a retention hook that needs login."
+   },
+   {
+    "n": 2,
+    "x": 21.72,
+    "y": 25.22,
+    "label": "Filters + badge",
+    "note": "The Filters button shows a count badge for active filters, a good state indicator."
+   },
+   {
+    "n": 3,
+    "x": 37.64,
+    "y": 25.22,
+    "label": "Quick filters",
+    "note": "Price and Bedroom quick filters repeat the home-page pattern, so the mental model carries across pages."
+   },
+   {
+    "n": 4,
+    "x": 18.47,
+    "y": 32.89,
+    "label": "Result tabs",
+    "note": "All / New Projects / Eligible Properties. \"Eligible\" is a Singapore-specific filter that bridges grants and buyer eligibility."
+   },
+   {
+    "n": 5,
+    "x": 21.99,
+    "y": 44.11,
+    "label": "Map toggle",
+    "note": "Map is off by default and sits behind a toggle. Map-first rivals put geography on screen from the start."
+   },
+   {
+    "n": 6,
+    "x": 53.13,
+    "y": 44.11,
+    "label": "Sort",
+    "note": "\"Recommended\" is the default sort. How it is ranked is not explained to the user or the agent."
+   },
+   {
+    "n": 7,
+    "x": 18.61,
+    "y": 50,
+    "label": "Listing card",
+    "note": "The first card leads with a coloured agent header (photo, name, agency, Contact). People come before property, which suits agent-led markets and also fuels the agents-as-customers business."
+   },
+   {
+    "n": 8,
+    "x": 64.24,
+    "y": 75,
+    "label": "SEO link rail",
+    "note": "A right-hand block of \"Properties by bedroom / ownership / price\" links. It serves search engines first and users second."
+   }
+  ]
+ },
+ "sg-srp-card": {
+  "page": "sg-search-sale",
+  "snapshot": "2026-04-19",
+  "label": "Singapore search results (buy)",
+  "viewport": "desktop",
+  "width": 644,
+  "height": 776,
+  "pins": [
+   {
+    "n": 1,
+    "x": 88.06,
+    "y": 6.58,
+    "label": "Contact",
+    "note": "Two contact CTAs per card (header and footer); 40 per page of 20 cards."
+   },
+   {
+    "n": 2,
+    "x": 4.81,
+    "y": 13.28,
+    "label": "Photo gallery",
+    "note": "Photo carousel with left/right buttons and indicators. Each card loads many images."
+   },
+   {
+    "n": 3,
+    "x": 92.7,
+    "y": 15.34,
+    "label": "Shortlist",
+    "note": "Heart icon to shortlist. Icon-only; relies on a tooltip or accessible name."
+   },
+   {
+    "n": 4,
+    "x": 85.87,
+    "y": 15.34,
+    "label": "Hide",
+    "note": "A \"hide listing\" control sits beside Shortlist: a rare feature that gives seekers control over noise."
+   },
+   {
+    "n": 5,
+    "x": 81.96,
+    "y": 66.73,
+    "label": "Media badges",
+    "note": "Photo count, plus floor plan, video and virtual-tour badges where available."
+   },
+   {
+    "n": 6,
+    "x": 77.6,
+    "y": 73.95,
+    "label": "Price",
+    "note": "Price is the largest text and is followed by price per square foot (PSF), the metric Singapore buyers compare."
+   },
+   {
+    "n": 7,
+    "x": 6.99,
+    "y": 73.69,
+    "label": "Title",
+    "note": "Project name and unit type as the headline."
+   },
+   {
+    "n": 8,
+    "x": 6.99,
+    "y": 87.88,
+    "label": "MRT distance",
+    "note": "Walking distance to the nearest MRT station, a core Singapore decision factor."
+   },
+   {
+    "n": 9,
+    "x": 6.99,
+    "y": 91.23,
+    "label": "Recency",
+    "note": "Listing age. Freshness signals help buyers distrust stale listings."
+   },
+   {
+    "n": 10,
+    "x": 17.5,
+    "y": 6.58,
+    "label": "Agent profile",
+    "note": "Link from the card to the agent profile, which shows the CEA registration and agency licence numbers."
+   }
+  ]
+ },
+ "sg-project-desktop": {
+  "page": "sg-listing-project",
+  "snapshot": "2026-08-08",
+  "label": "Singapore new-launch project page",
+  "viewport": "desktop",
+  "width": 1440,
+  "height": 900,
+  "pins": [
+   {
+    "n": 1,
+    "x": 15.97,
+    "y": 19.22,
+    "label": "Project title",
+    "note": "Clear H1-level project name with address underneath."
+   },
+   {
+    "n": 2,
+    "x": 10.14,
+    "y": 47.44,
+    "label": "Price",
+    "note": "Price range or starting price for the project."
+   },
+   {
+    "n": 3,
+    "x": 65.83,
+    "y": 27,
+    "label": "Enquiry widget",
+    "note": "A sticky enquiry card is the conversion engine: message, contact and WhatsApp options."
+   },
+   {
+    "n": 4,
+    "x": 69.79,
+    "y": 19.11,
+    "label": "Shortlist",
+    "note": "Shortlist, share, report and hide actions are grouped as text links."
+   },
+   {
+    "n": 5,
+    "x": 15.97,
+    "y": 29.56,
+    "label": "MRT distance",
+    "note": "Transit proximity is shown on the project overview too."
+   }
+  ]
+ },
+ "sg-mortgage-calculator": {
+  "page": "sg-listing-project",
+  "snapshot": "2026-08-08",
+  "label": "Singapore new-launch project page",
+  "viewport": "desktop",
+  "width": 808,
+  "height": 448,
+  "pins": [
+   {
+    "n": 1,
+    "x": 59.55,
+    "y": 25.89,
+    "label": "Property price",
+    "note": "Price field. The archived render shows S$ 0 until scripts run, so whether it pre-fills from the listing was not tested."
+   },
+   {
+    "n": 2,
+    "x": 59.55,
+    "y": 46.43,
+    "label": "Loan amount",
+    "note": "Loan amount sits beside a loan-to-value (LTV) percentage, which ties the tool to Singapore’s lending limits."
+   },
+   {
+    "n": 3,
+    "x": 58.84,
+    "y": 66.96,
+    "label": "Interest rate",
+    "note": "Editable rate. The calculator does not say which bank rate it assumes."
+   },
+   {
+    "n": 4,
+    "x": 84.74,
+    "y": 66.96,
+    "label": "Tenure",
+    "note": "Tenure in years; Singapore rules cap tenure for some loans."
+   },
+   {
+    "n": 5,
+    "x": 21.12,
+    "y": 91.07,
+    "label": "Calculate",
+    "note": "Outputs monthly repayment, the principal and interest split and the upfront down-payment. No lender hand-off is visible in the static HTML; PropertyGuru closed its own mortgage arm in Feb 2025."
+   }
+  ]
+ },
+ "sg-home-mobile": {
+  "page": "sg-home",
+  "snapshot": "2026-10-22",
+  "label": "Singapore home",
+  "viewport": "mobile",
+  "width": 390,
+  "height": 844,
+  "pins": [
+   {
+    "n": 1,
+    "x": 92.82,
+    "y": 3.91,
+    "label": "Menu",
+    "note": "On mobile web the 46-link mega menu collapses into a hamburger."
+   },
+   {
+    "n": 2,
+    "x": 75.05,
+    "y": 3.91,
+    "label": "Get app",
+    "note": "The header shows \"Get app\" instead of \"Install app\", and the Login button moves out of sight."
+   },
+   {
+    "n": 3,
+    "x": 7.69,
+    "y": 14.16,
+    "label": "Intent tabs",
+    "note": "Buy / Rent / Sell / Home Value remain, but the text is small (about 14 px)."
+   },
+   {
+    "n": 4,
+    "x": 18.97,
+    "y": 21.45,
+    "label": "Search field",
+    "note": "Single-line search with a red circular search button."
+   },
+   {
+    "n": 5,
+    "x": 7.69,
+    "y": 28.55,
+    "label": "Quick filters",
+    "note": "Filters scroll sideways and are cut at the screen edge, which hides Bedroom. Discoverability depends on the partial chip."
+   }
+  ]
+ },
+ "sg-srp-mobile": {
+  "page": "sg-search-sale",
+  "snapshot": "2026-04-19",
+  "label": "Singapore search results (buy)",
+  "viewport": "mobile",
+  "width": 390,
+  "height": 844,
+  "pins": [
+   {
+    "n": 1,
+    "x": 17.95,
+    "y": 16.35,
+    "label": "Search",
+    "note": "Search sits under a breadcrumb and a three-row header stack. Vertical space is tight."
+   },
+   {
+    "n": 2,
+    "x": 18.64,
+    "y": 22.99,
+    "label": "Filters",
+    "note": "Filters with count badge and horizontally scrolling quick filters."
+   },
+   {
+    "n": 3,
+    "x": 6.67,
+    "y": 29.27,
+    "label": "Tabs",
+    "note": "All / New Projects / Eligible Properties tabs remain."
+   },
+   {
+    "n": 4,
+    "x": 7.18,
+    "y": 51.66,
+    "label": "Listing card",
+    "note": "One card per screen: large photo, agent header on top. Good scannability, long scroll."
+   }
+  ]
+ },
+ "sg-project-mobile": {
+  "page": "sg-listing-project",
+  "snapshot": "2026-08-08",
+  "label": "Singapore new-launch project page",
+  "viewport": "mobile",
+  "width": 390,
+  "height": 844,
+  "pins": [
+   {
+    "n": 1,
+    "x": 29.23,
+    "y": 9.72,
+    "label": "Title",
+    "note": "Project title and address appear below the media area."
+   },
+   {
+    "n": 2,
+    "x": 64.03,
+    "y": 96.21,
+    "label": "WhatsApp",
+    "note": "A WhatsApp message button is built into the project page, matching local contact habits."
+   },
+   {
+    "n": 3,
+    "x": 83.68,
+    "y": 96.21,
+    "label": "Contact",
+    "note": "Primary contact action; on mobile it should stay reachable while scrolling."
+   }
+  ]
+ }
+}

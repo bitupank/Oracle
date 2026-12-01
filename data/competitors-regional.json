@@ -1,0 +1,965 @@
+{
+  "asOf": "2026-11",
+  "competitors": [
+    {
+      "id": "pg-sg",
+      "name": "PropertyGuru Singapore (reference entry)",
+      "type": "portal",
+      "countries": ["SG"],
+      "owner": "PropertyGuru Group, private since 13 Dec 2024 (acquired by BPEA Private Equity Fund VIII, managed by EQT Private Capital Asia)",
+      "founded": "2007",
+      "hq": "Singapore",
+      "model": "Agents pay annual subscription packages (average revenue per agent S$4,977 in 2023) plus optional add-ons such as Boost and reposts. Developers buy advertising. PropertyGuru Finance is paid a commission by the bank on each matched mortgage. Data products are sold to banks and agencies.",
+      "audience": "Home buyers, renters and investors; 16,148 agents on a 12-month subscription (2023 monthly average); developers; banks. Semrush estimated 3.9 million visits for propertyguru.com.sg in October 2026 (third-party estimate).",
+      "trafficEstimate": {
+        "value": 50000,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin www.propertyguru.com.sg falls in the 50,000 bucket of the Chrome UX Report top-1M list (ranked by Chrome page loads). Buckets are coarse. The company's own 20-F cites an 82% SimilarWeb engagement share for Jul-Dec 2023 (self-reported, not independently checked).",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": [
+        "Engagement share of 82%, 5.7 times its closest peer (SimilarWeb basis, Jul-Dec 2023; self-reported)",
+        "Segment Adjusted EBITDA margin of 75.9% in 2023",
+        "Average revenue per agent rose 22% in 2023 (S$4,078 to S$4,977)",
+        "90% of traffic is organic (Google Analytics, Jul-Dec 2023)",
+        "In-house AI: image moderation, GuruPicks recommendations, agent Lead Management"
+      ],
+      "weaknesses": [
+        "Relies on search engines for traffic, so AI answers could cut clicks (inference)",
+        "Agent renewal rate slipped from 82% to 81% in 2023",
+        "Five agencies hold about 88% of registered agents, so customers are concentrated"
+      ],
+      "keyFeatures": ["App-exclusive interactive map search", "MRT proximity filters", "Saved-search alerts", "Agent ratings and reviews (2022)", "Lead Management inbox (2023)", "PropertyGuru Finance mortgage marketplace (2020)", "GuruPicks recommendation feed (2023)", "Green Score"],
+      "recentMoves": [
+        {"date": "2024-12", "event": "Taken private by EQT Private Capital Asia fund at US$6.70 per share (equity value about US$1.1 billion); delisted from NYSE", "source": {"title": "EQT Completes Acquisition of PropertyGuru", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/eqt-completes-acquisition-of-propertyguru/", "date": "2024-12-13"}},
+        {"date": "2026-07", "event": "Disclosed AIME image moderation (over 8 million images a month, 98% accuracy) and testing of the GuruGPT assistant", "source": {"title": "AI enters the property hunt: How PropertyGuru is closing the information gap for homebuyers", "publisher": "Deeptech Times", "url": "https://deeptechtimes.com/2026/07/14/ai-enters-the-property-hunt-how-propertyguru-is-closing-the-information-gap-for-homebuyers/", "date": "2026-07-14"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Reference entry: this is PropertyGuru itself, not a rival. The threat field is not meaningful here.",
+      "evidenceQuality": "high",
+      "sources": [
+        {"title": "Form 20-F for fiscal year 2023 (Wayback copy of SEC filing)", "publisher": "PropertyGuru Group Ltd / SEC", "url": "https://web.archive.org/web/20240328151338/https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"},
+        {"title": "PropertyGuru Singapore (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=482524585&country=sg", "date": "2026-11-03"}
+      ]
+    },
+    {
+      "id": "pg-my",
+      "name": "PropertyGuru Malaysia (reference entry)",
+      "type": "portal",
+      "countries": ["MY"],
+      "owner": "PropertyGuru Group (also owns iProperty.com.my and Brickz.my in Malaysia)",
+      "founded": "2011",
+      "hq": "Singapore (group headquarters)",
+      "model": "Agent subscription packages and optional add-ons, developer advertising and data products, run through two consumer brands (PropertyGuru.com.my and iProperty.com.my).",
+      "audience": "Malaysian home buyers, renters and investors; agents and developers. Semrush estimated 1.85 million visits for propertyguru.com.my in October 2026 (third-party estimate).",
+      "trafficEstimate": {
+        "value": 50000,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin www.propertyguru.com.my falls in the 50,000 bucket of the Chrome UX Report top-1M list. The company's own 20-F cites a 92% combined engagement share for PropertyGuru and iProperty in Jul-Dec 2023 (SimilarWeb basis; self-reported).",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": [
+        "Combined engagement share of 92%, 12.0 times the closest peer (self-reported, Jul-Dec 2023)",
+        "Segment Adjusted EBITDA margin of 53.4% in 2023, up from 40.2% in 2022",
+        "Bought the number-two portal (iProperty) on 3 Aug 2021",
+        "Live AI Property Assistant in English, Bahasa Malaysia and Mandarin (Jul 2026)"
+      ],
+      "weaknesses": [
+        "The 92% share likely excludes general classifieds such as Mudah.my (inference)",
+        "85% of traffic is organic, so it depends on search engines"
+      ],
+      "keyFeatures": ["Map of nearby properties", "Saved searches", "Agent directory", "New-project launches", "Mortgage calculator", "Brickz.my transaction data", "AI Property Assistant"],
+      "recentMoves": [
+        {"date": "2021-08", "event": "Completed acquisition of iProperty.com.my and Brickz.my from REA Group; REA received about 18% of PropertyGuru", "source": {"title": "PropertyGuru completes acquisition of iProperty Malaysia and thinkofliving Thailand", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-completes-acquisition-of-iproperty-malaysia-and-thinkofliving-thailand/", "date": "2021-08-04"}},
+        {"date": "2026-07", "event": "AI Property Assistant page live (updated 14 Jul 2026)", "source": {"title": "Meet Your AI Property Assistant", "publisher": "PropertyGuru Malaysia", "url": "https://www.propertyguru.com.my/property-guides/ai-property-assistant-80462", "date": "2026-07-14"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Reference entry: this is PropertyGuru itself, not a rival. The threat field is not meaningful here.",
+      "evidenceQuality": "high",
+      "sources": [
+        {"title": "Form 20-F for fiscal year 2023 (Wayback copy of SEC filing)", "publisher": "PropertyGuru Group Ltd / SEC", "url": "https://web.archive.org/web/20240328151338/https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"},
+        {"title": "PropertyGuru Malaysia (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=487538098&country=my", "date": "2026-11-03"}
+      ]
+    },
+    {
+      "id": "pg-iproperty-my",
+      "name": "iProperty Malaysia (PropertyGuru group brand, not a rival)",
+      "type": "portal",
+      "countries": ["MY"],
+      "owner": "PropertyGuru Group. Bought from REA Group on 3 Aug 2021; REA received about 18% of PropertyGuru and later sold its stake (Dec 2024).",
+      "founded": null,
+      "hq": "Malaysia",
+      "model": "Agent subscriptions and developer advertising, run alongside PropertyGuru.com.my under one owner. Brickz.my (transaction data) came in the same deal.",
+      "audience": "Malaysian home seekers, agents and developers. Semrush estimated 1.17 million visits for iproperty.com.my in October 2026 (third-party estimate).",
+      "trafficEstimate": {
+        "value": 50000,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin www.iproperty.com.my falls in the 50,000 bucket of the Chrome UX Report top-1M list.",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": [
+        "Was the second-leading Malaysian portal by engagement share at end-2020, before PropertyGuru bought it",
+        "iOS app has 1,365 ratings (4.49 average), more than PropertyGuru Malaysia's 1,249",
+        "Still used as a consumer brand: PropertyGuru's Oct 2026 awards release counts demand across both sites"
+      ],
+      "weaknesses": [
+        "App-store text still describes a basic search, maps and mortgage-calculator feature set (undated wording)"
+      ],
+      "keyFeatures": ["Property search by type, location and budget", "Saved searches and favourites", "Maps for nearby properties", "Mortgage calculator", "New-project listings"],
+      "recentMoves": [
+        {"date": "2021-08", "event": "Acquired by PropertyGuru from REA Group (completed 3 Aug 2021)", "source": {"title": "PropertyGuru completes acquisition of iProperty Malaysia and thinkofliving Thailand", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-completes-acquisition-of-iproperty-malaysia-and-thinkofliving-thailand/", "date": "2021-08-04"}},
+        {"date": "2026-10", "event": "13th PropertyGuru Asia Awards Malaysia held 'with iProperty'; consumer-demand award based on leads across PropertyGuru.com.my and iProperty.com.my", "source": {"title": "Outstanding companies and individuals define real estate excellence at the 13th PropertyGuru Asia Awards Malaysia with iProperty", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/outstanding-companies-and-individuals-define-real-estate-excellence-at-the-13th-propertyguru-asia-awards-malaysia-with-iproperty/", "date": "2026-10-02"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Group brand, not a competitor. Listed so readers do not mistake it for an REA-owned rival: REA sold its Malaysian business to PropertyGuru in Aug 2021.",
+      "evidenceQuality": "high",
+      "sources": [
+        {"title": "PropertyGuru completes acquisition of iProperty Malaysia and thinkofliving Thailand", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-completes-acquisition-of-iproperty-malaysia-and-thinkofliving-thailand/", "date": "2021-08-04"},
+        {"title": "Form 20-F for fiscal year 2023 (Wayback copy of SEC filing)", "publisher": "PropertyGuru Group Ltd / SEC", "url": "https://web.archive.org/web/20240328151338/https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"},
+        {"title": "iProperty Malaysia (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=366785142&country=my", "date": "2026-11-03"}
+      ]
+    },
+    {
+      "id": "99co-sg",
+      "name": "99.co Singapore (99 Group)",
+      "type": "portal",
+      "countries": ["SG"],
+      "owner": "99 Group Pte Ltd (private; investors include Sequoia, Eduardo Saverin, 500 Startups and Gaw Capital Partners)",
+      "founded": "2014",
+      "hq": "Singapore",
+      "model": "Digital property advertising, mainly agent subscriptions and listing products. Its lead investor says it doubled its Singapore agent subscribers after buying SRX (investor claim). Pricing is not public.",
+      "audience": "Singapore home seekers and agents. App-store text claims over 21,000 agents, including over 7,500 who list only on 99.co (undated). Semrush estimated 1.55 million visits in October 2026 (third-party estimate).",
+      "trafficEstimate": {
+        "value": 50000,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin www.99.co falls in the 50,000 bucket. The same origin also serves 99.co Indonesia, so the bucket is shared. The bucket is too coarse to separate it from PropertyGuru Singapore, which is in the same bucket.",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": [
+        "Only scaled alternative portal in Singapore; its Series C lead investor called it the second largest (Jul 2022)",
+        "Search by travel time to work and by MRT proximity",
+        "In-built chat between seekers and agents",
+        "Owns SRX, with automated valuations and transaction data"
+      ],
+      "weaknesses": [
+        "Much smaller revenue: US$17 million in 2023 across Singapore and Indonesia (self-reported), against S$86.0 million for PropertyGuru Singapore alone",
+        "iOS app has 410 ratings against 4,251 for PropertyGuru Singapore",
+        "Funded by financial investors with no strategic parent; REA wrote its residual 99 Group securities down to A$0.9 million in FY2024"
+      ],
+      "keyFeatures": ["Interactive map search", "Commute-time search", "MRT proximity search", "In-built agent chat", "Residential, commercial and industrial listings", "Transaction history data"],
+      "recentMoves": [
+        {"date": "2022-07", "event": "Announced a US$52 million Series C led by Gaw Capital Partners (US$37 million at first close)", "source": {"title": "99 Group raises US$52m Series C round", "publisher": "The Business Times", "url": "https://www.businesstimes.com.sg/startups-tech/startups/99-group-raises-us52m-series-c-round", "date": "2022-07-28"}},
+        {"date": "2024-06", "event": "A sale process for REA's residual 99 Group securities concluded; REA wrote the asset down to A$0.9 million", "source": {"title": "Annual Report 2024, note: Other Financial Asset (99 Group)", "publisher": "REA Group", "url": "https://onlinereports.irmau.com/2024/REA/97/", "date": "2024-08-09"}},
+        {"date": "2025-06", "event": "CEO said 2023 revenue was US$17 million, growing 47% a year since 2019 (self-reported)", "source": {"title": "Under the Radar: 99 Group's CEO Darius Cheung on opportunities and challenges for proptech firms", "publisher": "Money FM 89.3", "url": "https://omny.fm/shows/moneyfm-under-the-radar/under-the-radar-99-group-s-ceo-darius-cheng-on-the-opportunities-and-challenges-for-proptech-firms-in-southeast-asia-and-how-short-term-volatilities-could-weigh-on-demand", "date": "2025-06-16"}},
+        {"date": "2026-11", "event": "Announced on 17 Nov 2026 that co-founder Darius Cheung will become chairman and Jason Barakat-Brown (group CFO and head of Singapore) will become group CEO on 1 Jan 2027; Bharat M. Buxani became CEO of 99 Group Indonesia on 13 Oct 2026", "source": {"title": "99 Group Umumkan Transisi Kepemimpinan dan Tunjuk Group CEO Baru", "publisher": "Rumah123 (99 Group)", "url": "https://artikel.rumah123.com/99-group-umumkan-transisi-kepemimpinan", "date": "2026-11-17"}}
+      ],
+      "threatToPropertyGuru": "high",
+      "threatReason": "The only rival with real scale, a full agent product and fresh capital from 2022. It is still several times smaller than PropertyGuru Singapore by revenue.",
+      "evidenceQuality": "medium",
+      "sources": [
+        {"title": "Southeast Asian real estate portal 99.co agrees to joint venture with iProperty", "publisher": "TechCrunch", "url": "https://techcrunch.com/2019/10/08/southeast-asian-real-estate-portal-99-co-agrees-to-joint-venture-with-iproperty-as-their-rival-propertyguru-prepares-for-ipo/", "date": "2019-10-08"},
+        {"title": "Gaw Capital Partners Leads Series C Round Financing in 99 Group (Wayback copy)", "publisher": "Gaw Capital Partners", "url": "https://web.archive.org/web/2026/https://www.gawcapital.com/news/pressrelease/gaw-capital-partners-leads-series-c-round-financing-in-99-group/", "date": "2022-07-29"},
+        {"title": "99.co Singapore Property, HDBs (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=935675660&country=sg", "date": "2026-11-03"}
+      ]
+    },
+    {
+      "id": "srx-sg",
+      "name": "SRX (Singapore Real Estate Exchange, 99 Group)",
+      "type": "portal",
+      "countries": ["SG"],
+      "owner": "99 Group (bought StreetSine Singapore, the SRX operator, from Singapore Press Holdings; announced Nov 2020, completion expected Q2 2021)",
+      "founded": null,
+      "hq": "Singapore",
+      "model": "Property listings plus valuation and data tools for agents and homeowners (Home Report from 2009, X-Value automated valuation from 2014). How each product is charged is not disclosed.",
+      "audience": "Singapore homeowners, home seekers and agents. Semrush estimated 608 thousand visits for srx.com.sg in October 2026 (third-party estimate).",
+      "trafficEstimate": {
+        "value": 500000,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin www.srx.com.sg falls in the 500,000 bucket of the Chrome UX Report top-1M list.",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": [
+        "Trusted valuation brand: app text cites 7.0 million X-Value calculations and 1.8 million home reports to date",
+        "360-degree tours and drone footage on listings",
+        "Search by MRT, bus stops, schools and landmarks"
+      ],
+      "weaknesses": [
+        "Small traffic: top 500,000 on the CrUX list",
+        "iOS app rating is low: 2.7 average over 128 ratings"
+      ],
+      "keyFeatures": ["X-Value automated valuation", "Home Report", "360-degree tours", "Drone footage", "Neighbourhood community pages"],
+      "recentMoves": [
+        {"date": "2020-11", "event": "99 Group announced the purchase of SRX operator StreetSine Singapore from Singapore Press Holdings", "source": {"title": "99.co parent acquires real estate portal SRX", "publisher": "The Straits Times (from The Business Times)", "url": "https://www.straitstimes.com/business/property/99co-parent-acquires-real-estate-portal-srx", "date": "2020-11-10"}}
+      ],
+      "threatToPropertyGuru": "medium",
+      "threatReason": "A data and valuation brand inside the main rival group. It adds depth to 99 Group's agent offer rather than competing for traffic.",
+      "evidenceQuality": "medium",
+      "sources": [
+        {"title": "SRX (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=881817538&country=sg", "date": "2026-11-03"},
+        {"title": "99.co parent acquires real estate portal SRX", "publisher": "The Straits Times (from The Business Times)", "url": "https://www.straitstimes.com/business/property/99co-parent-acquires-real-estate-portal-srx", "date": "2020-11-10"}
+      ]
+    },
+    {
+      "id": "edgeprop-sg",
+      "name": "EdgeProp Singapore (The Edge Media Group)",
+      "type": "portal",
+      "countries": ["SG"],
+      "owner": "The Edge Media Group (app publisher: The Edge Property Pte. Ltd.)",
+      "founded": "2015",
+      "hq": "Singapore",
+      "model": "Media and data brand that also hosts listings. Free tools plus paid professional tools (EdgeProp Analytics app). Revenue split is not disclosed.",
+      "audience": "Home buyers, investors, agents and developers who want news and data. Semrush estimated 1.88 million visits for edgeprop.sg in October 2026 (third-party estimate; much of it is probably news readers, my inference).",
+      "trafficEstimate": {
+        "value": 500000,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin www.edgeprop.sg falls in the 500,000 bucket of the Chrome UX Report top-1M list.",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": [
+        "EdgeProp Buddy AI assistant is live in the Singapore app",
+        "Free instant valuation (Edge Fair Value); company page says the method is endorsed by a licensed valuer",
+        "10 years of price and transaction history, commute times, school and MRT search, rental-yield filter"
+      ],
+      "weaknesses": [
+        "Small audience: top 500,000 on the CrUX list; 81 iOS ratings",
+        "Listing depth is not disclosed"
+      ],
+      "keyFeatures": ["EdgeProp Buddy AI assistant", "Edge Fair Value", "Is it a Good Deal? check", "Interactive map", "Commute times", "Developer Directory", "EdgeProp Analytics (LandLens, Tower View, En Bloc calculator)"],
+      "recentMoves": [
+        {"date": "2026-10", "event": "App version 7.3.0 (6 Oct 2026) revamped Edge Fair Value and added a Developer Directory", "source": {"title": "EdgePropSG with Buddy (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=1069299307&country=sg", "date": "2026-11-03"}}
+      ],
+      "threatToPropertyGuru": "medium",
+      "threatReason": "Small, but it competes on valuation data and AI, which is where PropertyGuru wants to differentiate.",
+      "evidenceQuality": "medium",
+      "sources": [
+        {"title": "EdgeProp Singapore (company page)", "publisher": "LinkedIn", "url": "https://www.linkedin.com/company/edge-prop-singapore", "date": "2026-11-03"},
+        {"title": "EdgePropSG with Buddy (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=1069299307&country=sg", "date": "2026-11-03"},
+        {"title": "EdgeProp Analytics (Singapore) (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=1114488477&country=sg", "date": "2026-11-03"}
+      ]
+    },
+    {
+      "id": "stacked-homes-sg",
+      "name": "Stacked Homes",
+      "type": "social",
+      "countries": ["SG"],
+      "owner": "Founders (independent): Druce Teo, Adriano Tawin and Adam Wham",
+      "founded": "2017",
+      "hq": "Singapore",
+      "model": "Media-led. Earns commission by connecting buyers and sellers with agents, plus YouTube income and an online home-goods store. Started as a direct-sale platform meant to cut out agents, which failed to gain traction.",
+      "audience": "Younger Singapore buyers who want candid reviews and research. Reports over 450,000 YouTube subscribers and 49,000 newsletter subscribers.",
+      "trafficEstimate": {
+        "value": 500000,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin stackedhomes.com falls in the 500,000 bucket. Most of its reach is on YouTube and Instagram, which this measure does not capture.",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": ["Trust built on candid, developer-independent reviews", "Large social following", "Shapes buyers' research before they open a portal"],
+      "weaknesses": ["Around 12 staff", "No listing marketplace of its own", "Income depends on agent commissions and video"],
+      "keyFeatures": ["Condo and new-launch reviews", "YouTube house tours", "Newsletter", "Property advisory team"],
+      "recentMoves": [
+        {"date": "2025-05", "event": "Straits Times profile: pivoted from agent-free sales to media in late 2018; now earns commission by introducing agents", "source": {"title": "Stacked Homes: They tried to cut out property agents, but created one of S'pore's top blogs instead", "publisher": "The Straits Times", "url": "https://www.straitstimes.com/life/home-design/stacked-homes-they-tried-to-cut-out-property-agents-but-created-one-of-spores-top-blogs-instead", "date": "2025-05-02"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Not a portal and not a listing marketplace. It matters because it influences young buyers upstream, and it is evidence that agent-replacement models struggled in Singapore.",
+      "evidenceQuality": "medium",
+      "sources": [
+        {"title": "Stacked Homes: They tried to cut out property agents, but created one of S'pore's top blogs instead", "publisher": "The Straits Times", "url": "https://www.straitstimes.com/life/home-design/stacked-homes-they-tried-to-cut-out-property-agents-but-created-one-of-spores-top-blogs-instead", "date": "2025-05-02"}
+      ]
+    },
+    {
+      "id": "ohmyhome-sg",
+      "name": "Ohmyhome (private since June 2026)",
+      "type": "agency-portal",
+      "countries": ["SG", "MY"],
+      "owner": "Sterling Oat Ltd, a private company controlled by the two executives who run Ohmyhome, since June 2026. The former parent, Ohmyhome Limited (renamed Ohmyswift Limited on 3 Nov 2026; Nasdaq: OMH), now runs digital marketing only.",
+      "founded": null,
+      "hq": "Singapore",
+      "model": "Digital brokerage using in-house 'Super Agents', plus property management, renovation and other services, and a valuation and Q&A tool called HomerAI. 2025 revenue was about S$12.2 million; brokerage was 21.5% of it. These are FY2025 figures for the listed company, before the property business was sold to a company controlled by its two top executives in June 2026.",
+      "audience": "Singapore homeowners and buyers who want a one-stop service; expanding in Malaysia and the Philippines.",
+      "trafficEstimate": {
+        "value": null,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin ohmyhome.com is not in the Chrome UX Report top-1,000,000 list, so its rank is below 1,000,000 or it is not captured.",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": ["Integrated service from search to renovation", "Property management became its largest revenue line: 49% of 2025 revenue (20-F)", "iOS app has 471 ratings (4.64 average)"],
+      "weaknesses": ["Net loss of S$9.2 million in 2025, up from S$4.4 million", "Brokerage revenue fell from S$3.9 million to S$2.6 million", "Its filing discusses the need to raise funds and relies on search engines for traffic", "The listed parent sold the whole property business for US$1 in June 2026 after continuing losses and a negative net asset position"],
+      "keyFeatures": ["DIY listings", "Map view", "In-app chat", "New-launch browsing", "HomerAI valuation and Q&A", "Mortgage and conveyancing services"],
+      "recentMoves": [
+        {"date": "2026-04", "event": "Filed 2025 Form 20-F: net loss S$9.2 million; brokerage 21.5% of revenue", "source": {"title": "Form 20-F for fiscal year 2025 (Wayback copy of SEC filing)", "publisher": "Ohmyhome Ltd / SEC", "url": "https://web.archive.org/web/20260428205844/https://www.sec.gov/Archives/edgar/data/1944902/000121390026048586/ea0286457-20f_ohmyhome.htm", "date": "2026-04-28"}},
+        {"date": "2026-06", "event": "Sold its whole property business (Ohmyhome BVI: brokerage, property management, renovation, Singapore and Malaysia) to Sterling Oat, a private company controlled by the two executives who run it, for US$1; disclosed in a US filing on 18 Jun 2026", "source": {"title": "Ohmyhome sells real estate business for US$1 as debt, losses mount", "publisher": "The Straits Times", "url": "https://www.straitstimes.com/business/spore-property-portal-ohmyhome-sells-real-estate-business-for-us1-on-mounting-debt-losses", "date": "2026-06-26"}},
+        {"date": "2026-11", "event": "The listed parent was renamed Ohmyswift Limited and moved from the Cayman Islands to the British Virgin Islands on 3 Nov 2026; its shares still trade as OMH", "source": {"title": "Form 6-K: name change and continuation to the British Virgin Islands (text read from a search excerpt)", "publisher": "Ohmyswift Limited / SEC", "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026117590/ea0311444-6k_ohmyswift.htm", "date": "2026-11-09"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Small and loss-making. Its filing shows it buys PropertyGuru advertising packages (S$169,817 and S$110,000 in 2023), so it still depended on PropertyGuru for leads. The listed parent sold the property business to a company controlled by its two top executives for US$1 in June 2026, so public financial data on it will probably thin out (inference).",
+      "evidenceQuality": "high",
+      "sources": [
+        {"title": "Form 20-F for fiscal year 2025 (Wayback copy of SEC filing)", "publisher": "Ohmyhome Ltd / SEC", "url": "https://web.archive.org/web/20260428205844/https://www.sec.gov/Archives/edgar/data/1944902/000121390026048586/ea0286457-20f_ohmyhome.htm", "date": "2026-04-28"},
+        {"title": "Ohmyhome (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=1112125972&country=sg", "date": "2026-11-03"},
+        {"title": "HomerAI (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=6463768612&country=sg", "date": "2026-11-03"},
+        {"title": "Ohmyhome sells real estate business for US$1 as debt, losses mount", "publisher": "The Straits Times", "url": "https://www.straitstimes.com/business/spore-property-portal-ohmyhome-sells-real-estate-business-for-us1-on-mounting-debt-losses", "date": "2026-06-26"},
+        {"title": "Ohmyhome Ltd sells real estate business for token US$1 due to poor business and continued losses", "publisher": "The Business Times", "url": "https://www.businesstimes.com.sg/companies-markets/ohmyhome-ltd-sells-real-estate-business-token-us1-due-poor-business-and-continued-losses", "date": "2026-06-26"}
+      ]
+    },
+    {
+      "id": "carousell-property-sg",
+      "name": "Carousell (property category, Singapore)",
+      "type": "classifieds",
+      "countries": ["SG"],
+      "owner": "Carousell Group (founded Aug 2012 in Singapore)",
+      "founded": "2012",
+      "hq": "Singapore",
+      "model": "General classifieds with a property category that accepts owner and agent listings. Property fees are not stated by Carousell in the sources I could open. A third-party guide says the first property listing is free and later ones cost Carousell Coins (unverified).",
+      "audience": "Mass-market users; owners listing directly. A third-party guide cites 1.3 million property users (unverified).",
+      "trafficEstimate": {
+        "value": 50000,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin www.carousell.sg falls in the 50,000 bucket. It is a general-purpose site, so this is not a property-only measure.",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": ["Huge general audience (the main app has about 283,000 iOS ratings)", "Takes owner-direct listings", "Group is now EBITDA-positive with FY2025 revenue of US$141 million"],
+      "weaknesses": ["Property is not mentioned in the FY2025 results release", "Police name Carousell among platforms where rental-scam victims answered ads", "Property is one category in a general app"],
+      "keyFeatures": ["Owner and agent listings", "In-app chat", "List with AI (group-wide)"],
+      "recentMoves": [
+        {"date": "2026-07", "event": "Announced FY2025 results: revenue up 18% to US$141 million, EBITDA-positive; priorities are recommerce and AI", "source": {"title": "Carousell Group Reaches EBITDA Profitability Milestone as Recommerce Scales, Sets AI Priorities for FY26", "publisher": "Carousell Group", "url": "https://press.carousell.com/2026/07/07/carousell-group-reaches-ebitda-profitability-milestone-as-recommerce-scales-sets-ai-priorities-for-fy26/", "date": "2026-07-07"}}
+      ],
+      "threatToPropertyGuru": "medium",
+      "threatReason": "Large audience and owner-direct listings, but property is not a stated priority and evidence on its property traffic is weak.",
+      "evidenceQuality": "low",
+      "sources": [
+        {"title": "Carousell Group Reaches EBITDA Profitability Milestone as Recommerce Scales, Sets AI Priorities for FY26", "publisher": "Carousell Group", "url": "https://press.carousell.com/2026/07/07/carousell-group-reaches-ebitda-profitability-milestone-as-recommerce-scales-sets-ai-priorities-for-fy26/", "date": "2026-07-07"},
+        {"title": "Police Advisory On Rental Scams Involving The Impersonation Of Property Agents", "publisher": "Singapore Police Force", "url": "https://www.police.gov.sg/media-hub/news/2024/20240202_police_advisory_on_rental_scams_involving_the_impersonation_of_property_agents", "date": "2024-02-02"},
+        {"title": "The 5 best sites to sell your property without an agent in Singapore (third-party guide, low reliability)", "publisher": "BestFSBOGuide.com", "url": "https://www.bestfsboguide.com/countries/singapore/best-fsbo-sites", "date": "2026-06-15"}
+      ]
+    },
+    {
+      "id": "hdb-ura-sg",
+      "name": "HDB, URA and data.gov.sg (official data and portals)",
+      "type": "government",
+      "countries": ["SG"],
+      "owner": "Singapore Government agencies (Housing & Development Board, Urban Redevelopment Authority)",
+      "founded": null,
+      "hq": "Singapore",
+      "model": "Public service. HDB resale price data from 1990 is free on data.gov.sg (monthly updates). URA offers a free private-home transaction e-service (last 60 months) and sells deeper statistics through REALIS by subscription.",
+      "audience": "Public, agents, portals, banks and researchers.",
+      "trafficEstimate": {
+        "value": null,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Several origins: www.hdb.gov.sg in the 50,000 bucket; homes.hdb.gov.sg in the 500,000 bucket; www.ura.gov.sg and www.onemap.gov.sg in the 1,000,000 bucket. No single value fits.",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": ["Authoritative, free or low-cost transaction data", "Every portal can use the same data"],
+      "weaknesses": ["Not built as a consumer listing marketplace", "URA resale data updates only twice weekly"],
+      "keyFeatures": ["HDB resale price dataset", "URA private transaction search", "REALIS subscription statistics"],
+      "recentMoves": [
+        {"date": "2026-11", "event": "data.gov.sg Resale Flat Prices collection shows a last-updated stamp of 3 Nov 2026 (monthly frequency)", "source": {"title": "Resale Flat Prices (collection metadata)", "publisher": "data.gov.sg / Housing & Development Board", "url": "https://api-production.data.gov.sg/v2/public/api/collections/189/metadata", "date": "2026-11-03"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Not a portal, but it removes any data moat: portals must compete on valuation, analysis and trust.",
+      "evidenceQuality": "high",
+      "sources": [
+        {"title": "Resale Flat Prices (collection metadata)", "publisher": "data.gov.sg / Housing & Development Board", "url": "https://api-production.data.gov.sg/v2/public/api/collections/189/metadata", "date": "2026-11-03"},
+        {"title": "Private Residential Property Transactions e-service", "publisher": "Urban Redevelopment Authority", "url": "https://eservice.ura.gov.sg/property-market-information/pmiResidentialTransactionSearch", "date": "2026-11-03"},
+        {"title": "Subscription Service (REALIS)", "publisher": "Urban Redevelopment Authority", "url": "https://www.ura.gov.sg/property-data/", "date": "2026-11-03"}
+      ]
+    },
+    {
+      "id": "propnex-sg",
+      "name": "PropNex (agency)",
+      "type": "agency-portal",
+      "countries": ["SG"],
+      "owner": "PropNex Realty Pte Ltd, the largest agency with 13,945 registered agents on 1 Jan 2026",
+      "founded": null,
+      "hq": "Singapore",
+      "model": "Agency commission on transactions. Builds agent-side software, such as the PN Business Suite and Leads Engagement Suite apps.",
+      "audience": "Its own agents and their clients.",
+      "trafficEstimate": {
+        "value": 1000000,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin www.propnex.com falls in the 1,000,000 bucket (the last bucket of the list).",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": ["About 38% of registered agents work here (13,945 of 36,816)", "Own lead-management apps with high ratings (1,063 ratings, 4.89 average)"],
+      "weaknesses": ["Not a consumer portal", "Small web traffic"],
+      "keyFeatures": ["Leads Engagement Suite app", "PN Business Suite app"],
+      "recentMoves": [
+        {"date": "2026-01", "event": "CEA data: PropNex had 13,945 registered agents on 1 Jan 2026, the most of any agency", "source": {"title": "Industry statistics", "publisher": "Council for Estate Agencies", "url": "https://www.cea.gov.sg/about-cea/newsroom-publications/industry-statistics/", "date": "2026-01-16"}}
+      ],
+      "threatToPropertyGuru": "medium",
+      "threatReason": "Threat comes from customer power and in-house tools, not rival listings: a few large agencies buy most of the subscriptions.",
+      "evidenceQuality": "medium",
+      "sources": [
+        {"title": "Industry statistics", "publisher": "Council for Estate Agencies", "url": "https://www.cea.gov.sg/about-cea/newsroom-publications/industry-statistics/", "date": "2026-01-16"},
+        {"title": "Leads Engagement Suite (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=1452759619&country=sg", "date": "2026-11-03"}
+      ]
+    },
+    {
+      "id": "era-sg",
+      "name": "ERA Singapore (agency)",
+      "type": "agency-portal",
+      "countries": ["SG"],
+      "owner": "ERA Realty Network Pte Ltd (8,427 registered agents on 1 Jan 2026); apps are published by APAC Realty Pte. Ltd.",
+      "founded": null,
+      "hq": "Singapore",
+      "model": "Agency commission. Offers agent apps such as SALES+ by ERA.",
+      "audience": "Its own agents and their clients.",
+      "trafficEstimate": {
+        "value": null,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin era.com.sg is not in the Chrome UX Report top-1,000,000 list.",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": ["Second-largest agency", "Agent app with 205 ratings (4.81 average)"],
+      "weaknesses": ["Not a consumer portal; consumer traffic not measurable here"],
+      "keyFeatures": ["SALES+ by ERA agent app"],
+      "recentMoves": [
+        {"date": "2026-01", "event": "CEA data: 8,427 agents on 1 Jan 2026", "source": {"title": "Industry statistics", "publisher": "Council for Estate Agencies", "url": "https://www.cea.gov.sg/about-cea/newsroom-publications/industry-statistics/", "date": "2026-01-16"}}
+      ],
+      "threatToPropertyGuru": "medium",
+      "threatReason": "Customer concentration and in-house tools, as with PropNex.",
+      "evidenceQuality": "medium",
+      "sources": [
+        {"title": "Industry statistics", "publisher": "Council for Estate Agencies", "url": "https://www.cea.gov.sg/about-cea/newsroom-publications/industry-statistics/", "date": "2026-01-16"},
+        {"title": "SALES+ by ERA (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=1634952743&country=sg", "date": "2026-11-03"}
+      ]
+    },
+    {
+      "id": "huttons-sg",
+      "name": "Huttons Asia (agency)",
+      "type": "agency-portal",
+      "countries": ["SG"],
+      "owner": "Huttons Asia Pte Ltd (5,760 registered agents on 1 Jan 2026)",
+      "founded": null,
+      "hq": "Singapore",
+      "model": "Agency commission. No portal or app evidence was found in this pass.",
+      "audience": "Its own agents and their clients.",
+      "trafficEstimate": {
+        "value": null,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin huttons.com is not in the Chrome UX Report top-1,000,000 list.",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": ["Third-largest agency"],
+      "weaknesses": ["Consumer reach not measurable here"],
+      "keyFeatures": [],
+      "recentMoves": [
+        {"date": "2026-01", "event": "CEA data: 5,760 agents on 1 Jan 2026", "source": {"title": "Industry statistics", "publisher": "Council for Estate Agencies", "url": "https://www.cea.gov.sg/about-cea/newsroom-publications/industry-statistics/", "date": "2026-01-16"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Part of the customer-concentration picture. No evidence of a competing consumer product.",
+      "evidenceQuality": "low",
+      "sources": [
+        {"title": "Industry statistics", "publisher": "Council for Estate Agencies", "url": "https://www.cea.gov.sg/about-cea/newsroom-publications/industry-statistics/", "date": "2026-01-16"}
+      ]
+    },
+    {
+      "id": "orangetee-sg",
+      "name": "OrangeTee & Tie (agency)",
+      "type": "agency-portal",
+      "countries": ["SG"],
+      "owner": "OrangeTee & Tie Pte Ltd (2,518 registered agents on 1 Jan 2026)",
+      "founded": null,
+      "hq": "Singapore",
+      "model": "Agency commission. No portal or app evidence was found in this pass.",
+      "audience": "Its own agents and their clients.",
+      "trafficEstimate": {
+        "value": null,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin orangetee.com is not in the Chrome UX Report top-1,000,000 list.",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": ["Fourth-largest agency"],
+      "weaknesses": ["Consumer reach not measurable here"],
+      "keyFeatures": [],
+      "recentMoves": [
+        {"date": "2026-01", "event": "CEA data: 2,518 agents on 1 Jan 2026", "source": {"title": "Industry statistics", "publisher": "Council for Estate Agencies", "url": "https://www.cea.gov.sg/about-cea/newsroom-publications/industry-statistics/", "date": "2026-01-16"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Part of the customer-concentration picture. No evidence of a competing consumer product.",
+      "evidenceQuality": "low",
+      "sources": [
+        {"title": "Industry statistics", "publisher": "Council for Estate Agencies", "url": "https://www.cea.gov.sg/about-cea/newsroom-publications/industry-statistics/", "date": "2026-01-16"}
+      ]
+    },
+    {
+      "id": "social-groups-sg",
+      "name": "Facebook, Telegram and WhatsApp groups (Singapore)",
+      "type": "social",
+      "countries": ["SG"],
+      "owner": "Informal groups and pages run by agents and owners on third-party platforms",
+      "founded": null,
+      "hq": null,
+      "model": "Free posting and direct messaging. No fees; no verification.",
+      "audience": "Renters and small landlords; agents posting rentals.",
+      "trafficEstimate": {
+        "value": null,
+        "unit": "visits per month",
+        "period": "n/a",
+        "method": "Not measurable from public sources: group traffic is private to the platforms.",
+        "source": null
+      },
+      "strengths": ["Free", "Instant chat through WhatsApp", "Large existing user base"],
+      "weaknesses": ["Scam risk: police recorded at least 389 victims and S$2.4 million lost between Jul 2023 and Jan 2024, with Facebook the most common source", "No listing verification or search tools"],
+      "keyFeatures": ["Free posting", "Direct messaging"],
+      "recentMoves": [
+        {"date": "2024-02", "event": "Police advisory on rental scams that impersonate registered agents; most victims had answered Facebook listings", "source": {"title": "Police Advisory On Rental Scams Involving The Impersonation Of Property Agents", "publisher": "Singapore Police Force", "url": "https://www.police.gov.sg/media-hub/news/2024/20240202_police_advisory_on_rental_scams_involving_the_impersonation_of_property_agents", "date": "2024-02-02"}}
+      ],
+      "threatToPropertyGuru": "medium",
+      "threatReason": "A free substitute in rentals. Its scam record is also an argument for verified portals.",
+      "evidenceQuality": "medium",
+      "sources": [
+        {"title": "Police Advisory On Rental Scams Involving The Impersonation Of Property Agents", "publisher": "Singapore Police Force", "url": "https://www.police.gov.sg/media-hub/news/2024/20240202_police_advisory_on_rental_scams_involving_the_impersonation_of_property_agents", "date": "2024-02-02"}
+      ]
+    },
+    {
+      "id": "dbs-marketplace-sg",
+      "name": "DBS Marketplace (bank-run property listings)",
+      "type": "aggregator",
+      "countries": ["SG"],
+      "owner": "DBS Bank Ltd",
+      "founded": null,
+      "hq": "Singapore",
+      "model": "A bank marketplace page describes itself as a one-stop portal to browse property listings, cars and utilities. Where its property listings come from is not verified. Revenue model is not disclosed.",
+      "audience": "DBS customers planning a home purchase.",
+      "trafficEstimate": {
+        "value": null,
+        "unit": "visits per month",
+        "period": "n/a",
+        "method": "Not measured: the page is part of dbs.com.sg and no property-specific traffic data is public.",
+        "source": null
+      },
+      "strengths": ["Bank customer base", "Ties listings to loan planning tools"],
+      "weaknesses": ["Evidence is thin: only the page description was available", "Listing source and depth not verified"],
+      "keyFeatures": ["Property listings (source not verified)", "DBS MyHome planning tools"],
+      "recentMoves": [],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Possible future channel competitor for mortgage leads; no evidence of material property traffic.",
+      "evidenceQuality": "low",
+      "sources": [
+        {"title": "Explore Online Marketplace by DBS (page metadata)", "publisher": "DBS Bank", "url": "https://www.dbs.com.sg/personal/marketplace/property/index.html", "date": "2026-11-03"}
+      ]
+    },
+    {
+      "id": "mudah-my",
+      "name": "Mudah.my (Carousell Group)",
+      "type": "classifieds",
+      "countries": ["MY"],
+      "owner": "Carousell Group (Mudah.my is listed among its brands)",
+      "founded": null,
+      "hq": "Malaysia",
+      "model": "Agents pay per listing, not by subscription. Store types are Basic, Pro, Advance and Elite, with faster approval and more tools at higher tiers. Paid boosts (Bump, Featured+) are extra. Price list is visible only inside the seller dashboard.",
+      "audience": "Mass-market Malaysian users; property agents, developers and private sellers.",
+      "trafficEstimate": {
+        "value": 5000,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin www.mudah.my falls in the 5,000 bucket of the Chrome UX Report top-1M list. It is a general classifieds site, so this is not a property-only measure.",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": ["Mass audience (22,699 iOS ratings)", "Pay-per-listing lowers the commitment for agents", "Free cross-listing to Carousell for Advance and Elite stores", "Video listings and an Agent ID checked badge"],
+      "weaknesses": ["Generalist; its property page shows asking prices from RM 7 to RM 999,999,999, which suggests loose price validation", "Parent's FY2025 results do not mention property"],
+      "keyFeatures": ["Pay-per-listing store tiers", "Dual Platform Listing to Carousell", "Video listings up to 60 seconds", "Agent ID checked badge", "Agent Branding (free)"],
+      "recentMoves": [
+        {"date": "2026-03", "event": "From 18 Mar 2026, property ads placed through non-property stores cost 15 credits each", "source": {"title": "Update to Property Ad Credits", "publisher": "Mudah.my Help Center", "url": "https://mudah.zendesk.com/hc/en-us/articles/56044207054873-Update-to-Property-Ad-Credits", "date": "2026-11-02"}},
+        {"date": "2026-06", "event": "Help article documents Dual Platform Listing (ads copied from Mudah to Carousell for Advance and Elite stores)", "source": {"title": "Dual Platform Listing", "publisher": "Mudah.my Help Center", "url": "https://mudah.zendesk.com/hc/en-us/articles/57415258312217-Dual-Platform-Listing", "date": "2026-06-16"}}
+      ],
+      "threatToPropertyGuru": "medium",
+      "threatReason": "The only Malaysian rival with mass reach and low-commitment pricing. Weighed down by being a generalist inside a group that stresses recommerce.",
+      "evidenceQuality": "medium",
+      "sources": [
+        {"title": "Property Store Types", "publisher": "Mudah.my Help Center", "url": "https://mudah.zendesk.com/hc/en-us/articles/57673388586393-Property-Store-Types", "date": "2026-11-02"},
+        {"title": "Properties for sale in Malaysia (listing page)", "publisher": "Mudah.my", "url": "https://www.mudah.my/malaysia/properties-for-sale", "date": "2026-11-03"},
+        {"title": "Carousell Group Reaches EBITDA Profitability Milestone as Recommerce Scales, Sets AI Priorities for FY26", "publisher": "Carousell Group", "url": "https://press.carousell.com/2026/07/07/carousell-group-reaches-ebitda-profitability-milestone-as-recommerce-scales-sets-ai-priorities-for-fy26/", "date": "2026-07-07"}
+      ]
+    },
+    {
+      "id": "propwall-my",
+      "name": "Propwall",
+      "type": "portal",
+      "countries": ["MY"],
+      "owner": "Ocision, 90% acquired by Star Publications (now Star Media Group) in 2013 for RM 13.5 million per a startup-news record",
+      "founded": null,
+      "hq": "Petaling Jaya, Malaysia",
+      "model": "Not disclosed. I could not open Propwall's own site.",
+      "audience": "Not disclosed.",
+      "trafficEstimate": {
+        "value": null,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin propwall.my is not in the Chrome UX Report top-1,000,000 list.",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": ["Backed by a listed media group"],
+      "weaknesses": ["Not in the top 1,000,000 sites on the CrUX list", "Features not verified"],
+      "keyFeatures": [],
+      "recentMoves": [],
+      "threatToPropertyGuru": "low",
+      "threatReason": "No evidence of material traffic or distinctive features. Same owner as StarProperty, which hints at possible consolidation (inference).",
+      "evidenceQuality": "low",
+      "sources": [
+        {"title": "Ocision company profile (news: Star Publication to acquire 90% stake in Ocision)", "publisher": "CB Insights", "url": "https://www.cbinsights.com/company/ocision", "date": "2013-06-01"}
+      ]
+    },
+    {
+      "id": "edgeprop-my",
+      "name": "EdgeProp Malaysia (The Edge Media Group)",
+      "type": "portal",
+      "countries": ["MY"],
+      "owner": "The Edge Media Group (app publisher: The Edge Property Pte. Ltd.); formerly TheEdgeProperty.com",
+      "founded": "2015",
+      "hq": "Malaysia",
+      "model": "Media and data brand with listings. Free value estimates for Malaysian homes and sold prices. Revenue split is not disclosed.",
+      "audience": "Malaysian buyers, investors and agents; app text claims over 500,000 updated listings. Semrush estimated 249 thousand visits for edgeprop.my in October 2026 (third-party estimate).",
+      "trafficEstimate": {
+        "value": 500000,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin www.edgeprop.my falls in the 500,000 bucket of the Chrome UX Report top-1M list.",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": ["AI assistant (Buddy)", "Free instant value estimates and sold-price data", "New-launch pages with brochures"],
+      "weaknesses": ["Small audience (top 500,000 on CrUX; 102 iOS ratings)"],
+      "keyFeatures": ["Ask Buddy AI assistant", "Map-based search", "Value estimates", "Past transaction table", "New-launch brochures and videos", "Real-time alerts"],
+      "recentMoves": [
+        {"date": "2026-04", "event": "App version 5.3.0 (1 Apr 2026) added AI-powered search, sold-property data and richer detail pages", "source": {"title": "EdgeProp Malaysia (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=990512776&country=my", "date": "2026-11-03"}}
+      ],
+      "threatToPropertyGuru": "medium",
+      "threatReason": "Small audience, but it competes on data and AI where PropertyGuru is investing.",
+      "evidenceQuality": "medium",
+      "sources": [
+        {"title": "About EdgeProp.my", "publisher": "EdgeProp.my", "url": "https://www.edgeprop.my/about-us", "date": "2026-11-03"},
+        {"title": "EdgeProp Malaysia (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=990512776&country=my", "date": "2026-11-03"}
+      ]
+    },
+    {
+      "id": "starproperty-my",
+      "name": "StarProperty (Star Media Group)",
+      "type": "portal",
+      "countries": ["MY"],
+      "owner": "Star Media Group Berhad (copyright holder on the StarProperty site)",
+      "founded": null,
+      "hq": "Petaling Jaya, Malaysia",
+      "model": "Listings platform with an agent app (StarProperty Connect) that shows ad-performance insights, a lead dashboard and viewing appointments. Revenue model is not disclosed.",
+      "audience": "Malaysian agents and home seekers; very small app base (6 iOS ratings).",
+      "trafficEstimate": {
+        "value": null,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin starproperty.my is not in the Chrome UX Report top-1,000,000 list.",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": ["Media-group backing", "Agent-side analytics in the Connect app"],
+      "weaknesses": ["Minimal traffic evidence", "Consumer site shows mainly calculators in the part I could read"],
+      "keyFeatures": ["Mortgage and affordability calculators", "StarProperty Connect agent app"],
+      "recentMoves": [
+        {"date": "2025-12", "event": "StarProperty Connect app version 1.0.8 released (22 Dec 2025)", "source": {"title": "StarProperty Connect (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=1478245436&country=my", "date": "2026-11-03"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "No evidence of meaningful reach.",
+      "evidenceQuality": "low",
+      "sources": [
+        {"title": "StarProperty.my site (footer: Star Media Group Berhad)", "publisher": "Star Media Group Berhad", "url": "https://www.starproperty.my/about-us", "date": "2026-11-03"},
+        {"title": "StarProperty Connect (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=1478245436&country=my", "date": "2026-11-03"}
+      ]
+    },
+    {
+      "id": "speedhome-my",
+      "name": "Speedhome (rentals)",
+      "type": "portal",
+      "countries": ["MY"],
+      "owner": "Operator named on the App Store as Asia Capital Management Sdn Bhd; ownership not researched",
+      "founded": null,
+      "hq": "Malaysia",
+      "model": "Zero-deposit rental service. Tenants are credit-screened and sign a standard digital tenancy agreement; rent is protected up to RM 10,000. Landlords choose Standard, Protect or Protect+ plans, and Speedhome finds the tenant, collects rent and handles repairs. Plan prices are not public.",
+      "audience": "Malaysian renters and landlords. Semrush estimated 95 thousand visits for speedhome.com in October 2026 (third-party estimate).",
+      "trafficEstimate": {
+        "value": 500000,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin speedhome.com falls in the 500,000 bucket of the Chrome UX Report top-1M list.",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": ["Distinct zero-deposit proposition", "Service model (collects rent, handles repairs) rather than ad space"],
+      "weaknesses": ["Small audience; iOS rating 3.0 over 240 ratings", "The rent-protection promise (up to RM 10,000) creates a claims liability for the operator (inference)"],
+      "keyFeatures": ["Zero-deposit rentals", "Credit-based tenant screening", "Digital tenancy agreement", "Landlord plans"],
+      "recentMoves": [
+        {"date": "2026-11", "event": "App version 5.2.66 released (2 Nov 2026)", "source": {"title": "SPEEDHOME: Rumah Sewa Malaysia (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=998232868&country=my", "date": "2026-11-03"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Sells a service rather than competing for agent subscriptions, but it could take rental leads from portals.",
+      "evidenceQuality": "low",
+      "sources": [
+        {"title": "SPEEDHOME: Rumah Sewa Malaysia (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=998232868&country=my", "date": "2026-11-03"}
+      ]
+    },
+    {
+      "id": "rumah123-id",
+      "name": "Rumah123 (99 Group)",
+      "type": "portal",
+      "countries": ["ID"],
+      "owner": "99 Group. It joined 99 Group through the 2019 joint venture with REA Group (disposal recorded in Feb 2020). It is not an REA Group business today.",
+      "founded": "2007",
+      "hq": "Indonesia (99 Group headquarters: Singapore)",
+      "model": "Premium listing features for agents; project advertising with verified-lead programmes for developers; mortgage (KPR) simulation and online applications to partner banks; events. Prices are not public.",
+      "audience": "Indonesian home seekers, agents and developers. Company says it has 2.1 million listings, 37,000 agent partners and 19 million sessions per quarter. Semrush estimated 1.41 million visits in October 2026 (third-party estimate).",
+      "trafficEstimate": {
+        "value": 50000,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin www.rumah123.com falls in the 50,000 bucket of the Chrome UX Report top-1M list. The company's own figure (19 million sessions per quarter) is self-reported.",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": ["Market leader in Indonesia by its own claim; its lead investor claimed over 70% audience share in 2022", "Strong app ratings (5,596 for the consumer app, 4.85 average; 2,186 for the agent app)", "Mortgage marketplace integrated into listings"],
+      "weaknesses": ["Parent is investor-funded, with no strategic owner", "Company figures are self-reported"],
+      "keyFeatures": ["KPR mortgage simulation and applications", "Premium listing placement", "Agent app (Rumah123 Pro)", "WhatsApp and Facebook sign-in"],
+      "recentMoves": [
+        {"date": "2021-07", "event": "REA divested the shareholder rights attached to its 27% interest in 99 Group (30 Jul 2021), ending its influence over Rumah123's owner", "source": {"title": "Annual Report 2023, financial asset note (27% interest in 99 Group)", "publisher": "REA Group", "url": "https://onlinereports.irmau.com/2023/REA/90/", "date": "2023-09-12"}},
+        {"date": "2023-11", "event": "PropertyGuru's competing portal Rumah.com closed on 30 Nov 2023, leaving 99 Group with a clear lead", "source": {"title": "PropertyGuru to exit Indonesian market and cease FastKey service", "publisher": "The Business Times", "url": "https://www.businesstimes.com.sg/companies-markets/propertyguru-exit-indonesian-market-and-cease-fastkey-service", "date": "2023-08-21"}},
+        {"date": "2026-10", "event": "99 Group named Bharat M. Buxani (previously group chief marketing officer) CEO of 99 Group Indonesia from 13 Oct 2026; announced 17 Nov 2026 together with a group CEO change from 1 Jan 2027", "source": {"title": "99 Group Umumkan Transisi Kepemimpinan dan Tunjuk Group CEO Baru", "publisher": "Rumah123 (99 Group)", "url": "https://artikel.rumah123.com/99-group-umumkan-transisi-kepemimpinan", "date": "2026-11-17"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "PropertyGuru has had no Indonesian marketplace since 30 Nov 2023. Relevant as proof of 99 Group's strength and as a benchmark if PropertyGuru ever re-entered.",
+      "evidenceQuality": "medium",
+      "sources": [
+        {"title": "About Us | Rumah123.com (accessed 2026-11-03)", "publisher": "Rumah123.com", "url": "https://www.rumah123.com/en/about-us/", "date": "2026-11-03"},
+        {"title": "Produk dan layanan (accessed 2026-11-03)", "publisher": "Rumah123.com", "url": "https://www.rumah123.com/produk/", "date": "2026-11-03"},
+        {"title": "Southeast Asian real estate portal 99.co agrees to joint venture with iProperty", "publisher": "TechCrunch", "url": "https://techcrunch.com/2019/10/08/southeast-asian-real-estate-portal-99-co-agrees-to-joint-venture-with-iproperty-as-their-rival-propertyguru-prepares-for-ipo/", "date": "2019-10-08"},
+        {"title": "Rumah123 (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=644854546&country=id", "date": "2026-11-03"}
+      ]
+    },
+    {
+      "id": "99co-id",
+      "name": "99.co Indonesia (99 Group)",
+      "type": "portal",
+      "countries": ["ID"],
+      "owner": "99 Group",
+      "founded": null,
+      "hq": "Indonesia (99 Group headquarters: Singapore)",
+      "model": "Property search and listing portal run next to Rumah123. Revenue model not disclosed.",
+      "audience": "Indonesian home seekers and agents. Semrush's Indonesia list showed 594 thousand visits in October 2026 (third-party estimate).",
+      "trafficEstimate": {
+        "value": 50000,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin www.99.co falls in the 50,000 bucket. The origin is shared with 99.co Singapore, so this is not an Indonesia-only measure.",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": ["Everyday-language 'smart search' described in the app", "Map and GPS search"],
+      "weaknesses": ["Weak app traction: 56 iOS ratings, 2.5 average"],
+      "keyFeatures": ["Natural-language smart search", "Map and GPS search", "Private messages to agents"],
+      "recentMoves": [
+        {"date": "2026-10", "event": "App version 6.18.2 released (23 Oct 2026)", "source": {"title": "99.co Indonesia (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=787339517&country=id", "date": "2026-11-03"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "No PropertyGuru marketplace competes with it today; second brand to Rumah123 inside 99 Group.",
+      "evidenceQuality": "low",
+      "sources": [
+        {"title": "99.co Indonesia (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=787339517&country=id", "date": "2026-11-03"}
+      ]
+    },
+    {
+      "id": "lamudi-id",
+      "name": "Lamudi Indonesia (LIFULL Connect)",
+      "type": "portal",
+      "countries": ["ID"],
+      "owner": "LIFULL Connect (through SEA Connect Ventures) since June 2025; bought from Digital Classifieds Group (Australia) after that group's restructuring",
+      "founded": "2014",
+      "hq": "Jakarta, Indonesia",
+      "model": "Property portal with an agent tool (Lamudi Pro) that publishes across the group's network of sites. Revenue model not disclosed.",
+      "audience": "Indonesian home seekers and agents. In Jan 2022, after buying OLX Indonesia's property unit, it claimed over 4.5 million unique visitors. Semrush estimated 183 thousand visits in October 2026 (third-party estimate).",
+      "trafficEstimate": {
+        "value": 500000,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin www.lamudi.co.id falls in the 500,000 bucket of the Chrome UX Report top-1M list.",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": ["Group scale across Indonesia, Thailand, the Philippines and Cambodia", "Consolidated OLX Indonesia's property listings in 2022"],
+      "weaknesses": ["Changed hands after its Australian parent's restructuring", "Small web traffic by CrUX; Lamudi Pro agent app has 36 iOS ratings"],
+      "keyFeatures": ["Lamudi Pro agent publishing tool", "Network of group sites (Dot Property, FazWaz, Hipflat)"],
+      "recentMoves": [
+        {"date": "2022-01", "event": "Lamudi.co.id acquired OLX Indonesia's property business", "source": {"title": "Lamudi.co.id akuisisi bisnis properti OLX", "publisher": "ANTARA", "url": "https://www.antaranews.com/berita/2636673/lamudicoid-akuisisi-bisnis-properti-olx", "date": "2022-01-11"}},
+        {"date": "2025-06", "event": "LIFULL Connect acquired Lamudi Indonesia and Thailand from Digital Classifieds Group and formed SEA Connect Ventures", "source": {"title": "The Weekly: Lifull Connect Acquires Lamudi (Indonesia and Thailand)", "publisher": "CapitalNetwork", "url": "https://www.capitalnetwork.co/theweekly/jun-15-25", "date": "2025-06-15"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Not a competitor in Indonesia for PropertyGuru today. LIFULL Connect's wider regional group (Thailand, Philippines) is worth watching.",
+      "evidenceQuality": "medium",
+      "sources": [
+        {"title": "Lamudi.co.id akuisisi bisnis properti OLX", "publisher": "ANTARA", "url": "https://www.antaranews.com/berita/2636673/lamudicoid-akuisisi-bisnis-properti-olx", "date": "2022-01-11"},
+        {"title": "The Weekly: Lifull Connect Acquires Lamudi (Indonesia and Thailand)", "publisher": "CapitalNetwork", "url": "https://www.capitalnetwork.co/theweekly/jun-15-25", "date": "2025-06-15"},
+        {"title": "PropTech push: Lifull Connect launches SEA Connect Ventures in Southeast Asia", "publisher": "The Thaiger", "url": "https://thethaiger.com/thai-life/property/lifull-connect-launches-sea-connect-ventures-to-lead-southeast-asias-proptech-market", "date": "2025-06-10"}
+      ]
+    },
+    {
+      "id": "dotproperty-id",
+      "name": "Dot Property Indonesia (LIFULL Connect)",
+      "type": "portal",
+      "countries": ["ID"],
+      "owner": "LIFULL Connect (SEA Connect Ventures lists Dot Property among its brands)",
+      "founded": null,
+      "hq": null,
+      "model": "Not disclosed.",
+      "audience": "Not disclosed.",
+      "trafficEstimate": {
+        "value": 1000000,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin www.dotproperty.id falls in the 1,000,000 bucket (the last bucket of the list).",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": ["Group backing"],
+      "weaknesses": ["Very small traffic by CrUX", "Little public evidence"],
+      "keyFeatures": [],
+      "recentMoves": [
+        {"date": "2025-06", "event": "Became part of SEA Connect Ventures under LIFULL Connect", "source": {"title": "The Weekly: Lifull Connect Acquires Lamudi (Indonesia and Thailand)", "publisher": "CapitalNetwork", "url": "https://www.capitalnetwork.co/theweekly/jun-15-25", "date": "2025-06-15"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Marginal in Indonesia; PropertyGuru is not operating there.",
+      "evidenceQuality": "low",
+      "sources": [
+        {"title": "The Weekly: Lifull Connect Acquires Lamudi (Indonesia and Thailand)", "publisher": "CapitalNetwork", "url": "https://www.capitalnetwork.co/theweekly/jun-15-25", "date": "2025-06-15"}
+      ]
+    },
+    {
+      "id": "pinhome-id",
+      "name": "Pinhome",
+      "type": "portal",
+      "countries": ["ID"],
+      "owner": "Not verified. App publisher on the App Store: PT Properti Solusi Manajemen",
+      "founded": null,
+      "hq": "Indonesia",
+      "model": "App combining property search (new and secondhand), mortgage (KPR) and home services such as cleaning in 40 or more cities. Revenue model not disclosed.",
+      "audience": "Indonesian first-time buyers and households.",
+      "trafficEstimate": {
+        "value": 100000,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin www.pinhome.id falls in the 100,000 bucket of the Chrome UX Report top-1M list.",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": ["Property plus home services in one app", "Works with hundreds of developers (company claim)", "6,412 iOS ratings, 4.71 average"],
+      "weaknesses": ["Ownership and finances not verified"],
+      "keyFeatures": ["New and secondhand property listings", "KPR mortgage", "Home services booking"],
+      "recentMoves": [
+        {"date": "2026-06", "event": "State mortgage bank BTN announced a partnership to market new-home, resale and loan-takeover mortgages (KPR) through the Pinhome app (4 Jun 2026)", "source": {"title": "BTN gandeng Pinhome hadirkan KPR digital", "publisher": "Kontan", "url": "https://keuangan.kontan.co.id/news/btn-gandeng-pinhome-hadirkan-kpr-digital", "date": "2026-06-04"}},
+        {"date": "2026-10", "event": "App version 1.177.1 released (23 Oct 2026)", "source": {"title": "Pinhome: Properti, KPR & Jasa (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=1558641251&country=id", "date": "2026-11-03"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Operates in Indonesia only. Shows the property-plus-services model that PropertyGuru tried with Sendhelper in Singapore.",
+      "evidenceQuality": "low",
+      "sources": [
+        {"title": "Pinhome: Properti, KPR & Jasa (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=1558641251&country=id", "date": "2026-11-03"}
+      ]
+    },
+    {
+      "id": "mamikos-id",
+      "name": "Mamikos (boarding-house rentals)",
+      "type": "portal",
+      "countries": ["ID"],
+      "owner": "Publisher shown on the App Store: PT Git Gow Ayo; ownership not researched",
+      "founded": null,
+      "hq": "Indonesia",
+      "model": "Marketplace for kos (boarding-house) rentals. Revenue model not researched.",
+      "audience": "Indonesian renters, mostly students and workers.",
+      "trafficEstimate": {
+        "value": 50000,
+        "unit": "CrUX global rank bucket (top N websites worldwide; lower is bigger; not visits)",
+        "period": "CrUX data published 2026-10-13",
+        "method": "Origin mamikos.com falls in the 50,000 bucket of the Chrome UX Report top-1M list.",
+        "source": {"title": "Chrome (CrUX) Top Million Websites, global list", "publisher": "zakird/crux-top-lists (GitHub)", "url": "https://github.com/zakird/crux-top-lists", "date": "2026-10-13"}
+      },
+      "strengths": ["Strong consumer app (21,023 iOS ratings, 4.69 average)", "Focus on a rental niche"],
+      "weaknesses": ["Evidence is limited to app and traffic proxies"],
+      "keyFeatures": ["Search and rent kos rooms"],
+      "recentMoves": [
+        {"date": "2026-11", "event": "App version 26.44.0 released (2 Nov 2026)", "source": {"title": "Mamikos-Cari & Sewa Kos Mudah (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=1055272843&country=id", "date": "2026-11-03"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Rental niche in a country where PropertyGuru does not operate. Included for completeness of the Indonesian landscape.",
+      "evidenceQuality": "low",
+      "sources": [
+        {"title": "Mamikos-Cari & Sewa Kos Mudah (App Store listing via iTunes Lookup API)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=1055272843&country=id", "date": "2026-11-03"}
+      ]
+    },
+    {
+      "id": "rumah-com-id",
+      "name": "Rumah.com (PropertyGuru Indonesia, closed)",
+      "type": "portal",
+      "countries": ["ID"],
+      "owner": "PropertyGuru Group (bought in 2011; merged with RumahDijual.com in 2015; closed 30 Nov 2023)",
+      "founded": null,
+      "hq": "Indonesia",
+      "model": "Agent and developer fees under contract (refunded on closure). Indonesian marketplace revenue was S$2.5 million in 2023.",
+      "audience": "Indonesian home seekers, agents and developers (61 employees affected by closure).",
+      "trafficEstimate": {
+        "value": null,
+        "unit": "visits per month",
+        "period": "n/a",
+        "method": "Site closed. PropertyGuru's own engagement-share measure for Indonesia fell from 42% (2019) to 22% (2022).",
+        "source": {"title": "Form 20-F for fiscal year 2023 (Wayback copy of SEC filing)", "publisher": "PropertyGuru Group Ltd / SEC", "url": "https://web.archive.org/web/20240328151338/https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}
+      },
+      "strengths": ["Own brand for 12 years", "Low cost to close (under 2% of group revenue)"],
+      "weaknesses": ["Engagement share fell to 22% in 2022 against a stronger rival", "Closed in Nov 2023"],
+      "keyFeatures": [],
+      "recentMoves": [
+        {"date": "2023-08", "event": "PropertyGuru announced it would stop Rumah.com on 30 Nov 2023 and refund customer fees", "source": {"title": "PropertyGuru to exit Indonesian market and cease FastKey service", "publisher": "The Business Times", "url": "https://www.businesstimes.com.sg/companies-markets/propertyguru-exit-indonesian-market-and-cease-fastkey-service", "date": "2023-08-21"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Closed. Kept as the cautionary case of a number-two portal that could not reach scale.",
+      "evidenceQuality": "high",
+      "sources": [
+        {"title": "PropertyGuru to exit Indonesian market and cease FastKey service", "publisher": "The Business Times", "url": "https://www.businesstimes.com.sg/companies-markets/propertyguru-exit-indonesian-market-and-cease-fastkey-service", "date": "2023-08-21"},
+        {"title": "Form 20-F for fiscal year 2023 (Wayback copy of SEC filing)", "publisher": "PropertyGuru Group Ltd / SEC", "url": "https://web.archive.org/web/20240328151338/https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"},
+        {"title": "Amendment No. 1 to Form F-4 (Wayback copy of SEC filing)", "publisher": "PropertyGuru Group Ltd / SEC", "url": "https://web.archive.org/web/20250214075631/https://www.sec.gov/Archives/edgar/data/1873331/000119312522016037/d125138df4a.htm", "date": "2022-01-24"}
+      ]
+    },
+    {
+      "id": "rea-group-legacy",
+      "name": "REA Group (exited Southeast Asia; legacy shareholder and benchmark)",
+      "type": "portal",
+      "countries": ["MY", "SG", "ID"],
+      "owner": "REA Group Ltd (ASX: REA)",
+      "founded": null,
+      "hq": "Australia",
+      "model": "Listing subscriptions and depth products on realestate.com.au (home market). In Southeast Asia it has sold or written off its holdings.",
+      "audience": "Not applicable in Southeast Asia today.",
+      "trafficEstimate": {
+        "value": null,
+        "unit": "visits per month",
+        "period": "n/a",
+        "method": "Not applicable: REA has no operating portal in Southeast Asia.",
+        "source": null
+      },
+      "strengths": ["Benchmark for portal economics", "Cash from exits: A$298.1 million proceeds for its 17.2% stake in PropertyGuru"],
+      "weaknesses": ["Gave up its Malaysian and Thai portals (2021), 99 Group rights (2021) and PropertyGuru stake (2024)", "India: PropTiger sold in Sept 2025 and Housing.com held for sale at 30 Jun 2026"],
+      "keyFeatures": [],
+      "recentMoves": [
+        {"date": "2021-08", "event": "Sold iProperty Malaysia, Brickz and Thai sites to PropertyGuru for about 18% of PropertyGuru", "source": {"title": "PropertyGuru completes acquisition of iProperty Malaysia and thinkofliving Thailand", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-completes-acquisition-of-iproperty-malaysia-and-thinkofliving-thailand/", "date": "2021-08-04"}},
+        {"date": "2024-12", "event": "Divested its 17.2% PropertyGuru stake for A$298.1 million cash during the EQT take-private", "source": {"title": "Annual Report 2026, notes on PropertyGuru and India disposals", "publisher": "REA Group", "url": "https://onlinereports.irmau.com/2026/REA/135/", "date": "2026-08-06"}},
+        {"date": "2026-06", "event": "Classified the Housing.com (India) business as held for sale at 30 Jun 2026", "source": {"title": "Annual Report 2026, notes on PropertyGuru and India disposals", "publisher": "REA Group", "url": "https://onlinereports.irmau.com/2026/REA/135/", "date": "2026-08-06"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Not a regional rival. It left Southeast Asia and is selling its Indian portal. Rumah123 and iProperty.com.sg belong to 99 Group, not REA.",
+      "evidenceQuality": "high",
+      "sources": [
+        {"title": "Annual Report 2026, notes on PropertyGuru and India disposals", "publisher": "REA Group", "url": "https://onlinereports.irmau.com/2026/REA/135/", "date": "2026-08-06"},
+        {"title": "Annual Report 2024, note: Other Financial Asset (99 Group)", "publisher": "REA Group", "url": "https://onlinereports.irmau.com/2024/REA/97/", "date": "2024-08-09"},
+        {"title": "Annual Report 2023, financial asset note (27% interest in 99 Group)", "publisher": "REA Group", "url": "https://onlinereports.irmau.com/2023/REA/90/", "date": "2023-09-12"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1969 @@
+{
+ "title": "Design audit scorecard",
+ "subtitle": "Each dimension is scored 1 (weak) to 5 (strong) from measured evidence on nine archived PropertyGuru pages.",
+ "source": "Evidence: archived HTML (Oct 2026 and earlier 2026 snapshots), production CSS from PropertyGuru's public CDN, axe-core 4 and DOM measurements. Scores are the auditor's judgement.",
+ "dimensions": [
+  {
+   "label": "Visual identity",
+   "score": 4.5,
+   "note": "Strong, recognisable system: brand red, Poppins headings, rounded pills and cards."
+  },
+  {
+   "label": "Navigation & IA",
+   "score": 4,
+   "note": "Clear intent tabs and breadcrumbs; mega menu is heavy (46 links)."
+  },
+  {
+   "label": "Search & filters",
+   "score": 4,
+   "note": "Quick filters, count badge, saved search, Eligible tab; map hidden by default."
+  },
+  {
+   "label": "Listing card & detail",
+   "score": 4,
+   "note": "Rich anatomy (PSF, MRT, tenure, recency, media badges, hide)."
+  },
+  {
+   "label": "Mobile web",
+   "score": 3,
+   "note": "Works, but 170-304 tiny tap targets per page and zoom is disabled."
+  },
+  {
+   "label": "Accessibility",
+   "score": 2,
+   "note": "20 axe rules failed; no main landmark on 8 of 9 pages; no H1 on home."
+  },
+  {
+   "label": "Performance (payload)",
+   "score": 2,
+   "note": "Up to 1.08 MB HTML; 57-63% is hydration JSON; 59-73 scripts."
+  },
+  {
+   "label": "SEO structure",
+   "score": 3.5,
+   "note": "Rich schema.org and programmatic pages; home lacks H1 and schema; long titles."
+  }
+ ],
+ "measurements": {
+  "pages": {
+   "sg-home": {
+    "desktop": {
+     "pageHeight": 3266,
+     "htmlBytes": 394341,
+     "nextDataBytes": 233948,
+     "domNodes": 1410,
+     "scripts": 59,
+     "stylesheets": 32,
+     "images": 24,
+     "imagesNoAlt": 1,
+     "imagesLazy": 9,
+     "links": 259,
+     "linksNoName": 7,
+     "buttonsNoName": 0,
+     "inputsNoLabel": 4,
+     "h1Count": 0,
+     "headingSkips": 2,
+     "targetsUnder24": 124,
+     "targetsUnder44": 162,
+     "titleLen": 80,
+     "descriptionLen": 134,
+     "viewportMeta": "width=device-width, initial-scale=1.0, minimum-scale=1, maximum-scale=1",
+     "lang": "en",
+     "hreflang": [],
+     "jsonLd": [
+      ""
+     ],
+     "landmarks": {
+      "header": 0,
+      "nav": 1,
+      "main": 0,
+      "footer": 1,
+      "search": 0
+     },
+     "axeViolations": [
+      {
+       "id": "color-contrast",
+       "impact": "serious",
+       "count": 3,
+       "help": "Elements must meet minimum color contrast ratio thresholds"
+      },
+      {
+       "id": "heading-order",
+       "impact": "moderate",
+       "count": 2,
+       "help": "Heading levels should only increase by one"
+      },
+      {
+       "id": "image-alt",
+       "impact": "critical",
+       "count": 1,
+       "help": "Images must have alternative text"
+      },
+      {
+       "id": "label",
+       "impact": "critical",
+       "count": 1,
+       "help": "Form elements must have labels"
+      },
+      {
+       "id": "landmark-one-main",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Document should have one main landmark"
+      },
+      {
+       "id": "link-in-text-block",
+       "impact": "serious",
+       "count": 18,
+       "help": "Links must be distinguishable without relying on color"
+      },
+      {
+       "id": "link-name",
+       "impact": "serious",
+       "count": 7,
+       "help": "Links must have discernible text"
+      },
+      {
+       "id": "list",
+       "impact": "serious",
+       "count": 1,
+       "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+      },
+      {
+       "id": "meta-viewport",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Zooming and scaling must not be disabled"
+      },
+      {
+       "id": "page-has-heading-one",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Page should contain a level-one heading"
+      },
+      {
+       "id": "region",
+       "impact": "moderate",
+       "count": 18,
+       "help": "All page content should be contained by landmarks"
+      }
+     ]
+    },
+    "mobile": {
+     "pageHeight": 5208,
+     "htmlBytes": 394341,
+     "nextDataBytes": 233948,
+     "domNodes": 1410,
+     "scripts": 59,
+     "stylesheets": 32,
+     "images": 24,
+     "imagesNoAlt": 1,
+     "imagesLazy": 9,
+     "links": 259,
+     "linksNoName": 7,
+     "buttonsNoName": 0,
+     "inputsNoLabel": 4,
+     "h1Count": 0,
+     "headingSkips": 2,
+     "targetsUnder24": 170,
+     "targetsUnder44": 204,
+     "titleLen": 80,
+     "descriptionLen": 134,
+     "viewportMeta": "width=device-width, initial-scale=1.0, minimum-scale=1, maximum-scale=1",
+     "lang": "en",
+     "hreflang": [],
+     "jsonLd": [
+      ""
+     ],
+     "landmarks": {
+      "header": 0,
+      "nav": 1,
+      "main": 0,
+      "footer": 1,
+      "search": 0
+     },
+     "axeViolations": [
+      {
+       "id": "button-name",
+       "impact": "critical",
+       "count": 1,
+       "help": "Buttons must have discernible text"
+      },
+      {
+       "id": "color-contrast",
+       "impact": "serious",
+       "count": 3,
+       "help": "Elements must meet minimum color contrast ratio thresholds"
+      },
+      {
+       "id": "heading-order",
+       "impact": "moderate",
+       "count": 2,
+       "help": "Heading levels should only increase by one"
+      },
+      {
+       "id": "image-alt",
+       "impact": "critical",
+       "count": 1,
+       "help": "Images must have alternative text"
+      },
+      {
+       "id": "label",
+       "impact": "critical",
+       "count": 1,
+       "help": "Form elements must have labels"
+      },
+      {
+       "id": "landmark-one-main",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Document should have one main landmark"
+      },
+      {
+       "id": "link-in-text-block",
+       "impact": "serious",
+       "count": 6,
+       "help": "Links must be distinguishable without relying on color"
+      },
+      {
+       "id": "link-name",
+       "impact": "serious",
+       "count": 7,
+       "help": "Links must have discernible text"
+      },
+      {
+       "id": "list",
+       "impact": "serious",
+       "count": 1,
+       "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+      },
+      {
+       "id": "meta-viewport",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Zooming and scaling must not be disabled"
+      },
+      {
+       "id": "page-has-heading-one",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Page should contain a level-one heading"
+      },
+      {
+       "id": "region",
+       "impact": "moderate",
+       "count": 18,
+       "help": "All page content should be contained by landmarks"
+      },
+      {
+       "id": "target-size",
+       "impact": "serious",
+       "count": 4,
+       "help": "All touch targets must be 24px large, or leave sufficient space"
+      }
+     ]
+    }
+   },
+   "sg-search-sale": {
+    "desktop": {
+     "pageHeight": 17118,
+     "htmlBytes": 1103676,
+     "nextDataBytes": 651036,
+     "domNodes": 4489,
+     "scripts": 65,
+     "stylesheets": 46,
+     "images": 108,
+     "imagesNoAlt": 1,
+     "imagesLazy": 45,
+     "links": 384,
+     "linksNoName": 6,
+     "buttonsNoName": 1,
+     "inputsNoLabel": 5,
+     "h1Count": 1,
+     "headingSkips": 1,
+     "targetsUnder24": 250,
+     "targetsUnder44": 347,
+     "titleLen": 41,
+     "descriptionLen": 140,
+     "viewportMeta": "width=device-width, initial-scale=1.0, minimum-scale=1, maximum-scale=1",
+     "lang": "en",
+     "hreflang": [
+      "en"
+     ],
+     "jsonLd": [
+      "BreadcrumbList",
+      "RealEstateListing",
+      "ProfessionalService"
+     ],
+     "landmarks": {
+      "header": 0,
+      "nav": 2,
+      "main": 0,
+      "footer": 1,
+      "search": 0
+     },
+     "axeViolations": [
+      {
+       "id": "color-contrast",
+       "impact": "serious",
+       "count": 4,
+       "help": "Elements must meet minimum color contrast ratio thresholds"
+      },
+      {
+       "id": "heading-order",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Heading levels should only increase by one"
+      },
+      {
+       "id": "image-alt",
+       "impact": "critical",
+       "count": 1,
+       "help": "Images must have alternative text"
+      },
+      {
+       "id": "label-content-name-mismatch",
+       "impact": "serious",
+       "count": 5,
+       "help": "Elements must have their visible text as part of their accessible name"
+      },
+      {
+       "id": "label",
+       "impact": "critical",
+       "count": 1,
+       "help": "Form elements must have labels"
+      },
+      {
+       "id": "landmark-one-main",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Document should have one main landmark"
+      },
+      {
+       "id": "link-name",
+       "impact": "serious",
+       "count": 6,
+       "help": "Links must have discernible text"
+      },
+      {
+       "id": "list",
+       "impact": "serious",
+       "count": 20,
+       "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+      },
+      {
+       "id": "meta-viewport",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Zooming and scaling must not be disabled"
+      },
+      {
+       "id": "nested-interactive",
+       "impact": "serious",
+       "count": 1,
+       "help": "Interactive controls must not be nested"
+      },
+      {
+       "id": "region",
+       "impact": "moderate",
+       "count": 95,
+       "help": "All page content should be contained by landmarks"
+      },
+      {
+       "id": "scrollable-region-focusable",
+       "impact": "serious",
+       "count": 5,
+       "help": "Scrollable region must have keyboard access"
+      },
+      {
+       "id": "target-size",
+       "impact": "serious",
+       "count": 24,
+       "help": "All touch targets must be 24px large, or leave sufficient space"
+      }
+     ]
+    },
+    "mobile": {
+     "pageHeight": 17622,
+     "htmlBytes": 1103676,
+     "nextDataBytes": 651036,
+     "domNodes": 4489,
+     "scripts": 65,
+     "stylesheets": 46,
+     "images": 108,
+     "imagesNoAlt": 1,
+     "imagesLazy": 45,
+     "links": 384,
+     "linksNoName": 6,
+     "buttonsNoName": 1,
+     "inputsNoLabel": 5,
+     "h1Count": 1,
+     "headingSkips": 1,
+     "targetsUnder24": 262,
+     "targetsUnder44": 395,
+     "titleLen": 41,
+     "descriptionLen": 140,
+     "viewportMeta": "width=device-width, initial-scale=1.0, minimum-scale=1, maximum-scale=1",
+     "lang": "en",
+     "hreflang": [
+      "en"
+     ],
+     "jsonLd": [
+      "BreadcrumbList",
+      "RealEstateListing",
+      "ProfessionalService"
+     ],
+     "landmarks": {
+      "header": 0,
+      "nav": 2,
+      "main": 0,
+      "footer": 1,
+      "search": 0
+     },
+     "axeViolations": [
+      {
+       "id": "button-name",
+       "impact": "critical",
+       "count": 2,
+       "help": "Buttons must have discernible text"
+      },
+      {
+       "id": "color-contrast",
+       "impact": "serious",
+       "count": 4,
+       "help": "Elements must meet minimum color contrast ratio thresholds"
+      },
+      {
+       "id": "heading-order",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Heading levels should only increase by one"
+      },
+      {
+       "id": "image-alt",
+       "impact": "critical",
+       "count": 1,
+       "help": "Images must have alternative text"
+      },
+      {
+       "id": "label-content-name-mismatch",
+       "impact": "serious",
+       "count": 5,
+       "help": "Elements must have their visible text as part of their accessible name"
+      },
+      {
+       "id": "landmark-one-main",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Document should have one main landmark"
+      },
+      {
+       "id": "link-name",
+       "impact": "serious",
+       "count": 6,
+       "help": "Links must have discernible text"
+      },
+      {
+       "id": "list",
+       "impact": "serious",
+       "count": 20,
+       "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+      },
+      {
+       "id": "meta-viewport",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Zooming and scaling must not be disabled"
+      },
+      {
+       "id": "region",
+       "impact": "moderate",
+       "count": 70,
+       "help": "All page content should be contained by landmarks"
+      },
+      {
+       "id": "scrollable-region-focusable",
+       "impact": "serious",
+       "count": 5,
+       "help": "Scrollable region must have keyboard access"
+      },
+      {
+       "id": "target-size",
+       "impact": "serious",
+       "count": 42,
+       "help": "All touch targets must be 24px large, or leave sufficient space"
+      }
+     ]
+    }
+   },
+   "sg-rent-search": {
+    "desktop": {
+     "pageHeight": 16171,
+     "htmlBytes": 1014719,
+     "nextDataBytes": 641002,
+     "domNodes": 3136,
+     "scripts": 73,
+     "stylesheets": 49,
+     "images": 107,
+     "imagesNoAlt": 1,
+     "imagesLazy": 44,
+     "links": 359,
+     "linksNoName": 6,
+     "buttonsNoName": 14,
+     "inputsNoLabel": 5,
+     "h1Count": 1,
+     "headingSkips": 1,
+     "targetsUnder24": 224,
+     "targetsUnder44": 328,
+     "titleLen": 39,
+     "descriptionLen": 136,
+     "viewportMeta": "width=device-width, initial-scale=1.0, minimum-scale=1, maximum-scale=1",
+     "lang": "en",
+     "hreflang": [
+      "en"
+     ],
+     "jsonLd": [
+      "BreadcrumbList",
+      "RealEstateListing",
+      "ProfessionalService"
+     ],
+     "landmarks": {
+      "header": 0,
+      "nav": 2,
+      "main": 0,
+      "footer": 1,
+      "search": 0
+     },
+     "axeViolations": [
+      {
+       "id": "button-name",
+       "impact": "critical",
+       "count": 13,
+       "help": "Buttons must have discernible text"
+      },
+      {
+       "id": "color-contrast",
+       "impact": "serious",
+       "count": 3,
+       "help": "Elements must meet minimum color contrast ratio thresholds"
+      },
+      {
+       "id": "heading-order",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Heading levels should only increase by one"
+      },
+      {
+       "id": "image-alt",
+       "impact": "critical",
+       "count": 1,
+       "help": "Images must have alternative text"
+      },
+      {
+       "id": "label",
+       "impact": "critical",
+       "count": 1,
+       "help": "Form elements must have labels"
+      },
+      {
+       "id": "landmark-one-main",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Document should have one main landmark"
+      },
+      {
+       "id": "link-name",
+       "impact": "serious",
+       "count": 6,
+       "help": "Links must have discernible text"
+      },
+      {
+       "id": "list",
+       "impact": "serious",
+       "count": 20,
+       "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+      },
+      {
+       "id": "meta-viewport",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Zooming and scaling must not be disabled"
+      },
+      {
+       "id": "nested-interactive",
+       "impact": "serious",
+       "count": 1,
+       "help": "Interactive controls must not be nested"
+      },
+      {
+       "id": "region",
+       "impact": "moderate",
+       "count": 161,
+       "help": "All page content should be contained by landmarks"
+      },
+      {
+       "id": "target-size",
+       "impact": "serious",
+       "count": 20,
+       "help": "All touch targets must be 24px large, or leave sufficient space"
+      }
+     ]
+    },
+    "mobile": {
+     "pageHeight": 15935,
+     "htmlBytes": 1014719,
+     "nextDataBytes": 641002,
+     "domNodes": 3136,
+     "scripts": 73,
+     "stylesheets": 49,
+     "images": 107,
+     "imagesNoAlt": 1,
+     "imagesLazy": 44,
+     "links": 359,
+     "linksNoName": 6,
+     "buttonsNoName": 14,
+     "inputsNoLabel": 5,
+     "h1Count": 1,
+     "headingSkips": 1,
+     "targetsUnder24": 247,
+     "targetsUnder44": 384,
+     "titleLen": 39,
+     "descriptionLen": 136,
+     "viewportMeta": "width=device-width, initial-scale=1.0, minimum-scale=1, maximum-scale=1",
+     "lang": "en",
+     "hreflang": [
+      "en"
+     ],
+     "jsonLd": [
+      "BreadcrumbList",
+      "RealEstateListing",
+      "ProfessionalService"
+     ],
+     "landmarks": {
+      "header": 0,
+      "nav": 2,
+      "main": 0,
+      "footer": 1,
+      "search": 0
+     },
+     "axeViolations": [
+      {
+       "id": "button-name",
+       "impact": "critical",
+       "count": 15,
+       "help": "Buttons must have discernible text"
+      },
+      {
+       "id": "color-contrast",
+       "impact": "serious",
+       "count": 2,
+       "help": "Elements must meet minimum color contrast ratio thresholds"
+      },
+      {
+       "id": "heading-order",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Heading levels should only increase by one"
+      },
+      {
+       "id": "image-alt",
+       "impact": "critical",
+       "count": 1,
+       "help": "Images must have alternative text"
+      },
+      {
+       "id": "landmark-one-main",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Document should have one main landmark"
+      },
+      {
+       "id": "link-name",
+       "impact": "serious",
+       "count": 6,
+       "help": "Links must have discernible text"
+      },
+      {
+       "id": "list",
+       "impact": "serious",
+       "count": 20,
+       "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+      },
+      {
+       "id": "meta-viewport",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Zooming and scaling must not be disabled"
+      },
+      {
+       "id": "region",
+       "impact": "moderate",
+       "count": 136,
+       "help": "All page content should be contained by landmarks"
+      },
+      {
+       "id": "target-size",
+       "impact": "serious",
+       "count": 42,
+       "help": "All touch targets must be 24px large, or leave sufficient space"
+      }
+     ]
+    }
+   },
+   "sg-listing-project": {
+    "desktop": {
+     "pageHeight": 3761,
+     "htmlBytes": 316402,
+     "nextDataBytes": 140636,
+     "domNodes": 1573,
+     "scripts": 72,
+     "stylesheets": 53,
+     "images": 25,
+     "imagesNoAlt": 1,
+     "imagesLazy": 8,
+     "links": 254,
+     "linksNoName": 6,
+     "buttonsNoName": 2,
+     "inputsNoLabel": 6,
+     "h1Count": 1,
+     "headingSkips": 1,
+     "targetsUnder24": 126,
+     "targetsUnder44": 158,
+     "titleLen": 49,
+     "descriptionLen": 192,
+     "viewportMeta": "width=device-width, initial-scale=1.0, minimum-scale=1, maximum-scale=1",
+     "lang": "en",
+     "hreflang": [],
+     "jsonLd": [
+      "WebPage",
+      "Organization",
+      "BreadcrumbList",
+      "FAQPage",
+      "Product"
+     ],
+     "landmarks": {
+      "header": 0,
+      "nav": 5,
+      "main": 0,
+      "footer": 1,
+      "search": 0
+     },
+     "axeViolations": [
+      {
+       "id": "aria-progressbar-name",
+       "impact": "serious",
+       "count": 4,
+       "help": "ARIA progressbar nodes must have an accessible name"
+      },
+      {
+       "id": "button-name",
+       "impact": "critical",
+       "count": 1,
+       "help": "Buttons must have discernible text"
+      },
+      {
+       "id": "color-contrast",
+       "impact": "serious",
+       "count": 2,
+       "help": "Elements must meet minimum color contrast ratio thresholds"
+      },
+      {
+       "id": "frame-title",
+       "impact": "serious",
+       "count": 1,
+       "help": "Frames must have an accessible name"
+      },
+      {
+       "id": "heading-order",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Heading levels should only increase by one"
+      },
+      {
+       "id": "image-alt",
+       "impact": "critical",
+       "count": 1,
+       "help": "Images must have alternative text"
+      },
+      {
+       "id": "label",
+       "impact": "critical",
+       "count": 4,
+       "help": "Form elements must have labels"
+      },
+      {
+       "id": "landmark-one-main",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Document should have one main landmark"
+      },
+      {
+       "id": "landmark-unique",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination"
+      },
+      {
+       "id": "link-name",
+       "impact": "serious",
+       "count": 6,
+       "help": "Links must have discernible text"
+      },
+      {
+       "id": "meta-viewport",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Zooming and scaling must not be disabled"
+      },
+      {
+       "id": "region",
+       "impact": "moderate",
+       "count": 20,
+       "help": "All page content should be contained by landmarks"
+      }
+     ]
+    },
+    "mobile": {
+     "pageHeight": 5378,
+     "htmlBytes": 316402,
+     "nextDataBytes": 140636,
+     "domNodes": 1573,
+     "scripts": 72,
+     "stylesheets": 53,
+     "images": 25,
+     "imagesNoAlt": 1,
+     "imagesLazy": 8,
+     "links": 254,
+     "linksNoName": 6,
+     "buttonsNoName": 2,
+     "inputsNoLabel": 6,
+     "h1Count": 1,
+     "headingSkips": 1,
+     "targetsUnder24": 176,
+     "targetsUnder44": 198,
+     "titleLen": 49,
+     "descriptionLen": 192,
+     "viewportMeta": "width=device-width, initial-scale=1.0, minimum-scale=1, maximum-scale=1",
+     "lang": "en",
+     "hreflang": [],
+     "jsonLd": [
+      "WebPage",
+      "Organization",
+      "BreadcrumbList",
+      "FAQPage",
+      "Product"
+     ],
+     "landmarks": {
+      "header": 0,
+      "nav": 5,
+      "main": 0,
+      "footer": 1,
+      "search": 0
+     },
+     "axeViolations": [
+      {
+       "id": "aria-progressbar-name",
+       "impact": "serious",
+       "count": 4,
+       "help": "ARIA progressbar nodes must have an accessible name"
+      },
+      {
+       "id": "color-contrast",
+       "impact": "serious",
+       "count": 2,
+       "help": "Elements must meet minimum color contrast ratio thresholds"
+      },
+      {
+       "id": "frame-title",
+       "impact": "serious",
+       "count": 1,
+       "help": "Frames must have an accessible name"
+      },
+      {
+       "id": "heading-order",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Heading levels should only increase by one"
+      },
+      {
+       "id": "image-alt",
+       "impact": "critical",
+       "count": 1,
+       "help": "Images must have alternative text"
+      },
+      {
+       "id": "label",
+       "impact": "critical",
+       "count": 4,
+       "help": "Form elements must have labels"
+      },
+      {
+       "id": "landmark-one-main",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Document should have one main landmark"
+      },
+      {
+       "id": "landmark-unique",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination"
+      },
+      {
+       "id": "link-name",
+       "impact": "serious",
+       "count": 6,
+       "help": "Links must have discernible text"
+      },
+      {
+       "id": "meta-viewport",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Zooming and scaling must not be disabled"
+      },
+      {
+       "id": "region",
+       "impact": "moderate",
+       "count": 19,
+       "help": "All page content should be contained by landmarks"
+      },
+      {
+       "id": "target-size",
+       "impact": "serious",
+       "count": 15,
+       "help": "All touch targets must be 24px large, or leave sufficient space"
+      }
+     ]
+    }
+   },
+   "sg-guides-hub": {
+    "desktop": {
+     "pageHeight": 7043,
+     "htmlBytes": 141771,
+     "nextDataBytes": 18469,
+     "domNodes": 1086,
+     "scripts": 36,
+     "stylesheets": 5,
+     "images": 13,
+     "imagesNoAlt": 1,
+     "imagesLazy": 8,
+     "links": 243,
+     "linksNoName": 7,
+     "buttonsNoName": 0,
+     "inputsNoLabel": 3,
+     "h1Count": 1,
+     "headingSkips": 2,
+     "targetsUnder24": 225,
+     "targetsUnder44": 239,
+     "titleLen": 67,
+     "descriptionLen": 72,
+     "viewportMeta": "width=device-width",
+     "lang": "",
+     "hreflang": [],
+     "jsonLd": [
+      "BreadcrumbList",
+      "Organization"
+     ],
+     "landmarks": {
+      "header": 0,
+      "nav": 1,
+      "main": 1,
+      "footer": 1,
+      "search": 0
+     },
+     "axeViolations": [
+      {
+       "id": "heading-order",
+       "impact": "moderate",
+       "count": 2,
+       "help": "Heading levels should only increase by one"
+      },
+      {
+       "id": "html-has-lang",
+       "impact": "serious",
+       "count": 1,
+       "help": "<html> element must have a lang attribute"
+      },
+      {
+       "id": "image-alt",
+       "impact": "critical",
+       "count": 1,
+       "help": "Images must have alternative text"
+      },
+      {
+       "id": "link-name",
+       "impact": "serious",
+       "count": 7,
+       "help": "Links must have discernible text"
+      },
+      {
+       "id": "region",
+       "impact": "moderate",
+       "count": 4,
+       "help": "All page content should be contained by landmarks"
+      },
+      {
+       "id": "target-size",
+       "impact": "serious",
+       "count": 187,
+       "help": "All touch targets must be 24px large, or leave sufficient space"
+      }
+     ]
+    },
+    "mobile": {
+     "pageHeight": 7300,
+     "htmlBytes": 141771,
+     "nextDataBytes": 18469,
+     "domNodes": 1086,
+     "scripts": 36,
+     "stylesheets": 5,
+     "images": 13,
+     "imagesNoAlt": 1,
+     "imagesLazy": 8,
+     "links": 243,
+     "linksNoName": 7,
+     "buttonsNoName": 0,
+     "inputsNoLabel": 3,
+     "h1Count": 1,
+     "headingSkips": 2,
+     "targetsUnder24": 223,
+     "targetsUnder44": 239,
+     "titleLen": 67,
+     "descriptionLen": 72,
+     "viewportMeta": "width=device-width",
+     "lang": "",
+     "hreflang": [],
+     "jsonLd": [
+      "BreadcrumbList",
+      "Organization"
+     ],
+     "landmarks": {
+      "header": 0,
+      "nav": 1,
+      "main": 1,
+      "footer": 1,
+      "search": 0
+     },
+     "axeViolations": [
+      {
+       "id": "heading-order",
+       "impact": "moderate",
+       "count": 2,
+       "help": "Heading levels should only increase by one"
+      },
+      {
+       "id": "html-has-lang",
+       "impact": "serious",
+       "count": 1,
+       "help": "<html> element must have a lang attribute"
+      },
+      {
+       "id": "image-alt",
+       "impact": "critical",
+       "count": 1,
+       "help": "Images must have alternative text"
+      },
+      {
+       "id": "link-name",
+       "impact": "serious",
+       "count": 7,
+       "help": "Links must have discernible text"
+      },
+      {
+       "id": "region",
+       "impact": "moderate",
+       "count": 4,
+       "help": "All page content should be contained by landmarks"
+      },
+      {
+       "id": "target-size",
+       "impact": "serious",
+       "count": 187,
+       "help": "All touch targets must be 24px large, or leave sufficient space"
+      }
+     ]
+    }
+   },
+   "sg-agent-profile": {
+    "desktop": {
+     "pageHeight": 1559,
+     "htmlBytes": 238023,
+     "nextDataBytes": 102121,
+     "domNodes": 1192,
+     "scripts": 50,
+     "stylesheets": 18,
+     "images": 16,
+     "imagesNoAlt": 4,
+     "imagesLazy": 8,
+     "links": 237,
+     "linksNoName": 6,
+     "buttonsNoName": 0,
+     "inputsNoLabel": 2,
+     "h1Count": 1,
+     "headingSkips": 1,
+     "targetsUnder24": 115,
+     "targetsUnder44": 140,
+     "titleLen": 76,
+     "descriptionLen": 217,
+     "viewportMeta": "width=device-width, initial-scale=1.0, minimum-scale=1, maximum-scale=1",
+     "lang": "en",
+     "hreflang": [],
+     "jsonLd": [
+      "RealEstateAgent"
+     ],
+     "landmarks": {
+      "header": 0,
+      "nav": 2,
+      "main": 0,
+      "footer": 1,
+      "search": 0
+     },
+     "axeViolations": [
+      {
+       "id": "heading-order",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Heading levels should only increase by one"
+      },
+      {
+       "id": "image-alt",
+       "impact": "critical",
+       "count": 2,
+       "help": "Images must have alternative text"
+      },
+      {
+       "id": "landmark-one-main",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Document should have one main landmark"
+      },
+      {
+       "id": "link-name",
+       "impact": "serious",
+       "count": 6,
+       "help": "Links must have discernible text"
+      },
+      {
+       "id": "meta-viewport",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Zooming and scaling must not be disabled"
+      },
+      {
+       "id": "region",
+       "impact": "moderate",
+       "count": 8,
+       "help": "All page content should be contained by landmarks"
+      }
+     ]
+    },
+    "mobile": {
+     "pageHeight": 2362,
+     "htmlBytes": 238023,
+     "nextDataBytes": 102121,
+     "domNodes": 1192,
+     "scripts": 50,
+     "stylesheets": 18,
+     "images": 16,
+     "imagesNoAlt": 4,
+     "imagesLazy": 8,
+     "links": 237,
+     "linksNoName": 6,
+     "buttonsNoName": 0,
+     "inputsNoLabel": 2,
+     "h1Count": 1,
+     "headingSkips": 1,
+     "targetsUnder24": 167,
+     "targetsUnder44": 191,
+     "titleLen": 76,
+     "descriptionLen": 217,
+     "viewportMeta": "width=device-width, initial-scale=1.0, minimum-scale=1, maximum-scale=1",
+     "lang": "en",
+     "hreflang": [],
+     "jsonLd": [
+      "RealEstateAgent"
+     ],
+     "landmarks": {
+      "header": 0,
+      "nav": 2,
+      "main": 0,
+      "footer": 1,
+      "search": 0
+     },
+     "axeViolations": [
+      {
+       "id": "heading-order",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Heading levels should only increase by one"
+      },
+      {
+       "id": "image-alt",
+       "impact": "critical",
+       "count": 2,
+       "help": "Images must have alternative text"
+      },
+      {
+       "id": "landmark-one-main",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Document should have one main landmark"
+      },
+      {
+       "id": "link-name",
+       "impact": "serious",
+       "count": 6,
+       "help": "Links must have discernible text"
+      },
+      {
+       "id": "meta-viewport",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Zooming and scaling must not be disabled"
+      },
+      {
+       "id": "region",
+       "impact": "moderate",
+       "count": 9,
+       "help": "All page content should be contained by landmarks"
+      },
+      {
+       "id": "target-size",
+       "impact": "serious",
+       "count": 4,
+       "help": "All touch targets must be 24px large, or leave sufficient space"
+      }
+     ]
+    }
+   },
+   "my-home": {
+    "desktop": {
+     "pageHeight": 3254,
+     "htmlBytes": 463803,
+     "nextDataBytes": 263057,
+     "domNodes": 1849,
+     "scripts": 59,
+     "stylesheets": 32,
+     "images": 23,
+     "imagesNoAlt": 1,
+     "imagesLazy": 8,
+     "links": 395,
+     "linksNoName": 7,
+     "buttonsNoName": 1,
+     "inputsNoLabel": 3,
+     "h1Count": 0,
+     "headingSkips": 2,
+     "targetsUnder24": 134,
+     "targetsUnder44": 168,
+     "titleLen": 86,
+     "descriptionLen": 160,
+     "viewportMeta": "width=device-width, initial-scale=1.0, minimum-scale=1, maximum-scale=1",
+     "lang": "en",
+     "hreflang": [
+      "en",
+      "ms"
+     ],
+     "jsonLd": [
+      ""
+     ],
+     "landmarks": {
+      "header": 0,
+      "nav": 1,
+      "main": 0,
+      "footer": 1,
+      "search": 0
+     },
+     "axeViolations": [
+      {
+       "id": "button-name",
+       "impact": "critical",
+       "count": 1,
+       "help": "Buttons must have discernible text"
+      },
+      {
+       "id": "color-contrast",
+       "impact": "serious",
+       "count": 3,
+       "help": "Elements must meet minimum color contrast ratio thresholds"
+      },
+      {
+       "id": "heading-order",
+       "impact": "moderate",
+       "count": 2,
+       "help": "Heading levels should only increase by one"
+      },
+      {
+       "id": "image-alt",
+       "impact": "critical",
+       "count": 1,
+       "help": "Images must have alternative text"
+      },
+      {
+       "id": "label",
+       "impact": "critical",
+       "count": 1,
+       "help": "Form elements must have labels"
+      },
+      {
+       "id": "landmark-one-main",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Document should have one main landmark"
+      },
+      {
+       "id": "link-in-text-block",
+       "impact": "serious",
+       "count": 23,
+       "help": "Links must be distinguishable without relying on color"
+      },
+      {
+       "id": "link-name",
+       "impact": "serious",
+       "count": 7,
+       "help": "Links must have discernible text"
+      },
+      {
+       "id": "list",
+       "impact": "serious",
+       "count": 1,
+       "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+      },
+      {
+       "id": "meta-viewport",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Zooming and scaling must not be disabled"
+      },
+      {
+       "id": "page-has-heading-one",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Page should contain a level-one heading"
+      },
+      {
+       "id": "region",
+       "impact": "moderate",
+       "count": 17,
+       "help": "All page content should be contained by landmarks"
+      }
+     ]
+    },
+    "mobile": {
+     "pageHeight": 5040,
+     "htmlBytes": 463803,
+     "nextDataBytes": 263057,
+     "domNodes": 1849,
+     "scripts": 59,
+     "stylesheets": 32,
+     "images": 23,
+     "imagesNoAlt": 1,
+     "imagesLazy": 8,
+     "links": 395,
+     "linksNoName": 7,
+     "buttonsNoName": 1,
+     "inputsNoLabel": 3,
+     "h1Count": 0,
+     "headingSkips": 2,
+     "targetsUnder24": 304,
+     "targetsUnder44": 332,
+     "titleLen": 86,
+     "descriptionLen": 160,
+     "viewportMeta": "width=device-width, initial-scale=1.0, minimum-scale=1, maximum-scale=1",
+     "lang": "en",
+     "hreflang": [
+      "en",
+      "ms"
+     ],
+     "jsonLd": [
+      ""
+     ],
+     "landmarks": {
+      "header": 0,
+      "nav": 1,
+      "main": 0,
+      "footer": 1,
+      "search": 0
+     },
+     "axeViolations": [
+      {
+       "id": "button-name",
+       "impact": "critical",
+       "count": 1,
+       "help": "Buttons must have discernible text"
+      },
+      {
+       "id": "color-contrast",
+       "impact": "serious",
+       "count": 3,
+       "help": "Elements must meet minimum color contrast ratio thresholds"
+      },
+      {
+       "id": "heading-order",
+       "impact": "moderate",
+       "count": 2,
+       "help": "Heading levels should only increase by one"
+      },
+      {
+       "id": "image-alt",
+       "impact": "critical",
+       "count": 1,
+       "help": "Images must have alternative text"
+      },
+      {
+       "id": "label",
+       "impact": "critical",
+       "count": 1,
+       "help": "Form elements must have labels"
+      },
+      {
+       "id": "landmark-one-main",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Document should have one main landmark"
+      },
+      {
+       "id": "link-in-text-block",
+       "impact": "serious",
+       "count": 6,
+       "help": "Links must be distinguishable without relying on color"
+      },
+      {
+       "id": "link-name",
+       "impact": "serious",
+       "count": 7,
+       "help": "Links must have discernible text"
+      },
+      {
+       "id": "list",
+       "impact": "serious",
+       "count": 1,
+       "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+      },
+      {
+       "id": "meta-viewport",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Zooming and scaling must not be disabled"
+      },
+      {
+       "id": "page-has-heading-one",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Page should contain a level-one heading"
+      },
+      {
+       "id": "region",
+       "impact": "moderate",
+       "count": 17,
+       "help": "All page content should be contained by landmarks"
+      },
+      {
+       "id": "target-size",
+       "impact": "serious",
+       "count": 4,
+       "help": "All touch targets must be 24px large, or leave sufficient space"
+      }
+     ]
+    }
+   },
+   "my-listing": {
+    "desktop": {
+     "pageHeight": 4225,
+     "htmlBytes": 415123,
+     "nextDataBytes": 185663,
+     "domNodes": 2058,
+     "scripts": 60,
+     "stylesheets": 44,
+     "images": 57,
+     "imagesNoAlt": 5,
+     "imagesLazy": 21,
+     "links": 381,
+     "linksNoName": 6,
+     "buttonsNoName": 3,
+     "inputsNoLabel": 6,
+     "h1Count": 1,
+     "headingSkips": 2,
+     "targetsUnder24": 127,
+     "targetsUnder44": 158,
+     "titleLen": 86,
+     "descriptionLen": 153,
+     "viewportMeta": "width=device-width, initial-scale=1.0, minimum-scale=1, maximum-scale=1.5",
+     "lang": "ms",
+     "hreflang": [
+      "x-default",
+      "ms",
+      "en"
+     ],
+     "jsonLd": [
+      ""
+     ],
+     "landmarks": {
+      "header": 0,
+      "nav": 5,
+      "main": 0,
+      "footer": 1,
+      "search": 0
+     },
+     "axeViolations": [
+      {
+       "id": "aria-progressbar-name",
+       "impact": "serious",
+       "count": 4,
+       "help": "ARIA progressbar nodes must have an accessible name"
+      },
+      {
+       "id": "button-name",
+       "impact": "critical",
+       "count": 2,
+       "help": "Buttons must have discernible text"
+      },
+      {
+       "id": "heading-order",
+       "impact": "moderate",
+       "count": 2,
+       "help": "Heading levels should only increase by one"
+      },
+      {
+       "id": "image-alt",
+       "impact": "critical",
+       "count": 3,
+       "help": "Images must have alternative text"
+      },
+      {
+       "id": "label",
+       "impact": "critical",
+       "count": 4,
+       "help": "Form elements must have labels"
+      },
+      {
+       "id": "landmark-one-main",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Document should have one main landmark"
+      },
+      {
+       "id": "landmark-unique",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination"
+      },
+      {
+       "id": "link-name",
+       "impact": "serious",
+       "count": 6,
+       "help": "Links must have discernible text"
+      },
+      {
+       "id": "meta-viewport",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Zooming and scaling must not be disabled"
+      },
+      {
+       "id": "region",
+       "impact": "moderate",
+       "count": 20,
+       "help": "All page content should be contained by landmarks"
+      }
+     ]
+    },
+    "mobile": {
+     "pageHeight": 5852,
+     "htmlBytes": 415123,
+     "nextDataBytes": 185663,
+     "domNodes": 2058,
+     "scripts": 60,
+     "stylesheets": 44,
+     "images": 57,
+     "imagesNoAlt": 5,
+     "imagesLazy": 21,
+     "links": 381,
+     "linksNoName": 6,
+     "buttonsNoName": 3,
+     "inputsNoLabel": 6,
+     "h1Count": 1,
+     "headingSkips": 2,
+     "targetsUnder24": 292,
+     "targetsUnder44": 318,
+     "titleLen": 86,
+     "descriptionLen": 153,
+     "viewportMeta": "width=device-width, initial-scale=1.0, minimum-scale=1, maximum-scale=1.5",
+     "lang": "ms",
+     "hreflang": [
+      "x-default",
+      "ms",
+      "en"
+     ],
+     "jsonLd": [
+      ""
+     ],
+     "landmarks": {
+      "header": 0,
+      "nav": 5,
+      "main": 0,
+      "footer": 1,
+      "search": 0
+     },
+     "axeViolations": [
+      {
+       "id": "aria-progressbar-name",
+       "impact": "serious",
+       "count": 4,
+       "help": "ARIA progressbar nodes must have an accessible name"
+      },
+      {
+       "id": "heading-order",
+       "impact": "moderate",
+       "count": 2,
+       "help": "Heading levels should only increase by one"
+      },
+      {
+       "id": "image-alt",
+       "impact": "critical",
+       "count": 3,
+       "help": "Images must have alternative text"
+      },
+      {
+       "id": "label",
+       "impact": "critical",
+       "count": 4,
+       "help": "Form elements must have labels"
+      },
+      {
+       "id": "landmark-one-main",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Document should have one main landmark"
+      },
+      {
+       "id": "landmark-unique",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination"
+      },
+      {
+       "id": "link-name",
+       "impact": "serious",
+       "count": 6,
+       "help": "Links must have discernible text"
+      },
+      {
+       "id": "meta-viewport",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Zooming and scaling must not be disabled"
+      },
+      {
+       "id": "region",
+       "impact": "moderate",
+       "count": 19,
+       "help": "All page content should be contained by landmarks"
+      },
+      {
+       "id": "target-size",
+       "impact": "serious",
+       "count": 4,
+       "help": "All touch targets must be 24px large, or leave sufficient space"
+      }
+     ]
+    }
+   },
+   "my-new-launch": {
+    "desktop": {
+     "pageHeight": 1213,
+     "htmlBytes": 290758,
+     "nextDataBytes": 135700,
+     "domNodes": 1517,
+     "scripts": 46,
+     "stylesheets": 28,
+     "images": 10,
+     "imagesNoAlt": 1,
+     "imagesLazy": 7,
+     "links": 354,
+     "linksNoName": 6,
+     "buttonsNoName": 1,
+     "inputsNoLabel": 4,
+     "h1Count": 1,
+     "headingSkips": 1,
+     "targetsUnder24": 116,
+     "targetsUnder44": 139,
+     "titleLen": 65,
+     "descriptionLen": 166,
+     "viewportMeta": "width=device-width, initial-scale=1.0, minimum-scale=1, maximum-scale=1",
+     "lang": "en",
+     "hreflang": [],
+     "jsonLd": [],
+     "landmarks": {
+      "header": 0,
+      "nav": 2,
+      "main": 0,
+      "footer": 1,
+      "search": 0
+     },
+     "axeViolations": [
+      {
+       "id": "button-name",
+       "impact": "critical",
+       "count": 1,
+       "help": "Buttons must have discernible text"
+      },
+      {
+       "id": "heading-order",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Heading levels should only increase by one"
+      },
+      {
+       "id": "image-alt",
+       "impact": "critical",
+       "count": 1,
+       "help": "Images must have alternative text"
+      },
+      {
+       "id": "landmark-one-main",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Document should have one main landmark"
+      },
+      {
+       "id": "link-name",
+       "impact": "serious",
+       "count": 6,
+       "help": "Links must have discernible text"
+      },
+      {
+       "id": "meta-viewport",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Zooming and scaling must not be disabled"
+      },
+      {
+       "id": "region",
+       "impact": "moderate",
+       "count": 2,
+       "help": "All page content should be contained by landmarks"
+      }
+     ]
+    },
+    "mobile": {
+     "pageHeight": 1613,
+     "htmlBytes": 290758,
+     "nextDataBytes": 135700,
+     "domNodes": 1517,
+     "scripts": 46,
+     "stylesheets": 28,
+     "images": 10,
+     "imagesNoAlt": 1,
+     "imagesLazy": 7,
+     "links": 354,
+     "linksNoName": 6,
+     "buttonsNoName": 1,
+     "inputsNoLabel": 4,
+     "h1Count": 1,
+     "headingSkips": 1,
+     "targetsUnder24": 281,
+     "targetsUnder44": 302,
+     "titleLen": 65,
+     "descriptionLen": 166,
+     "viewportMeta": "width=device-width, initial-scale=1.0, minimum-scale=1, maximum-scale=1",
+     "lang": "en",
+     "hreflang": [],
+     "jsonLd": [],
+     "landmarks": {
+      "header": 0,
+      "nav": 2,
+      "main": 0,
+      "footer": 1,
+      "search": 0
+     },
+     "axeViolations": [
+      {
+       "id": "heading-order",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Heading levels should only increase by one"
+      },
+      {
+       "id": "image-alt",
+       "impact": "critical",
+       "count": 1,
+       "help": "Images must have alternative text"
+      },
+      {
+       "id": "landmark-one-main",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Document should have one main landmark"
+      },
+      {
+       "id": "link-name",
+       "impact": "serious",
+       "count": 6,
+       "help": "Links must have discernible text"
+      },
+      {
+       "id": "meta-viewport",
+       "impact": "moderate",
+       "count": 1,
+       "help": "Zooming and scaling must not be disabled"
+      },
+      {
+       "id": "region",
+       "impact": "moderate",
+       "count": 2,
+       "help": "All page content should be contained by landmarks"
+      },
+      {
+       "id": "target-size",
+       "impact": "serious",
+       "count": 4,
+       "help": "All touch targets must be 24px large, or leave sufficient space"
+      }
+     ]
+    }
+   }
+  },
+  "axeRules": [
+   {
+    "id": "region",
+    "impact": "moderate",
+    "pages": 9,
+    "nodes": 639,
+    "help": "All page content should be contained by landmarks"
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "pages": 9,
+    "nodes": 537,
+    "help": "All touch targets must be 24px large, or leave sufficient space"
+   },
+   {
+    "id": "link-name",
+    "impact": "serious",
+    "pages": 9,
+    "nodes": 114,
+    "help": "Links must have discernible text"
+   },
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "pages": 9,
+    "nodes": 26,
+    "help": "Heading levels should only increase by one"
+   },
+   {
+    "id": "image-alt",
+    "impact": "critical",
+    "pages": 9,
+    "nodes": 24,
+    "help": "Images must have alternative text"
+   },
+   {
+    "id": "landmark-one-main",
+    "impact": "moderate",
+    "pages": 8,
+    "nodes": 16,
+    "help": "Document should have one main landmark"
+   },
+   {
+    "id": "meta-viewport",
+    "impact": "moderate",
+    "pages": 8,
+    "nodes": 16,
+    "help": "Zooming and scaling must not be disabled"
+   },
+   {
+    "id": "button-name",
+    "impact": "critical",
+    "pages": 7,
+    "nodes": 37,
+    "help": "Buttons must have discernible text"
+   },
+   {
+    "id": "label",
+    "impact": "critical",
+    "pages": 6,
+    "nodes": 22,
+    "help": "Form elements must have labels"
+   },
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "pages": 5,
+    "nodes": 29,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   },
+   {
+    "id": "list",
+    "impact": "serious",
+    "pages": 4,
+    "nodes": 84,
+    "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements"
+   },
+   {
+    "id": "link-in-text-block",
+    "impact": "serious",
+    "pages": 2,
+    "nodes": 53,
+    "help": "Links must be distinguishable without relying on color"
+   },
+   {
+    "id": "aria-progressbar-name",
+    "impact": "serious",
+    "pages": 2,
+    "nodes": 16,
+    "help": "ARIA progressbar nodes must have an accessible name"
+   },
+   {
+    "id": "page-has-heading-one",
+    "impact": "moderate",
+    "pages": 2,
+    "nodes": 4,
+    "help": "Page should contain a level-one heading"
+   },
+   {
+    "id": "landmark-unique",
+    "impact": "moderate",
+    "pages": 2,
+    "nodes": 4,
+    "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination"
+   },
+   {
+    "id": "nested-interactive",
+    "impact": "serious",
+    "pages": 2,
+    "nodes": 2,
+    "help": "Interactive controls must not be nested"
+   },
+   {
+    "id": "label-content-name-mismatch",
+    "impact": "serious",
+    "pages": 1,
+    "nodes": 10,
+    "help": "Elements must have their visible text as part of their accessible name"
+   },
+   {
+    "id": "scrollable-region-focusable",
+    "impact": "serious",
+    "pages": 1,
+    "nodes": 10,
+    "help": "Scrollable region must have keyboard access"
+   },
+   {
+    "id": "frame-title",
+    "impact": "serious",
+    "pages": 1,
+    "nodes": 2,
+    "help": "Frames must have an accessible name"
+   },
+   {
+    "id": "html-has-lang",
+    "impact": "serious",
+    "pages": 1,
+    "nodes": 2,
+    "help": "<html> element must have a lang attribute"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1998 @@
+{
+  "asOf": "2026-11",
+  "personas": [
+    {
+      "personaId": "sg-first-time-hdb-couple",
+      "country": "SG",
+      "readiness": "ready",
+      "wouldUsePortalLoanOffer": "yes",
+      "likelyScenarios": ["first-time-buyer", "public-housing"],
+      "currentBehaviour": "They check HDB's eligibility and grant pages, get an HDB Flat Eligibility (HFE) letter, then compare the HDB loan (2.60% a year for July to December 2026, set at the CPF ordinary account rate plus 0.1%) with bank packages from calculators, a bank or a broker. Inference: they split the work between a spreadsheet, their parents' advice and one or two bank enquiries, and an agent only appears at the resale stage.",
+      "whyYesOrNo": "Yes, for a neutral budget-and-loan planner. The decision is rule-heavy (family income ceiling S$16,000 from 24 August 2026, grant cut-off at S$9,000 household income, a 30% mortgage servicing ratio) and mistakes are expensive. They would not trust a tool that only pushes bank loans, because the HDB loan is a government product that banks cannot sell them.",
+      "needsFromTool": [
+        "HDB loan and bank loan side by side, using the same inputs",
+        "A budget that already includes grants, CPF ordinary account use and the 30% mortgage servicing ratio",
+        "Cash due at each milestone: option fee, any cash over valuation, stamp duty, legal fees",
+        "A next step that does not need their phone number"
+      ],
+      "trustTriggers": [
+        "Figures that match HDB, CPF Board and MAS pages, each with an as-of date",
+        "The HDB loan shown as a first-class option, not a footnote",
+        "A plain statement of how the portal earns money from lenders",
+        "Estimates that do not trigger a credit check"
+      ],
+      "dealBreakers": [
+        "Bank-only comparisons",
+        "A phone number or Singpass login demanded before any number is shown",
+        "Several lenders calling after one enquiry"
+      ],
+      "keyQuestions": [
+        "Can we afford a 4-room resale in Jurong West on S$8,800 a month together?",
+        "Is the HDB loan or a bank loan cheaper for us over the first five years?",
+        "How much cash do we need on the day we sign the option?",
+        "Does the grant lower our loan or only our cash?"
+      ],
+      "decisionMoments": [
+        { "moment": "Before choosing BTO or resale", "need": "A budget range that already includes grants and the 30% mortgage servicing ratio", "toolSupport": "Budget planner with HDB rules, shown before any listing is opened" },
+        { "moment": "After the HFE letter, before viewings", "need": "HDB loan versus bank loan on one page", "toolSupport": "Comparison with the HDB loan as the default and bank rates labelled Indicative" },
+        { "moment": "The day the option is granted", "need": "Exact cash due, including any cash over valuation", "toolSupport": "Milestone cash list tied to the chosen flat's price" }
+      ],
+      "regulatoryFlags": [
+        "regulator-rule: MAS caps mortgage payments on HDB and executive condominium bank loans at 30% of gross monthly income (MSR) and all debt payments at 55% (TDSR).",
+        "government-scheme: the HDB loan limit is 75% of the lower of the resale price and the valuation (HDB), so any amount above the valuation has to come from other funds.",
+        "government-scheme: the family income ceiling for subsidised flats is S$16,000 from 24 August 2026, and the Enhanced CPF Housing Grant is open only to households earning S$9,000 or less (HDB; CPF Board)."
+      ],
+      "riskOfHarm": "A stale rule or a pushed bank package could lead the couple to over-borrow, miss the grant cut-off or bid above valuation without the cash. A label such as 'pre-approved' that is not a real lender decision could push them to sign an option too early.",
+      "designImplications": [
+        "Lead with a neutral budget planner; show the HDB loan first and label bank packages Indicative.",
+        "Use 'estimate, not an approval' wording on every output.",
+        "Offer a soft check with no credit pull; ask for contact details only when they choose to talk to a lender.",
+        "Show the cash due at the option stage next to the flat's price."
+      ],
+      "calcPreset": {
+        "country": "SG",
+        "propertyTypes": ["public", "resale"],
+        "residency": "citizen",
+        "price": 530000,
+        "cashSavings": 135000,
+        "incomeFixed": 8800,
+        "incomeVariable": 0,
+        "incomeRental": 0,
+        "monthlyDebt": 350,
+        "age": 31,
+        "loanCount": 0,
+        "propertiesOwned": 0,
+        "tenureYears": 25,
+        "purpose": "owner-occupied",
+        "firstHome": true,
+        "note": "Illustrative scenario for this persona; not data. Price is the 2026 year-to-date median resale price of a 4-room flat in Jurong West (S$530,000; HDB registrations on data.gov.sg, author's calculation). Combined income sits just under the S$9,000 Enhanced CPF Housing Grant ceiling. cashSavings means cash plus CPF ordinary account savings because the schema has no CPF field."
+      },
+      "evidence": [
+        { "title": "Interest Rate for HDB Housing Loan", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/managing-my-home/finances/loan-matters/interest-rate", "date": "2026-07-01" },
+        { "title": "Increase in Income Ceilings and Greater Support for Families with Children", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children", "date": "2026-08-22" },
+        { "title": "A guide to the Enhanced CPF Housing Grant and Proximity Grant", "publisher": "CPF Board", "url": "https://www.cpf.gov.sg/member/infohub/educational-resources/a-guide-to-enhanced-cpf-housing-and-proximity-grant", "date": "2025-05-09" },
+        { "title": "Mode of Financing for a Resale Flat", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/buying-a-flat/resale-flats/process-for-buying-a-resale-flat/resale-flat-planning/mode-of-financing", "date": "2026-11-03 (accessed; loan-limit detail read from the search extract of this page)" },
+        { "title": "Macroprudential Policies in Singapore", "publisher": "Monetary Authority of Singapore (MAS)", "url": "https://www.mas.gov.sg/publications/macroprudential-policies-in-singapore", "date": "2025-02-26" },
+        { "title": "Resale flat prices based on registration date from Jan 2017 onwards (open dataset; author's median calculation, registrations to early November 2026)", "publisher": "HDB via data.gov.sg", "url": "https://data.gov.sg/datasets/d_8b84c4ee58e3cfc0ece0d773c8ca6abc/view", "date": "2026-11-03" }
+      ]
+    },
+    {
+      "personaId": "sg-condo-upgrader-family",
+      "country": "SG",
+      "readiness": "ready",
+      "wouldUsePortalLoanOffer": "maybe",
+      "likelyScenarios": ["upgrader", "seller-with-loan", "off-plan"],
+      "currentBehaviour": "Inference: they usually ask a bank or broker for an in-principle approval before a launch and plan the sale of the HDB flat around it. PropertyGuru's 2026 study found that dual-income couples without children (DINKs), who drive private demand, favour new launches 'where progressive payment schemes make larger commitments easier to manage'; an upgrader family faces the same payment schedule. Their banker is probably chosen already, so a portal offer has to save time rather than introduce a stranger.",
+      "whyYesOrNo": "Maybe. The need is sharp: launches can sell out in a weekend (1,143 of 1,268 units at Thomson Reserve on 30-31 October 2026), the first 20% is due within eight weeks of the option, and the HDB sale must be timed around it. They would use a tool that sequences sale, ABSD, loan limits and payment stages. They would ignore one that only shows rates.",
+      "needsFromTool": [
+        "A sell-then-buy timeline: sale proceeds, ABSD, stamp duty and cash due by stage",
+        "A TDSR test that handles the existing HDB instalment the way MAS rules allow",
+        "The progress-payment schedule, with the interest that builds as the bank releases money",
+        "A launch-day readiness check: in-principle approval, cheque-ready cash, valuation risk"
+      ],
+      "trustTriggers": [
+        "Numbers that match MAS notices and the Housing Developers Rules payment schedule",
+        "Both outcomes shown: HDB instalment counted and excluded",
+        "Lender names and loan terms visible before contact details are asked",
+        "An approval status the developer's sales team will accept"
+      ],
+      "dealBreakers": [
+        "A tool that assumes the HDB flat is already sold",
+        "A 'pre-approved' badge not backed by a lender",
+        "Cold calls from several banks in launch week"
+      ],
+      "keyQuestions": [
+        "If I buy the condo before I sell my 5-room, what loan will the bank give me?",
+        "Can the bank ignore my HDB instalment while I wait to sell?",
+        "How much cash must I have within 8 weeks of the option?",
+        "What if the bank values the unit below the price I paid?"
+      ],
+      "decisionMoments": [
+        { "moment": "Months before a launch", "need": "The loan size under both sell-first and buy-first paths", "toolSupport": "Scenario planner with a toggle for the HDB instalment exclusion" },
+        { "moment": "Registration week", "need": "Proof of financing readiness", "toolSupport": "In-principle approval tracker showing lender status" },
+        { "moment": "Within 8 weeks of the option", "need": "Cash schedule for the first 20% and later stages", "toolSupport": "Progress-payment calendar with reminders" }
+      ],
+      "regulatoryFlags": [
+        "regulator-rule: the LTV limit is 75%, 45% or 35% for the first, second or third housing loan (MAS). Practitioner pages say an unpaid HDB loan counts as the first loan, so buying before selling caps the condo loan at 45%.",
+        "regulator-rule: a lender may leave an existing property loan out of the TDSR only if conditions are met, such as a signed undertaking to HDB to sell the flat (MAS).",
+        "law: ABSD on a Singapore citizen's second residential property is 20% of the higher of price or market value (IRAS, rates from 27 April 2023).",
+        "law: buyers of uncompleted units pay by the Housing Developers Rules schedule: 20% within 8 weeks of the option, then stage payments up to completion (JCP Law summary)."
+      ],
+      "riskOfHarm": "Buy-first or sell-first is a high-stakes order of events. A tool that ignores the 45% tier or the HDB instalment rule could say the family qualifies when it does not, or that it fails when it would pass. A launch-weekend decision made on a wrong number is hard to reverse.",
+      "designImplications": [
+        "Model the sale, the HDB instalment exclusion and ABSD as one scenario, not three calculators.",
+        "Show buy-first and sell-first side by side, with the cash each needs.",
+        "Treat in-principle approval as a tracked status, not a badge.",
+        "Time-box lender contact: one consented request, one reply window."
+      ],
+      "calcPreset": {
+        "country": "SG",
+        "propertyTypes": ["private", "apartment", "new", "offplan"],
+        "residency": "citizen",
+        "price": 2230000,
+        "cashSavings": 700000,
+        "incomeFixed": 15500,
+        "incomeVariable": 2500,
+        "incomeRental": 0,
+        "monthlyDebt": 1950,
+        "age": 39,
+        "loanCount": 1,
+        "propertiesOwned": 1,
+        "tenureYears": 26,
+        "purpose": "owner-occupied",
+        "firstHome": false,
+        "note": "Illustrative scenario for this persona; not data. Price is a 3-bedroom of about 900 sq ft at the S$2,480 psf average price the developer set for Lucerne Grand (SG Properties, 20 October 2026). The 26-year loan is the longest that still ends by age 65, so the 45% second-loan limit applies; a longer loan would lower it to 25%. monthlyDebt is the HDB loan instalment (S$1,350) plus a car loan (S$600); MAS lets lenders exclude the HDB instalment when conditions are met. cashSavings includes expected net proceeds from the HDB flat. Set loanCount to 0 to model the sell-first path."
+      },
+      "evidence": [
+        { "title": "Macroprudential Policies in Singapore", "publisher": "Monetary Authority of Singapore (MAS)", "url": "https://www.mas.gov.sg/publications/macroprudential-policies-in-singapore", "date": "2025-02-26" },
+        { "title": "Calculating TDSR for Property Loans (explainer)", "publisher": "Monetary Authority of Singapore (MAS)", "url": "https://www.mas.gov.sg/regulation/explainers/tdsr-for-property-loans/calculating-tdsr", "date": "2018-07-05 (page read 2026-11-03)" },
+        { "title": "Additional Buyer's Stamp Duty (ABSD)", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer%27s-stamp-duty-%28absd%29", "date": "2026-11-03 (accessed)" },
+        { "title": "Buying a Property Under Construction in Singapore", "publisher": "JCP Law", "url": "https://jcplaw.com.sg/articles/buying-property-under-construction-singapore/", "date": "2026-05-05" },
+        { "title": "Singapore New Launch Condos 2026: Prices, Dates & Sales Results", "publisher": "SG Properties", "url": "https://sg.properties/new-launches", "date": "2026-10-20" },
+        { "title": "Thomson Reserve launch sales hit over 90% or 1,143 units at average of $2,900 psf", "publisher": "EdgeProp Singapore", "url": "https://www.edgeprop.sg/property-news/thomson-reserve-launch-sales-hit-over-90-or-1143-units-average-2900-psf", "date": "2026-10-31 (read from the search extract; the page returned HTTP 403 to direct fetch)" },
+        { "title": "LTV Limits by Property Count: How Much Can You Borrow?", "publisher": "Propely (practitioner page)", "url": "https://propely.sg/zh/resources/buyers/financing/ltv-limits", "date": "2026-07-28 (read from the search extract)" },
+        { "title": "PropertyGuru Study Finds Singapore Homebuyers Turning More Pragmatic as Housing Priorities Shift", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-study-finds-singapore-homebuyers-turning-more-pragmatic-as-housing-priorities-shift/", "date": "2026-04-20" }
+      ]
+    },
+    {
+      "personaId": "sg-multi-property-investor",
+      "country": "SG",
+      "readiness": "hesitant",
+      "wouldUsePortalLoanOffer": "maybe",
+      "likelyScenarios": ["investor", "refinance"],
+      "currentBehaviour": "Inference: he already has bank relationships and probably a broker or private banker, and he models each purchase on rental yield and cash flow. MAS rules shape his plan. The loan limit falls to 45% for a second loan and 35% for a third, rental and bonus income take at least a 30% haircut, and rent counts only with a stamped tenancy agreement that still has six months to run. He uses the portal for listings, prices and rents, not for loans.",
+      "whyYesOrNo": "Maybe, as a data user rather than a borrower. A portal offer adds little unless it uses what he cannot easily get elsewhere: live rental comparables and a lender-ready pack of tenancy evidence. He would resist anything that looks like lead generation for a bank.",
+      "needsFromTool": [
+        "Portfolio-aware affordability: existing loans, LTV tier, TDSR and ABSD in one view",
+        "Rent evidence that meets lender rules (stamped agreement, months remaining)",
+        "Refinance and repricing alerts across his existing loans",
+        "Net yield after financing, with rate and vacancy sensitivity"
+      ],
+      "trustTriggers": [
+        "Rules cited to MAS and IRAS with dates",
+        "Numbers visible without handing over contact details",
+        "Panel lenders listed with their loan limits, not only their rates"
+      ],
+      "dealBreakers": [
+        "Ignores his existing loans",
+        "Counts rent as full income and skips the 30% haircut",
+        "Passes his data to lenders without a clear consent step"
+      ],
+      "keyQuestions": [
+        "With two loans already, what is the most I can borrow for a third unit?",
+        "How much of my rent will the bank count?",
+        "What is my net yield if rates rise by one point?",
+        "Is it worth refinancing now, or will I pay a penalty?"
+      ],
+      "decisionMoments": [
+        { "moment": "Screening a purchase", "need": "Net yield and loan capacity for a third loan", "toolSupport": "Yield and TDSR calculator that uses his own loans" },
+        { "moment": "After the option is granted", "need": "Fast lender response with firm terms", "toolSupport": "Consented request to chosen lenders, with status tracking" },
+        { "moment": "When a lock-in ends", "need": "To know when repricing saves money", "toolSupport": "Refinance alert with a break-even month count" }
+      ],
+      "regulatoryFlags": [
+        "regulator-rule: the LTV limit is 35% for a third housing loan (MAS).",
+        "regulator-rule: lenders apply a minimum 30% haircut to variable and rental income, and verify rent with a stamped tenancy agreement that has at least six months left (MAS).",
+        "law: ABSD for a Singapore citizen buying a third or later residential property is 30% (IRAS, rates from 27 April 2023)."
+      ],
+      "riskOfHarm": "Over-leverage. A tool that counts full rent or misses a loan could lead him to over-commit, and a lender decision that later differs from the portal's estimate could cost him an option fee (Inference). A pushy offer could also spread his borrowing profile across several lenders at once.",
+      "designImplications": [
+        "Let users enter existing loans; compute the LTV tier and TDSR from them.",
+        "Show the 30% haircut explicitly, with the unhaircut figure for comparison.",
+        "Offer a tenancy-evidence export (stamped agreement, months remaining) that lenders can use (Inference).",
+        "Show no lender offer until he asks for one."
+      ],
+      "calcPreset": {
+        "country": "SG",
+        "propertyTypes": ["private", "apartment", "new"],
+        "residency": "citizen",
+        "price": 1750000,
+        "cashSavings": 1850000,
+        "incomeFixed": 26000,
+        "incomeVariable": 8000,
+        "incomeRental": 4800,
+        "monthlyDebt": 9000,
+        "age": 47,
+        "loanCount": 2,
+        "propertiesOwned": 2,
+        "tenureYears": 25,
+        "purpose": "investment",
+        "firstHome": false,
+        "note": "Illustrative scenario for this persona; not data. Price is about 700 sq ft at roughly S$2,500 psf, in line with the S$2,251 to S$2,480 psf range of an outside-central launch (SG Properties, 20 October 2026). With two loans outstanding the new loan is his third, so the LTV limit is 35% and citizen ABSD is 30% (MAS, IRAS). monthlyDebt is two mortgage instalments plus a car loan."
+      },
+      "evidence": [
+        { "title": "Calculating TDSR for Property Loans (explainer)", "publisher": "Monetary Authority of Singapore (MAS)", "url": "https://www.mas.gov.sg/regulation/explainers/tdsr-for-property-loans/calculating-tdsr", "date": "2018-07-05 (page read 2026-11-03)" },
+        { "title": "Macroprudential Policies in Singapore", "publisher": "Monetary Authority of Singapore (MAS)", "url": "https://www.mas.gov.sg/publications/macroprudential-policies-in-singapore", "date": "2025-02-26" },
+        { "title": "Additional Buyer's Stamp Duty (ABSD)", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer%27s-stamp-duty-%28absd%29", "date": "2026-11-03 (accessed)" },
+        { "title": "Singapore New Launch Condos 2026: Prices, Dates & Sales Results", "publisher": "SG Properties", "url": "https://sg.properties/new-launches", "date": "2026-10-20" }
+      ]
+    },
+    {
+      "personaId": "sg-retiree-downsizer",
+      "country": "SG",
+      "readiness": "hesitant",
+      "wouldUsePortalLoanOffer": "no",
+      "likelyScenarios": ["seller-with-loan", "public-housing", "other"],
+      "currentBehaviour": "Most in this group do not plan to move: 73% of PropertyGuru's 2026 respondents aged 55 and above have no plans, and those who do move mostly stay in the same segment. Inference: a couple that does downsize funds the new flat from the sale of the old one and from CPF, and asks their children or a bank officer they know whether any loan is needed.",
+      "whyYesOrNo": "No to a portal loan offer. Most downsizers need little or no loan once the old flat is sold, so an offer feels irrelevant and slightly risky. They would use a plain answer to 'how much cash will we have after the sale' and 'do we need a loan at all'.",
+      "needsFromTool": [
+        "Net proceeds after loan payoff and CPF refund, in plain words",
+        "A clear 'you may not need a loan' answer",
+        "If a bridge is needed, how age 65 and non-salary income change the limits",
+        "A person to call, not only a form"
+      ],
+      "trustTriggers": [
+        "Large type and plain language",
+        "A named official source (HDB, MAS) beside each rule",
+        "No credit check and no pressure",
+        "A printable summary the children can review"
+      ],
+      "dealBreakers": [
+        "Pop-ups asking for NRIC or income",
+        "A calculator that assumes salary income",
+        "Messages that look like scam calls or SMS (Inference)"
+      ],
+      "keyQuestions": [
+        "If we sell the 5-room and buy a 3-room, will there be cash left?",
+        "Can the bank lend to us at our age?",
+        "Do we have to take a loan if we buy first and sell later?",
+        "Who can I ask without giving my IC number?"
+      ],
+      "decisionMoments": [
+        { "moment": "Deciding whether to move at all", "need": "A realistic cash-after-sale figure", "toolSupport": "Sale proceeds estimator (loan payoff, CPF refund) built on official rules" },
+        { "moment": "Buying before selling", "need": "Whether a short bridge loan is possible at 66 or older", "toolSupport": "Age and income check that shows the LTV cut and the asset-based income option" },
+        { "moment": "Choosing a flat with a shorter lease", "need": "Whether the lease limits the HDB loan", "toolSupport": "Lease-to-age-95 check against the HDB loan limit" }
+      ],
+      "regulatoryFlags": [
+        "regulator-rule: the LTV limit is 20 percentage points lower if the loan period runs past age 65 (MAS).",
+        "regulator-rule: a lender may count eligible financial assets as income spread over 48 months. Singapore-dollar deposits pledged for at least four years take a 0% haircut, but the same deposits unpledged take at least 70% (MAS).",
+        "government-scheme: for an HDB loan, the full 75% limit needs a lease that covers the youngest core member to age 95; otherwise the limit is pro-rated (HDB)."
+      ],
+      "riskOfHarm": "Mis-selling and fear. A retiree could be nudged into a loan they do not need, pledge savings for four years to pass a test, or miss that a short lease limits the loan. The harm is larger because there is little income to recover from a mistake.",
+      "designImplications": [
+        "Answer 'do you need a loan?' before showing any lender content.",
+        "Ask about assets first and salary second.",
+        "Offer a human callback and a printable summary; avoid lead forms.",
+        "Never present pledging savings as a product without a plain warning (Inference)."
+      ],
+      "calcPreset": {
+        "country": "SG",
+        "propertyTypes": ["public", "resale"],
+        "residency": "citizen",
+        "price": 440000,
+        "cashSavings": 210000,
+        "incomeFixed": 3200,
+        "incomeVariable": 0,
+        "incomeRental": 0,
+        "monthlyDebt": 0,
+        "age": 67,
+        "loanCount": 0,
+        "propertiesOwned": 1,
+        "tenureYears": 10,
+        "purpose": "owner-occupied",
+        "firstHome": false,
+        "note": "Illustrative scenario for this persona; not data. Price is the 2026 year-to-date median resale price of a 3-room flat (S$440,000; HDB registrations on data.gov.sg, author's calculation). It models a bridging gap: buying before the old flat is sold. At 67 the loan runs past age 65, so MAS cuts the LTV limit by 20 points; most downsizers need no loan once the old flat is sold (Inference)."
+      },
+      "evidence": [
+        { "title": "Calculating TDSR for Property Loans (explainer)", "publisher": "Monetary Authority of Singapore (MAS)", "url": "https://www.mas.gov.sg/regulation/explainers/tdsr-for-property-loans/calculating-tdsr", "date": "2018-07-05 (page read 2026-11-03)" },
+        { "title": "Macroprudential Policies in Singapore", "publisher": "Monetary Authority of Singapore (MAS)", "url": "https://www.mas.gov.sg/publications/macroprudential-policies-in-singapore", "date": "2025-02-26" },
+        { "title": "Mode of Financing for a Resale Flat", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/buying-a-flat/resale-flats/process-for-buying-a-resale-flat/resale-flat-planning/mode-of-financing", "date": "2026-11-03 (accessed; lease and loan-limit detail read from the search extract of this page)" },
+        { "title": "Resale flat prices based on registration date from Jan 2017 onwards (open dataset; author's median calculation, registrations to early November 2026)", "publisher": "HDB via data.gov.sg", "url": "https://data.gov.sg/datasets/d_8b84c4ee58e3cfc0ece0d773c8ca6abc/view", "date": "2026-11-03" },
+        { "title": "PropertyGuru Study Finds Singapore Homebuyers Turning More Pragmatic as Housing Priorities Shift", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-study-finds-singapore-homebuyers-turning-more-pragmatic-as-housing-priorities-shift/", "date": "2026-04-20" }
+      ]
+    },
+    {
+      "personaId": "sg-young-single-renter",
+      "country": "SG",
+      "readiness": "curious",
+      "wouldUsePortalLoanOffer": "maybe",
+      "likelyScenarios": ["first-time-buyer"],
+      "currentBehaviour": "She rents a room or a shared flat and treats renting as a stepping stone. PropertyGuru's 2026 study found that renters aged 25-29 are 42% of renters, mostly earning S$2,500 to S$9,000 a month, that buying intent peaks at 25-29, and that 49% of people delaying a purchase are building savings first. Inference: she uses savings apps and bank websites, and looks at listings for ideas rather than for loans.",
+      "whyYesOrNo": "Maybe, for planning only. She is in an intent peak but cannot act yet: HDB's income ceiling for a single citizen is S$8,000 (S$16,000 under the Joint Singles Scheme), so her route depends on whether she buys alone, with friends or with a partner. A lender offer now would be early; a 'what do I need to save, and when could I buy' planner fits.",
+      "needsFromTool": [
+        "A savings-to-down-payment planner showing the cash and CPF she would need",
+        "A plain explainer of what changes if she marries or buys with a friend",
+        "A rent-versus-buy comparison that uses real rents",
+        "A reminder to come back when her income or situation changes"
+      ],
+      "trustTriggers": [
+        "No sign-up needed to run the planner",
+        "A clear label that this is education, not a loan offer",
+        "A mobile layout that works one-handed"
+      ],
+      "dealBreakers": [
+        "Pre-approval nudges while she is only browsing",
+        "Telemarketing after she tries a calculator",
+        "Unexplained jargon such as TDSR"
+      ],
+      "keyQuestions": [
+        "How much do I need to save to buy a flat in five years?",
+        "Is it better to keep renting a room and save faster?",
+        "If I earn S$5,000 a month, how big a loan could I get one day?"
+      ],
+      "decisionMoments": [
+        { "moment": "A pay rise or bonus", "need": "To see what extra savings do to her timeline", "toolSupport": "Savings planner with a what-if slider" },
+        { "moment": "A partner moves in or an engagement", "need": "To understand the couple route (HDB loan, grants)", "toolSupport": "Hand-off to the first-time buyer planner" },
+        { "moment": "Renewing a lease", "need": "A sanity check on renting versus buying", "toolSupport": "Rent-versus-buy comparison using listing data" }
+      ],
+      "regulatoryFlags": [
+        "government-scheme: HDB's income ceiling for a single citizen is S$8,000 from 24 August 2026, and S$16,000 under the Joint Singles Scheme (HDB).",
+        "regulator-rule: MAS applies a 55% total debt servicing ratio to bank property loans (MAS)."
+      ],
+      "riskOfHarm": "Premature leverage or data capture. A young renter pushed towards a loan too early may stretch to a home she cannot service, or be added to lender marketing lists for years.",
+      "designImplications": [
+        "Offer the planner without lead capture; save progress only after consent.",
+        "Bring her back with life-stage triggers (partner, pay rise), not rate promotions.",
+        "Link to the first-time buyer planner when a trigger happens."
+      ],
+      "calcPreset": null,
+      "evidence": [
+        { "title": "PropertyGuru Study Finds Singapore Homebuyers Turning More Pragmatic as Housing Priorities Shift", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-study-finds-singapore-homebuyers-turning-more-pragmatic-as-housing-priorities-shift/", "date": "2026-04-20" },
+        { "title": "Annex A: Revised Income Ceilings for Citizen Families and Singles", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children/Annex-A.pdf", "date": "2026-08-22" },
+        { "title": "Macroprudential Policies in Singapore", "publisher": "Monetary Authority of Singapore (MAS)", "url": "https://www.mas.gov.sg/publications/macroprudential-policies-in-singapore", "date": "2025-02-26" }
+      ]
+    },
+    {
+      "personaId": "sg-expat-renter",
+      "country": "SG",
+      "readiness": "not-applicable",
+      "wouldUsePortalLoanOffer": "not-applicable",
+      "likelyScenarios": ["foreign-buyer"],
+      "currentBehaviour": "They search from overseas with a relocation consultant, an employer housing allowance and video viewings. The lease is the financial product; a lease of up to four years carries stamp duty of 0.4% of the total rent. Inference: they do not think about loans unless the posting becomes permanent.",
+      "whyYesOrNo": "Not applicable now: a rental search has no loan. If they decide to stay and buy, they meet foreigner rules head on. ABSD is 60% for foreigners, and a joint purchase with a buyer of a different profile pays the highest rate on the whole value. A loan offer would only help at that later point, as an honest 'what does buying cost a foreigner' explainer.",
+      "needsFromTool": [
+        "No loan feature while they rent",
+        "If their intent changes: a foreigner cost and eligibility explainer covering ABSD, what they may buy and how lenders treat income earned abroad"
+      ],
+      "trustTriggers": [
+        "A plain statement that renting needs no loan",
+        "Official sources for the foreigner rules"
+      ],
+      "dealBreakers": [
+        "Mortgage ads while they search for a rental",
+        "Pressure to buy early because of rent levels"
+      ],
+      "keyQuestions": [
+        "If we stay six years, would buying beat renting?",
+        "Can foreigners buy any home, or only some types?",
+        "What extra tax would we pay as foreigners?"
+      ],
+      "decisionMoments": [
+        { "moment": "Extending the posting beyond the first lease", "need": "An honest rent-versus-buy comparison", "toolSupport": "Comparison that includes the 60% foreigner ABSD" },
+        { "moment": "Considering a joint purchase with a Singapore citizen", "need": "To know the highest ABSD rate applies to the entire value", "toolSupport": "ABSD checker for joint purchases" }
+      ],
+      "regulatoryFlags": [
+        "law: ABSD for foreigners buying any residential property is 60%, and in a joint purchase by buyers of different profiles the highest applicable rate applies to the entire value (IRAS).",
+        "law: stamp duty on a lease of up to four years is 0.4% of total rent (IRAS)."
+      ],
+      "riskOfHarm": "Low for loans because there is no loan need. The risk is steering: showing mortgage content to renters, who then receive lender marketing they did not ask for.",
+      "designImplications": [
+        "Suppress lender offers on rental searches.",
+        "Keep a one-click 'buying as a foreigner' explainer for the day they ask."
+      ],
+      "calcPreset": null,
+      "evidence": [
+        { "title": "Additional Buyer's Stamp Duty (ABSD)", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer%27s-stamp-duty-%28absd%29", "date": "2026-11-03 (accessed)" },
+        { "title": "Renting a Property (stamp duty on leases)", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/renting-a-property", "date": "2026-11-03 (accessed)" },
+        { "title": "Foreign workforce numbers", "publisher": "Ministry of Manpower (MOM), Singapore", "url": "https://www.mom.gov.sg/foreign-workforce-numbers", "date": "2026-06" }
+      ]
+    },
+    {
+      "personaId": "sg-foreign-overseas-buyer",
+      "country": "SG",
+      "readiness": "hesitant",
+      "wouldUsePortalLoanOffer": "maybe",
+      "likelyScenarios": ["foreign-buyer"],
+      "currentBehaviour": "Inference: they work with an agent and often a private bank or an international bank, and many buy with a large share of cash. Foreigners were about 1.2% of Singapore residential deals in 2025, against 6.4% in the first quarter of 2023 before ABSD rose (a Savills-based summary; a practitioner source puts it near 1.4%). The segment is small and well informed.",
+      "whyYesOrNo": "Maybe. Inference: MAS's LTV and TDSR limits do not distinguish nationality, so a loan is possible, but the cash needed is large because ABSD is 60%, and a bank must verify income earned abroad (how lenders treat it was not verified). They would use a tool that shows the total upfront cash and says honestly whether a loan helps. They would not hand their data to an unknown lender.",
+      "needsFromTool": [
+        "Total upfront cash: the down payment, stamp duties and 60% ABSD",
+        "A 'is a loan worth it?' view: loan size against income from abroad and currency risk",
+        "A checklist for overseas income evidence and remote signing (Inference)",
+        "A shortlist of lenders that serve non-residents (Not verified; see the lending country pages)"
+      ],
+      "trustTriggers": [
+        "Clear ABSD and stamp duty arithmetic with IRAS as the source",
+        "No marketing follow-up after an enquiry",
+        "A named, regulated lender shown before any data is shared"
+      ],
+      "dealBreakers": [
+        "Hidden fees",
+        "Anything implying a loan can cover the ABSD",
+        "Marketing calls across time zones"
+      ],
+      "keyQuestions": [
+        "How much cash do we really need for a S$2.5 million condo?",
+        "Will a Singapore bank lend against income I earn abroad?",
+        "If my sister, a Singapore PR, co-owns, which ABSD rate applies?"
+      ],
+      "decisionMoments": [
+        { "moment": "Setting a budget", "need": "Total upfront cash including ABSD", "toolSupport": "Foreigner upfront-cost calculator" },
+        { "moment": "Choosing between cash and a loan", "need": "An honest comparison of borrowing against income abroad", "toolSupport": "Scenario view with currency and rate sensitivity" },
+        { "moment": "After choosing a unit", "need": "A remote-friendly documents list", "toolSupport": "Checklist and status tracker" }
+      ],
+      "regulatoryFlags": [
+        "law: ABSD for foreigners is 60% on any residential property, charged on the higher of price or market value, and the highest rate applies in a joint purchase by buyers of different profiles (IRAS, rates from 27 April 2023).",
+        "regulator-rule: MAS's LTV and TDSR limits apply to loans from financial institutions; no nationality exception was found (Inference from MAS wording).",
+        "Not verified: how banks haircut or verify income earned abroad."
+      ],
+      "riskOfHarm": "A tool that omits the 60% ABSD, or implies a loan covers it, gives a wildly wrong budget. A careless data-sharing step could expose a wealthy, remote buyer to unwanted approaches.",
+      "designImplications": [
+        "Show the all-in cash bill first; treat the loan as optional.",
+        "Ask where income is earned before showing any lender.",
+        "Make data sharing explicit and reversible."
+      ],
+      "calcPreset": {
+        "country": "SG",
+        "propertyTypes": ["private", "apartment", "new"],
+        "residency": "foreigner",
+        "price": 2500000,
+        "cashSavings": 2400000,
+        "incomeFixed": 40000,
+        "incomeVariable": 0,
+        "incomeRental": 0,
+        "monthlyDebt": 0,
+        "age": 49,
+        "loanCount": 0,
+        "propertiesOwned": 0,
+        "tenureYears": 25,
+        "purpose": "owner-occupied",
+        "firstHome": true,
+        "note": "Illustrative scenario for this persona; not data. Price is about 800 sq ft at roughly S$3,100 psf, close to the S$3,140 psf launch-weekend average at Dunearn House, a central-region launch (SG Properties, 20 October 2026). Foreigner ABSD is 60% and BSD on S$2.5 million is S$94,600 (IRAS), so upfront cash is about S$2.2 million with a 75% loan. Income is earned abroad; how lenders treat it is not verified."
+      },
+      "evidence": [
+        { "title": "Additional Buyer's Stamp Duty (ABSD)", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer%27s-stamp-duty-%28absd%29", "date": "2026-11-03 (accessed)" },
+        { "title": "Buyer's Stamp Duty (BSD)", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/buyer's-stamp-duty-(bsd)", "date": "2026-11-03 (accessed)" },
+        { "title": "Macroprudential Policies in Singapore", "publisher": "Monetary Authority of Singapore (MAS)", "url": "https://www.mas.gov.sg/publications/macroprudential-policies-in-singapore", "date": "2025-02-26" },
+        { "title": "Singapore Foreign Buyer Share 2025: Savills Data Recap", "publisher": "Invest Singapore (third-party summary)", "url": "https://invest-singapore.com/news/singapore-foreign-buyer-share-2025/", "date": "2026-06-17" },
+        { "title": "Singapore New Launch Condos 2026: Prices, Dates & Sales Results", "publisher": "SG Properties", "url": "https://sg.properties/new-launches", "date": "2026-10-20" }
+      ]
+    },
+    {
+      "personaId": "sg-hdb-owner-seller-landlord",
+      "country": "SG",
+      "readiness": "curious",
+      "wouldUsePortalLoanOffer": "maybe",
+      "likelyScenarios": ["seller-with-loan", "public-housing", "upgrader"],
+      "currentBehaviour": "He asks one or two agents for a price, checks his HDB loan balance and CPF refund with HDB and the CPF Board, and decides between selling and renting out. Renting out a whole flat is allowed only if HDB's eligibility conditions are met, and HDB approved 39,408 rent-out applications in 2025. Inference: he compares loans for the next home only once a flat is chosen, because the sale proceeds set the budget.",
+      "whyYesOrNo": "Maybe. His first question is not a loan but 'what do I walk away with?'. A portal that answers it earns the right to talk about the next loan. A lender offer before that answer feels like a sales call.",
+      "needsFromTool": [
+        "A net-proceeds estimate: sale price, outstanding loan, CPF refund and costs",
+        "A sell-versus-rent-out check against HDB's eligibility rules",
+        "A next-flat budget that starts from his proceeds",
+        "A timeline of when money arrives and when the next payment falls due"
+      ],
+      "trustTriggers": [
+        "HDB and CPF Board figures cited",
+        "A calculation he can reproduce on paper",
+        "No agent needed to see the number"
+      ],
+      "dealBreakers": [
+        "Estimates that ignore the CPF refund",
+        "A loan pitch before the sale number",
+        "Forced agent contact"
+      ],
+      "keyQuestions": [
+        "If I sell at S$630,000, how much cash will I get after the loan and CPF?",
+        "Can I rent out the whole flat, or must I sell?",
+        "If I buy first, will the bank count my HDB instalment?",
+        "How long do I have to sell my old flat after I buy the new one?"
+      ],
+      "decisionMoments": [
+        { "moment": "Before listing the flat", "need": "Net proceeds and a timeline", "toolSupport": "Seller proceeds estimator" },
+        { "moment": "Choosing between selling and renting out", "need": "Eligibility to rent out and the money effect", "toolSupport": "Eligibility check using HDB rules, with a rent-versus-sell comparison" },
+        { "moment": "Buying the next flat", "need": "The loan limit for his income and age", "toolSupport": "Upgrade planner that reuses the proceeds number" }
+      ],
+      "regulatoryFlags": [
+        "government-scheme: renting out a whole HDB flat is allowed only if HDB's eligibility conditions are met (HDB).",
+        "regulator-rule: a lender may leave his existing HDB instalment out of the TDSR if he gives HDB a signed undertaking to sell the flat (MAS).",
+        "regulator-rule: a loan that runs past age 65 loses 20 points of LTV (MAS)."
+      ],
+      "riskOfHarm": "Over-optimistic proceeds. If the CPF refund or loan payoff is understated, he may commit to the next purchase with cash he will not have.",
+      "designImplications": [
+        "Put the seller proceeds estimator ahead of any loan content.",
+        "Pass the proceeds number into the next-home budget automatically.",
+        "State the rent-out eligibility result in plain words."
+      ],
+      "calcPreset": {
+        "country": "SG",
+        "propertyTypes": ["public", "resale"],
+        "residency": "citizen",
+        "price": 745000,
+        "cashSavings": 380000,
+        "incomeFixed": 9200,
+        "incomeVariable": 1000,
+        "incomeRental": 0,
+        "monthlyDebt": 1100,
+        "age": 52,
+        "loanCount": 1,
+        "propertiesOwned": 1,
+        "tenureYears": 13,
+        "purpose": "owner-occupied",
+        "firstHome": false,
+        "note": "Illustrative scenario for this persona; not data. He sells a 4-room flat (2026 year-to-date median resale price S$630,000) and buys a 5-room flat (median S$745,000); HDB registrations on data.gov.sg, author's calculation. monthlyDebt is his existing HDB loan instalment, which a lender may exclude on his undertaking to sell. Tenure of 13 years ends at age 65, which avoids the MAS age-65 cut to the LTV limit. cashSavings includes expected net sale proceeds."
+      },
+      "evidence": [
+        { "title": "Eligibility for Renting Out a Flat", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/managing-my-home/home-ownership/renting-out-a-flat-or-bedrooms/renting-out-a-flat/eligibility", "date": "2026-11-03 (accessed)" },
+        { "title": "4th Quarter 2025 Public Housing Data and Upcoming Flat Supply", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/hdb-pulse/news/2026/20260123-4th-Quarter-2025-Public-Housing-Data-and-Upcoming-Flat-Supply", "date": "2026-01-22" },
+        { "title": "Calculating TDSR for Property Loans (explainer)", "publisher": "Monetary Authority of Singapore (MAS)", "url": "https://www.mas.gov.sg/regulation/explainers/tdsr-for-property-loans/calculating-tdsr", "date": "2018-07-05 (page read 2026-11-03)" },
+        { "title": "Macroprudential Policies in Singapore", "publisher": "Monetary Authority of Singapore (MAS)", "url": "https://www.mas.gov.sg/publications/macroprudential-policies-in-singapore", "date": "2025-02-26" },
+        { "title": "Resale flat prices based on registration date from Jan 2017 onwards (open dataset; author's median calculation, registrations to early November 2026)", "publisher": "HDB via data.gov.sg", "url": "https://data.gov.sg/datasets/d_8b84c4ee58e3cfc0ece0d773c8ca6abc/view", "date": "2026-11-03" }
+      ]
+    },
+    {
+      "personaId": "sg-multi-unit-landlord",
+      "country": "SG",
+      "readiness": "curious",
+      "wouldUsePortalLoanOffer": "maybe",
+      "likelyScenarios": ["refinance", "investor"],
+      "currentBehaviour": "Inference: she keeps spreadsheets of rent, loan instalments and lock-in dates, and relies on a banker or broker when a loan reprices. Lenders count her rent only with a stamped tenancy agreement and a 30% haircut, and every new lease of up to four years carries stamp duty of 0.4% of the total rent. She moves slowly and switches only when the saving is clear.",
+      "whyYesOrNo": "Maybe. A refinance alert is useful if it is neutral and shows break-even, but she would distrust a portal that earns from the lender it recommends. She values the lease paperwork more than the loan itself.",
+      "needsFromTool": [
+        "Repricing and refinance alerts per property, with lock-in end dates and break-even months",
+        "A lender-ready lease pack: stamped agreement, months left, rent history",
+        "A view of how age and the age-65 rule shorten the loan she can get"
+      ],
+      "trustTriggers": [
+        "Break-even shown with fees included",
+        "No applications submitted for her automatically",
+        "Lease documents stay under her control"
+      ],
+      "dealBreakers": [
+        "Surprise fees",
+        "Sharing her tenants' details with lenders",
+        "Pressure to refinance every property at once"
+      ],
+      "keyQuestions": [
+        "When does my lock-in end, and is it worth switching?",
+        "Will the bank accept my tenancy agreement with five months left?",
+        "How long a loan can I still get at 54?",
+        "What does a new lease cost me in stamp duty?"
+      ],
+      "decisionMoments": [
+        { "moment": "Ninety days before a lock-in ends", "need": "To know whether to reprice or refinance", "toolSupport": "Alert with break-even and a fee estimate" },
+        { "moment": "Renewing a lease", "need": "To keep her rent counted by lenders", "toolSupport": "Lease reminder that shows months left against the six-month rule" },
+        { "moment": "Buying another unit", "need": "The loan limit for her age and existing loans", "toolSupport": "Portfolio affordability view that shows the age-65 effect" }
+      ],
+      "regulatoryFlags": [
+        "regulator-rule: lenders verify rent with a stamped tenancy agreement that has at least six months left and apply a minimum 30% haircut (MAS).",
+        "regulator-rule: the LTV limit is 35% for a third housing loan and falls by 20 points if the loan runs past age 65 (MAS).",
+        "law: stamp duty on a lease of up to four years is 0.4% of total rent (IRAS)."
+      ],
+      "riskOfHarm": "Wrong rent treatment or a missed age rule could lead her to overpay, lose a refinance or take a loan whose tenure ends at a hard cliff. Sharing tenant data without consent is also a privacy risk for third parties.",
+      "designImplications": [
+        "Treat lease documents as a first-class object: store, remind and export with consent.",
+        "Show the age-65 effect on tenure and LTV explicitly.",
+        "Rank refinance alerts by break-even, not by partner."
+      ],
+      "calcPreset": {
+        "country": "SG",
+        "propertyTypes": ["private", "apartment", "resale"],
+        "residency": "citizen",
+        "price": 1000000,
+        "cashSavings": 800000,
+        "incomeFixed": 5000,
+        "incomeVariable": 0,
+        "incomeRental": 10500,
+        "monthlyDebt": 3000,
+        "age": 54,
+        "loanCount": 2,
+        "propertiesOwned": 3,
+        "tenureYears": 11,
+        "purpose": "investment",
+        "firstHome": false,
+        "note": "Illustrative scenario for this persona; not data. Price is a small unit of about 450 sq ft at the S$2,251 psf starting price of an outside-central launch (SG Properties, 20 October 2026). A tenure of 11 years ends at age 65; a longer tenure would cut the LTV limit by 20 points (MAS). The new loan is her third, so the LTV limit is 35%."
+      },
+      "evidence": [
+        { "title": "Calculating TDSR for Property Loans (explainer)", "publisher": "Monetary Authority of Singapore (MAS)", "url": "https://www.mas.gov.sg/regulation/explainers/tdsr-for-property-loans/calculating-tdsr", "date": "2018-07-05 (page read 2026-11-03)" },
+        { "title": "Macroprudential Policies in Singapore", "publisher": "Monetary Authority of Singapore (MAS)", "url": "https://www.mas.gov.sg/publications/macroprudential-policies-in-singapore", "date": "2025-02-26" },
+        { "title": "Renting a Property (stamp duty on leases)", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/renting-a-property", "date": "2026-11-03 (accessed)" },
+        { "title": "Singapore New Launch Condos 2026: Prices, Dates & Sales Results", "publisher": "SG Properties", "url": "https://sg.properties/new-launches", "date": "2026-10-20" }
+      ]
+    },
+    {
+      "personaId": "my-first-time-buyer-klang-valley",
+      "country": "MY",
+      "readiness": "ready",
+      "wouldUsePortalLoanOffer": "yes",
+      "likelyScenarios": ["first-time-buyer", "self-employed"],
+      "currentBehaviour": "They message agents and bank officers on WhatsApp, collect payslips and bank statements, and try one or two banks. In REHDA's survey, developers reported loan rejection of 31% to 45% for homes priced RM500,001 to RM700,000 and cited income ineligibility, adverse credit history and inadequate documentation. Inference: a couple with one self-employed partner meets the documentation wall first, and finds out about a credit problem only when the bank answers.",
+      "whyYesOrNo": "Yes. The rejection rate is high enough that a pre-check saves wasted viewings and deposits, and new routes (the SJKP guarantee for people without payslips; the 2027 stamp duty exemption) are ones they would not know to ask for. The tool must work on WhatsApp and talk plainly about documents.",
+      "needsFromTool": [
+        "A documents-and-eligibility pre-check: payslips or six months of bank statements, EPF and tax statements, credit record (CCRIS)",
+        "A way to see whether SJKP, the guarantee scheme for first-time buyers without payslips, might apply",
+        "Price-band awareness: where rejection risk jumps (RM500,001 to RM700,000)",
+        "A shareable WhatsApp summary for the spouse and the agent"
+      ],
+      "trustTriggers": [
+        "Government and bank sources named (MOF portal, banks, Bank Negara)",
+        "A clear statement that DSR limits are bank practice, not law",
+        "Bahasa Malaysia and English",
+        "A plain statement of who pays whom"
+      ],
+      "dealBreakers": [
+        "Promising approval",
+        "A MyKad number demanded before any result",
+        "Lender calls without consent"
+      ],
+      "keyQuestions": [
+        "Can we qualify for a RM480,000 flat if one of us is self-employed?",
+        "What documents does the bank want from a freelancer?",
+        "Is there a scheme if I have no payslip?",
+        "Do we pay stamp duty on a RM480,000 home if we sign next year?"
+      ],
+      "decisionMoments": [
+        { "moment": "Before viewings", "need": "The price band they can realistically finance", "toolSupport": "Pre-check showing a likely range and the documents list" },
+        { "moment": "Before paying a booking fee", "need": "Lower the risk of a rejected loan", "toolSupport": "Eligibility check using bank-practice ranges, labelled as such" },
+        { "moment": "If the first bank says no", "need": "The next options (another bank, SJKP)", "toolSupport": "Next-step guide, not an automatic referral" }
+      ],
+      "regulatoryFlags": [
+        "government-scheme: SJKP (Skim Jaminan Kredit Perumahan) guarantees financing up to RM500,000 for Malaysian first-time buyers, including gig and self-employed workers. Conditions include applicant income up to RM11,000 a month, total repayments up to 65% of gross monthly income and no CCRIS arrears over two months in the last 12 months (MOF Portal Manfaat, updated 11 October 2026).",
+        "government-scheme: Budget 2027 announced a full stamp duty exemption for first-time buyers on homes up to RM500,000, for agreements from 1 January 2027 to 31 December 2030 (New Straits Times, 9 October 2026).",
+        "Not verified: bank DSR limits. The only published ratio found is SJKP's 65% total-repayment test; treat other DSR caps as bank practice."
+      ],
+      "riskOfHarm": "False comfort or false rejection. A tool that says 'likely approved' while documents are missing, or that sends a self-employed couple away without mentioning SJKP, costs them deposits or the chance to buy. Pre-check data passed to agents or lenders without consent adds a privacy harm.",
+      "designImplications": [
+        "Lead with documents and credit record, not with rates.",
+        "Surface SJKP and the 2027 stamp duty exemption as eligibility prompts.",
+        "Make the output shareable on WhatsApp, with privacy set to private by default.",
+        "Label every limit as law, scheme or bank practice."
+      ],
+      "calcPreset": {
+        "country": "MY",
+        "propertyTypes": ["private", "apartment", "resale"],
+        "residency": "citizen",
+        "price": 480000,
+        "cashSavings": 60000,
+        "incomeFixed": 8600,
+        "incomeVariable": 1200,
+        "incomeRental": 0,
+        "monthlyDebt": 1100,
+        "age": 32,
+        "loanCount": 0,
+        "propertiesOwned": 0,
+        "tenureYears": 35,
+        "purpose": "owner-occupied",
+        "firstHome": true,
+        "note": "Illustrative scenario for this persona; not data. Price sits under the RM500,000 cap of the first-time-buyer stamp duty exemption from 1 January 2027 (NST) and just below the RM500,001 to RM700,000 band where developers report the highest rejection (REHDA via Malay Mail). Combined income lies between the national median household income (RM7,017) and Selangor's median (RM10,726) in 2024 (DOSM). The variable part models one spouse's self-employed income."
+      },
+      "evidence": [
+        { "title": "Financing hurdles bite hard as Malaysians face rising loan rejections, slowing property sales, Rehda warns", "publisher": "Malay Mail", "url": "https://www.malaymail.com/news/malaysia/2026/03/13/financing-hurdles-bite-hard-as-malaysians-face-rising-loan-rejections-slowing-property-sales-rehda-warns/212485", "date": "2026-03-13" },
+        { "title": "Skim Jaminan Kredit Perumahan (SJKP) - Portal Manfaat", "publisher": "Ministry of Finance Malaysia (Portal Manfaat)", "url": "https://manfaat.mof.gov.my/bantuan/SJKP-001", "date": "2026-10-11" },
+        { "title": "2027 Budget: Housing funds, stamp duty exemptions announced", "publisher": "New Straits Times", "url": "https://www.nst.com.my/news/nation/2026/10/1551555/2027-budget-housing-funds-stamp-duty-exemptions-announced", "date": "2026-10-09" },
+        { "title": "Household Income Survey Report 2024 (Statistics Release #218)", "publisher": "Department of Statistics Malaysia (DOSM)", "url": "https://www.dosm.gov.my/uploads/release-content/file_20260312153156.pdf", "date": "2025-10-08" },
+        { "title": "56% of Malaysians Plan to Buy Homes Within Two Years, Property Survey Shows", "publisher": "Met Property", "url": "https://www.metproperty.com/news/malaysians-plan-buy-homes-propertyguru-consumer-sentiment-2026", "date": "2026-04-06" },
+        { "title": "SJKP Malaysia 2026: How Gig Workers and the Self-Employed Can Get a Home Loan", "publisher": "iProperty.com.my (PropertyGuru Group brand)", "url": "https://www.iproperty.com.my/guides/sjkp-malaysia-2026-how-gig-workers-and-the-self-employed-can-get-a-home-loan-pjx-103683", "date": "2026-09-17 (read from the search extract; direct fetch returned HTTP 403)" }
+      ]
+    },
+    {
+      "personaId": "my-foreign-second-home-buyer",
+      "country": "MY",
+      "readiness": "hesitant",
+      "wouldUsePortalLoanOffer": "maybe",
+      "likelyScenarios": ["foreign-buyer", "second-home"],
+      "currentBehaviour": "Inference: they work with an agent in Johor Bahru, Penang or Kuala Lumpur, compare their Singapore finances with a ringgit purchase and decide how much to pay in cash. Foreign buyers meet state minimum prices (RM1 million in Johor) and, from 1 January 2026, foreign-buyer stamp duty of 8%.",
+      "whyYesOrNo": "Maybe. Bank Negara's exchange rules let a non-resident borrow any amount in ringgit to buy immovable property (land alone is excluded), so a loan is allowed, but each bank sets its own policy for non-residents and states set price floors and consent rules. They want certainty on cost and rules more than a rate, and would distrust a tool that mixes up foreign-buyer and local-buyer rules.",
+      "needsFromTool": [
+        "A state-by-state check: minimum price, consent rules and the 8% stamp duty",
+        "A plain explainer that ringgit borrowing by non-residents is allowed but bank-specific",
+        "Total cost shown in ringgit and Singapore dollars (Inference)",
+        "A list of banks that lend to non-residents (Not verified)"
+      ],
+      "trustTriggers": [
+        "Bank Negara, state and law-firm sources named and dated",
+        "Clear 'bank policy, not law' labels",
+        "No pressure to borrow in Malaysia"
+      ],
+      "dealBreakers": [
+        "Local-buyer rules shown to a foreigner",
+        "Hidden currency risk",
+        "Developer-bank packages that exclude foreigners without saying so"
+      ],
+      "keyQuestions": [
+        "Is the minimum price for foreigners in Johor RM1 million?",
+        "Will a Malaysian bank lend to me if my income is in Singapore dollars?",
+        "How much stamp duty do I pay as a foreigner?",
+        "Is it safer to pay cash or borrow in ringgit?"
+      ],
+      "decisionMoments": [
+        { "moment": "Shortlisting", "need": "To know which units are open to foreigners", "toolSupport": "Listing filter for state minimum price and foreigner eligibility" },
+        { "moment": "Budgeting", "need": "The all-in cost including 8% stamp duty", "toolSupport": "Foreigner cost calculator" },
+        { "moment": "Choosing finance", "need": "Cash or ringgit loan, with currency risk", "toolSupport": "Scenario view; lender eligibility labelled bank policy" }
+      ],
+      "regulatoryFlags": [
+        "regulator-rule: a non-resident may borrow any amount in ringgit to finance real-sector activity in Malaysia, including the purchase of immovable property but not land alone (Bank Negara Malaysia, FAQ of October 2025).",
+        "law: states set minimum prices for foreign buyers; Johor's is RM1 million (Legal That Works, August 2026).",
+        "law: stamp duty on foreign buyers is 8% from 1 January 2026 (C K Lim & Partners).",
+        "bank-practice: whether a bank lends to a non-resident, and at what LTV, is bank policy (Not verified)."
+      ],
+      "riskOfHarm": "Mixing foreign and local rules could end in a failed purchase or an unexpected bill, such as a state consent refusal after a deposit. A ringgit loan serviced from Singapore dollar income can become heavier if the currencies move.",
+      "designImplications": [
+        "Make buyer residency the first filter on Malaysian listings and loan tools.",
+        "Separate law (state minimum price, stamp duty) from bank policy in the interface.",
+        "Show costs in both currencies, with the exchange-rate source and date."
+      ],
+      "calcPreset": {
+        "country": "MY",
+        "propertyTypes": ["private", "apartment", "new"],
+        "residency": "foreigner",
+        "price": 1200000,
+        "cashSavings": 600000,
+        "incomeFixed": 28000,
+        "incomeVariable": 0,
+        "incomeRental": 0,
+        "monthlyDebt": 5000,
+        "age": 47,
+        "loanCount": 0,
+        "propertiesOwned": 0,
+        "tenureYears": 20,
+        "purpose": "owner-occupied",
+        "firstHome": true,
+        "note": "Illustrative scenario for this persona; not data. Price sits just above Johor's RM1 million minimum for foreign buyers (Legal That Works, August 2026). Foreign-buyer stamp duty is 8% from 1 January 2026 (C K Lim & Partners). Income and debt are ringgit equivalents of Singapore earnings and a Singapore home loan, converted at an unspecified illustrative rate. firstHome means first purchase in Malaysia; the family owns a home in Singapore."
+      },
+      "evidence": [
+        { "title": "FAQs: Non-Resident Borrowing in Malaysia", "publisher": "Bank Negara Malaysia", "url": "https://www.bnm.gov.my/documents/20124/60360/FAQs_Non-Resident+Borrowing+in+Malaysia_Oct+2025.pdf", "date": "2025-10" },
+        { "title": "Borrowing in Malaysia (non-residents)", "publisher": "Bank Negara Malaysia", "url": "https://www.bnm.gov.my/-/fep/nonres-rule2", "date": "2025 (page modified about ten months before 2026-11-03)" },
+        { "title": "Foreigners Buying Residential Property in Peninsular Malaysia: State-by-State Minimum Prices, Restrictions and Consent Rules", "publisher": "Legal That Works", "url": "https://www.legalthatworks.com/blog/foreign-residential-property-rules-by-state-peninsular-malaysia", "date": "2026-08-22" },
+        { "title": "Foreign Buyer Stamp Duty Doubled to 8% in 2026 - What Changed", "publisher": "C K Lim & Partners", "url": "https://www.cklimpartners.com/foreign-buyer-stamp-duty-doubled-to-8-in-2026-what-changed/", "date": "2025-10-24" }
+      ]
+    },
+    {
+      "personaId": "th-bangkok-young-professional-condo-buyer",
+      "country": "TH",
+      "readiness": "ready",
+      "wouldUsePortalLoanOffer": "yes",
+      "likelyScenarios": ["first-time-buyer", "self-employed"],
+      "currentBehaviour": "She follows project pages and the developer's LINE Official Account, books a visit and, Inference, is often asked to complete a bank pre-screen at the sales gallery before paying a deposit. Banks rejected nearly 40% of applications for homes under THB3 million. A Thai Housing Business Association survey of 17 member developers named income below bank criteria and appraisals below the selling price as the main reasons, together over 60% of those cited.",
+      "whyYesOrNo": "Yes. The risk is concrete and common, and she shops in the THB1 million to THB3 million band, which drew 44% of DDproperty buyer interest in Q1 2026. A pre-check that shows the appraisal gap as well as income would save her a deposit. She lives in LINE, so the tool has to live there too.",
+      "needsFromTool": [
+        "A pre-approval likelihood check that includes an appraisal-gap warning",
+        "Income-proof options for freelancers and online earners",
+        "Monthly cost at several rates, shown against her income",
+        "A LINE-native share and callback"
+      ],
+      "trustTriggers": [
+        "Bank names and criteria cited",
+        "Plain Thai and English",
+        "Developer incentives kept separate from lender facts",
+        "No obligation to book a viewing"
+      ],
+      "dealBreakers": [
+        "A Thai ID and phone number demanded before any result",
+        "Developer-promoted banks only",
+        "Hidden fees at transfer"
+      ],
+      "keyQuestions": [
+        "If I earn about THB50,000 a month, will a bank approve a THB2.8 million condo?",
+        "What if the bank's appraisal is lower than the price?",
+        "I do freelance work. What do I show the bank?",
+        "Which bank has the best rate for the first three years?"
+      ],
+      "decisionMoments": [
+        { "moment": "Before booking", "need": "To know whether a loan is likely", "toolSupport": "Pre-check with appraisal-gap and income-proof prompts" },
+        { "moment": "Between booking and transfer", "need": "To keep the loan route alive", "toolSupport": "Checklist and reminders for documents and credit record" },
+        { "moment": "At transfer", "need": "No surprises on the day", "toolSupport": "Cost breakdown and status tracker" }
+      ],
+      "regulatoryFlags": [
+        "bank-practice: banks, not the law, set income and documentation criteria. Developers said over 70% of loan-application problems came from strict bank criteria and complex documentation (Nation Thailand, January 2026).",
+        "regulator-rule: the Bank of Thailand's loan-to-value relaxation, which allows up to 100% financing on some loans, was proposed for extension to 30 June 2027 (Thairath Money, May 2026; the final decision was not checked).",
+        "Not verified: debt-burden ratio limits used by Thai banks."
+      ],
+      "riskOfHarm": "A false 'likely approved', or silence about appraisal risk, can cost her a deposit or lead her to stretch to a unit the bank will not finance. A tool that copies salaried-staff rules could wrongly screen out freelancers.",
+      "designImplications": [
+        "Show the appraisal gap early and explain it in plain words.",
+        "Offer alternative income-proof paths for freelancers.",
+        "Work inside LINE: share, remind and call back there.",
+        "Never rank listings by developer-bank partnership without saying so."
+      ],
+      "calcPreset": {
+        "country": "TH",
+        "propertyTypes": ["private", "apartment", "new"],
+        "residency": "citizen",
+        "price": 2800000,
+        "cashSavings": 250000,
+        "incomeFixed": 42000,
+        "incomeVariable": 8000,
+        "incomeRental": 0,
+        "monthlyDebt": 5500,
+        "age": 30,
+        "loanCount": 0,
+        "propertiesOwned": 0,
+        "tenureYears": 30,
+        "purpose": "owner-occupied",
+        "firstHome": true,
+        "note": "Illustrative scenario for this persona; not data. THB1 to THB3 million homes were 44% of buyer interest on DDproperty in Q1 2026, and banks rejected nearly 40% of loans under THB3 million (Nation Thailand). The national average household income was THB29,030 a month in 2023 (NSO); this single-earner figure is illustrative and above it. The variable part models freelance work."
+      },
+      "evidence": [
+        { "title": "Homes and condos under THB3 million slump as banks reject nearly 40% of loans", "publisher": "The Nation Thailand", "url": "https://www.nationthailand.com/blogs/business/property/40060924", "date": "2026-01-08" },
+        { "title": "Mortgage rejection rates expected to remain high", "publisher": "Bangkok Post", "url": "https://www.bangkokpost.com/property/2999699/mortgage-rejection-rates-expected-to-remain-high", "date": "2025-04-10" },
+        { "title": "Thai homebuyers pull back as 'Generation Rent' gains ground", "publisher": "The Nation Thailand (citing DDproperty data)", "url": "https://www.nationthailand.com/business/property/40065297", "date": "2026-04-20" },
+        { "title": "Summary of the Latest LTV Measures for 2026: BOT Poised to Extend 100% Home Loans Until 2027", "publisher": "Thairath Money", "url": "https://en.thairath.co.th/money/personal_finance/financial_planning/2932189", "date": "2026-05-12" },
+        { "title": "Statistical Yearbook Thailand 2024, Table 8.2 Average Monthly Income per Household", "publisher": "National Statistical Office of Thailand", "url": "https://www.nso.go.th/public/e-book/Statistical-Yearbook/SYB-2024/296/", "date": "2024 (2023 data; read from the search extract)" },
+        { "title": "Digital 2026: Thailand", "publisher": "DataReportal (Kepios)", "url": "https://datareportal.com/reports/digital-2026-thailand", "date": "2025-11" }
+      ]
+    },
+    {
+      "personaId": "th-foreign-retiree-buyer",
+      "country": "TH",
+      "readiness": "blocked",
+      "wouldUsePortalLoanOffer": "no",
+      "likelyScenarios": ["foreign-buyer", "second-home"],
+      "currentBehaviour": "Inference: they buy through an agent or developer, usually with cash from abroad. Thai law caps foreign ownership of a condominium building at 49% of its floor area, and buyers must bring the money in from abroad in foreign currency and record it on a Foreign Exchange Transaction (FET) form. Thai banks that lend to non-residents typically want a work permit and a minimum annual income of THB1.5 million to THB2 million, according to a CBRE Thailand guide, which a retiree on a pension usually cannot show.",
+      "whyYesOrNo": "No. For this persona the loan is blocked by bank policy, not by price. What they need is certainty about the quota, the remittance proof and the total costs. A loan offer would look irrelevant and could erode trust.",
+      "needsFromTool": [
+        "A cash-buyer toolkit: quota check, remittance (FET) steps and total costs",
+        "A plain statement that most Thai lenders require a work permit and local income",
+        "A way to see whether a condo building still has foreign quota left (Inference)"
+      ],
+      "trustTriggers": [
+        "Legal sources named and dated",
+        "Independent lawyer referrals, not only developer-linked ones",
+        "Costs shown in their home currency"
+      ],
+      "dealBreakers": [
+        "Loan ads for products they cannot get",
+        "Pressure such as 'quota almost full'",
+        "Vague fees"
+      ],
+      "keyQuestions": [
+        "Can we get a mortgage in Thailand as retirees?",
+        "How do I prove the money came from abroad?",
+        "Is there foreign quota left in this building?",
+        "What is the total cost on top of the price?"
+      ],
+      "decisionMoments": [
+        { "moment": "Before shortlisting", "need": "Quota availability", "toolSupport": "Foreign-quota indicator on condo listings (Inference)" },
+        { "moment": "Before paying the deposit", "need": "A remittance plan and FET evidence", "toolSupport": "Step-by-step checklist with legal sources" },
+        { "moment": "At transfer", "need": "Total costs and who pays what", "toolSupport": "Cost breakdown" }
+      ],
+      "regulatoryFlags": [
+        "law: foreigners may together own at most 49% of the floor area of a condominium building (ThaiLawOnline; Khonsu Legal).",
+        "law: foreign buyers must bring purchase funds in from abroad in foreign currency and obtain an FET form (ThaiLawOnline; Khonsu Legal).",
+        "bank-practice: lenders that serve non-residents typically require a work permit and a minimum annual income of about THB1.5 million to THB2 million, and lend about 60-70% of price or valuation (CBRE Thailand guide; read from the search extract)."
+      ],
+      "riskOfHarm": "Misleading a blocked user. Showing mortgage offers to someone Thai banks will not lend to wastes their time and could push them towards unregulated lenders or developer schemes (Inference).",
+      "designImplications": [
+        "Detect foreign residency early and switch to the cash-buyer path.",
+        "Show 'not available to non-residents' instead of a dead-end application.",
+        "Link to the Thailand foreign-buyer rules rather than a lender list."
+      ],
+      "calcPreset": {
+        "country": "TH",
+        "propertyTypes": ["private", "apartment", "new"],
+        "residency": "foreigner",
+        "price": 5200000,
+        "cashSavings": 5500000,
+        "incomeFixed": 120000,
+        "incomeVariable": 0,
+        "incomeRental": 0,
+        "monthlyDebt": 0,
+        "age": 64,
+        "loanCount": 0,
+        "propertiesOwned": 0,
+        "tenureYears": 10,
+        "purpose": "owner-occupied",
+        "firstHome": true,
+        "note": "Illustrative scenario for this persona; not data. Price is illustrative within the THB3 million to THB7 million band used in developer surveys (Bangkok Post, April 2025). Income is a pension in baht equivalent. Bank policy for non-residents usually requires a Thai work permit, so this preset is expected to show no eligible lender; the cash purchase needs a foreign-currency remittance with an FET form (ThaiLawOnline)."
+      },
+      "evidence": [
+        { "title": "Thailand Mortgage Guide for Foreigners", "publisher": "CBRE Thailand", "url": "https://property.cbre.co.th/ru/guides/thailand-mortgage-guide-for-foreigners", "date": "2026 (page undated; read from the search extract because the page is script-rendered)" },
+        { "title": "Thailand Condo Foreign Ownership Quota: 49% Rule 2026", "publisher": "ThaiLawOnline", "url": "https://www.thailawonline.com/thailand-condo-foreign-ownership-quota/", "date": "2026-09-27" },
+        { "title": "Buying a condo in Thailand: the 49% foreign-quota rule explained", "publisher": "Khonsu Legal", "url": "https://khonsulegal.com/insights/thai-condo-foreign-quota/", "date": "2026-10-20" },
+        { "title": "Mortgage rejection rates expected to remain high", "publisher": "Bangkok Post", "url": "https://www.bangkokpost.com/property/2999699/mortgage-rejection-rates-expected-to-remain-high", "date": "2025-04-10" }
+      ]
+    },
+    {
+      "personaId": "vn-young-family-buyer",
+      "country": "VN",
+      "readiness": "ready",
+      "wouldUsePortalLoanOffer": "yes",
+      "likelyScenarios": ["first-time-buyer"],
+      "currentBehaviour": "They follow Facebook groups and Zalo chats, compare projects by headline price and the developer's loan package, then visit a bank for the real offer. In Batdongsan.com.vn's Q2 2026 survey, 84% of owner-occupier buyers said they need a loan, actual home-loan rates ran 8% to 12% a year against a 5% to 7% range buyers called suitable, and most buyers, including higher earners, preferred to spend 20% to 40% of income on instalments.",
+      "whyYesOrNo": "Yes. The gap between the rate they expect and the rate banks charge is wide, and developer packages can hide the step-up after the first years. A tool that shows the real monthly payment once promotions end, and the income that needs, speaks to their main worry.",
+      "needsFromTool": [
+        "A monthly-payment stress test across rates (5%, 7%, 9%, 12%) against their income",
+        "A decoder for developer packages: interest-free months, grace period, rate afterwards",
+        "A documents checklist, including what to show if part of the salary is paid in cash",
+        "Zalo-native sharing with family"
+      ],
+      "trustTriggers": [
+        "Bank and developer terms side by side",
+        "Plain Vietnamese",
+        "A dated source for each rate",
+        "Parents can see the same numbers"
+      ],
+      "dealBreakers": [
+        "Teaser-rate-only displays",
+        "Hidden fees",
+        "Developer-biased comparisons"
+      ],
+      "keyQuestions": [
+        "If we borrow VND2.5 billion, what do we pay each month once the promotion ends?",
+        "Is a 20-year or a 25-year loan better for us?",
+        "How much of our pay will the bank count if part of it is in cash?",
+        "Will money from my parents count as our down payment?"
+      ],
+      "decisionMoments": [
+        { "moment": "Comparing projects", "need": "The true monthly payment beyond the promotion", "toolSupport": "Payment stress test attached to each project listing" },
+        { "moment": "Before paying a deposit", "need": "To check that the developer's bank guarantee exists", "toolSupport": "Off-plan checklist (guarantee, payment schedule)" },
+        { "moment": "At the bank", "need": "Prepared documents", "toolSupport": "Document checklist and income-proof options" }
+      ],
+      "regulatoryFlags": [
+        "law: for off-plan sales, the deposit is capped at 5% of the price and payments before handover at 70%, and the developer must provide a bank guarantee (law-firm summary of Law 29/2023/QH15).",
+        "regulator-rule: a borrower must show the means to repay, under Article 7 of Circular 39/2016/TT-NHNN as amended by Circular 06/2023/TT-NHNN (as described in a SeABank guide).",
+        "bank-practice: actual home-loan rates were 8% to 12% a year in Q2 2026 (Batdongsan.com.vn survey, reported by Nhân Dân)."
+      ],
+      "riskOfHarm": "A tool that shows only the promotional rate, or copies a developer's calculator, could hide a large payment jump when support ends. Because many buyers lean on family help and cash savings, a wrong figure can cost a deposit or the home.",
+      "designImplications": [
+        "Always show the payment after the promotion, and the income it needs.",
+        "Put developer packages and bank loans in one decoder, tagged by who offers them.",
+        "Support Zalo sharing so parents see the same numbers."
+      ],
+      "calcPreset": {
+        "country": "VN",
+        "propertyTypes": ["private", "apartment", "new"],
+        "residency": "citizen",
+        "price": 3640000000,
+        "cashSavings": 1100000000,
+        "incomeFixed": 38000000,
+        "incomeVariable": 0,
+        "incomeRental": 0,
+        "monthlyDebt": 0,
+        "age": 32,
+        "loanCount": 0,
+        "propertiesOwned": 0,
+        "tenureYears": 25,
+        "purpose": "owner-occupied",
+        "firstHome": true,
+        "note": "Illustrative scenario for this persona; not data. Price is about 40 sq m at the Q1 2026 Ho Chi Minh City average primary price of VND91 million per sq m (Savills Vietnam via Vietcetera), a compact flat; farther out would cost less. Skilled-worker pay in the two big cities is about VND9.7 to VND9.8 million a month (Talentnet via Vietcetera), so this combined income is illustrative and well above it. cashSavings includes help from parents (Inference)."
+      },
+      "evidence": [
+        { "title": "Người mua bất động sản chuyển từ kỳ vọng tăng giá sang ưu tiên giá trị thực (Buyers shift from expecting price rises to valuing real value)", "publisher": "Nhân Dân (reporting the Batdongsan.com.vn Q2/2026 survey)", "url": "https://nhandan.vn/nguoi-mua-bat-dong-san-chuyen-tu-ky-vong-tang-gia-sang-uu-tien-gia-tri-thuc-post983119.html", "date": "2026-08-20" },
+        { "title": "In Hanoi And Ho Chi Minh City, One Square Meter Costs Nearly A Year's Salary", "publisher": "Vietcetera (citing Savills Vietnam and Talentnet)", "url": "https://vietcetera.com/en/in-hanoi-and-ho-chi-minh-city-one-square-meter-costs-nearly-a-years-salary", "date": "2026-05-12" },
+        { "title": "Buying off-plan housing: sale conditions and bank guarantees", "publisher": "FLAT Law Firm (Vietnam)", "url": "https://flaw.vn/en/buying-off-plan-housing-sale-conditions-bank-guarantee/", "date": "2026-10-15" },
+        { "title": "[Updated 2026] 5 common ways to prove income for bank loans according to current regulations", "publisher": "SeABank", "url": "https://www.seabank.com.vn/en/tin-tuc/tu-van-dich-vu/tu-van--meo/cap-nhat-2026-5-cach-chung-minh-thu-nhap-vay-ngan-hang-pho-bien-theo-quy-dinh-hien-hanh", "date": "2026-03-30" },
+        { "title": "Digital 2026: Vietnam", "publisher": "DataReportal (Kepios)", "url": "https://datareportal.com/reports/digital-2026-vietnam", "date": "2025-11" }
+      ]
+    },
+    {
+      "personaId": "vn-offplan-investor",
+      "country": "VN",
+      "readiness": "curious",
+      "wouldUsePortalLoanOffer": "maybe",
+      "likelyScenarios": ["off-plan", "investor"],
+      "currentBehaviour": "He buys through a broker or a developer's distribution agency, weighs location stories (metro, ring roads, new centres) and takes the developer's financing package. A September 2026 survey of Ho Chi Minh City projects found packages with 0% interest for two years, then a fixed 9.9% for three years with a 60-month principal grace period, and loans of up to 80% of contract value at a maximum of 7% for 24 months. In Batdongsan.com.vn's Q2 2026 survey, 81% of sellers planned to buy again, mostly apartments in satellite and peripheral areas.",
+      "whyYesOrNo": "Maybe. He knows how to read a package, so he would use a tool that compares packages and tests the rate after the grace period. He would resist a portal loan offer that competes with the developer's terms or steers him to one bank. He wants data, not advice.",
+      "needsFromTool": [
+        "A package comparison across projects, with the true cost after the promotion",
+        "A cash-flow view: instalments with and without grace, and rent assumptions",
+        "Developer and bank-guarantee checks under the off-plan rules",
+        "Alerts when rates or terms change"
+      ],
+      "trustTriggers": [
+        "Raw terms shown, not marketing summaries",
+        "Legal and guarantee references",
+        "Visible independence from developers (no hidden sponsorship)"
+      ],
+      "dealBreakers": [
+        "Developer-sponsored rankings",
+        "Sanitised promotions",
+        "No way to export the cash-flow model"
+      ],
+      "keyQuestions": [
+        "What happens to my payment in month 25 when the 0% ends?",
+        "Which bank guarantees the project, and is it listed?",
+        "Can I resell before the grace period ends without a penalty?",
+        "What is my return if rent covers only half the instalment?"
+      ],
+      "decisionMoments": [
+        { "moment": "Before booking a unit", "need": "To compare packages and check the guarantee", "toolSupport": "Package decoder plus a legal checklist" },
+        { "moment": "At each payment stage", "need": "To track cash flow and loan drawdown", "toolSupport": "Payment tracker tied to the contract schedule" },
+        { "moment": "When the grace period ends", "need": "To decide whether to hold, refinance or sell", "toolSupport": "Alert with a refinance and resale view" }
+      ],
+      "regulatoryFlags": [
+        "law: for off-plan sales, the deposit is capped at 5% of the price and may be taken only once the units qualify for sale, the first payment is capped at 30% and total payments before handover at 70%, and the developer must provide a bank guarantee (law-firm summary of the 2023 Law on Real Estate Business, Law 29/2023/QH15).",
+        "bank-practice: developer interest support and principal grace periods are marketing packages, not bank rates; once support ends the buyer faces the bank's rate (Báo Nghệ An, September 2026).",
+        "Not verified: any State Bank of Vietnam limit on developer-linked loans to individual investors."
+      ],
+      "riskOfHarm": "Leverage on leverage. A tool that highlights the grace period without the later rate, or treats an interest-support package as a bank approval, may lead an investor to over-extend. If the project stalls, he pays interest on money he cannot use (Inference).",
+      "designImplications": [
+        "Decode every package into a standard table: rate by period, grace, fees.",
+        "Tag each package as developer-offered or bank-offered.",
+        "Provide a legal checklist for off-plan contracts.",
+        "Do not rank by commission or sponsorship."
+      ],
+      "calcPreset": {
+        "country": "VN",
+        "propertyTypes": ["private", "apartment", "offplan"],
+        "residency": "citizen",
+        "price": 4550000000,
+        "cashSavings": 1600000000,
+        "incomeFixed": 45000000,
+        "incomeVariable": 30000000,
+        "incomeRental": 0,
+        "monthlyDebt": 14000000,
+        "age": 43,
+        "loanCount": 1,
+        "propertiesOwned": 1,
+        "tenureYears": 20,
+        "purpose": "investment",
+        "firstHome": false,
+        "note": "Illustrative scenario for this persona; not data. Price is about 50 sq m at the Q1 2026 Ho Chi Minh City average primary price of VND91 million per sq m (Savills Vietnam via Vietcetera). monthlyDebt is an existing mortgage on the family home. Developer packages in Ho Chi Minh City in September 2026 included 0% interest for two years then 9.9% fixed for three years (Báo Nghệ An)."
+      },
+      "evidence": [
+        { "title": "Many apartment projects in Ho Chi Minh City are offering zero-down payment home purchase packages: Beware of the pressure of debt repayment after the incentives", "publisher": "Báo Nghệ An (English edition)", "url": "https://baonghean.vn/en/nhieu-du-an-chung-cu-tai-tphcm-tung-goi-mua-nha-0-dong-can-trong-ap-luc-tra-no-sau-uu-dai-10352074.html", "date": "2026-09-24 (read from the search extract; direct fetch returned HTTP 502)" },
+        { "title": "Người mua bất động sản chuyển từ kỳ vọng tăng giá sang ưu tiên giá trị thực (Buyers shift from expecting price rises to valuing real value)", "publisher": "Nhân Dân (reporting the Batdongsan.com.vn Q2/2026 survey)", "url": "https://nhandan.vn/nguoi-mua-bat-dong-san-chuyen-tu-ky-vong-tang-gia-sang-uu-tien-gia-tri-thuc-post983119.html", "date": "2026-08-20" },
+        { "title": "Buying off-plan housing: sale conditions and bank guarantees", "publisher": "FLAT Law Firm (Vietnam)", "url": "https://flaw.vn/en/buying-off-plan-housing-sale-conditions-bank-guarantee/", "date": "2026-10-15" },
+        { "title": "In Hanoi And Ho Chi Minh City, One Square Meter Costs Nearly A Year's Salary", "publisher": "Vietcetera (citing Savills Vietnam and Talentnet)", "url": "https://vietcetera.com/en/in-hanoi-and-ho-chi-minh-city-one-square-meter-costs-nearly-a-years-salary", "date": "2026-05-12" }
+      ]
+    },
+    {
+      "personaId": "sg-top-producer-team-leader",
+      "country": "SG",
+      "readiness": "hesitant",
+      "wouldUsePortalLoanOffer": "maybe",
+      "likelyScenarios": ["upgrader", "investor", "off-plan"],
+      "currentBehaviour": "Inference: he already refers clients to a few bankers or brokers he trusts, and his team does the first financial screening on WhatsApp. He works under rules that bite here: CEA tells consumers that their agent should declare conflicts of interest and referral fees, agents may not refer clients to moneylenders, and they may not hold transaction money. Of 16,248 agents with a sale record in 2025, the top 10% held 41.1% of sale records (author's aggregation of CEA open data), so he competes on trust and speed rather than information.",
+      "whyYesOrNo": "Maybe. He would use a portal pre-qualification link if the client stays his, the data sharing is consented and the output carries his name. It would help him filter serious buyers. He would resist anything that hands his client to a bank or to PropertyGuru for follow-up, because the relationship is his asset.",
+      "needsFromTool": [
+        "An agent-controlled pre-qualification link, branded to him",
+        "A consent log showing what each client agreed to share",
+        "A way to see loan status without seeing sensitive documents",
+        "A hand-off to his preferred lenders, not only the portal's partners"
+      ],
+      "trustTriggers": [
+        "The client stays assigned to him in the CRM",
+        "A clear rule on who may contact the client",
+        "Referral-fee disclosure built into the flow",
+        "Lenders and brokers checked by PropertyGuru"
+      ],
+      "dealBreakers": [
+        "The portal or a lender contacts his client without his knowledge",
+        "A fee structure that makes him look biased",
+        "His lead data feeding a competitor's tool (Inference)"
+      ],
+      "keyQuestions": [
+        "If I send my client through this, will the bank call them directly?",
+        "Do I have to tell my client if I earn a referral fee?",
+        "Can I choose which lenders my client sees?",
+        "Whose lead is it if the client applies on the portal?"
+      ],
+      "decisionMoments": [
+        { "moment": "First call with a new buyer", "need": "A quick, credible affordability range", "toolSupport": "Branded pre-check link" },
+        { "moment": "Before a launch", "need": "Clients ready with approvals", "toolSupport": "Team view of consented client approval status" },
+        { "moment": "When a client's loan is delayed", "need": "Early warning and options", "toolSupport": "Status alerts with a lender escalation path" }
+      ],
+      "regulatoryFlags": [
+        "regulator-rule: CEA tells consumers that their agent should declare any conflict of interest and referral fees received, and the prescribed estate agency agreement requires the agent or agency to declare conflicts (CEA).",
+        "law: no estate agent or salesperson may refer a client to a moneylender or take a reward from one; the penalty is a fine of up to S$25,000, up to 12 months in prison, or both (Estate Agents (Estate Agency Work) Regulations 2010, regulation 6). Inference: banks are not moneylenders, but each partner's licence type must be checked.",
+        "law: agents may not hold or handle transaction money (regulation 7).",
+        "regulator-rule: personal data may be used only for the services the client asked for, and marketing calls and messages need consent (PDPC advisory for real estate agents, 2014)."
+      ],
+      "riskOfHarm": "Client harm if loan leads are routed without clear consent: several lenders may call, and the agent may be accused of undisclosed referral income. Agent harm if he loses the relationship or breaches a CEA rule.",
+      "designImplications": [
+        "Agent-in-the-loop by default: the client is shared back to the agent who owns the lead.",
+        "Build referral-fee disclosure and consent capture into the flow.",
+        "Let agents choose among checked lenders; do not force a single partner.",
+        "Treat moneylender versus bank as a hard partner filter (Inference)."
+      ],
+      "calcPreset": null,
+      "evidence": [
+        { "title": "What to take note of when engaging a property agent", "publisher": "Council for Estate Agencies (CEA)", "url": "https://www.cea.gov.sg/consumers/engaging-a-property-agent/what-to-take-note-of-when-engaging-a-property-agent/", "date": "2026-05-13" },
+        { "title": "Estate Agents (Estate Agency Work) Regulations 2010 (regulations 5 to 7)", "publisher": "Singapore Statutes Online (Attorney-General's Chambers)", "url": "https://sso.agc.gov.sg/SL/EAA2010-S644-2010", "date": "2026-11-03 (current version; wording of regulation 6 read from the search extract)" },
+        { "title": "Advisory Guidelines for the Real Estate Agency Sector", "publisher": "Personal Data Protection Commission (PDPC)", "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/sector-specific-advisory/real-estate.pdf", "date": "2014-05-16" },
+        { "title": "CEA Salespersons' Property Transaction Records (residential) (open dataset; author's aggregation)", "publisher": "Council for Estate Agencies via data.gov.sg", "url": "https://data.gov.sg/datasets/d_ee7e46d3c57f7865790704632b0aef71/view", "date": "2026-10-16" },
+        { "title": "Industry statistics", "publisher": "Council for Estate Agencies (CEA)", "url": "https://www.cea.gov.sg/about-cea/newsroom-publications/industry-statistics/", "date": "2026-01-16" }
+      ]
+    },
+    {
+      "personaId": "sg-new-junior-agent",
+      "country": "SG",
+      "readiness": "ready",
+      "wouldUsePortalLoanOffer": "yes",
+      "likelyScenarios": ["first-time-buyer", "public-housing"],
+      "currentBehaviour": "She leans on tools and templates to look credible. About 25.4% of the CEA register started within the last 24 months, and of agents who registered in 2024 and are still registered, 36.8% recorded no residential deal in 2025 (author's aggregation of CEA open data). Inference: she handles HDB resale and rental clients, answers 'can we afford it?' with a calculator, and passes loan questions to a banker or broker she met through her agency.",
+      "whyYesOrNo": "Yes. A branded affordability summary and an easy lender hand-off make her look professional and shorten the time to a serious lead. The risk is that she is the most likely to treat a calculator as advice and to repeat the tool's wording to a client as if it were a promise.",
+      "needsFromTool": [
+        "An agent-mode affordability summary she can share (estimate, not approval)",
+        "Short compliance prompts: what she may say and what to leave to the lender",
+        "Plain scripts for the HDB loan versus bank loan question",
+        "A hand-off to a checked lender with a disclosure line"
+      ],
+      "trustTriggers": [
+        "Agency-approved templates",
+        "Clear 'not advice' wording",
+        "Official sources linked"
+      ],
+      "dealBreakers": [
+        "A tool that leaves her exposed if a number is wrong",
+        "Lender hand-offs that bypass her",
+        "Extra fees"
+      ],
+      "keyQuestions": [
+        "What can I tell the client about the loan, and what must the bank say?",
+        "How do I explain the 30% mortgage servicing limit simply?",
+        "Will I get credit for the client if the bank closes the loan?",
+        "Do I have to disclose a thank-you from the broker?"
+      ],
+      "decisionMoments": [
+        { "moment": "First meeting with a first-time buyer", "need": "A quick range and the right documents list", "toolSupport": "Agent-mode pre-check" },
+        { "moment": "Before the option", "need": "Signals that a loan is possible", "toolSupport": "Shareable summary with status" },
+        { "moment": "After the option", "need": "To chase approvals and paperwork", "toolSupport": "Loan-status tracker" }
+      ],
+      "regulatoryFlags": [
+        "regulator-rule: every agent is expected to declare conflicts of interest and referral fees to the client (CEA).",
+        "law: no referral to moneylenders (Estate Agents (Estate Agency Work) Regulations 2010, regulation 6).",
+        "regulator-rule: the 30% MSR and 55% TDSR are MAS limits applied by lenders; the lender, not the agent, decides eligibility (MAS)."
+      ],
+      "riskOfHarm": "A junior agent who passes on a wrong estimate, or treats a portal pre-check as a promise, can mislead a client and face a complaint. Tool-driven selling could also push low-intent clients into premature applications.",
+      "designImplications": [
+        "Offer an agent mode with plain-words prompts and mandatory 'estimate, not approval' wording.",
+        "Add compliance tooltips at first use (Inference).",
+        "Keep the lender's decision visibly the lender's, not the agent's."
+      ],
+      "calcPreset": null,
+      "evidence": [
+        { "title": "CEA Salesperson Information (open dataset; author's aggregation)", "publisher": "Council for Estate Agencies via data.gov.sg", "url": "https://data.gov.sg/datasets/d_07c63be0f37e6e59c07a4ddc2fd87fcb/view", "date": "2026-11-03" },
+        { "title": "What to take note of when engaging a property agent", "publisher": "Council for Estate Agencies (CEA)", "url": "https://www.cea.gov.sg/consumers/engaging-a-property-agent/what-to-take-note-of-when-engaging-a-property-agent/", "date": "2026-05-13" },
+        { "title": "Estate Agents (Estate Agency Work) Regulations 2010 (regulations 5 to 7)", "publisher": "Singapore Statutes Online (Attorney-General's Chambers)", "url": "https://sso.agc.gov.sg/SL/EAA2010-S644-2010", "date": "2026-11-03 (current version; wording of regulation 6 read from the search extract)" },
+        { "title": "Macroprudential Policies in Singapore", "publisher": "Monetary Authority of Singapore (MAS)", "url": "https://www.mas.gov.sg/publications/macroprudential-policies-in-singapore", "date": "2025-02-26" }
+      ]
+    },
+    {
+      "personaId": "sg-part-time-agent",
+      "country": "SG",
+      "readiness": "curious",
+      "wouldUsePortalLoanOffer": "maybe",
+      "likelyScenarios": ["first-time-buyer", "refinance"],
+      "currentBehaviour": "Inference: he handles a few deals a year around a day job, mostly for friends and family, and answers loan questions by passing the client to a banker he knows. At least 37% of agents recorded no residential transaction in 2025 (author's arithmetic from CEA data), so low-volume agents are common. Whether they are part-time is not disclosed; that is an inference from activity.",
+      "whyYesOrNo": "Maybe. A one-tap hand-off to a checked lender, with a ready disclosure line, would save him time. But his volume is low: he will not learn a new tool unless it takes under a minute, and he may keep sending clients to his own contact.",
+      "needsFromTool": [
+        "A one-tap hand-off to a checked lender or broker",
+        "A ready referral-disclosure template",
+        "A simple status view with no new login",
+        "No obligation or minimum volume"
+      ],
+      "trustTriggers": [
+        "Free, with no quotas",
+        "Works from WhatsApp",
+        "Fair credit for the referral"
+      ],
+      "dealBreakers": [
+        "Long onboarding",
+        "A new subscription",
+        "Client data requested twice"
+      ],
+      "keyQuestions": [
+        "Can I just send the client a link and be done?",
+        "Will the lender tell me when the loan is approved?",
+        "Do I get paid, and do I have to tell the client?"
+      ],
+      "decisionMoments": [
+        { "moment": "A friend asks about buying", "need": "A safe next step", "toolSupport": "A shareable link to a neutral planner" },
+        { "moment": "Before the option", "need": "Confidence that a loan is possible", "toolSupport": "Status check" }
+      ],
+      "regulatoryFlags": [
+        "regulator-rule: declare conflicts of interest and referral fees to the client (CEA).",
+        "law: no referral to moneylenders and no holding of transaction money (Estate Agents (Estate Agency Work) Regulations 2010, regulations 6 and 7)."
+      ],
+      "riskOfHarm": "Compliance slips by an occasional agent who may not know the referral rules, and clients receiving unsolicited calls.",
+      "designImplications": [
+        "Make 'share a planner link' the lightest-weight agent action.",
+        "Pre-write the disclosure line.",
+        "Avoid mandatory dashboards."
+      ],
+      "calcPreset": null,
+      "evidence": [
+        { "title": "CEA Salespersons' Property Transaction Records (residential) (open dataset; author's aggregation)", "publisher": "Council for Estate Agencies via data.gov.sg", "url": "https://data.gov.sg/datasets/d_ee7e46d3c57f7865790704632b0aef71/view", "date": "2026-10-16" },
+        { "title": "What to take note of when engaging a property agent", "publisher": "Council for Estate Agencies (CEA)", "url": "https://www.cea.gov.sg/consumers/engaging-a-property-agent/what-to-take-note-of-when-engaging-a-property-agent/", "date": "2026-05-13" },
+        { "title": "Estate Agents (Estate Agency Work) Regulations 2010 (regulations 5 to 7)", "publisher": "Singapore Statutes Online (Attorney-General's Chambers)", "url": "https://sso.agc.gov.sg/SL/EAA2010-S644-2010", "date": "2026-11-03 (current version; wording of regulation 6 read from the search extract)" }
+      ]
+    },
+    {
+      "personaId": "sg-agency-owner-director",
+      "country": "SG",
+      "readiness": "hesitant",
+      "wouldUsePortalLoanOffer": "maybe",
+      "likelyScenarios": ["first-time-buyer", "upgrader"],
+      "currentBehaviour": "Inference: he sets agency policy on referral partners and carries the compliance risk of what his agents say and do. CEA counted 997 agencies at 1 January 2026, 924 of them with ten or fewer agents, and the five largest held 88.2% of registered agents on 3 November 2026 (author's aggregation). Small agencies compete on service, and many may lack an in-house mortgage arm (not verified).",
+      "whyYesOrNo": "Maybe. A white-label loan hand-off could give a small agency a financing offer it cannot build alone and a new, compliant income line. But it exposes him to data-protection and conduct risk, and a portal that captures the loan relationship weakens his control of the client.",
+      "needsFromTool": [
+        "An agency console with partner-lender controls and an audit trail",
+        "Referral-fee disclosure records for each client",
+        "Consent and data-sharing settings at agency level",
+        "Clear commercial terms: who pays whom"
+      ],
+      "trustTriggers": [
+        "Written commercial terms",
+        "Review by his own compliance adviser",
+        "Agency data stays under the agency's control"
+      ],
+      "dealBreakers": [
+        "Opaque revenue sharing",
+        "The portal contacting agency clients directly",
+        "Any hint of moneylender partners"
+      ],
+      "keyQuestions": [
+        "If my agent refers a client through this, who is responsible for the data?",
+        "What do I earn, and who has to disclose it?",
+        "Can I limit which lenders my agents can use?",
+        "What happens if CEA asks for records?"
+      ],
+      "decisionMoments": [
+        { "moment": "Deciding whether to adopt", "need": "Compliance and commercial clarity", "toolSupport": "Plain-language terms and a data-processing summary" },
+        { "moment": "Rolling out to agents", "need": "Training and guardrails", "toolSupport": "Admin controls and templates" },
+        { "moment": "Annual review", "need": "Evidence for an audit", "toolSupport": "Export of disclosures and consent records" }
+      ],
+      "regulatoryFlags": [
+        "regulator-rule: the prescribed estate agency agreement requires the agency or agent to declare conflicts of interest, and agents should declare referral fees (CEA).",
+        "law: no referral to moneylenders (regulation 6) and no holding of transaction money (regulation 7) (Estate Agents (Estate Agency Work) Regulations 2010).",
+        "regulator-rule: PDPC guidance limits the use of client data to the services the client asked for and requires consent for marketing (PDPC advisory for real estate agents)."
+      ],
+      "riskOfHarm": "Compliance exposure. Agents who pass client data to lenders without consent, or who fail to disclose referral income, expose the agency to action. A portal-owned loan relationship could erode the agency's control of its clients.",
+      "designImplications": [
+        "Provide an agency admin console with lender allow-lists and exportable audit trails.",
+        "Publish commercial terms in plain words, with example flows.",
+        "Keep agency data separate from PropertyGuru's marketing data."
+      ],
+      "calcPreset": null,
+      "evidence": [
+        { "title": "Industry statistics", "publisher": "Council for Estate Agencies (CEA)", "url": "https://www.cea.gov.sg/about-cea/newsroom-publications/industry-statistics/", "date": "2026-01-16" },
+        { "title": "CEA Salesperson Information (open dataset; author's aggregation)", "publisher": "Council for Estate Agencies via data.gov.sg", "url": "https://data.gov.sg/datasets/d_07c63be0f37e6e59c07a4ddc2fd87fcb/view", "date": "2026-11-03" },
+        { "title": "What to take note of when engaging a property agent", "publisher": "Council for Estate Agencies (CEA)", "url": "https://www.cea.gov.sg/consumers/engaging-a-property-agent/what-to-take-note-of-when-engaging-a-property-agent/", "date": "2026-05-13" },
+        { "title": "Estate Agents (Estate Agency Work) Regulations 2010 (regulations 5 to 7)", "publisher": "Singapore Statutes Online (Attorney-General's Chambers)", "url": "https://sso.agc.gov.sg/SL/EAA2010-S644-2010", "date": "2026-11-03 (current version; wording of regulation 6 read from the search extract)" },
+        { "title": "Advisory Guidelines for the Real Estate Agency Sector", "publisher": "Personal Data Protection Commission (PDPC)", "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/sector-specific-advisory/real-estate.pdf", "date": "2014-05-16" }
+      ]
+    },
+    {
+      "personaId": "my-real-estate-negotiator",
+      "country": "MY",
+      "readiness": "curious",
+      "wouldUsePortalLoanOffer": "maybe",
+      "likelyScenarios": ["first-time-buyer", "self-employed"],
+      "currentBehaviour": "He works under a registered agency firm and lives on WhatsApp Business. Inference: loan eligibility is his clients' constant question, and a rejected loan means a lost deal; developers told REHDA's survey that rejection ran as high as 45% in some price bands. His REN (real estate negotiator) tag is checked on the LPPEH register. This page found no verified rule on referral income from banks or loan agents for Malaysian negotiators (Not verified).",
+      "whyYesOrNo": "Maybe. A WhatsApp-shareable pre-check that tells clients which documents to prepare would save him wasted viewings. He cannot be sure what his firm allows regarding lender relationships and the referral rules are unverified, so he would wait for the agency's lead.",
+      "needsFromTool": [
+        "A WhatsApp-shareable pre-check card",
+        "A documents checklist in Bahasa Malaysia and English",
+        "Guidance for self-employed and gig clients (SJKP)",
+        "A firm-approved referral process"
+      ],
+      "trustTriggers": [
+        "Approval from his agency",
+        "Bank and government sources named",
+        "No change to his commission"
+      ],
+      "dealBreakers": [
+        "Anything that needs a new app",
+        "Client data exposed to lenders without consent",
+        "Breaking his firm's referral rules"
+      ],
+      "keyQuestions": [
+        "Can my client with no payslip still get a loan?",
+        "What documents do I tell them to prepare?",
+        "Can I send one link instead of explaining each time?",
+        "Am I allowed to take a referral fee from a bank officer?"
+      ],
+      "decisionMoments": [
+        { "moment": "First WhatsApp enquiry", "need": "Quick qualification", "toolSupport": "A shareable pre-check link" },
+        { "moment": "Before the booking fee", "need": "To lower rejection risk", "toolSupport": "Eligibility prompts" },
+        { "moment": "After a rejection", "need": "The next options", "toolSupport": "Next-step guide (other banks, SJKP)" }
+      ],
+      "regulatoryFlags": [
+        "regulator-rule: negotiators work under a registered estate agency firm and show a REN tag that can be verified on the LPPEH register (PEPS guide).",
+        "Not verified: rules on referral income from banks or loan agents for Malaysian negotiators.",
+        "government-scheme: SJKP guarantees financing for first-time buyers without payslips (MOF Portal Manfaat)."
+      ],
+      "riskOfHarm": "Compliance uncertainty and client exposure. A negotiator who shares a client's financial documents over WhatsApp may breach privacy expectations, and a tool that tells a client they qualify when they do not damages his credibility.",
+      "designImplications": [
+        "Design for WhatsApp share first: show a privacy-safe summary, not documents.",
+        "Add a firm-level approval step before agents see lender partners.",
+        "Resolve the referral-rules gap with Malaysian counsel before launch."
+      ],
+      "calcPreset": null,
+      "evidence": [
+        { "title": "How to Check a REN Number or REN Tag (LPPEH)", "publisher": "PEPS", "url": "https://peps.org.my/articles/how-to-verify-registered-estate-agent-valuer-malaysia/", "date": "2026-06-24" },
+        { "title": "Financing hurdles bite hard as Malaysians face rising loan rejections, slowing property sales, Rehda warns", "publisher": "Malay Mail", "url": "https://www.malaymail.com/news/malaysia/2026/03/13/financing-hurdles-bite-hard-as-malaysians-face-rising-loan-rejections-slowing-property-sales-rehda-warns/212485", "date": "2026-03-13" },
+        { "title": "Skim Jaminan Kredit Perumahan (SJKP) - Portal Manfaat", "publisher": "Ministry of Finance Malaysia (Portal Manfaat)", "url": "https://manfaat.mof.gov.my/bantuan/SJKP-001", "date": "2026-10-11" }
+      ]
+    },
+    {
+      "personaId": "th-broker",
+      "country": "TH",
+      "readiness": "curious",
+      "wouldUsePortalLoanOffer": "maybe",
+      "likelyScenarios": ["first-time-buyer", "foreign-buyer"],
+      "currentBehaviour": "She works through a LINE Official Account; LINE has about 56 million monthly users in Thailand, 78.2% of the population. Thailand has no mandatory agent-licensing law or official register (TPN, a practitioner source), so no regulator sets referral or disclosure rules for her. Her pay comes at transfer, about 3% on a sale according to the same source, so a loan rejection means no pay. Banks rejected nearly 40% of loans under THB3 million.",
+      "whyYesOrNo": "Maybe. A LINE-native pre-check would reduce failed transfers, and no licensing rule holds her back. The same absence of rules means clients have little recourse, so the portal would need its own conduct standard, and she may resist rules that slow her down.",
+      "needsFromTool": [
+        "A LINE-native share of a pre-check",
+        "A foreign-quota indicator for condo buyers from abroad",
+        "A clear way to work with bank pre-screening that developers allow",
+        "Plain disclosure wording for any referral income"
+      ],
+      "trustTriggers": [
+        "Free to use",
+        "Works inside LINE",
+        "Does not reveal her clients' details to competitors"
+      ],
+      "dealBreakers": [
+        "Forced exclusivity with one bank",
+        "Clients contacted without her",
+        "A tool that works only in English"
+      ],
+      "keyQuestions": [
+        "Will this help my client pass the bank's check?",
+        "Can I send it in LINE?",
+        "Is my client's data safe?",
+        "Will the bank pay me for a referral?"
+      ],
+      "decisionMoments": [
+        { "moment": "First LINE message from a buyer", "need": "Fast qualification", "toolSupport": "A pre-check link shared in LINE" },
+        { "moment": "Before the deposit", "need": "To avoid rejection on transfer day", "toolSupport": "Appraisal-gap and income prompts" },
+        { "moment": "With foreign clients", "need": "To know whether any lender is possible", "toolSupport": "Residency check that leads to the cash-buyer path" }
+      ],
+      "regulatoryFlags": [
+        "law: Thailand has no mandatory agent-licensing law or official agent register (TPN, practitioner source), so conduct rules would be the portal's own.",
+        "bank-practice: Thai banks set income criteria and rejected nearly 40% of loans under THB3 million (Nation Thailand, January 2026)."
+      ],
+      "riskOfHarm": "There is no regulator backstop for clients. A tool that lets unlicensed brokers collect referral income without disclosure could mislead buyers, and weak identity checks could enable scams (Inference).",
+      "designImplications": [
+        "Set portal-level conduct rules: disclosure of referral income and checked partner lenders.",
+        "Build for LINE first.",
+        "Use the foreign-residency check to avoid dead ends."
+      ],
+      "calcPreset": null,
+      "evidence": [
+        { "title": "Real Estate Agent Law in Thailand: 2026 Guide", "publisher": "TPN - The Property Network Thailand", "url": "https://thaipropertiesnetwork.com/en/law/agents", "date": "2026-11-01" },
+        { "title": "Digital 2026: Thailand", "publisher": "DataReportal (Kepios)", "url": "https://datareportal.com/reports/digital-2026-thailand", "date": "2025-11" },
+        { "title": "Homes and condos under THB3 million slump as banks reject nearly 40% of loans", "publisher": "The Nation Thailand", "url": "https://www.nationthailand.com/blogs/business/property/40060924", "date": "2026-01-08" },
+        { "title": "Thailand Mortgage Guide for Foreigners", "publisher": "CBRE Thailand", "url": "https://property.cbre.co.th/ru/guides/thailand-mortgage-guide-for-foreigners", "date": "2026 (page undated; read from the search extract because the page is script-rendered)" }
+      ]
+    },
+    {
+      "personaId": "vn-broker",
+      "country": "VN",
+      "readiness": "hesitant",
+      "wouldUsePortalLoanOffer": "maybe",
+      "likelyScenarios": ["off-plan", "first-time-buyer"],
+      "currentBehaviour": "She sells through Zalo and Facebook, often for a developer's distribution agency, and leads with the developer's package. In September 2026 Ho Chi Minh City projects advertised 0% interest for two years or a 60-month principal grace period. About 300,000 people act as brokers in Vietnam but only a little over 40,000 hold a practising certificate, and about 2,000 brokerage firms operate (CafeF, March 2026).",
+      "whyYesOrNo": "Maybe, with reluctance. A neutral tool that shows the cost after the promotion could weaken her main sales pitch, while a tool that makes the buyer loan-ready would raise her close rate. She would adopt it if it includes the developer's package and shares through Zalo.",
+      "needsFromTool": [
+        "A package comparison that includes the developer's offer",
+        "Zalo-native sharing",
+        "Loan-ready lead qualification",
+        "Developer-approved claims"
+      ],
+      "trustTriggers": [
+        "Developer sign-off",
+        "Co-branding",
+        "No loss of commission"
+      ],
+      "dealBreakers": [
+        "A tool that undermines the developer's offer without context",
+        "A slow or Zalo-incompatible workflow"
+      ],
+      "keyQuestions": [
+        "Can I show my client the payment after the 0% period without scaring them off?",
+        "Which banks work with this project?",
+        "Do I need a practising certificate to use this?"
+      ],
+      "decisionMoments": [
+        { "moment": "Pitching a project", "need": "A clear financing story", "toolSupport": "Package decoder with developer-approved terms" },
+        { "moment": "When a client hesitates over rates", "need": "To reassure with numbers", "toolSupport": "Stress test at several rates" },
+        { "moment": "Before the deposit", "need": "To check the guarantee and payment schedule", "toolSupport": "Off-plan checklist" }
+      ],
+      "regulatoryFlags": [
+        "law: brokers need a practising certificate to work legally under the 2023 Law on Real Estate Business, yet only a little over 40,000 of about 300,000 hold one (HTIC Law; CafeF).",
+        "law: off-plan deposits and payment stages are capped, and a bank guarantee is required, under Law 29/2023/QH15 (FLAT Law).",
+        "bank-practice: developer interest-support packages are marketing offers (Báo Nghệ An, September 2026)."
+      ],
+      "riskOfHarm": "Mis-selling pressure. If the broker's income depends on closing and the tool is silent about post-promotion costs, buyers may over-borrow. An uncertified broker using the tool adds legal risk.",
+      "designImplications": [
+        "Show broker certification status, and do not give uncertified brokers lender hand-offs (Inference).",
+        "Present post-promotion costs in a neutral, standard table.",
+        "Provide Zalo-shareable outputs."
+      ],
+      "calcPreset": null,
+      "evidence": [
+        { "title": "Chỉ 10% môi giới bất động sản có chứng chỉ hành nghề (Only 10% of real estate brokers hold a practising certificate)", "publisher": "CafeF", "url": "https://cafef.vn/chi-10-moi-gioi-bat-dong-san-co-chung-chi-hanh-nghe-188260329091606181.chn", "date": "2026-03-29" },
+        { "title": "What Are the Conditions to Legally Work as a Real Estate Broker?", "publisher": "HTIC Law Firm (Vietnam)", "url": "https://hticlaw.vn/en/tintuc/dieu-kien-hanh-nghe-moi-gioi-bat-dong-san-chung-chi-luat-kdbds-2023-en/", "date": "2026-07-02" },
+        { "title": "Many apartment projects in Ho Chi Minh City are offering zero-down payment home purchase packages: Beware of the pressure of debt repayment after the incentives", "publisher": "Báo Nghệ An (English edition)", "url": "https://baonghean.vn/en/nhieu-du-an-chung-cu-tai-tphcm-tung-goi-mua-nha-0-dong-can-trong-ap-luc-tra-no-sau-uu-dai-10352074.html", "date": "2026-09-24 (read from the search extract; direct fetch returned HTTP 502)" },
+        { "title": "Buying off-plan housing: sale conditions and bank guarantees", "publisher": "FLAT Law Firm (Vietnam)", "url": "https://flaw.vn/en/buying-off-plan-housing-sale-conditions-bank-guarantee/", "date": "2026-10-15" },
+        { "title": "Digital 2026: Vietnam", "publisher": "DataReportal (Kepios)", "url": "https://datareportal.com/reports/digital-2026-vietnam", "date": "2025-11" }
+      ]
+    },
+    {
+      "personaId": "dev-mass-market-marketing-head",
+      "country": "ALL",
+      "readiness": "ready",
+      "wouldUsePortalLoanOffer": "yes",
+      "likelyScenarios": ["off-plan", "first-time-buyer"],
+      "currentBehaviour": "He runs several launches a year and relies on bank tie-ups to offer buyers financing. What he may promise differs by market. Singapore removed interest-absorption schemes and interest-only loans for private housing in September 2009. A Malaysian loan-comparison guide says Bank Negara banned developer interest-bearing schemes (DIBS). In Ho Chi Minh City, developers advertise interest support and principal grace periods. Malaysian developers told REHDA's survey that 72% faced financing issues in the second half of 2025.",
+      "whyYesOrNo": "Yes, as a customer. Financing-qualified leads and credible bank-partner promotions speed sales and cut fall-through. The tension is neutrality: a portal that shows buyers every lender will not keep a developer's preferred bank on top, and where the law bans developer financing he cannot use it as a hook.",
+      "needsFromTool": [
+        "A financing-qualified lead tier, with buyer consent",
+        "An approved-claims library for bank-partner promotions in each market",
+        "Conversion data: loan-ready, then approved, then completed",
+        "Controls that keep promotions within local law"
+      ],
+      "trustTriggers": [
+        "Proof of lead quality",
+        "Legal review of promotion wording",
+        "A clear separation between paid placement and neutral comparison"
+      ],
+      "dealBreakers": [
+        "Competitor developers seeing his buyer data",
+        "Promotions that breach local rules",
+        "A public comparison that exposes his buyers' rejection rates"
+      ],
+      "keyQuestions": [
+        "Can I show our bank partner's package on the listing?",
+        "How many of my leads are loan-ready?",
+        "What can I promise on interest support in each country?",
+        "Who owns the buyer data if they apply through you?"
+      ],
+      "decisionMoments": [
+        { "moment": "Planning a launch", "need": "To know buyers' financing readiness", "toolSupport": "Pre-registration with a consented pre-check" },
+        { "moment": "During sales", "need": "To track loan approvals and drop-offs", "toolSupport": "Funnel dashboard from lead to completion" },
+        { "moment": "After the launch", "need": "To learn why loans fail", "toolSupport": "Aggregated, anonymised rejection reasons" }
+      ],
+      "regulatoryFlags": [
+        "law: Singapore removed interest-absorption schemes and interest-only housing loans for private residential projects on 14 September 2009 (MAS, MND and MOF release).",
+        "regulator-rule: a Malaysian practitioner guide says Bank Negara banned developer interest-bearing schemes and requires loan-to-value on the net price; the Bank Negara document was not retrieved (Loanstreet).",
+        "law: Vietnamese off-plan sales have capped deposits and payment stages and require a bank guarantee (FLAT Law).",
+        "bank-practice: Vietnamese developers advertise interest support and grace periods as marketing packages (Báo Nghệ An)."
+      ],
+      "riskOfHarm": "Misleading promotions. If the portal shows developer-sponsored packages as neutral, buyers can be steered, and the developer risks regulatory action where a scheme is banned. Over-promising loan readiness can inflate sales that later fall through.",
+      "designImplications": [
+        "Build a country-specific rules engine for allowed financing promotions.",
+        "Label paid placement clearly and keep neutral comparison separate.",
+        "Share funnel metrics from consented data only."
+      ],
+      "calcPreset": null,
+      "evidence": [
+        { "title": "Measures to Ensure a Stable and Sustainable Property Market (joint press release)", "publisher": "Monetary Authority of Singapore, Ministry of National Development and Ministry of Finance", "url": "https://www.mas.gov.sg/news/media-releases/2009/measures-to-ensure-a-stable-and-sustainable-property-market", "date": "2009-09-14" },
+        { "title": "Financing hurdles bite hard as Malaysians face rising loan rejections, slowing property sales, Rehda warns", "publisher": "Malay Mail", "url": "https://www.malaymail.com/news/malaysia/2026/03/13/financing-hurdles-bite-hard-as-malaysians-face-rising-loan-rejections-slowing-property-sales-rehda-warns/212485", "date": "2026-03-13" },
+        { "title": "Buying Property in Malaysia 2026: DIBS & Net Price Guide", "publisher": "Loanstreet (loan-comparison platform; practitioner source)", "url": "https://www.loanstreet.com.my/learning-centre/abolishment-of-dibs-and-ltv-ratio-curbs-in-2014", "date": "2026-01-20 (read from the search extract; direct fetch failed)" },
+        { "title": "Buying off-plan housing: sale conditions and bank guarantees", "publisher": "FLAT Law Firm (Vietnam)", "url": "https://flaw.vn/en/buying-off-plan-housing-sale-conditions-bank-guarantee/", "date": "2026-10-15" },
+        { "title": "Many apartment projects in Ho Chi Minh City are offering zero-down payment home purchase packages: Beware of the pressure of debt repayment after the incentives", "publisher": "Báo Nghệ An (English edition)", "url": "https://baonghean.vn/en/nhieu-du-an-chung-cu-tai-tphcm-tung-goi-mua-nha-0-dong-can-trong-ap-luc-tra-no-sau-uu-dai-10352074.html", "date": "2026-09-24 (read from the search extract; direct fetch returned HTTP 502)" }
+      ]
+    },
+    {
+      "personaId": "dev-boutique-developer",
+      "country": "ALL",
+      "readiness": "curious",
+      "wouldUsePortalLoanOffer": "maybe",
+      "likelyScenarios": ["off-plan"],
+      "currentBehaviour": "Inference: he runs one to three projects on tight cash flow, so end-financing failures hurt him most. Among Malaysian developers, 72% faced financing issues in the second half of 2025 and take-up fell to 21% of the units launched. Thai developers asked banks to recognise new income patterns for self-employed and online earners. In Singapore, buyers of uncompleted units pay 20% within eight weeks of the option and then stage payments, so he depends on each buyer's loan arriving on time.",
+      "whyYesOrNo": "Maybe. A buyer pre-check before booking would reduce fall-through, which matters more to him than to a large developer. But he has fewer bank tie-ups and a small marketing budget, so he will pay only if the lift is visible.",
+      "needsFromTool": [
+        "A pre-check before the booking fee",
+        "A simple way to list panel banks, if he has any",
+        "Payment-stage reminders for buyers",
+        "Low-cost entry pricing"
+      ],
+      "trustTriggers": [
+        "Results from developers of a similar size",
+        "Pay-per-qualified-lead pricing (Inference)",
+        "Easy setup"
+      ],
+      "dealBreakers": [
+        "A minimum spend",
+        "Complex integration",
+        "Large developers' promotions drowning out his listing"
+      ],
+      "keyQuestions": [
+        "Will this cut the number of buyers who fail at the loan stage?",
+        "What does it cost per qualified buyer?",
+        "Can I use my own bank contacts?"
+      ],
+      "decisionMoments": [
+        { "moment": "Before launch", "need": "To reduce fall-through", "toolSupport": "Pre-check with buyer consent" },
+        { "moment": "At booking", "need": "To confirm the financing path", "toolSupport": "Checklist for buyer and developer" },
+        { "moment": "Before each progress payment", "need": "Cash-flow certainty", "toolSupport": "Payment reminders and loan status" }
+      ],
+      "regulatoryFlags": [
+        "law: in Singapore, buyers of uncompleted units pay by the Housing Developers Rules schedule: 20% within eight weeks of the option, then stage payments (JCP Law).",
+        "law: Vietnam requires a bank guarantee on off-plan sales (FLAT Law).",
+        "Not verified: panel-bank rules for small developers in each country."
+      ],
+      "riskOfHarm": "Cash-flow shock. If pre-check optimism leads to bookings that fail at the loan stage, a small developer cannot absorb the shortfall. There is also brand risk if buyers read the portal's financing label as an endorsement of the developer.",
+      "designImplications": [
+        "Price the service on qualified outcomes.",
+        "Offer lightweight onboarding and templates for loan-ready checklists.",
+        "Avoid implying that the portal endorses a developer's solvency."
+      ],
+      "calcPreset": null,
+      "evidence": [
+        { "title": "Financing hurdles bite hard as Malaysians face rising loan rejections, slowing property sales, Rehda warns", "publisher": "Malay Mail", "url": "https://www.malaymail.com/news/malaysia/2026/03/13/financing-hurdles-bite-hard-as-malaysians-face-rising-loan-rejections-slowing-property-sales-rehda-warns/212485", "date": "2026-03-13" },
+        { "title": "Homes and condos under THB3 million slump as banks reject nearly 40% of loans", "publisher": "The Nation Thailand", "url": "https://www.nationthailand.com/blogs/business/property/40060924", "date": "2026-01-08" },
+        { "title": "Buying a Property Under Construction in Singapore", "publisher": "JCP Law", "url": "https://jcplaw.com.sg/articles/buying-property-under-construction-singapore/", "date": "2026-05-05" },
+        { "title": "Buying off-plan housing: sale conditions and bank guarantees", "publisher": "FLAT Law Firm (Vietnam)", "url": "https://flaw.vn/en/buying-off-plan-housing-sale-conditions-bank-guarantee/", "date": "2026-10-15" }
+      ]
+    },
+    {
+      "personaId": "dev-sales-director-new-launch",
+      "country": "ALL",
+      "readiness": "ready",
+      "wouldUsePortalLoanOffer": "yes",
+      "likelyScenarios": ["off-plan", "upgrader", "first-time-buyer"],
+      "currentBehaviour": "He runs a launch weekend. In Singapore, Thomson Reserve sold 1,143 of 1,268 units over 30-31 October 2026 and Lucerne Grand sold 350 of 570 over 3-4 October. CBRE counted 1,082 new private home sales in Q3 2026, down 49.5% from Q2 and 67% from Q3 2025, partly because of the lack of launches and high prices. In 2025, 5,932 agents (26.3% of active agents) had a new-sale record (author's aggregation of CEA open data).",
+      "whyYesOrNo": "Yes. Loan-ready buyers mean fewer cancellations and a faster sell-out. He would like registered-interest lists enriched with consented financing readiness, and a progress-payment cash schedule he can send to buyers. He would resist anything that exposes his sales funnel to rival developers or favours banks outside his panel.",
+      "needsFromTool": [
+        "A launch-weekend readiness list of consenting buyers, with in-principle approval status",
+        "A progress-payment cash schedule per unit",
+        "Integration with the lenders on his panel",
+        "Funnel analytics from registration to completion"
+      ],
+      "trustTriggers": [
+        "Proven sell-out lift",
+        "Data confidentiality",
+        "Legal sign-off on claims"
+      ],
+      "dealBreakers": [
+        "Leaking registrants to competitors",
+        "Uncontrolled bank messaging around the sales gallery",
+        "Delays on launch day"
+      ],
+      "keyQuestions": [
+        "How many of my registrants already have in-principle approval?",
+        "Which banks will fund my buyers' progress payments?",
+        "Can the tool show me who will struggle with the 20% payment?"
+      ],
+      "decisionMoments": [
+        { "moment": "Pre-launch registration", "need": "A qualified interest list", "toolSupport": "Consented pre-check at registration" },
+        { "moment": "Launch weekend", "need": "Fast approval confirmations", "toolSupport": "Approval-status feed from panel banks" },
+        { "moment": "Eight weeks after the option", "need": "To collect the 20% on time", "toolSupport": "Payment reminders and a cash schedule for buyers" }
+      ],
+      "regulatoryFlags": [
+        "law: buyers of uncompleted units pay 20% within eight weeks of the option, then stage payments up to completion, on a prescribed contract (Housing Developers Rules; JCP Law).",
+        "law: interest-absorption schemes and interest-only loans on private housing were removed in 2009 (MAS, MND and MOF release), so a buyer incentive cannot rely on them.",
+        "regulator-rule: MAS limits apply to every buyer's loan, so developer promotions cannot offer financing beyond them (Inference)."
+      ],
+      "riskOfHarm": "Over-reliance on pre-qualification. A launch-weekend buyer who 'passed' a portal check but fails at the bank can cancel and cost the developer, and a false approval also puts the buyer's deposit at risk.",
+      "designImplications": [
+        "Provide an approval-status feed, not a pass or fail badge.",
+        "Give developers aggregated financing data unless the buyer consents to more.",
+        "Include a per-unit progress-payment cash schedule."
+      ],
+      "calcPreset": null,
+      "evidence": [
+        { "title": "Thomson Reserve launch sales hit over 90% or 1,143 units at average of $2,900 psf", "publisher": "EdgeProp Singapore", "url": "https://www.edgeprop.sg/property-news/thomson-reserve-launch-sales-hit-over-90-or-1143-units-average-2900-psf", "date": "2026-10-31 (read from the search extract; the page returned HTTP 403 to direct fetch)" },
+        { "title": "Singapore New Launch Condos 2026: Prices, Dates & Sales Results", "publisher": "SG Properties", "url": "https://sg.properties/new-launches", "date": "2026-10-20" },
+        { "title": "Commentary on the flash estimate of Q3 2026 private residential property price index", "publisher": "CBRE Singapore", "url": "https://www.cbre.com.sg/press-releases/commentary-on-the-flash-estimate-of-q3-2026-private-residential-property-price-index", "date": "2026-10-01 (read from the search extract)" },
+        { "title": "Buying a Property Under Construction in Singapore", "publisher": "JCP Law", "url": "https://jcplaw.com.sg/articles/buying-property-under-construction-singapore/", "date": "2026-05-05" },
+        { "title": "Measures to Ensure a Stable and Sustainable Property Market (joint press release)", "publisher": "Monetary Authority of Singapore, Ministry of National Development and Ministry of Finance", "url": "https://www.mas.gov.sg/news/media-releases/2009/measures-to-ensure-a-stable-and-sustainable-property-market", "date": "2009-09-14" },
+        { "title": "CEA Salespersons' Property Transaction Records (residential) (open dataset; author's aggregation)", "publisher": "Council for Estate Agencies via data.gov.sg", "url": "https://data.gov.sg/datasets/d_ee7e46d3c57f7865790704632b0aef71/view", "date": "2026-10-16" }
+      ]
+    },
+    {
+      "personaId": "sg-mortgage-broker-banker",
+      "country": "SG",
+      "readiness": "curious",
+      "wouldUsePortalLoanOffer": "maybe",
+      "likelyScenarios": ["first-time-buyer", "upgrader", "refinance"],
+      "currentBehaviour": "She gets clients from agents, developers, referrals and online comparison sites; banks pay brokers a referral commission, according to practitioner pages. PropertyGuru Finance, the group's own mortgage brokerage, arranged more than S$6 billion of loans by December 2023, but the fintech and data segment lost S$9.3 million on S$6.1 million of revenue in 2023 and PropertyGuru Finance closed on 13 February 2025. The sources opened do not settle whether Singapore mortgage brokers must be MAS-registered: one comparison site says all must be, while a broker guide only advises checking for MAS-regulated advisers.",
+      "whyYesOrNo": "Maybe. She would be a partner if the portal sends consented, pre-qualified leads, shares status feedback and pays fairly. She would see a competitor if the portal tries to own the borrower relationship. PropertyGuru's own exit from mortgage brokerage suggests that lead generation without scale did not pay (Inference).",
+      "needsFromTool": [
+        "Consented, pre-qualified leads with income and document status",
+        "A status feedback channel: submitted, approved, declined",
+        "Fee transparency and clawback terms",
+        "A neutral display of her panel of lenders"
+      ],
+      "trustTriggers": [
+        "Clear referral fees and disclosure",
+        "No cherry-picking of borrowers",
+        "A written data-sharing contract"
+      ],
+      "dealBreakers": [
+        "The portal taking over the client relationship",
+        "Pay-to-rank without disclosure",
+        "Leads shared without consent"
+      ],
+      "keyQuestions": [
+        "How are leads qualified, and who owns the client?",
+        "What is the fee, and when is it clawed back?",
+        "Can I see why a lead was declined?",
+        "Does the portal give each broker a fair share?"
+      ],
+      "decisionMoments": [
+        { "moment": "Partner onboarding", "need": "Terms and a compliance check", "toolSupport": "Partner portal with documents" },
+        { "moment": "Receiving a lead", "need": "Enough information to act", "toolSupport": "Structured lead pack with the consent record" },
+        { "moment": "After the lender's decision", "need": "To close the loop", "toolSupport": "Status feedback to the portal" }
+      ],
+      "regulatoryFlags": [
+        "Not verified: whether MAS registration is required for mortgage brokers in Singapore; the practitioner sources do not settle it (MoneySmart; Skymedia).",
+        "regulator-rule: MAS's LTV, MSR and TDSR limits apply to every lender and every referral (MAS).",
+        "regulator-rule: PDPC guidance on consent for marketing and on third-party data applies to lead hand-offs (PDPC)."
+      ],
+      "riskOfHarm": "Partner conflict. A pay-to-rank list could steer borrowers to higher-commission loans, and a lead shared without consent breaches data rules. For brokers, channel conflict could cost them their existing agent referrals.",
+      "designImplications": [
+        "Offer a partner programme with transparent ranking rules.",
+        "Return status data so the portal can learn without exposing borrower documents.",
+        "Keep the borrower's choice of lender visible and unbiased."
+      ],
+      "calcPreset": null,
+      "evidence": [
+        { "title": "Choosing a Mortgage Broker in Singapore: A Practical Guide", "publisher": "Skymedia", "url": "https://skymedia.com.sg/choosing-a-mortgage-broker-singapore/", "date": "2026-08-24" },
+        { "title": "Mortgage Brokers vs Banks in Singapore", "publisher": "MoneySmart", "url": "https://www.moneysmart.sg/home-loan/mortgage-brokers-vs-bank-ms", "date": "2026 (undated page; read from the search extract)" },
+        { "title": "PropertyGuru lays off 174 employees, closes 3 units", "publisher": "The Straits Times", "url": "https://www.straitstimes.com/business/propertyguru-lays-off-12-of-staff-closes-3-units", "date": "2025-02-17" },
+        { "title": "Annual Report on Form 20-F for the fiscal year ended 31 December 2023", "publisher": "PropertyGuru Group Ltd (SEC EDGAR; Wayback copy)", "url": "https://web.archive.org/web/20240328151338/https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22" },
+        { "title": "Macroprudential Policies in Singapore", "publisher": "Monetary Authority of Singapore (MAS)", "url": "https://www.mas.gov.sg/publications/macroprudential-policies-in-singapore", "date": "2025-02-26" },
+        { "title": "Advisory Guidelines for the Real Estate Agency Sector", "publisher": "Personal Data Protection Commission (PDPC)", "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/sector-specific-advisory/real-estate.pdf", "date": "2014-05-16" }
+      ]
+    },
+    {
+      "personaId": "sg-regulator-cea-officer",
+      "country": "SG",
+      "readiness": "not-applicable",
+      "wouldUsePortalLoanOffer": "not-applicable",
+      "likelyScenarios": ["other"],
+      "currentBehaviour": "CEA regulates estate agents, not lenders. It regulated 36,816 agents and 997 agencies at 1 January 2026, publishes agents' transaction records as open data and sets the prescribed agreements and codes. Lending rules come from MAS and data rules from PDPC. Inference: a CEA officer would view a portal loan offer through one lens: does it change how agents behave towards clients?",
+      "whyYesOrNo": "Not applicable as a user. As a stakeholder, the officer would expect the portal to avoid steering agents into prohibited referrals, to keep conflict and referral-fee disclosure intact, and to keep agents away from transaction money.",
+      "needsFromTool": [
+        "Referral-fee disclosure that reaches the client",
+        "A hard block on moneylender partners in agent referrals",
+        "An audit trail of who referred whom",
+        "No transaction money flowing through agents"
+      ],
+      "trustTriggers": [
+        "Evidence that disclosures are made",
+        "Cooperation on complaints",
+        "Alignment with the prescribed agreements"
+      ],
+      "dealBreakers": [
+        "Undisclosed referral income",
+        "Agents handling funds",
+        "Referral to moneylenders"
+      ],
+      "keyQuestions": [
+        "Do agents have to tell clients about referral fees on this platform?",
+        "Can an agent refer a client to a moneylender through it?",
+        "Can you show who referred what, and when?"
+      ],
+      "decisionMoments": [
+        { "moment": "The portal launches a loan feature", "need": "To check agent-facing conduct risks", "toolSupport": "Pre-launch briefing with flow diagrams and disclosure wording" },
+        { "moment": "A complaint arrives", "need": "Records", "toolSupport": "Audit-trail export" }
+      ],
+      "regulatoryFlags": [
+        "law: Estate Agents (Estate Agency Work) Regulations 2010, regulations 5 to 7: no dual representation, no referral to moneylenders, no holding of transaction money.",
+        "regulator-rule: agents should declare conflicts and referral fees received (CEA).",
+        "Inference: lending rules fall under MAS and data rules under PDPC, outside CEA's remit."
+      ],
+      "riskOfHarm": "A badly designed loan feature could create or hide conflicts between agents and clients. The harm shows up as complaints and enforcement against agents.",
+      "designImplications": [
+        "Consult regulators early and share the flow diagram.",
+        "Build disclosure and the audit trail into the product.",
+        "Treat the moneylender block as a product rule, not a line in a policy PDF."
+      ],
+      "calcPreset": null,
+      "evidence": [
+        { "title": "Industry statistics", "publisher": "Council for Estate Agencies (CEA)", "url": "https://www.cea.gov.sg/about-cea/newsroom-publications/industry-statistics/", "date": "2026-01-16" },
+        { "title": "What to take note of when engaging a property agent", "publisher": "Council for Estate Agencies (CEA)", "url": "https://www.cea.gov.sg/consumers/engaging-a-property-agent/what-to-take-note-of-when-engaging-a-property-agent/", "date": "2026-05-13" },
+        { "title": "Estate Agents (Estate Agency Work) Regulations 2010 (regulations 5 to 7)", "publisher": "Singapore Statutes Online (Attorney-General's Chambers)", "url": "https://sso.agc.gov.sg/SL/EAA2010-S644-2010", "date": "2026-11-03 (current version; wording of regulation 6 read from the search extract)" },
+        { "title": "CEA Salespersons' Property Transaction Records (residential) (open dataset; author's aggregation)", "publisher": "Council for Estate Agencies via data.gov.sg", "url": "https://data.gov.sg/datasets/d_ee7e46d3c57f7865790704632b0aef71/view", "date": "2026-10-16" }
+      ]
+    },
+    {
+      "personaId": "pg-agent-account-manager",
+      "country": "ALL",
+      "readiness": "not-applicable",
+      "wouldUsePortalLoanOffer": "not-applicable",
+      "likelyScenarios": ["other"],
+      "currentBehaviour": "Inference from a public Relationship Manager posting: she sells and renews subscriptions to agents and fields their lead complaints. Agent subscriptions generally run 12 months, and the lead inbox collects email, WhatsApp, Zalo, phone and SMS enquiries (FY2023 20-F).",
+      "whyYesOrNo": "Not applicable as a user. She is the person agents call when a loan offer touches their leads, so she needs clear answers on lead ownership, consent and fees before launch.",
+      "needsFromTool": [
+        "A one-page lead-ownership and consent policy for agents",
+        "Scripts for the agent types: top producers, juniors, part-timers, agency owners",
+        "A way to see which leads have a loan enquiry attached",
+        "A feedback channel to product"
+      ],
+      "trustTriggers": [
+        "A policy approved by legal and compliance",
+        "Transparent revenue sharing",
+        "Agent-friendly defaults"
+      ],
+      "dealBreakers": [
+        "Launching without agent communications",
+        "Changing lead rules mid-contract"
+      ],
+      "keyQuestions": [
+        "Whose lead is it if the buyer applies for a loan on the portal?",
+        "Will the lender contact the buyer directly?",
+        "Do agents pay for loan leads?",
+        "What do I tell an agent whose client was called by a bank?"
+      ],
+      "decisionMoments": [
+        { "moment": "Before launch", "need": "Agent messaging and training", "toolSupport": "FAQ and scripts" },
+        { "moment": "The first complaints", "need": "An escalation route", "toolSupport": "Case log and a named policy owner" },
+        { "moment": "Renewals", "need": "To show value without conflict", "toolSupport": "Report on consented loan-ready leads delivered" }
+      ],
+      "regulatoryFlags": [
+        "regulator-rule: Singapore agents should declare referral fees and conflicts (CEA); the same rule was not verified in Malaysia, Thailand or Vietnam.",
+        "regulator-rule: personal data in leads may be used only for the purpose consented (PDPC advisory for real estate agents, Singapore)."
+      ],
+      "riskOfHarm": "Relationship damage. If agents feel the portal is taking their clients, renewals fall, and promises made to agents that the product cannot keep cost trust.",
+      "designImplications": [
+        "Write the lead-ownership rules before shipping.",
+        "Train account managers on the loan perimeter: what the portal says and what lenders decide.",
+        "Give agents visible control over the loan feature on their listings."
+      ],
+      "calcPreset": null,
+      "evidence": [
+        { "title": "Relationship Manager (job posting)", "publisher": "PropertyGuru (Workday careers site)", "url": "https://propertyguru.wd105.myworkdayjobs.com/PropertyGuru/job/Singapore/Relationship-Manager_JR100818", "date": "2026-09-30" },
+        { "title": "Annual Report on Form 20-F for the fiscal year ended 31 December 2023", "publisher": "PropertyGuru Group Ltd (SEC EDGAR; Wayback copy)", "url": "https://web.archive.org/web/20240328151338/https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22" },
+        { "title": "What to take note of when engaging a property agent", "publisher": "Council for Estate Agencies (CEA)", "url": "https://www.cea.gov.sg/consumers/engaging-a-property-agent/what-to-take-note-of-when-engaging-a-property-agent/", "date": "2026-05-13" },
+        { "title": "Advisory Guidelines for the Real Estate Agency Sector", "publisher": "Personal Data Protection Commission (PDPC)", "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/sector-specific-advisory/real-estate.pdf", "date": "2014-05-16" }
+      ]
+    },
+    {
+      "personaId": "pg-developer-solutions-manager",
+      "country": "ALL",
+      "readiness": "not-applicable",
+      "wouldUsePortalLoanOffer": "not-applicable",
+      "likelyScenarios": ["off-plan"],
+      "currentBehaviour": "Inference from a public Account Manager - Developer posting (Penang): he plans advertising and campaign packages for developers, where financing is a selling point. What a developer may promise differs by country: Singapore banned interest absorption in 2009, a Malaysian guide says DIBS is banned, and Vietnamese developers advertise interest support.",
+      "whyYesOrNo": "Not applicable as a user. He would sell loan-related placements and answer for what they claim, so he needs a rules table and an approval process.",
+      "needsFromTool": [
+        "An approved-claims library for each country",
+        "Disclosure templates for sponsored financing content",
+        "A clear line between paid placement and neutral comparison",
+        "Reporting for developers on loan-ready leads"
+      ],
+      "trustTriggers": [
+        "Legal review",
+        "A single source of truth for the rules",
+        "Support from product and compliance"
+      ],
+      "dealBreakers": [
+        "Developers asking for claims he cannot approve",
+        "Unclear labelling of sponsored content"
+      ],
+      "keyQuestions": [
+        "Can this developer promise interest support in this market?",
+        "How do I label a sponsored bank partner?",
+        "What can I tell a developer about leads' loan readiness?"
+      ],
+      "decisionMoments": [
+        { "moment": "Selling a campaign package", "need": "To know what can be promised", "toolSupport": "Country rules table" },
+        { "moment": "Reviewing creative", "need": "A compliance check", "toolSupport": "Claims checker" },
+        { "moment": "Reporting results", "need": "Meaningful metrics", "toolSupport": "Dashboard of loan-ready versus completed" }
+      ],
+      "regulatoryFlags": [
+        "law: Singapore removed interest absorption for private housing in 2009 (MAS, MND and MOF release).",
+        "regulator-rule: a practitioner guide says Malaysia bans DIBS; the primary Bank Negara document was not retrieved (Loanstreet).",
+        "law: Vietnam's off-plan rules cap deposits and require bank guarantees (FLAT Law)."
+      ],
+      "riskOfHarm": "Regulatory and reputational damage. Sponsored financing claims that break local rules would land on the portal as well as on the developer.",
+      "designImplications": [
+        "Build a per-country claims rule set into the creative workflow.",
+        "Tag sponsored financing content visually.",
+        "Report outcomes without exposing borrower-level data."
+      ],
+      "calcPreset": null,
+      "evidence": [
+        { "title": "Account Manager - Developer (job posting)", "publisher": "PropertyGuru (Workday careers site)", "url": "https://propertyguru.wd105.myworkdayjobs.com/PropertyGuru/job/Penang/Account-Manager---Developer_JR100986", "date": "2026-11-02" },
+        { "title": "Measures to Ensure a Stable and Sustainable Property Market (joint press release)", "publisher": "Monetary Authority of Singapore, Ministry of National Development and Ministry of Finance", "url": "https://www.mas.gov.sg/news/media-releases/2009/measures-to-ensure-a-stable-and-sustainable-property-market", "date": "2009-09-14" },
+        { "title": "Buying Property in Malaysia 2026: DIBS & Net Price Guide", "publisher": "Loanstreet (loan-comparison platform; practitioner source)", "url": "https://www.loanstreet.com.my/learning-centre/abolishment-of-dibs-and-ltv-ratio-curbs-in-2014", "date": "2026-01-20 (read from the search extract; direct fetch failed)" },
+        { "title": "Buying off-plan housing: sale conditions and bank guarantees", "publisher": "FLAT Law Firm (Vietnam)", "url": "https://flaw.vn/en/buying-off-plan-housing-sale-conditions-bank-guarantee/", "date": "2026-10-15" }
+      ]
+    },
+    {
+      "personaId": "pg-customer-support-specialist",
+      "country": "ALL",
+      "readiness": "not-applicable",
+      "wouldUsePortalLoanOffer": "not-applicable",
+      "likelyScenarios": ["other"],
+      "currentBehaviour": "Inference from a public Customer Training Specialist posting (Kuala Lumpur, English and Mandarin): she trains and supports agents and developers and answers consumer questions. A loan feature would add questions that are not hers to answer: why a bank said no, whether a rate is current, and who gave my number to a lender.",
+      "whyYesOrNo": "Not applicable as a user. She is where harm shows up first, as confused or angry users after a rejection or a cold call. She needs scripts, an escalation route to the lender and to complaints bodies, and a clear statement of what the portal does not do.",
+      "needsFromTool": [
+        "A case timeline for a loan enquiry: who saw what, and when",
+        "Scripts that separate portal facts from lender decisions",
+        "A complaints and escalation guide per country (see the lending consumer-protection pages)",
+        "The authority and a tool to remove a user's data quickly"
+      ],
+      "trustTriggers": [
+        "Policies she can quote",
+        "A path to a human specialist",
+        "A fast data-deletion tool"
+      ],
+      "dealBreakers": [
+        "Being the only contact for lender-side decisions",
+        "No audit trail"
+      ],
+      "keyQuestions": [
+        "Why did the bank reject me when your tool said I was likely to qualify?",
+        "Who gave my number to this lender?",
+        "How do I withdraw my consent?"
+      ],
+      "decisionMoments": [
+        { "moment": "A rejected user calls", "need": "Empathy and facts", "toolSupport": "Case view and a script" },
+        { "moment": "A cold-call complaint", "need": "To trace the consent", "toolSupport": "Consent log" },
+        { "moment": "A data request", "need": "To fulfil it quickly", "toolSupport": "Self-service data tools and a runbook" }
+      ],
+      "regulatoryFlags": [
+        "regulator-rule: in Singapore, marketing calls and messages need consent and client data may be used only for the services requested (PDPC advisory for real estate agents).",
+        "Not verified: data-protection and complaint duties for a portal lead hand-off in Malaysia, Thailand and Vietnam; see the lending consumer-protection pages."
+      ],
+      "riskOfHarm": "Frontline harm. Distressed users may meet scripts that blame the bank, or staff with no access to the record of what the user consented to; handling angry cases also drives staff turnover (Inference).",
+      "designImplications": [
+        "Design support tools (timeline, consent log) with the loan feature, not after it.",
+        "Write plain-language scripts for the difference between an estimate and an approval.",
+        "Show a visible complaints route inside the product."
+      ],
+      "calcPreset": null,
+      "evidence": [
+        { "title": "Customer Training Specialist (job posting)", "publisher": "PropertyGuru (Workday careers site)", "url": "https://propertyguru.wd105.myworkdayjobs.com/PropertyGuru/job/Kuala-Lumpur/Customer-Training-Specialist_JR100866", "date": "2026-08-19" },
+        { "title": "Advisory Guidelines for the Real Estate Agency Sector", "publisher": "Personal Data Protection Commission (PDPC)", "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/sector-specific-advisory/real-estate.pdf", "date": "2014-05-16" }
+      ]
+    },
+    {
+      "personaId": "pg-listing-quality-moderator",
+      "country": "ALL",
+      "readiness": "not-applicable",
+      "wouldUsePortalLoanOffer": "not-applicable",
+      "likelyScenarios": ["other"],
+      "currentBehaviour": "Inference (no public posting was found): she reviews listings and ads with automated tools. A loan feature adds a new class of claims beside listings: 'financing available', 'bank valuation', 'foreigner eligible', 'interest support'. PropertyGuru reported more than 2.8 million listings in its FY2023 filing, so the work depends on rules and automation more than on reading each claim.",
+      "whyYesOrNo": "Not applicable as a user. Her job grows: verify financing claims next to listings and keep loan content from being used in scams or misleading ads.",
+      "needsFromTool": [
+        "Rules that flag unverified financing claims",
+        "A claims taxonomy per country: allowed, needs evidence, banned",
+        "Evidence fields for claims such as bank valuation or foreigner eligibility",
+        "A fast takedown route for suspicious loan ads"
+      ],
+      "trustTriggers": [
+        "A clear policy",
+        "Tooling that surfaces the evidence",
+        "Escalation to legal"
+      ],
+      "dealBreakers": [
+        "A flood of new claim types with no tooling",
+        "Pressure to approve sponsored claims quickly"
+      ],
+      "keyQuestions": [
+        "Is this 'bank valuation' claim real?",
+        "Is this scheme banned in this country?",
+        "Is this advertiser allowed to show a loan offer?"
+      ],
+      "decisionMoments": [
+        { "moment": "A new sponsored financing ad appears", "need": "A quick check against the rules", "toolSupport": "Claims rule engine" },
+        { "moment": "A user reports a suspicious loan offer", "need": "To take it down and investigate", "toolSupport": "Escalation workflow" }
+      ],
+      "regulatoryFlags": [
+        "law: Singapore removed interest absorption and interest-only loans for private housing in 2009 (MAS, MND and MOF release), so an advert promising them there would be misleading.",
+        "Not verified: advertising rules for financing claims in each country; see the lending portal-rules pages."
+      ],
+      "riskOfHarm": "Scam and misinformation exposure. Fake lenders or false guarantees on a trusted portal can cause real financial loss to users (Inference).",
+      "designImplications": [
+        "Add claim types and evidence requirements to the listing schema.",
+        "Block unverified lenders from placements.",
+        "Make user reporting visible next to any loan offer."
+      ],
+      "calcPreset": null,
+      "evidence": [
+        { "title": "Annual Report on Form 20-F for the fiscal year ended 31 December 2023", "publisher": "PropertyGuru Group Ltd (SEC EDGAR; Wayback copy)", "url": "https://web.archive.org/web/20240328151338/https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22" },
+        { "title": "Measures to Ensure a Stable and Sustainable Property Market (joint press release)", "publisher": "Monetary Authority of Singapore, Ministry of National Development and Ministry of Finance", "url": "https://www.mas.gov.sg/news/media-releases/2009/measures-to-ensure-a-stable-and-sustainable-property-market", "date": "2009-09-14" }
+      ]
+    },
+    {
+      "personaId": "pg-product-designer-pm",
+      "country": "ALL",
+      "readiness": "not-applicable",
+      "wouldUsePortalLoanOffer": "not-applicable",
+      "likelyScenarios": ["other"],
+      "currentBehaviour": "Inference from public Product Design Manager and Principal Product Manager postings in Vietnam: they design flows, run experiments and balance business goals with user trust. The group closed PropertyGuru Finance on 13 February 2025 to focus on its marketplaces, so a new loan feature has to earn its place against that history.",
+      "whyYesOrNo": "Not applicable as a user. They carry the design problem: a tool that is useful without being pushy, across four countries, under different rules.",
+      "needsFromTool": [
+        "A regulatory-perimeter map: what the portal may say, collect and share in each country",
+        "Research with real users; the personas on this page are proto-personas built from public evidence",
+        "Patterns for soft checks and consent",
+        "Success metrics that are not conversion-only"
+      ],
+      "trustTriggers": [
+        "Legal partnership from the start",
+        "A user-first definition of success"
+      ],
+      "dealBreakers": [
+        "Revenue targets that force aggressive lead capture",
+        "Launching in a country without local legal review"
+      ],
+      "keyQuestions": [
+        "What is the smallest useful loan feature in each country?",
+        "How do we measure harm avoided?",
+        "Where is the legal line between information and advice?"
+      ],
+      "decisionMoments": [
+        { "moment": "Scoping", "need": "To choose the first persona and country", "toolSupport": "Persona-loan matrix and readiness data" },
+        { "moment": "Prototyping", "need": "To test trust patterns", "toolSupport": "Usability tests with real users" },
+        { "moment": "Launch", "need": "Guardrails", "toolSupport": "Risk register and metrics" }
+      ],
+      "regulatoryFlags": [
+        "Not verified here: the boundary between information and advice in each country; see the lending rules-for-a-portal pages.",
+        "regulator-rule: in Singapore, consent and purpose limits apply to personal data used for marketing (PDPC advisory for real estate agents)."
+      ],
+      "riskOfHarm": "Building for conversion rather than for the user. A tool tuned for lead volume can steer vulnerable users into unsuitable loans.",
+      "designImplications": [
+        "Start with the planner and readiness checks; add lender offers last.",
+        "Track harm-avoided metrics alongside conversion.",
+        "Validate the personas with real research before scaling; see the research plan."
+      ],
+      "calcPreset": null,
+      "evidence": [
+        { "title": "Product Design Manager (job posting)", "publisher": "PropertyGuru (Workday careers site)", "url": "https://propertyguru.wd105.myworkdayjobs.com/PropertyGuru/job/HCM/Product-Design-Manager_JR100905-1", "date": "2026-10-22" },
+        { "title": "Principal Product Manager (job posting)", "publisher": "PropertyGuru (Workday careers site)", "url": "https://propertyguru.wd105.myworkdayjobs.com/PropertyGuru/job/HCM/Principal-Product-Manager_JR100817", "date": "2026-07-10" },
+        { "title": "PropertyGuru lays off 174 employees, closes 3 units", "publisher": "The Straits Times", "url": "https://www.straitstimes.com/business/propertyguru-lays-off-12-of-staff-closes-3-units", "date": "2025-02-17" }
+      ]
+    },
+    {
+      "personaId": "pg-data-analyst",
+      "country": "ALL",
+      "readiness": "not-applicable",
+      "wouldUsePortalLoanOffer": "not-applicable",
+      "likelyScenarios": ["other"],
+      "currentBehaviour": "Inference from a public Lead Data Analyst posting (Hanoi): she works with SQL, dashboards and business stakeholders. When PropertyGuru Finance closed in February 2025, 34 staff with data and fintech skills were redeployed to other roles, so some loan-data know-how remains in the company.",
+      "whyYesOrNo": "Not applicable as a user. She will be asked to measure loan-feature funnels and fairness, and to handle financial data that is more sensitive than search logs.",
+      "needsFromTool": [
+        "An event schema that separates exploration (anonymous) from application (consented)",
+        "Data-minimisation rules and retention limits",
+        "Fairness checks by segment: self-employed, age, foreigner",
+        "A way to reconcile lender outcomes without storing documents"
+      ],
+      "trustTriggers": [
+        "Privacy by design",
+        "Governance sign-off",
+        "Clear data owners"
+      ],
+      "dealBreakers": [
+        "Pressure to use income data for ad targeting",
+        "No consent records"
+      ],
+      "keyQuestions": [
+        "What can I log without personal financial data?",
+        "How do I tell whether the tool helped or harmed informal-income users?",
+        "Who owns the lender outcome data?"
+      ],
+      "decisionMoments": [
+        { "moment": "Defining events", "need": "To minimise personal data", "toolSupport": "Schema review with the privacy team" },
+        { "moment": "Reviewing results", "need": "Fairness by segment", "toolSupport": "Segment dashboards with small-count suppression" },
+        { "moment": "Partner reporting", "need": "Aggregate outcomes", "toolSupport": "Reports without borrower-level data" }
+      ],
+      "regulatoryFlags": [
+        "regulator-rule: in Singapore, PDPC guidance requires consent for marketing and limits use of data to the purpose consented (PDPC advisory for real estate agents).",
+        "Not verified: data-protection rules for financial data in Malaysia, Thailand and Vietnam."
+      ],
+      "riskOfHarm": "Sensitive-data breach or misuse. Income and debt data held for analytics, or used to target ads, could harm users if it leaks or is misused.",
+      "designImplications": [
+        "Define a minimum-data event schema before launch.",
+        "Add fairness metrics for informal-income and foreign users.",
+        "Suppress small counts in dashboards."
+      ],
+      "calcPreset": null,
+      "evidence": [
+        { "title": "Lead Data Analyst (job posting)", "publisher": "PropertyGuru (Workday careers site)", "url": "https://propertyguru.wd105.myworkdayjobs.com/PropertyGuru/job/Ha-Noi/Lead-Data-Analyst_JR100861", "date": "2026-10-29" },
+        { "title": "PropertyGuru lays off 174 employees, closes 3 units", "publisher": "The Straits Times", "url": "https://www.straitstimes.com/business/propertyguru-lays-off-12-of-staff-closes-3-units", "date": "2025-02-17" },
+        { "title": "Advisory Guidelines for the Real Estate Agency Sector", "publisher": "Personal Data Protection Commission (PDPC)", "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/sector-specific-advisory/real-estate.pdf", "date": "2014-05-16" }
+      ]
+    }
+  ]
+}

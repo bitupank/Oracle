@@ -1,0 +1,348 @@
+{
+  "batch": "2026-11-24",
+  "agent": "upd-competitors",
+  "scope": "PropertyGuru's competitors and the wider portal industry: regional rivals, global portal results published since 3 Nov 2026, AI assistants and property apps, October 2026 traffic estimates, and mortgage-comparison players.",
+  "entries": [
+    {
+      "id": "rightmove-trading-update-nov-2026",
+      "kind": "new",
+      "area": "competitor",
+      "countries": ["ALL"],
+      "date": "2026-11-06",
+      "title": "Rightmove cuts 2026 ARPA growth guidance and says under 1% of traffic comes from AI chatbots",
+      "plain": "On 6 Nov 2026 Rightmove kept 2026 revenue growth guidance at 6% to 7% but cut ARPA growth to £100 to £110 a month (from £110 to £120), tied to fewer new-homes developments. It guided a 2027 margin of at least 67% (2025: 70.0%). It said under 1% of consumer traffic comes from large language models, and 90% of UK portal time is on its site (Comscore, Sep 2026).",
+      "why": "The UK leader's price rises are slowing and its margin is guided lower, while chatbot referrals stay tiny. Inference: the AI-search risk to portals is real but slow so far at the market leader. One company's data only.",
+      "pages": ["competitors/portal-financial-benchmarks", "competitors/global-benchmark", "competitors/ai-and-new-entrants"],
+      "sources": [
+        { "title": "Trading update, four months to 31 October 2026", "publisher": "Rightmove plc", "url": "https://plc.rightmove.co.uk/content/uploads/2026/11/261106-Trading-update.pdf", "date": "2026-11-06" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "scout24-q3-2026-results",
+      "kind": "new",
+      "area": "competitor",
+      "countries": ["ALL"],
+      "date": "2026-11-04",
+      "title": "Scout24 nine-month 2026 revenue up 17.9%; full-year growth guidance narrowed to about 18%",
+      "plain": "Scout24 reported Q3 2026 revenue of €198.2 million (+19.7%) and nine-month revenue of €570.5 million (+17.9%; +10.4% without Spain). Nine-month ordinary operating EBITDA was €344.7 million, a 60.4% margin (63.1% without Spain). It now expects 2026 revenue growth of about 18%, from a range of 16% to 18%, and a margin of up to 61%.",
+      "why": "The German leader still grows about 10% a year without Spain at a 63% organic margin, a yardstick for PropertyGuru's revenue-per-customer gap. Scout24 says adoption of AI-powered search is growing rapidly.",
+      "pages": ["competitors/portal-financial-benchmarks", "competitors/global-benchmark", "competitors/ai-and-new-entrants"],
+      "sources": [
+        { "title": "IR News: Financial Results Q3/9M 2026", "publisher": "Scout24 SE", "url": "https://www.scout24.com/media/scout24/Investor_Relations/Berichte_und_Praesentationen/2026/261104_Scout24_IR_News_Q39M_2026_EN.pdf", "date": "2026-11-04" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "zillow-q3-2026-results",
+      "kind": "new",
+      "area": "competitor",
+      "countries": ["ALL"],
+      "date": "2026-11-04",
+      "title": "Zillow Q3 2026: revenue up 7% to US$724 million; rentals up 26%, agent revenue down 4%",
+      "plain": "Zillow's Q3 2026 revenue rose 7% to US$724 million. Rentals grew 26% to US$220 million and Mortgages 32% to US$70 million, while Residential fell 4% to US$419 million. Adjusted EBITDA was US$182 million (25%). The net loss of US$158 million followed a US$165 million Zillow Offers class-action settlement, which adjusted measures exclude. Monthly users fell 3% to 215 million.",
+      "why": "Zillow's growth now comes from rentals and mortgages, not agent advertising, and its audience slipped. Inference: transaction-linked lines let a portal grow even when agent advertising revenue is flat or falling.",
+      "pages": ["competitors/portal-financial-benchmarks", "competitors/global-benchmark"],
+      "sources": [
+        { "title": "Zillow Group Reports Third-Quarter 2026 Financial Results", "publisher": "Zillow Group", "url": "https://zillowgroup.mediaroom.com/2026-11-04-Zillow-Group-Reports-Third-Quarter-2026-Financial-Results", "date": "2026-11-04" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "rea-q1-fy27-trading-update",
+      "kind": "new",
+      "area": "competitor",
+      "countries": ["ALL"],
+      "date": "2026-11-05",
+      "title": "REA Group Q1 FY27: revenue up 11%, while buyer enquiries on realestate.com.au fall 33%",
+      "plain": "REA reported Q1 FY27 revenue of A$450 million (+11%; +8% without acquisitions) and EBITDA excluding associates of A$294 million (+12%). Buy yield rose 8% while national listings fell 2%. REA's own data show buyer enquiries down 33% and seller leads down 9%. October listings were 13% lower than a year earlier. It left its FY27 outlook unchanged.",
+      "why": "REA is growing on price (yield) while volumes and enquiries shrink. Inference: this is the pricing-power pattern PropertyGuru aims for, and its risk shows first in enquiries and renewals rather than in revenue.",
+      "pages": ["competitors/portal-financial-benchmarks", "competitors/global-benchmark"],
+      "sources": [
+        { "title": "ASX announcement: Q1 FY27 trading update", "publisher": "REA Group", "url": "https://company-announcements.afr.com/asx/rea/eba258b8-d895-11f1-b16c-626fcb49b21e.pdf", "date": "2026-11-05" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ke-holdings-q3-2026",
+      "kind": "new",
+      "area": "competitor",
+      "countries": ["ALL"],
+      "date": "2026-11-16",
+      "title": "KE Holdings (Beike) Q3 2026: revenue down 8.9%, transaction value up 4.5%, net income up 194%",
+      "plain": "Beike's Q3 2026 net revenues fell 8.9% to RMB21.0 billion as renovation and rental revenue dropped, while gross transaction value rose 4.5% to RMB769.7 billion. Net income rose 193.9% to RMB2,195 million. Agents were 545,816 (about flat; 450,724 active, down 4.4%) and mobile monthly users averaged 44.5 million, from 49.3 million a year earlier.",
+      "why": "Beike earns on transactions and services, not advertising, so it follows a different path from classifieds portals. Its audience fell about 10% in a year while profit rose. Inference: audience size and profit can move apart.",
+      "pages": ["competitors/global-benchmark"],
+      "sources": [
+        { "title": "Third Quarter 2026 Unaudited Financial Results (HKEX announcement)", "publisher": "KE Holdings", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1116/2026111600946.pdf", "date": "2026-11-16" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "99-group-leadership-change",
+      "kind": "new",
+      "area": "people",
+      "countries": ["SG", "ID"],
+      "date": "2026-11-17",
+      "title": "99 Group: co-founder Darius Cheung to become chairman; Jason Barakat-Brown named group CEO",
+      "plain": "On 17 Nov 2026 99 Group (99.co, SRX, iProperty Singapore, Rumah123, 99.co Indonesia) announced that co-founder Darius Cheung will become chairman and Jason Barakat-Brown, group CFO and head of Singapore, will become group CEO on 1 Jan 2027. Bharat M. Buxani, previously group chief marketing officer, has led 99 Group Indonesia since 13 Oct 2026.",
+      "why": "Singapore's only scaled rival changes its top leader after 12 years, and the new CEO talks of profitable growth. Inference: a finance-led team may favour cost discipline over a price war. No new funding was announced.",
+      "pages": ["competitors/singapore-competitors", "competitors/indonesia-competitors", "competitors/landscape-overview", "competitors/where-competitors-win", "competitors/strategic-moves-timeline"],
+      "sources": [
+        { "title": "99 Group Umumkan Transisi Kepemimpinan dan Tunjuk Group CEO Baru", "publisher": "Rumah123 (99 Group)", "url": "https://artikel.rumah123.com/99-group-umumkan-transisi-kepemimpinan", "date": "2026-11-17" },
+        { "title": "99 Group Founder Steps Up to Boardroom, New CEO Named", "publisher": "Online Marketplaces", "url": "https://www.onlinemarketplaces.com/articles/99-group-founder-steps-up-to-boardroom-new-ceo-named/", "date": "2026-11-19" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ohmyhome-renamed-ohmyswift",
+      "kind": "new",
+      "area": "company",
+      "countries": ["SG"],
+      "date": "2026-11-03",
+      "title": "Ohmyhome Ltd renamed Ohmyswift Ltd and moved to the British Virgin Islands on 3 November 2026",
+      "plain": "After shareholder approval on 26 Oct 2026, Ohmyhome Ltd completed its move from the Cayman Islands to the British Virgin Islands on 3 Nov 2026 and changed its name to Ohmyswift Ltd. Its shares still trade on Nasdaq as OMH. The company reported the change in a Form 6-K filed on 9 Nov 2026.",
+      "why": "Searches for Ohmyhome now mix two things: the private property brand and the listed digital-marketing company. Use the right name when citing filings.",
+      "pages": ["competitors/landscape-overview", "competitors/singapore-competitors", "competitors/strategic-moves-timeline"],
+      "sources": [
+        { "title": "Form 6-K: name change and continuation to the British Virgin Islands (text read from a search excerpt)", "publisher": "Ohmyswift Limited / SEC", "url": "https://www.sec.gov/Archives/edgar/data/1944902/000121390026117590/ea0311444-6k_ohmyswift.htm", "date": "2026-11-09" },
+        { "title": "Submissions index for CIK 0001944902 (former name Ohmyhome Ltd until 2026-11-09)", "publisher": "SEC (EDGAR)", "url": "https://data.sec.gov/submissions/CIK0001944902.json", "date": "2026-11-24" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ohmyhome-sells-property-business",
+      "kind": "update",
+      "area": "competitor",
+      "countries": ["SG", "MY"],
+      "date": "2026-06-17",
+      "title": "Ohmyhome's listed parent sold its whole property business for US$1 in June 2026",
+      "plain": "The Oracle treated Ohmyhome as a listed brokerage rival. Ohmyhome Ltd told the SEC on 18 Jun 2026 that it sold Ohmyhome (BVI), its Singapore and Malaysia property business, for US$1 to Sterling Oat, a company controlled by the two executives who run it. The listed company now sells digital marketing only (S$2.48 million of revenue in H1 2026). The Ohmyhome app and agents continue under private ownership.",
+      "why": "The best-documented agent-replacement rival has left the public market, so fewer public numbers will follow. Inference: PropertyGuru's lead in Singapore is not being tested by a listed peer.",
+      "pages": ["competitors/singapore-competitors", "competitors/landscape-overview", "competitors/pricing-and-business-models", "competitors/swot-and-five-forces", "competitors/where-competitors-win", "competitors/feature-matrix", "competitors/ai-and-new-entrants", "competitors/strategic-moves-timeline"],
+      "sources": [
+        { "title": "Ohmyhome sells real estate business for US$1 as debt, losses mount", "publisher": "The Straits Times", "url": "https://www.straitstimes.com/business/spore-property-portal-ohmyhome-sells-real-estate-business-for-us1-on-mounting-debt-losses", "date": "2026-06-26" },
+        { "title": "Ohmyhome Ltd sells real estate business for token US$1 due to poor business and continued losses", "publisher": "The Business Times", "url": "https://www.businesstimes.com.sg/companies-markets/ohmyhome-ltd-sells-real-estate-business-token-us1-due-poor-business-and-continued-losses", "date": "2026-06-26" },
+        { "title": "Ohmyhome posts H1 loss after $1 real estate sale (summary of SEC Form 6-K accepted 2026-09-10)", "publisher": "StockTitan", "url": "https://www.stocktitan.net/sec-filings/OMH/6-k-ohmyhome-ltd-current-report-foreign-issuer-4ecdb3588fe9.html", "date": "2026-09-10" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "portal-apps-inside-chatbots",
+      "kind": "update",
+      "area": "competitor",
+      "countries": ["ALL"],
+      "date": "2026-02-11",
+      "title": "REA, Rightmove and Zillow now run property apps inside ChatGPT, Gemini or Claude; none in Southeast Asia found",
+      "plain": "The Oracle said Zillow was the portal leader inside ChatGPT. REA launched a realestate.com.au app in ChatGPT on 11 Feb 2026, Rightmove followed in March 2026, Zillow Rentals joined Google Gemini on 9 Jul 2026 and Zillow added an Anthropic Claude connector by 21 Oct 2026. I found no Southeast Asian portal with an equivalent app (searched 24 Nov 2026).",
+      "why": "AI search is moving from risk to product at the global leaders. Inference: an app inside a chatbot is a design and partnership option for PropertyGuru, with lead capture kept on its own site as Zillow does.",
+      "pages": ["competitors/ai-and-new-entrants", "competitors/swot-and-five-forces", "competitors/global-benchmark"],
+      "sources": [
+        { "title": "realestate.com.au launches its first real estate app for ChatGPT", "publisher": "REA Group", "url": "https://www.rea-group.com/about-us/news-and-insights/media-releases/realestate-com-au-launches-its-first-real-estate-app-for-chatgpt/", "date": "2026-02-11" },
+        { "title": "Rightmove becomes first UK property portal to launch in ChatGPT", "publisher": "Rightmove", "url": "https://www.rightmove.co.uk/press-centre/rightmove-becomes-first-uk-property-portal-to-launch-in-chatgpt/", "date": "2026-03-13" },
+        { "title": "Google Gemini now connects renters to Zillow tour booking", "publisher": "Zillow", "url": "https://www.zillow.com/news/google-gemini-now-connects-renters-to-zillow-tour-booking/", "date": "2026-07-09" },
+        { "title": "When people ask AI about housing, ChatGPT, Gemini and Claude all connect to Zillow", "publisher": "Zillow", "url": "https://www.zillow.com/news/when-people-ask-ai-about-housing-chatgpt-gemini-and-claude-all-connect-to-zillow/", "date": "2026-10-21" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "traffic-estimates-oct-2026",
+      "kind": "update",
+      "area": "competitor",
+      "countries": ["SG", "MY", "TH", "VN", "ID"],
+      "date": "2026-11-01",
+      "title": "October 2026 visit estimates: PropertyGuru leads by 2.1x (SG), 12.1x (MY), 3.2x (VN), 1.3x (TH)",
+      "plain": "Semrush's October 2026 country lists now give visit estimates. PropertyGuru's lead over the closest rival portal is 2.1 times in Singapore, 12.1 times in Malaysia (with iProperty), 3.2 times in Vietnam and 1.3 times in Thailand, against its own claims of 5.7, 12.0, 4.1 and 1.9 times. The September Vietnam and Thai figures quoted earlier do not match October's and were restated.",
+      "why": "Raw visits match PropertyGuru's claim only in Malaysia. Semrush's list pages and per-site pages disagree for the same month, and its estimates look re-based in October, so use these as direction only.",
+      "pages": ["competitors/landscape-overview", "competitors/singapore-competitors", "competitors/malaysia-competitors", "competitors/indonesia-competitors", "competitors/vietnam-competitors", "competitors/thailand-competitors", "competitors/where-competitors-win"],
+      "sources": [
+        { "title": "Most Visited Real Estate Websites in Singapore, October 2026", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/sg/real-estate", "date": "2026-11-24" },
+        { "title": "Most Visited Real Estate Websites in Malaysia, October 2026", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/my/real-estate", "date": "2026-11-24" },
+        { "title": "Most Visited Real Estate Websites in Indonesia, October 2026", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/id/real-estate", "date": "2026-11-24" },
+        { "title": "Most Visited Real Estate Websites in Vietnam, October 2026", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/vn/real-estate", "date": "2026-11-24" },
+        { "title": "Most Visited Real Estate Websites in Thailand, October 2026", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/th/real-estate", "date": "2026-11-24" },
+        { "title": "Top Real Estate Websites Ranking in Vietnam, October 2026", "publisher": "Similarweb", "url": "https://www.similarweb.com/top-websites/vietnam/business-and-consumer-services/real-estate/", "date": "2026-11-01" },
+        { "title": "Top Real Estate Websites Ranking in Thailand, October 2026", "publisher": "Similarweb", "url": "https://www.similarweb.com/top-websites/thailand/business-and-consumer-services/real-estate/", "date": "2026-11-01" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "rea-india-sale-completed",
+      "kind": "update",
+      "area": "competitor",
+      "countries": ["ALL"],
+      "date": "2026-09-29",
+      "title": "REA completes the sale of REA India (Housing.com) on 29 September 2026 and keeps 24.9% of Aurum",
+      "plain": "The Oracle said REA was selling its Indian portal and had classed Housing.com as held for sale at 30 June 2026. REA's 5 Nov 2026 release says the REA India sale completed on 29 September 2026, with a small net gain, leaving REA India with a 24.9% stake in Aurum PropTech.",
+      "why": "REA now has no Southeast Asian or Indian portal, so the Oracle's 'is selling' wording was out of date. Its earlier PropertyGuru and 99 Group stakes are also gone or written down.",
+      "pages": ["competitors/landscape-overview", "competitors/global-benchmark", "competitors/strategic-moves-timeline"],
+      "sources": [
+        { "title": "ASX announcement: Q1 FY27 trading update", "publisher": "REA Group", "url": "https://company-announcements.afr.com/asx/rea/eba258b8-d895-11f1-b16c-626fcb49b21e.pdf", "date": "2026-11-05" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "costar-domain-q3-2026",
+      "kind": "update",
+      "area": "competitor",
+      "countries": ["ALL"],
+      "date": "2026-10-27",
+      "title": "CoStar now discloses Domain: US$70 million revenue in Q3 2026, down 5% as Australian sales weaken",
+      "plain": "The Oracle called Domain's FY2024 results its last public figures. On CoStar's 27 Oct 2026 call, Domain revenue for Q3 2026 was US$70 million, down 5% pro forma, with core residential revenue flat at US$48 million. CoStar's CEO said Sydney home sales fell 27% in the quarter. A combined Domain and Homes.com platform is planned for 2027.",
+      "why": "Domain's revenue depends on transactions, so it falls when sales fall. Inference: PropertyGuru's pay-as-you-go Vietnam business has similar exposure, while subscription markets are steadier.",
+      "pages": ["competitors/portal-financial-benchmarks", "competitors/global-benchmark"],
+      "sources": [
+        { "title": "CoStar (CSGP) Q3 2026 earnings call transcript", "publisher": "The Motley Fool", "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/costar-csgp-q3-2026-earnings-call-transcript/", "date": "2026-10-28" },
+        { "title": "CoStar Group Reports Record Third Quarter Revenue of $952 Million", "publisher": "CoStar Group", "url": "https://www.costargroup.com/press-room/2026/costar-group-reports-record-third-quarter-revenue-952-million-profitability-surges", "date": "2026-10-27" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "info-edge-99acres-q2-fy27",
+      "kind": "update",
+      "area": "competitor",
+      "countries": ["ALL"],
+      "date": "2026-10-28",
+      "title": "99acres Q2 FY27: billings up 21.2%, operating loss narrows 93% to ₹1.6 crore",
+      "plain": "The Oracle quoted 99acres' FY26 loss before tax of ₹59.15 crore. For July to September 2026 Info Edge reports 99acres billings up 21.2% (about ₹148 crore), revenue of ₹134.3 crore (+16.7%) and an operating loss of ₹1.6 crore, down 93%. It made ₹22.1 crore of operating cash, against ₹2.3 crore a year earlier.",
+      "why": "India's leading portal is close to break-even at about a 50% traffic share. Inference: share can turn into profit once marketing spend falls, which is the path smaller PropertyGuru markets would need.",
+      "pages": ["competitors/portal-financial-benchmarks", "competitors/global-benchmark"],
+      "sources": [
+        { "title": "InfoEdge: Q2FY27 Billings up 12.8% YoY; 99acres Billings Growth Accelerates to 21.2%", "publisher": "Info Edge (India)", "url": "https://www.infoedge.in/pdfs/financial_pdfs/f_standalone/pr-Q2-28Oct26.pdf", "date": "2026-10-28" },
+        { "title": "Info Edge Q2FY27 result note (99acres revenue and operating loss)", "publisher": "ICICI Securities", "url": "https://mailcontent.icicidirect.com/mailcontent/idirect_infoedge_q2fy27.pdf", "date": "2026-10-29" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "dubizzle-ipo-postponed",
+      "kind": "correction",
+      "area": "competitor",
+      "countries": ["ALL"],
+      "date": "2025-10-22",
+      "title": "dubizzle postponed its Dubai IPO on 22 October 2025, nine days after filing",
+      "plain": "The Oracle said it found no source confirming that dubizzle's listing completed. A Dubai Financial Market announcement shows dubizzle postponed the planned IPO on 22 Oct 2025 and would assess timing later. I found no relaunch as of 24 Nov 2026.",
+      "why": "Closes an open Check on the global benchmark page. dubizzle should not be counted among portals that listed in 2025.",
+      "pages": ["competitors/global-benchmark", "competitors/strategic-moves-timeline"],
+      "sources": [
+        { "title": "Dubizzle Group postpones planned IPO", "publisher": "Dubizzle Group (via Dubai Financial Market)", "url": "https://feeds.dfm.ae/documents//2025/Oct/22/1d44a98c-6185-4cd0-b027-69180f2e1eb9/Dubizzle%20Group%20Postp.pdf", "date": "2025-10-22" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "rea-propertyguru-stake-proceeds",
+      "kind": "correction",
+      "area": "competitor",
+      "countries": ["ALL"],
+      "date": "2026-08-06",
+      "title": "REA's PropertyGuru stake: about A$286 million was the 2024 announcement, A$298.1 million was received",
+      "plain": "The global benchmark page gave only the August 2024 announcement of about A$286 million for REA's 17.2% PropertyGuru stake, while other pages gave A$298.1 million. REA's 2026 annual report records cash proceeds of A$298.1 million. The global benchmark page now shows both figures.",
+      "why": "Keeps one consistent figure for REA's exit proceeds across the Oracle.",
+      "pages": ["competitors/global-benchmark"],
+      "sources": [
+        { "title": "Annual Report 2026, note on the PropertyGuru divestment and REA India", "publisher": "REA Group", "url": "https://onlinereports.irmau.com/2026/REA/135/", "date": "2026-08-06" },
+        { "title": "ASX Announcement: REA Group to divest its stake in PropertyGuru Group Limited", "publisher": "REA Group", "url": "https://company-announcements.afr.com/asx/rea/2bc0857f-5b9c-11ef-8892-9aba608fad0d.pdf", "date": "2024-08-16" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "singapore-agent-count-jul-2026",
+      "kind": "update",
+      "area": "market",
+      "countries": ["SG"],
+      "date": "2026-07-01",
+      "title": "CEA's 1 July 2026 count: 38,162 agents and 1,018 agencies; three-year registration from 2027",
+      "plain": "The Oracle quoted CEA's 1 Jan 2026 figures: 36,816 agents and 997 agencies. A CEA spokesman gave 38,162 agents and 1,018 agencies at 1 Jul 2026. From 1 Jan 2027 registrations run for three years, and agents with fewer than three deals in a cycle must pass a refresher exam. About 40% of agents registered since 2023 had fewer than three residential deals in 2023 to 2025.",
+      "why": "A rule that may remove inactive agents could shrink PropertyGuru's pool of possible subscribers. Inference: the share held by the five big agencies may rise. The five-agency share on the page still uses 1 Jan 2026 data.",
+      "pages": ["competitors/singapore-competitors", "countries/singapore", "countries/regional-overview", "regulations/listing-advertising-rules-compared", "sales/customers-and-segments", "users/overview-and-segmentation", "users/needs-by-country", "start/executive-summary"],
+      "sources": [
+        { "title": "Refresher exam for property agents with fewer than 3 deals in 3 years", "publisher": "The Straits Times", "url": "https://www.straitstimes.com/singapore/housing/refresher-exam-for-property-agents-with-fewer-than-3-deals-in-3-years-amid-industry-review", "date": "2026-07-28" },
+        { "title": "Property agents need to complete minimum number of transactions for licence renewal from 2027: CEA", "publisher": "CNA", "url": "https://www.channelnewsasia.com/singapore/property-agents-minimum-transactions-licence-renewal-cea-6279891", "date": "2026-07-28" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "pinhome-btn-kpr-partnership",
+      "kind": "update",
+      "area": "competitor",
+      "countries": ["ID"],
+      "date": "2026-06-04",
+      "title": "BTN partners with Pinhome to market home mortgages (KPR) through the Pinhome app",
+      "plain": "On 4 Jun 2026 state mortgage bank BTN announced a partnership with Pinhome to market new-home, resale and loan-takeover mortgages (KPR) in one integrated flow, so users can search for a home and apply for financing in the same app.",
+      "why": "Pinhome combines property search, home services and bank mortgages, the same model Rumah123 uses. PropertyGuru has no Indonesian marketplace, so this is a market signal rather than a direct threat (Inference).",
+      "pages": ["competitors/indonesia-competitors", "competitors/pricing-and-business-models", "lending/indonesia-mortgage-market-and-lenders"],
+      "sources": [
+        { "title": "BTN gandeng Pinhome hadirkan KPR digital", "publisher": "Kontan", "url": "https://keuangan.kontan.co.id/news/btn-gandeng-pinhome-hadirkan-kpr-digital", "date": "2026-06-04" }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "unchanged": [
+    {
+      "item": "99 Group still operates only in Singapore and Indonesia: 99.co, SRX and iProperty in Singapore, Rumah123 and 99.co in Indonesia",
+      "checked": "2026-11-24",
+      "source": { "title": "99 Group Founder Steps Up to Boardroom, New CEO Named", "publisher": "Online Marketplaces", "url": "https://www.onlinemarketplaces.com/articles/99-group-founder-steps-up-to-boardroom-new-ceo-named/", "date": "2026-11-19" }
+    },
+    {
+      "item": "CEA's own statistics page still shows the 1 Jan 2026 figures used in the Oracle: 36,816 agents, 997 agencies, top five agencies 32,271 agents (page last updated 16 Jan 2026)",
+      "checked": "2026-11-24",
+      "source": { "title": "Industry statistics", "publisher": "Council for Estate Agencies", "url": "https://www.cea.gov.sg/about-cea/newsroom-publications/industry-statistics/", "date": "2026-01-16" }
+    },
+    {
+      "item": "Rightmove's FY2025 ARPA of £1,621 a month is still its latest reported full-year figure; 2026 is only guided as growth of £100 to £110 a month",
+      "checked": "2026-11-24",
+      "source": { "title": "Trading update, four months to 31 October 2026", "publisher": "Rightmove plc", "url": "https://plc.rightmove.co.uk/content/uploads/2026/11/261106-Trading-update.pdf", "date": "2026-11-06" }
+    },
+    {
+      "item": "REA Group has no Southeast Asian portal: its 5 Nov 2026 company profile lists Australian businesses, Planitar (iGUIDE) and a 20% stake in Move, and no PropertyGuru holding",
+      "checked": "2026-11-24",
+      "source": { "title": "ASX announcement: Q1 FY27 trading update", "publisher": "REA Group", "url": "https://company-announcements.afr.com/asx/rea/eba258b8-d895-11f1-b16c-626fcb49b21e.pdf", "date": "2026-11-05" }
+    },
+    {
+      "item": "CoStar still owns Domain (completed 27 Aug 2025), and Domain is reported inside CoStar's residential segment",
+      "checked": "2026-11-24",
+      "source": { "title": "CoStar (CSGP) Q3 2026 earnings call transcript", "publisher": "The Motley Fool", "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/costar-csgp-q3-2026-earnings-call-transcript/", "date": "2026-10-28" }
+    }
+  ],
+  "notConfirmed": [
+    {
+      "item": "The brief's note that Hipflat (like thinkofliving) is a PropertyGuru group brand in Thailand",
+      "why": "Sources read say Dot Property (now LIFULL Connect) acquired Hipflat in Oct 2020, and I found no PropertyGuru purchase. thinkofliving is PropertyGuru's (2021 REA swap). The Thailand page already says this, so it was left unchanged."
+    },
+    {
+      "item": "The brief's list of 99 Group brands: Dotproperty, 99.co Malaysia and 99 Smartstore",
+      "why": "99 Group's own 17 Nov 2026 statement names brands and markets only in Singapore and Indonesia. Dot Property belongs to LIFULL Connect in the sources the Oracle cites. I found no 99.co Malaysia or 99 Smartstore in sources I opened."
+    },
+    {
+      "item": "Funding, layoff, acquisition, closure or pricing news since 3 Nov for EdgeProp, SRX, Mudah (property), Lamudi, Hipflat, Livinginsider, Chợ Tốt Nhà Tốt, Alonhadat, Homedy, Guland, Mogi, Meey and Carousell property",
+      "why": "Searches found none. Consumer sites block automation, so no news is weak evidence. Mudah and Carousell ran a joint car campaign (2 Nov to 18 Dec 2026), not a property one."
+    },
+    {
+      "item": "New products or funding at MoneySmart, iMoney, RinggitPlus, CheckDi, Cermati and Vaymuanha since 3 Nov",
+      "why": "None found. The Indonesia and Vietnam agents report the same for Cermati, Pinhome and Vaymuanha. SingSaver's 29 Sep 2026 home-loan launch is logged by upd-sg."
+    },
+    {
+      "item": "The September 2026 Semrush figures the Oracle quoted on 3 Nov for Vietnam and Thailand",
+      "why": "Could not be reproduced. The Wayback Machine has no capture of those pages between 15 Sep and 24 Nov 2026, and October's month-on-month changes imply much higher September values. Treated as superseded; the cause is unknown."
+    },
+    {
+      "item": "CrUX rank buckets on the competitor pages",
+      "why": "Still the 13 Oct 2026 list. I did not check whether a November list exists."
+    },
+    {
+      "item": "Perplexity or Microsoft Copilot property-search tie-ups with a portal",
+      "why": "Only agency blog posts mention them. No primary source found, so nothing was added."
+    },
+    {
+      "item": "Ohmyhome sale terms in the SEC filings themselves",
+      "why": "SEC pages block automated access. The terms rest on The Straits Times and The Business Times (26 Jun 2026), the SEC submissions index and StockTitan summaries of the 6-Ks. The 9 Nov 2026 name-change filing was read through a search excerpt."
+    }
+  ],
+  "followUps": [
+    { "page": "marketing/traffic-and-seo", "what": "Semrush's country list pages (used on competitors/landscape-overview) show 3.9M for propertyguru.com.sg, 1.85M for propertyguru.com.my, 879K for ddproperty.com and 5.54M for batdongsan.com.vn in Oct 2026. Per-site overview pages (cited on this page) show 4.44M, 2.73M, 1.13M and 6M. The two Semrush views disagree, so a cross-reference may help." },
+    { "page": "start/top-hidden-insights", "what": "Candidate insight: on Semrush's Oct 2026 lists PropertyGuru's visit lead is 2.1x (SG), 12.1x (MY), 3.2x (VN) and 1.3x (TH), against engagement-share multiples of 5.7x, 12.0x, 4.1x and 1.9x in its 2023 20-F. Only Malaysia matches. Also: Ohmyhome's listed parent sold its brokerage for US$1 in June 2026." },
+    { "page": "lending/singapore-mortgage-market-and-lenders", "what": "SingSaver (MoneyHero Group) launched a Home Loans comparison with Redbrick Mortgage Advisory on 29 Sep 2026; already logged by upd-sg. A one-line mention was added to competitors/pricing-and-business-models." },
+    { "page": "lending/indonesia-mortgage-market-and-lenders", "what": "BTN announced a digital KPR partnership with Pinhome on 4 Jun 2026 (Kontan, opened). Pinhome is a property, mortgage and home-services rival to Rumah123." },
+    { "page": "lending/malaysia-mortgage-market-and-lenders", "what": "Lead to verify, not opened by me: a secondary guide dated 5 Nov 2026 says Bank Negara held the OPR at 2.75% on 5 Nov 2026 and that RinggitPlus listed fixed-rate home loans from 4.99% on 4 Nov 2026." },
+    { "page": "countries/market-trends-2025-2027", "what": "Optional: add that Zillow also has a connector inside Anthropic's Claude (21 Oct 2026) and that Rightmove's Nov 2026 trading update says under 1% of its traffic comes from large language models. The page's REA, Rightmove and Zillow chatbot facts already match my sources." }
+  ]
+}

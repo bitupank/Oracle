@@ -1,0 +1,277 @@
+{
+  "batch": "2026-11-24",
+  "agent": "upd-id",
+  "scope": "Indonesia delta refresh since 3 Nov 2026: Bank Indonesia policy and macroprudential decisions, bank KPR rates, housing-scheme and tax updates, OJK and data-protection news, market numbers, and the country, regulation and lending pages and data.",
+  "entries": [
+    {
+      "id": "id-bi-rate-6-00",
+      "kind": "update",
+      "area": "lending-rates",
+      "countries": ["ID"],
+      "date": "2026-11-18",
+      "title": "Bank Indonesia raises the BI-Rate by 25 bps to 6.00% on 18 November 2026",
+      "plain": "Bank Indonesia's Board of Governors raised the BI-Rate from 5.75% (held since 18 June) to 6.00%. The Deposit Facility rate rose to 5.25% and the Lending Facility rate to 6.75%. BI said the rise strengthens Rupiah stability amid global uncertainty and is a pre-emptive step to keep inflation within 2.5% plus or minus 1% in 2026 and 2027.",
+      "why": "Mortgage rates follow each bank's funding costs, not the BI-Rate alone. Analysts quoted by detik expect a lag of about 3 to 6 months, and BCA reviews floating rates every 6 months. Inference: a loan tool should keep modelling the post-promotion rate and the rate-reset date.",
+      "pages": ["countries/indonesia", "regulations/indonesia-legacy-rules", "lending/indonesia-mortgage-market-and-lenders", "lending/rates-and-benchmarks", "regulations/overview", "regulations/mortgage-lending-rules-compared", "regulations/regulatory-watchlist", "countries/market-trends-2025-2027", "countries/regional-overview", "lending/kit-data-and-integrations"],
+      "sources": [
+        { "title": "BI-Rate Raised 25 bps to 6.00% Strengthening Stability, Supporting Economic Growth (press release 28/254/DKom)", "publisher": "Bank Indonesia", "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2825426.aspx", "date": "2026-11-18" },
+        { "title": "BI-Rate historical table", "publisher": "Bank Indonesia", "url": "https://www.bi.go.id/id/statistik/indikator/bi-rate.aspx", "date": "2026-11-18" },
+        { "title": "BI Rate Naik Jadi 6%, Suku Bunga KPR Langsung Melonjak?", "publisher": "detikBali (detikProperti)", "url": "https://www.detik.com/bali/bisnis/d-8759849/bi-rate-naik-jadi-6-suku-bunga-kpr-langsung-melonjak", "date": "2026-11-19" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "id-ltv-100-extended-2027",
+      "kind": "correction",
+      "area": "lending-rules",
+      "countries": ["ID"],
+      "date": "2026-10-21",
+      "title": "BI extends the 100% property LTV/FTV ceiling to 31 Dec 2027; lending pages still said 2026",
+      "plain": "At its 20-21 October 2026 meeting Bank Indonesia extended the 100% loan-to-value / financing-to-value ceiling for property loans at banks that meet its NPL/NPF test, from 31 December 2026 to 31 December 2027. It covers landed houses, apartments and shophouses. The lending pages and ID data said the relief ended on 31 December 2026 and that no 2027 decision existed.",
+      "why": "A banner or calculator that shows the 100% ceiling ending in 2026 is wrong for 2027 completions. The bank's own down-payment policy, not BI's ceiling, usually sets the cash needed. Inference: show 'BI ceiling to 31 Dec 2027' and keep the bank-policy warning.",
+      "pages": ["lending/indonesia-lending-rules-and-ratios", "lending/indonesia-mortgage-market-and-lenders", "regulations/indonesia-legacy-rules", "countries/indonesia", "lending/calculators", "lending/journeys", "regulations/overview", "regulations/mortgage-lending-rules-compared", "regulations/regulatory-watchlist", "lending/kit-risks-and-guardrails"],
+      "sources": [
+        { "title": "BI-Rate Held at 5.75%: Strengthening Stability, Supporting Economic Growth (press release 28/233/DKom)", "publisher": "Bank Indonesia", "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2823326.aspx", "date": "2026-10-21" },
+        { "title": "BI perpanjang kebijakan LTV properti 100% dan DP kendaraan 0% hingga 2027", "publisher": "Kontan", "url": "https://keuangan.kontan.co.id/news/bi-perpanjang-kebijakan-ltv-properti-100-dan-dp-kendaraan-0-hingga-2027", "date": "2026-10-23" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "id-bi-klm-reserve-requirement",
+      "kind": "new",
+      "area": "regulation",
+      "countries": ["ID"],
+      "date": "2026-11-18",
+      "title": "BI's liquidity incentive (KLM) is capped at 5% of deposits from 1 Dec 2026; reserve ratio falls to 7%",
+      "plain": "BI said banks had drawn Rp466.2 trillion of KLM liquidity incentives by the first week of November 2026 (Rp345.2 trillion lending channel, Rp121.0 trillion money-market channel). From 1 December 2026 the cap is 5% of third-party funds (3% lending channel, 2% money-market). Conventional-bank reserve requirements fall from 9% to 8% on 1 November and 7% on 1 December.",
+      "why": "More bank liquidity can support lending, but it does not cut a borrower's rate by itself. BI's text names job-creating sectors and MSMEs, not housing; whether home loans qualify was not confirmed. Inference: expect any funding relief to reach mortgage prices slowly.",
+      "pages": ["lending/indonesia-mortgage-market-and-lenders"],
+      "sources": [
+        { "title": "BI-Rate Raised 25 bps to 6.00% Strengthening Stability, Supporting Economic Growth (press release 28/254/DKom)", "publisher": "Bank Indonesia", "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2825426.aspx", "date": "2026-11-18" },
+        { "title": "BI-Rate Held at 5.75%: Strengthening Stability, Supporting Economic Growth (press release 28/233/DKom)", "publisher": "Bank Indonesia", "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2823326.aspx", "date": "2026-10-21" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "id-bi-property-survey-q3-2026",
+      "kind": "new",
+      "area": "market",
+      "countries": ["ID"],
+      "date": "2026-11-06",
+      "title": "BI Q3 2026 property survey: new-home prices up 0.58% a year, primary sales down 8.43%",
+      "plain": "Bank Indonesia's third-quarter 2026 survey shows primary-market residential prices up 0.58% year on year (0.69% in Q2) and primary sales down 8.43% (Q2: down 2.36%). Developers' own funds financed 73.94% of development (Q2: 73.28%), and bank housing loans funded 70.68% of buyers' purchases (Q2: 70.05%).",
+      "why": "Price growth of 0.58% is below October inflation of 3.23%, so new-home prices fell in real terms (Inference, comparing two yearly rates), while sales contracted as the BI-Rate rose. The index covers new-build homes only.",
+      "pages": ["countries/indonesia", "lending/indonesia-mortgage-market-and-lenders", "countries/market-trends-2025-2027", "countries/regional-overview"],
+      "sources": [
+        { "title": "Residential Property Price Survey Quarter III - 2026: Limited Growth of Residential Property Prices (press release 28/244/DKom)", "publisher": "Bank Indonesia", "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2824426.aspx", "date": "2026-11-06" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "id-kpr-credit-sep-2026",
+      "kind": "update",
+      "area": "market",
+      "countries": ["ID"],
+      "date": "2026-10-28",
+      "title": "KPR and KPA loans reach Rp863.1 trillion in September 2026, up 4.3% a year",
+      "plain": "Bank Indonesia's money-supply analysis, reported by Kontan, shows KPR and KPA (home and apartment loans) at Rp863.1 trillion in September 2026, up 4.3% (August: Rp858.3 trillion, +4.2%). Total bank credit grew 12.7%; property credit grew 16.4% to Rp1,703.7 trillion and construction credit 42.3%. The Oracle had used August data.",
+      "why": "Home-loan growth stays near 4% while builder credit grows far faster. My arithmetic: home loans supplied only about 15% of the rise in property credit over the year (Estimate). BI's October data came out on 23 November but the KPR line could not be read.",
+      "pages": ["countries/indonesia", "lending/indonesia-mortgage-market-and-lenders"],
+      "sources": [
+        { "title": "Kredit Properti Tumbuh 16,4% pada September 2026", "publisher": "Kontan (citing Bank Indonesia's money-supply analysis)", "url": "https://keuangan.kontan.co.id/news/kredit-properti-tumbuh-164-pada-september-2026", "date": "2026-10-28" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "id-flpp-207023-units",
+      "kind": "update",
+      "area": "market",
+      "countries": ["ID"],
+      "date": "2026-11-17",
+      "title": "FLPP subsidised loans reach 207,023 units by 17 Nov 2026, 59.15% of the 350,000 target",
+      "plain": "BP Tapera says 207,023 FLPP units (Rp25.80 trillion) were released by 17 November 2026, up from 194,360 units (Rp24.22 trillion) to 30 October. Volumes fell 23.7% in Q1 and 24.8% in Q2 on permit and land delays, then rose 8.9% in Q3 and 25.8% in Q4 so far. BTN led with 89,481 units.",
+      "why": "The subsidised segment is recovering, but only about 59% of the quota is used with about six weeks left, so the 350,000 target looks hard to reach (Inference). The 2027 quota was not found.",
+      "pages": ["lending/indonesia-mortgage-market-and-lenders", "countries/indonesia", "lending/lenders-and-schemes"],
+      "sources": [
+        { "title": "BP Tapera Lapor Penyaluran Rumah Subsidi Capai 207.023 Unit hingga 17 November 2026", "publisher": "Kontan", "url": "https://nasional.kontan.co.id/news/bp-tapera-lapor-penyaluran-rumah-subsidi-capai-207023-unit-hingga-17-november-2026", "date": "2026-11-18" },
+        { "title": "BP Tapera: Realisasi FLPP Capai 206.302 Unit Rumah per 16 November 2026", "publisher": "Metro TV News", "url": "https://www.metrotvnews.com/read/kELCyo7M-bp-tapera-realisasi-flpp-capai-206-302-unit-rumah-per-16-november-2026", "date": "2026-11-17" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "id-mandiri-floating-rate-nov-2026",
+      "kind": "update",
+      "area": "lending-rates",
+      "countries": ["ID"],
+      "date": "2026-11-01",
+      "title": "Bank Mandiri raises floating KPR rates for selected borrowers by 0.4 to 0.5 point from Nov 2026",
+      "plain": "Bank Mandiri says it raises the interest rate of selected KPR and Multiguna borrowers by 0.5 percentage point, or 0.4 point for those who already had a 0.1 point rise in 2026, effective November 2026. The bank's own example moves 13.00% to 13.50% or 13.40%. It does not say which borrowers are selected. The Oracle had Mandiri at 13%.",
+      "why": "Floating-rate borrowers can see payments rise before any new BI-Rate move. The Oracle's earlier 'Mandiri 13%' came from an August report. Inference: a rate tool should let users enter their current rate and next reset date.",
+      "pages": ["countries/indonesia", "lending/indonesia-mortgage-market-and-lenders"],
+      "sources": [
+        { "title": "Info KPR: Pemberitahuan Perubahan Tingkat Suku Bunga Debitur KPR dan Multiguna Tahun 2026 (page undated; read 2026-11-24)", "publisher": "Bank Mandiri", "url": "https://www.bankmandiri.co.id/info-kpr", "date": "2026-11-24" },
+        { "title": "Bunga Floating KPR Naik: 5 Langkah untuk Debitur", "publisher": "Omahe", "url": "https://www.omahe.co.id/artikel/bunga-floating-kpr-naik-november-2026-langkah-debitur", "date": "2026-11-13" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "id-bca-sbdk-9-07",
+      "kind": "update",
+      "area": "lending-rates",
+      "countries": ["ID"],
+      "date": "2026-10-31",
+      "title": "BCA's KPR prime lending rate (SBDK) is 9.07% from 31 Oct 2026; CIMB Niaga stays at 8.70%",
+      "plain": "BCA's published prime lending rate (SBDK) for KPR/KPA is 9.07% for the period starting 31 October 2026 (September data), up from 9.05% for the period from 30 September. CIMB Niaga's KPR/KPA SBDK is 8.70% for 31 October to 29 November 2026, unchanged since 31 March 2025. Both use September data, so the 18 November rate rise is not in them yet.",
+      "why": "SBDK is a base rate, not what a borrower pays. The tables published around 30 November will show whether banks pass the rise on. Inference: re-check these two figures in early December.",
+      "pages": ["lending/indonesia-mortgage-market-and-lenders", "lending/indonesia-consumer-protection-and-complaints", "lending/rates-and-benchmarks"],
+      "sources": [
+        { "title": "Suku Bunga Dasar Kredit Rupiah (Prime Lending Rate), table for the period from 31 Oct 2026", "publisher": "BCA", "url": "https://www.bca.co.id/id/informasi/Suku-Bunga-Dasar-Kredit", "date": "2026-10-31" },
+        { "title": "Suku Bunga Dasar Kredit (period 31 Oct to 29 Nov 2026)", "publisher": "CIMB Niaga", "url": "https://www.cimbniaga.co.id/id/tentang-kami/berita/suku-bunga-dasar-kredit", "date": "2026-10-30" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "id-bca-promo-range-7-05",
+      "kind": "correction",
+      "area": "lending-rates",
+      "countries": ["ID"],
+      "date": "2026-11-24",
+      "title": "BCA's promotional fixed KPR rates run up to 7.05%, not 6.81%",
+      "plain": "BCA's Rumahsaya rate table (valid to 30 November 2026) lists promotional fixed rates from 1.23% up to 7.05% (5-year fixed, minimum tenor 5 years). The Oracle gave the range as 1.23% to 6.81%, which is the top of the 3-year ladder only. BCA's regular fixed rates (7.00% to 8.50%) and its 11% floating rate are unchanged.",
+      "why": "A calculator that stops at 6.81% understates the top of BCA's promotional range. Promotions are not the market rate and carry minimum tenors.",
+      "pages": ["lending/indonesia-mortgage-market-and-lenders"],
+      "sources": [
+        { "title": "Suku Bunga KPR (rates and fees valid to 30 Nov 2026)", "publisher": "BCA (Rumahsaya)", "url": "https://rumahsaya.bca.co.id/info-kpr/Sukubunga-kpr", "date": "2026-11-24" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "id-ppn-dtp-2027-announced",
+      "kind": "correction",
+      "area": "regulation",
+      "countries": ["ID"],
+      "date": "2026-09-30",
+      "title": "Home VAT relief: 2027 renewal announced, but PMK 90/2025 covers 2026 only",
+      "plain": "On 30 September 2026 the Coordinating Minister for the Economy said the government-borne VAT (PPN DTP) incentive for new homes continues in 2027, at 100%. The Finance Minister had said in October 2025 it would run to 31 December 2027. The only regulation read, PMK 90/2025, covers deeds and handovers from 1 January to 31 December 2026, and no 2027 PMK was found by 24 November 2026.",
+      "why": "Buyers of units handed over in 2027 cannot rely on the relief until a PMK is published. Inference: tools should show 2026 as law and 2027 as announced, and re-check the Rp2 billion and Rp5 billion limits when the PMK appears.",
+      "pages": ["countries/indonesia", "lending/indonesia-costs-taxes-and-fees", "lending/fees-and-taxes-explorer", "regulations/regulatory-watchlist", "countries/market-trends-2025-2027"],
+      "sources": [
+        { "title": "PMK 90/2025: PPN atas penyerahan rumah tapak dan satuan rumah susun yang ditanggung pemerintah tahun anggaran 2026", "publisher": "Directorate General of Taxes (Indonesia)", "url": "https://www.pajak.go.id/id/peraturan/We1oYL5lrQ-90-tahun-2025", "date": "2025-12-18" },
+        { "title": "Insentif PPN DTP Pembelian Rumah Dilanjutkan di Tahun 2027", "publisher": "RRI", "url": "https://rri.co.id/nasional/2781270/insentif-ppn-dtp-pembelian-rumah-dilanjutkan-di-tahun-2027", "date": "2026-10-01" },
+        { "title": "Menkeu memperpanjang PPN DTP rumah 100 persen hingga 31 Desember 2027", "publisher": "ANTARA", "url": "https://kupang.antaranews.com/berita/171481/menkeu-memperpanjang-ppn-dtp-rumah-100-persen-hingga-31-desember-2027", "date": "2025-10-15" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "id-pdp-authority-draft-perpres",
+      "kind": "new",
+      "area": "regulation",
+      "countries": ["ID"],
+      "date": "2026-11-04",
+      "title": "Draft Presidential Regulation to create Indonesia's data-protection agency is with the President",
+      "plain": "On 4 November 2026 the digital ministry (Komdigi) said the draft Presidential Regulation that creates the independent Personal Data Protection (PDP) supervisory agency is final and has been sent to the President through the State Secretariat. A task force is preparing the hand-over of supervisory work. The agency did not yet exist on that date.",
+      "why": "Government Regulation 33/2026 takes effect on 16 January 2027, and the ministry still does the supervising until the agency exists. Inference: lenders and portals should plan for a new regulator and new guidance in 2027.",
+      "pages": ["regulations/indonesia-legacy-rules", "lending/indonesia-consumer-protection-and-complaints", "lending/indonesia-rules-for-a-lending-portal", "regulations/regulatory-watchlist"],
+      "sources": [
+        { "title": "Kemkomdigi ungkap regulasi pembentukan Badan PDP masuki tahap final", "publisher": "ANTARA", "url": "https://www.antaranews.com/berita/5832147/kemkomdigi-ungkap-regulasi-pembentukan-badan-pdp-masuki-tahap-final", "date": "2026-11-04" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "id-tapera-housing-bill-talks",
+      "kind": "new",
+      "area": "regulation",
+      "countries": ["ID"],
+      "date": "2026-11-23",
+      "title": "Housing Bill talks begin in parliament; Tapera savings to become voluntary",
+      "plain": "On 23 November 2026 the government and the House Legislation Body (Baleg) began work on a Housing and Settlement Bill. It carries out two Constitutional Court rulings, including the one that struck down compulsory Tapera savings. Officials said savings will become voluntary and contract-based. No bill text or timetable was reported.",
+      "why": "Workers and employers may stop facing a compulsory housing-savings levy, but the replacement design is not published. The effect on FLPP funding was not reported in the text read. Inference: treat Tapera rules as unsettled until the bill passes.",
+      "pages": ["lending/indonesia-mortgage-market-and-lenders", "countries/indonesia", "regulations/regulatory-watchlist", "countries/market-trends-2025-2027"],
+      "sources": [
+        { "title": "Iuran Tapera Jadi Sukarela: Skema Baru dan Alasan MK Membatalkan Tabungan Wajib", "publisher": "IndoWarta", "url": "https://indowarta.com/117514-iuran-tapera-jadi-sukarela-skema-baru-dan-alasan-mk-membatalkan-tabungan-wajib", "date": "2026-11-23" },
+        { "title": "Iuran Tapera Jadinya Sukarela, Tidak Wajib, Ini Skema Barunya", "publisher": "Kompas.com", "url": "https://www.kompas.com/properti/read/2026/11/24/123600721/iuran-tapera-jadinya-sukarela-tidak-wajib-ini-skema-barunya", "date": "2026-11-24" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "id-broker-commission-band-verified",
+      "kind": "correction",
+      "area": "regulation",
+      "countries": ["ID"],
+      "date": "2025-10-05",
+      "title": "Broker commission band is in Trade Ministry rule 33/2025: 2-5% on sales, 5-8% on rentals",
+      "plain": "Trade Minister Regulation 33/2025 (in force 5 October 2025) sets a property intermediary's commission at 2% to 5% of the transaction value for sales and 5% to 8% for rentals, by scope of service, under a written agreement showing taxes and deductions. A firm may pay its agents at most 70% of the commission it receives. The Oracle called the band unverified.",
+      "why": "Listing and cost tools can now state the legal band and the 70% agent-share cap from the regulation itself. The 2-3% 'usual' seller-paid sale commission is still a market habit that was not verified.",
+      "pages": ["countries/indonesia", "regulations/indonesia-legacy-rules", "regulations/listing-advertising-rules-compared"],
+      "sources": [
+        { "title": "Peraturan Menteri Perdagangan No. 33 Tahun 2025 (annex on property intermediary business standards, commission rules)", "publisher": "Ministry of Trade (text on BPK regulation database)", "url": "https://peraturan.bpk.go.id/Download/395098/Permendag%2033%20Tahun%202025.pdf", "date": "2025-10-05" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "id-foreign-price-floor-jakarta-fix",
+      "kind": "correction",
+      "area": "regulation",
+      "countries": ["ID"],
+      "date": "2026-11-24",
+      "title": "Foreign price floor for a Jakarta house is Rp5 billion, not Rp10 billion; decision still in force",
+      "plain": "The country page quoted a 2023 report of Rp10 billion for a Jakarta landed house. The text of Ministerial Decision 1241/SK-HK.02/IX/2022 sets Rp5 billion for landed houses in Jakarta, Banten, West Java, Central Java, East Java, Yogyakarta and Bali, and Rp3 billion for Jakarta apartments. ATR/BPN's legal database lists the decision as in force. The regulation page and data were already right.",
+      "why": "A buyer-eligibility filter using Rp10 billion would wrongly exclude Jakarta houses priced Rp5 billion to Rp10 billion. Inference: link the filter to the decision's table, not to press reports.",
+      "pages": ["countries/indonesia", "regulations/indonesia-legacy-rules"],
+      "sources": [
+        { "title": "Keputusan Menteri ATR/BPN No. 1241/SK-HK.02/IX/2022 on acquisition and price of residences for foreigners (scanned PDF, price tables on pages 2-3)", "publisher": "JDIH ATR/BPN", "url": "https://jdih.atrbpn.go.id/uploads/1109/Kepmen%20ATR%20KBPN%20Nomor%201241_SK-HK.02_IX_2022.pdf", "date": "2022-09-12" },
+        { "title": "Kepmen ATR/BPN No. 1241/SK-HK.02/IX/2022 (record page, status Berlaku)", "publisher": "JDIH ATR/BPN", "url": "https://jdih.atrbpn.go.id/peraturan/detail/1109/keputusan-menteri-agraria-dan-tata-ruang-kepala-badan-pertanahan-nasional-nomor-1241-sk-hk-02-ix-2022-tahun-2022", "date": "2026-11-24" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "id-flpp-tenor-40-years-country-page",
+      "kind": "correction",
+      "area": "lending-rules",
+      "countries": ["ID"],
+      "date": "2026-08-06",
+      "title": "Country page said subsidised FLPP loans run up to 20 years; the limit is 40 years since August 2026",
+      "plain": "The Indonesia country page still said the FLPP loan runs up to 20 years. Housing minister decision 1722/KPTS/M/2026, signed 6 August 2026, allows up to 40 years for subsidised landed houses, as the lending pages already said. The 5% fixed rate and the 1% minimum down payment are unchanged.",
+      "why": "Two pages gave different loan terms for the same scheme. A 40-year term lowers the monthly instalment but raises total interest, so it matters for any affordability tool.",
+      "pages": ["countries/indonesia"],
+      "sources": [
+        { "title": "Sah, KPR 40 Tahun Rumah Subsidi Prabowo Resmi Berlaku", "publisher": "Kompas.com", "url": "https://www.kompas.com/properti/read/2026/08/13/113436521/sah-kpr-40-tahun-rumah-subsidi-prabowo-resmi-berlaku", "date": "2026-08-13" }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "unchanged": [
+    { "item": "Kepmen ATR/BPN 1241/2022 foreign price floors are still listed as in force (Jakarta landed Rp5 billion, apartment Rp3 billion; diaspora 75%)", "checked": "2026-11-24", "source": { "title": "Kepmen ATR/BPN No. 1241/SK-HK.02/IX/2022 (record page, status Berlaku)", "publisher": "JDIH ATR/BPN", "url": "https://jdih.atrbpn.go.id/peraturan/detail/1109/keputusan-menteri-agraria-dan-tata-ruang-kepala-badan-pertanahan-nasional-nomor-1241-sk-hk-02-ix-2022-tahun-2022", "date": "2026-11-24" } },
+    { "item": "BCA floating KPR rate is still 11% (reviewed every 6 months) and regular fixed rates are still 7.00% to 8.50%, valid to 30 Nov 2026", "checked": "2026-11-24", "source": { "title": "Suku Bunga KPR", "publisher": "BCA (Rumahsaya)", "url": "https://rumahsaya.bca.co.id/info-kpr/Sukubunga-kpr", "date": "2026-11-24" } },
+    { "item": "CIMB Niaga Smart Rate is still LPS + 3.25% (7.00%), with no early-repayment fee and a 3% take-over penalty; programme runs to 31 Jan 2027", "checked": "2026-11-24", "source": { "title": "KPR Xtra Smart Rate", "publisher": "CIMB Niaga", "url": "https://www.cimbniaga.co.id/id/personal/kpr/kpr-smart-rate", "date": "2026-11-24" } },
+    { "item": "Permata KPR floating rate still starts at LPS + 7.25% for Priority customers; promotion valid to 31 Dec 2026", "checked": "2026-11-24", "source": { "title": "Permata KPR promotion page", "publisher": "PermataBank", "url": "https://www.permatabank.com/en/promotions/rate-permata-kpr-mulai-dari-4-pa-fix-3-tahun", "date": "2026-11-24" } },
+    { "item": "2026 VAT relief terms in PMK 90/2025 are unchanged: 100% of VAT on the first Rp2 billion, homes up to Rp5 billion, one unit per person, deed and handover in 2026", "checked": "2026-11-24", "source": { "title": "PMK 90/2025", "publisher": "Directorate General of Taxes (Indonesia)", "url": "https://www.pajak.go.id/id/peraturan/We1oYL5lrQ-90-tahun-2025", "date": "2025-12-18" } },
+    { "item": "The 6% KPR for workers earning about Rp17 million is still only announced; no regulation was found by 24 Nov 2026", "checked": "2026-11-24", "source": { "title": "Prabowo Mau Bikin KPR Bunga 6 Persen untuk Pekerja Gaji Rp 17 Juta", "publisher": "Kompas.com", "url": "https://www.kompas.com/properti/read/2026/10/01/121357421/prabowo-mau-bikin-kpr-bunga-6-persen-untuk-pekerja-gaji-rp-17-juta", "date": "2026-10-01" } }
+  ],
+  "notConfirmed": [
+    { "item": "Whether home loans qualify for BI's KLM lending-channel incentive from 1 Dec 2026", "why": "BI's text names job-creating sectors and MSMEs; the appendix with the sector list (PDF) could not be read" },
+    { "item": "October 2026 KPR and KPA balance and growth", "why": "BI published its October money-supply analysis on 23 Nov 2026 as a PDF that could not be read, and no media report of the home-loan line was found" },
+    { "item": "Text of the BI regulation that applies the 2027 LTV extension, and how the 95% and 90% tiers for other banks apply in 2027", "why": "Only BI's 21 Oct 2026 press release was read; no new PADG was found" },
+    { "item": "2027 PMK for the government-borne VAT relief, the 2027 FLPP quota and the legal basis for the 6% KPR", "why": "Announced or discussed in media only; no regulation or quota text found by 24 Nov 2026" },
+    { "item": "Post-hike KPR changes at BNI, BRI, BTN, BSI and Danamon", "why": "No change after 18 Nov was found; their rate pages were not readable, so only Mandiri's notice is recorded" },
+    { "item": "OJK items: a revised consumer-protection regulation reportedly targeted for end-2026, and POJK 30/2025 on ITSK governance (reported in force 1 Jul 2026)", "why": "Seen only in secondary summaries; ojk.go.id was unreachable and the texts were not read" },
+    { "item": "Signing date of Kepmen 1241/2022: the Oracle uses 12 Sep 2022, JDIH metadata says 9 Dec 2022", "why": "The decision number ends in IX (September); the scan was read for prices only, so the date was not settled" },
+    { "item": "Developer sales for Q3 2026", "why": "Only BI's survey (primary sales -8.43%) was added; a Colliers Q3 Jakarta apartment note (87.7% cumulative take-up) was seen as a snippet and not used" }
+  ],
+  "followUps": [
+    { "page": "regulations/overview", "what": "Indonesia column: policy rate now 6.00% (18 Nov 2026); 100% LTV relief now runs to 31 Dec 2027, not 31 Dec 2026 (time-limited relief bullet)." },
+    { "page": "regulations/regulatory-watchlist", "what": "Indonesia rows: BI-Rate 6.00% after four 2026 hikes; the 31 Dec 2026 'LTV relief ends' deadline is wrong (extended to 31 Dec 2027); add PDP agency draft Perpres with the President (4 Nov), Housing Bill talks and voluntary Tapera (23 Nov), 2027 VAT relief announced without a PMK." },
+    { "page": "regulations/mortgage-lending-rules-compared", "what": "Indonesia row and summary: BI-Rate 6.00% since 18 Nov 2026; 100% LTV for qualifying banks to 31 Dec 2027; 'Indonesia raised its rate three times' becomes four times; end-date comparison with Thailand (30 Jun 2027) changes." },
+    { "page": "regulations/foreign-buyer-rules-compared", "what": "Confirm Indonesia floors match Kepmen 1241/2022 (Jakarta landed Rp5 billion, apartment Rp3 billion); the decision is still listed as in force." },
+    { "page": "regulations/listing-advertising-rules-compared", "what": "Indonesia: legal sale commission band 2-5% and rental 5-8%, with an agent-share cap of 70%, now verified from Permendag 33/2025." },
+    { "page": "countries/regional-overview", "what": "Indonesia policy-rate cell: 6.00% (18 Nov 2026), footnote to BI press release 28/254/DKom." },
+    { "page": "countries/market-trends-2025-2027", "what": "Indonesia: policy rate 6.00% (four hikes totalling 125 bp in 2026); 100% LTV to 31 Dec 2027 (the 'policy deadlines' bullet says 2026); BI Q3 2026 prices +0.58%, sales -8.43%." },
+    { "page": "lending/kit-data-and-integrations", "what": "Indonesia BI-Rate row says 5.75% unchanged on 21 Oct 2026; now 6.00% since 18 Nov 2026." },
+    { "page": "lending/kit-risks-and-guardrails", "what": "Row on relief end dates says Indonesia's LTV relief ends 31 Dec 2026; it now runs to 31 Dec 2027." },
+    { "page": "lending/kit-open-questions", "what": "If it lists 'will BI extend the LTV relief beyond 2026', it is answered: yes, to 31 Dec 2027 (BI, 21 Oct 2026)." },
+    { "page": "lending/overview, lending/country-comparison, lending/rates-and-benchmarks (generated)", "what": "Check any text that quotes the Indonesia BI-Rate (5.75%), BCA SBDK (9.05%) or the 2026 LTV end date; the data files now say 6.00%, 9.07% and 31 Dec 2027." },
+    { "page": "acronyms/lending-ratios-and-rates-alphabet", "what": "Indonesia line is consistent on the 2027 LTV extension; consider adding KLM (macroprudential liquidity incentive), GWM (reserve requirement) and PPN DTP to the glossary or acronym explorer." },
+    { "page": "competitors/indonesia-competitors", "what": "Pinhome's Q3 2026 Home Sell Index and Market Signal (score 48.8, transaction velocity down) was reported on 11 Nov 2026 by Kontan; no new KPR product news from Rumah123, Pinhome or Cermati was found." },
+    { "page": "sales/events-awards-and-community-selling (company agent)", "what": "Not checked by upd-id: the 13 Nov 2026 PropertyGuru Indonesia Property Awards belong to the company agent." }
+  ]
+}

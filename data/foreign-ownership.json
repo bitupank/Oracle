@@ -1,0 +1,396 @@
+{
+  "asOf": "2026-11",
+  "countries": [
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "apartment": "yes",
+      "landed": "conditional",
+      "summary": "Foreigners can buy condominium units without approval. Landed houses and Sentosa Cove homes need Land Dealings Approval Unit approval, which looks for five or more years as a permanent resident and exceptional economic contribution. HDB flats and executive condominiums follow separate HDB eligibility rules. Foreign buyers pay 60% Additional Buyer's Stamp Duty.",
+      "minimumPrice": {
+        "value": null,
+        "currency": "SGD",
+        "note": "No statutory minimum purchase price was found in Singapore Land Authority guidance. The restriction is by property type and by tax (60% ABSD), not by price floor."
+      },
+      "quotaOrCap": "No quota for private condominium units. Landed property needs approval; the application usually takes about 30 working days.",
+      "maxTenure": "Not set by nationality; the title governs (freehold or leasehold). A lease of landed residential property for up to 7 years, including renewal options, needs no approval.",
+      "approvalBodies": [
+        "Singapore Land Authority, Land Dealings Approval Unit (landed property)",
+        "Housing and Development Board (HDB flat and executive condominium eligibility)"
+      ],
+      "extraTaxes": [
+        {
+          "name": "Additional Buyer's Stamp Duty (ABSD), foreigners",
+          "rate": "60%",
+          "note": "On any residential purchase on or after 27 Apr 2023. Entities and trustees pay 65%."
+        },
+        {
+          "name": "Buyer's Stamp Duty (BSD)",
+          "rate": "1% to 6% progressive",
+          "note": "Same scale as locals: 1% on the first S$180,000, 2% next S$180,000, 3% next S$640,000, 4% next S$500,000, 5% next S$1.5 million, 6% above S$3 million (from 15 Feb 2023)."
+        },
+        {
+          "name": "Seller's Stamp Duty (SSD)",
+          "rate": "16% / 12% / 8% / 4%",
+          "note": "Resale within 1 / 2 / 3 / 4 years. Holding period extended from 3 to 4 years and rates raised 4 points for purchases on or after 4 Jul 2025."
+        }
+      ],
+      "keyStatutes": [
+        "Residential Property Act 1976",
+        "Stamp Duties Act"
+      ],
+      "sources": [
+        {
+          "title": "Foreign ownership of property",
+          "publisher": "Singapore Land Authority",
+          "url": "https://www.sla.gov.sg/regulatory/foreign-ownership-of-property/",
+          "date": "2025-08-20"
+        },
+        {
+          "title": "Additional Buyer's Stamp Duty (ABSD)",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer's-stamp-duty-(absd)",
+          "date": "2026"
+        },
+        {
+          "title": "Stamp Duty (tax rates summary: BSD, ABSD, SSD)",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/quick-links/tax-rates/stamp-duty",
+          "date": "2026"
+        },
+        {
+          "title": "Seller's Stamp Duty (SSD) for Residential Property",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/selling-or-disposing-property/seller's-stamp-duty-(ssd)-for-residential-property",
+          "date": "2026"
+        }
+      ]
+    },
+    {
+      "code": "MY",
+      "name": "Malaysia",
+      "apartment": "conditional",
+      "landed": "conditional",
+      "summary": "Each foreign purchase on the Peninsula needs written State Authority consent under the National Land Code, and the price must clear a state floor (federal baseline RM1 million; states roughly RM500,000 to RM3 million). Malay Reserve land, Bumiputera-quota units and low-cost homes are closed. Foreigners pay 8% stamp duty on residential transfers from 1 January 2026.",
+      "minimumPrice": {
+        "value": 1000000,
+        "currency": "MYR",
+        "note": "Federal baseline per unit; each state sets its own floor (roughly RM500,000 to RM3 million by state and type). Floors are policy, not statute, so they can change without a new law. Figures match the Malaysian Bar's Circular 444/2024 (23 December 2024), read directly by the lending team; Penang's lower developer-unit floors applied only to agreements signed in 2024. Confirm the exact floor and state fees with the state land office."
+      },
+      "quotaOrCap": "No national quota. State consent is needed for each purchase. Reported state limits include strata-only access in Selangor zones 1 and 2 and a two-unit cap with a five-year transfer lock in Melaka.",
+      "maxTenure": "Set by the title (freehold or leasehold). Perak has barred foreign freehold purchases since September 2023.",
+      "approvalBodies": [
+        "State Authority (state executive council) under National Land Code section 433B",
+        "Sabah and Sarawak land authorities (separate land laws)",
+        "Ministry of Economy (policy review of deals of RM20 million or more)"
+      ],
+      "extraTaxes": [
+        {
+          "name": "Stamp duty on residential transfers",
+          "rate": "8% flat",
+          "note": "Non-citizen individuals who are not permanent residents, and foreign-incorporated companies, from 1 Jan 2026 (4% before). Citizens and permanent residents pay 1% to 4% progressive. The Finance Bill 2026, tabled on 16 Nov 2026, carries the 8% into a rewritten First Schedule of the Stamp Act."
+        },
+        {
+          "name": "Real property gains tax (RPGT) on sale",
+          "rate": "30% within 5 years; 10% from year 6",
+          "note": "Non-citizens never reach 0%. Citizens and permanent residents reach 0% from year 6."
+        }
+      ],
+      "keyStatutes": [
+        "National Land Code 1965 (Part 33A, section 433B)",
+        "Stamp Act 1949",
+        "Real Property Gains Tax Act 1976"
+      ],
+      "sources": [
+        {
+          "title": "Foreign Ownership of Malaysian Property: State Consent, EPU Approval and Real Costs",
+          "publisher": "Legal That Works",
+          "url": "https://www.legalthatworks.com/blog/foreign-ownership-malaysian-property-state-consent-epu-approval",
+          "date": "2026-08-30"
+        },
+        {
+          "title": "Foreign land ownership in Malaysia, explained",
+          "publisher": "StanBrinkman Research",
+          "url": "https://stanbrinkman.com/malaysia-foreign-land-ownership-explained",
+          "date": "2026"
+        },
+        {
+          "title": "Malaysian Tax Booklet 2026/2027: Stamp duty",
+          "publisher": "PwC Malaysia",
+          "url": "https://www.pwc.com/my/en/publications/mtb/stamp-duty.html",
+          "date": "2026"
+        },
+        {
+          "title": "Key Stamp Duty Changes in Malaysia From 1 January 2026",
+          "publisher": "RDS Law Partners",
+          "url": "https://www.rdslawpartners.com/post/key-stamp-duty-changes-in-malaysia-from-1-january-2026",
+          "date": "2026"
+        },
+        {
+          "title": "Real Property Gains Tax (RPGT) Rates",
+          "publisher": "Inland Revenue Board of Malaysia (HASiL)",
+          "url": "https://www.hasil.gov.my/en/ckht/kadar-cukai-keuntungan-harta-tanah/",
+          "date": "2026"
+        },
+        {
+          "title": "Can Foreigners Buy Property in Malaysia? 2026 Minimums",
+          "publisher": "SmartInvestMalaysia",
+          "url": "https://smartinvestmalaysia.com/trends/can-foreigners-buy-property-in-malaysia",
+          "date": "2026-10-29"
+        },
+        {
+          "title": "Perolehan hartanah oleh kepentingan asing (Johor minimum price, quotas and approval fees)",
+          "publisher": "Johor Land and Mines Office",
+          "url": "https://ptj.johor.gov.my/pendaftaran/perolehan-hartanah-oleh-kepentingan-asing/",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "Tax cuts, expanded reliefs mooted for Finance Bill 2026 (Clause 24 replaces the Stamp Act First Schedule)",
+          "publisher": "The Star",
+          "url": "https://www.thestar.com.my/news/nation/2026/11/17/tax-cuts-expanded-reliefs-mooted-forfinance-bill2026",
+          "date": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "code": "TH",
+      "name": "Thailand",
+      "apartment": "conditional",
+      "landed": "no",
+      "summary": "Foreigners can own condominium units up to 49% of a building's total floor area, using funds remitted from abroad. They cannot own land freehold. They can lease land for up to 30 years or own a house through a superficies right. A THB 40 million investor route exists but is rarely granted. Nominee land companies face tougher enforcement.",
+      "minimumPrice": {
+        "value": null,
+        "currency": "THB",
+        "note": "No statutory minimum price found in the sources read. The investor route to land needs THB 40 million of approved investment."
+      },
+      "quotaOrCap": "49% of the combined floor area of a registered condominium building. The quota attaches to the building, not the buyer.",
+      "maxTenure": "Condominium unit: freehold. Land lease: 30 years maximum (Civil and Commercial Code section 540). A foreigner may separately own a building through a superficies right.",
+      "approvalBodies": [
+        "Land Department land offices (Ministry of Interior)",
+        "Minister of Interior and Cabinet (Land Code section 96 bis investor route)",
+        "Department of Business Development (Foreign Business Act licences)"
+      ],
+      "extraTaxes": [
+        {
+          "name": "Transfer fee",
+          "rate": "2% of appraised value",
+          "note": "The 0.01% rate (to 30 Jun 2027) is for Thai individual buyers only, with price, appraised value and mortgage each up to THB 7 million."
+        },
+        {
+          "name": "Specific business tax or stamp duty (seller side)",
+          "rate": "3.3% or 0.5%",
+          "note": "Reported by practitioner sources; the two are alternatives. Confirm with the Revenue Department."
+        },
+        {
+          "name": "Land and Building Tax (annual)",
+          "rate": "Statutory maximums of 0.15% to 3% by use; actual rates set by royal decree",
+          "note": "Local authorities may charge up to the statutory maximum. Condominium units count as buildings."
+        }
+      ],
+      "keyStatutes": [
+        "Condominium Act B.E. 2522 (1979)",
+        "Land Code B.E. 2497 (1954)",
+        "Civil and Commercial Code, section 540",
+        "Foreign Business Act B.E. 2542 (1999)",
+        "Land and Building Tax Act B.E. 2562 (2019)"
+      ],
+      "sources": [
+        {
+          "title": "Thailand Condo Foreign Ownership Quota",
+          "publisher": "ThaiLawOnline",
+          "url": "https://www.thailawonline.com/thailand-condo-foreign-ownership-quota/",
+          "date": "2026-11-02"
+        },
+        {
+          "title": "Can Foreigners Buy Land in Thailand?",
+          "publisher": "ThaiLawOnline",
+          "url": "https://thailawonline.com/foreigners-buying-land-in-thailand/",
+          "date": "2026-10-06"
+        },
+        {
+          "title": "Thailand Extends Reduced Property Transfer and Mortgage Registration Fees",
+          "publisher": "Tilleke & Gibbins",
+          "url": "https://www.tilleke.com/insights/thailand-extends-reduced-property-transfer-and-mortgage-registration-fees/",
+          "date": "2026-07-03"
+        },
+        {
+          "title": "Thailand Tightens Enforcement Against Nominee Land Ownership by Foreign Nationals",
+          "publisher": "Tilleke & Gibbins",
+          "url": "https://www.tilleke.com/insights/thailand-tightens-enforcement-against-nominee-land-ownership-by-foreign-nationals/",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "Thailand reviews property measures to elevate foreign investor confidence",
+          "publisher": "Pattaya Mail",
+          "url": "https://www.pattayamail.com/latestnews/news/thailand-reviews-property-measures-to-elevate-foreign-investor-confidence-568660",
+          "date": "2026-10-16"
+        },
+        {
+          "title": "The Foreign Buyer's Complete Guide to Thai Property Law, 2025 Edition",
+          "publisher": "Savills Singapore",
+          "url": "https://www.savills.com.sg/blog/article/225735/singapore-articles/the-foreign-buyer-s-complete-guide-to-thai-property-law-(2025-edition).aspx",
+          "date": "2025-12-05"
+        },
+        {
+          "title": "Thailand Corporate: Other taxes",
+          "publisher": "PwC Tax Summaries",
+          "url": "https://taxsummaries.pwc.com/thailand/corporate/other-taxes",
+          "date": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "name": "Vietnam",
+      "apartment": "conditional",
+      "landed": "conditional",
+      "summary": "Eligible foreigners can own apartments and landed houses inside approved commercial housing projects: up to 30% of apartments per building and 250 landed houses per ward-sized area, for up to 50 years, extendable once. The amended Housing Law passed on 21 November 2026 limits foreigners to apartments only from 1 July 2027; until then the 2023 law applies. The 30% cap and the 50-year term stay.",
+      "minimumPrice": {
+        "value": null,
+        "currency": "VND",
+        "note": "No minimum price was found in the sources read."
+      },
+      "quotaOrCap": "At most 30% of the apartments in each building (tested tower by tower) and at most 250 landed houses in an area with the population of one ward. No ownership in national defence or security areas.",
+      "maxTenure": "Up to 50 years from the ownership certificate, extendable once. A foreigner married to a Vietnamese citizen receives citizen-equivalent rights.",
+      "approvalBodies": [
+        "Provincial authorities (ownership certificates and lists of projects open to foreigners)",
+        "Ministry of Construction (housing and real estate policy)",
+        "Government (defines national defence and security areas)"
+      ],
+      "extraTaxes": [
+        {
+          "name": "Personal income tax on transfer (seller)",
+          "rate": "2% of transfer price",
+          "note": "Charged on price, not profit. The 2025 Personal Income Tax Law keeps 2% from 1 Jul 2026. Decree 253/2026 sets a land-price-table floor for land and a registration-fee-price floor for buildings."
+        },
+        {
+          "name": "Registration fee",
+          "rate": "0.5%",
+          "note": "On the provincial land price table value or the actual price if higher. Annual land price tables apply from 1 Jan 2026."
+        }
+      ],
+      "keyStatutes": [
+        "Law on Housing 2023 (No. 27/2023/QH15)",
+        "Law on Real Estate Business 2023 (No. 29/2023/QH15)",
+        "Land Law 2024 (No. 31/2024/QH15)",
+        "Amended Housing Law (passed 21 Nov 2026, in force 1 Jul 2027)"
+      ],
+      "sources": [
+        {
+          "title": "Can Foreigners Buy and Own Property in Vietnam?",
+          "publisher": "HTIC Law Firm",
+          "url": "https://hticlaw.vn/en/tintuc/foreigners-buy-own-property-vietnam/",
+          "date": "2026-06-24"
+        },
+        {
+          "title": "Foreigners allowed to own up to 30% of apartments in each condominium building in Vietnam",
+          "publisher": "Tuoi Tre News",
+          "url": "https://news.tuoitre.vn/foreigners-allowed-to-own-up-to-30-of-apartments-in-each-condominium-building-in-vietnam-103261121152438446.htm",
+          "date": "2026-11-21"
+        },
+        {
+          "title": "Thông qua Luật Nhà ở (sửa đổi)",
+          "publisher": "Government portal (xaydungchinhsach.chinhphu.vn)",
+          "url": "https://xaydungchinhsach.chinhphu.vn/thong-qua-luat-nha-o-sua-doi-119261121150950284.htm",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "Việt Nam considers limiting foreign home ownership to apartments",
+          "publisher": "Vietnam News (VNA/VNS)",
+          "url": "https://bizhub.vietnamnews.vn/viet-nam-considers-limiting-foreign-home-ownership-to-apartments-post414355.html",
+          "date": "2026-10-02"
+        },
+        {
+          "title": "Vietnam Land Law 2024 and What Foreign Investors Need to Know",
+          "publisher": "LTV Law",
+          "url": "https://ltvlaw.com/en/news/vietnam-land-law-2024-guide",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "Quy định về thuế thu nhập cá nhân khi chuyển nhượng bất động sản từ 01/7/2026",
+          "publisher": "ThuVienPhapLuat.vn",
+          "url": "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/103774/quy-dinh-ve-thue-thu-nhap-ca-nhan-khi-chuyen-nhuong-bat-dong-san-tu-01-7-2026",
+          "date": "2026-01-22"
+        },
+        {
+          "title": "New Land Price Table 2026: How Prices Are Set and the Tax and Fee Impact",
+          "publisher": "FLAT Law Firm",
+          "url": "https://flaw.vn/en/new-land-price-table-2026-tax-fee-impact/",
+          "date": "2026-09-29"
+        }
+      ]
+    },
+    {
+      "code": "ID",
+      "name": "Indonesia",
+      "apartment": "conditional",
+      "landed": "conditional",
+      "summary": "Foreigners cannot hold freehold. They can acquire houses and apartment units under a right of use if the price clears ministerial floors of IDR 1 billion to IDR 5 billion by province and type. Under-priced deals are void. Nominee arrangements are void, with no refund of money paid. Tenure terms should be confirmed locally.",
+      "minimumPrice": {
+        "value": 1000000000,
+        "currency": "IDR",
+        "note": "Lowest tier (other provinces). Apartments: Jakarta IDR 3 billion; Banten, West Java, Central Java, East Java, Bali and Yogyakarta IDR 2 billion. Landed houses: IDR 5 billion in Jakarta, Banten, West Java, Central Java, East Java, Yogyakarta and Bali; IDR 3 billion in West Nusa Tenggara; IDR 2 billion in North Sumatra, East Kalimantan, South Sulawesi and Riau Islands. Overseas Indonesians (diaspora) face 75% of these floors. Source: Ministerial Decision 1241/SK-HK.02/IX/2022, still listed as in force by ATR/BPN's legal database (JDIH) on 24 Nov 2026; the price tables were re-read from the scanned PDF on that date and match."
+      },
+      "quotaOrCap": "No quota. Price floors by province and property type; an agreement priced below the floor is void.",
+      "maxTenure": "Right of use (hak pakai), not freehold. A term of 30 + 20 + 30 years is often quoted, but it came from a low-confidence source and is not confirmed against Government Regulation 18/2021.",
+      "approvalBodies": [
+        "Ministry of Agrarian Affairs and Spatial Planning / National Land Agency (ATR/BPN)",
+        "Land deed officials (PPAT) for transfers"
+      ],
+      "extraTaxes": [
+        {
+          "name": "Acquisition duty (BPHTB), buyer",
+          "rate": "up to 5%",
+          "note": "On the higher of deal value or government value; thresholds are set locally."
+        },
+        {
+          "name": "Final income tax, seller",
+          "rate": "2.5%",
+          "note": "On the higher of gross transfer value or government value."
+        },
+        {
+          "name": "VAT on new property",
+          "rate": "11% effective",
+          "note": "12% statutory rate applied to 11/12 of the price for most goods and services; the full 12% applies to luxury items."
+        }
+      ],
+      "keyStatutes": [
+        "Basic Agrarian Law (Law 5/1960)",
+        "Government Regulation 18/2021",
+        "Ministerial Decision 1241/SK-HK.02/IX/2022 (price floors)"
+      ],
+      "sources": [
+        {
+          "title": "Peraturan Pemerintah Nomor 18 Tahun 2021",
+          "publisher": "JDIH ATR/BPN",
+          "url": "https://jdih.atrbpn.go.id/peraturan/detail/946/peraturan-pemerintah-nomor-18-tahun-2021",
+          "date": "2021-02-02"
+        },
+        {
+          "title": "Keputusan Menteri ATR/BPN No. 1241/SK-HK.02/IX/2022 on acquisition and price of residences for foreigners (text read from an OCR copy of the official PDF)",
+          "publisher": "Ministry of Agrarian Affairs and Spatial Planning / National Land Agency (ATR/BPN)",
+          "url": "https://jdih.atrbpn.go.id/uploads/1109/Kepmen%20ATR%20KBPN%20Nomor%201241_SK-HK.02_IX_2022.pdf",
+          "date": "2022-09-12"
+        },
+        {
+          "title": "Understand the Pricing Regulations Before Foreigners Purchase Property in Indonesia",
+          "publisher": "KlikLegal",
+          "url": "https://kliklegal.com/understand-the-pricing-regulations-before-foreigners-purchase-property-in-indonesia/",
+          "date": "2026-01-20"
+        },
+        {
+          "title": "Nominee Arrangements in Indonesia: Why They Are Legally Void",
+          "publisher": "Nelwan Law",
+          "url": "https://nelwanlaw.com/2026/07/20/nominee-arrangements-indonesia-risks/",
+          "date": "2026-07-20"
+        },
+        {
+          "title": "Indonesia Corporate: Other taxes",
+          "publisher": "PwC Tax Summaries",
+          "url": "https://taxsummaries.pwc.com/indonesia/corporate/other-taxes",
+          "date": "2026-06-11"
+        }
+      ]
+    }
+  ]
+}

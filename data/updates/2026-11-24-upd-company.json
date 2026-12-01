@@ -1,0 +1,355 @@
+{
+  "batch": "2026-11-24",
+  "agent": "upd-company",
+  "scope": "PropertyGuru Group itself: newsroom, awards and events, leadership and ownership, app releases and ratings, job postings, agent products seen in help-centre pages, traffic estimates, agent counts and finance disclosures.",
+  "entries": [
+    {
+      "id": "sales-indonesia-awards-2026-results",
+      "kind": "new",
+      "area": "sales",
+      "countries": ["ID"],
+      "date": "2026-11-13",
+      "title": "12th PropertyGuru Indonesia Property Awards held; Sinar Mas Land wins Best Developer a sixth time",
+      "plain": "On 13 November 2026 PropertyGuru held its 12th Indonesia Property Awards at The Ritz-Carlton Jakarta, Pacific Place, on the theme 'Defined by Excellence'. Sinar Mas Land won Best Developer for a sixth time, Paramount Land won Best Commercial Developer and Damai Putra Group won Best Township Developer. More than 45 categories were awarded. The events table now shows this event as held.",
+      "why": "Awards bring in developer money and open sales doors. Indonesia has had no PropertyGuru portal since Rumah.com closed in November 2023, so the awards are the group's visible Indonesian developer business (Inference).",
+      "pages": ["sales/events-awards-and-community-selling", "company/history-timeline"],
+      "sources": [
+        { "title": "The 12th PropertyGuru Indonesia Property Awards reveals the islands' most excellent developers and projects", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/the-12th-propertyguru-indonesia-property-awards-reveals-the-islands-most-excellent-developers-and-projects/", "date": "2026-11-13" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "sales-december-2026-events-bangkok",
+      "kind": "new",
+      "area": "sales",
+      "countries": ["ALL"],
+      "date": "2026-11-24",
+      "title": "December events confirmed in Bangkok: Summit on 10 Dec, Grand Final on 11 Dec, new bronze sponsor",
+      "plain": "The PropertyGuru Asia Real Estate Summit is on 10 December 2026 and the International Luncheon and Asia Property Awards Grand Final are on 11 December, both at The Athenee Hotel in Bangkok, as part of 'PropertyGuru Week 2026'. On 24 November Sub-Zero and Wolf was named Grand Final bronze sponsor. On 3 November Japan's shortlist (8 companies, 14 categories) was announced for the luncheon.",
+      "why": "These are the last events of the 2026 awards year. Sponsors and winners are the pipeline for 2027 sales (Inference).",
+      "pages": ["sales/events-awards-and-community-selling", "company/history-timeline"],
+      "sources": [
+        { "title": "PropertyGuru Asia Real Estate Summit 2026", "publisher": "PropertyGuru Asia Real Estate Summit", "url": "https://www.asiarealestatesummit.com/", "date": "2026-11-24" },
+        { "title": "Sub-Zero and Wolf joins the 2026 PropertyGuru Asia Property Awards Grand Final as bronze sponsor", "publisher": "PropertyGuru Asia Property Awards", "url": "https://www.asiapropertyawards.com/en/sub-zero-and-wolf-joins-the-2026-propertyguru-asia-property-awards-grand-final-as-bronze-sponsor/", "date": "2026-11-24" },
+        { "title": "Japan's development and design talent shortlisted for the 2026 PropertyGuru Asia Property Awards", "publisher": "PropertyGuru Asia Property Awards", "url": "https://www.asiapropertyawards.com/en/japans-development-and-design-talent-shortlisted-for-the-2026-propertyguru-asia-property-awards/", "date": "2026-11-03" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "sales-grand-final-21st-edition-label",
+      "kind": "correction",
+      "area": "sales",
+      "countries": ["ALL"],
+      "date": "2026-11-24",
+      "title": "Grand Final label corrected: 2026 is the 21st edition of the series, not the 20th",
+      "plain": "The Oracle copied the awards site calendar, which calls the 11 December 2026 Grand Final the '20th'. The 2025 Grand Final was already the 20th, and the company's releases of 3 and 24 November call 2026 the 21st edition of the series. The events page now says 21st and flags the stale site label.",
+      "why": "Avoids mis-dating the series. Inference: the site calendar label was not updated after the 2025 event.",
+      "pages": ["sales/events-awards-and-community-selling"],
+      "sources": [
+        { "title": "Japan's development and design talent shortlisted for the 2026 PropertyGuru Asia Property Awards", "publisher": "PropertyGuru Asia Property Awards", "url": "https://www.asiapropertyawards.com/en/japans-development-and-design-talent-shortlisted-for-the-2026-propertyguru-asia-property-awards/", "date": "2026-11-03" },
+        { "title": "PropertyGuru Asia Property Awards home page (gala calendar)", "publisher": "PropertyGuru Asia Property Awards", "url": "https://www.asiapropertyawards.com/en/", "date": "2026-11-24" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "sales-malaysia-group-agent-awards-criteria",
+      "kind": "correction",
+      "area": "sales",
+      "countries": ["MY"],
+      "date": "2026-10-28",
+      "title": "Gap filled: Malaysia's Group Agent Awards 2026 are scored on platform data, no entry form",
+      "plain": "The Malaysian agent site says its 2026 Group Agent Awards need no submission. Agents are scored on listing count and quality, listing performance, views and leads, data-tool use and credit use, with leads weighing more than volume. Ten winning agencies are named, plus top agents of the year and up to five area specialists per area. The events page had not covered these criteria.",
+      "why": "Another award built from platform data, like Singapore's Best Selling Awards. It rewards agents who use PropertyGuru tools and credits, which supports the agent business model (Inference).",
+      "pages": ["sales/events-awards-and-community-selling"],
+      "sources": [
+        { "title": "PropertyGuru Group Agent Awards (criteria and 2026 winners)", "publisher": "PropertyGuru Group Malaysia", "url": "https://myagentofferings.propertygurugroup.com/agent-awards/", "date": "2026-10-28" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "product-malaysia-agent-products-help-centre",
+      "kind": "correction",
+      "area": "product",
+      "countries": ["MY"],
+      "date": "2026-10-12",
+      "title": "Gap filled: Pay Per Post, WhatsApp OTP leads and a Video Feed are live for Malaysian agents",
+      "plain": "Malaysian help-centre pages describe Pay Per Post (15 Sep 2026, per-listing product for lapsed subscribers, no refunds, no price shown), WhatsApp enquiries verified by one-time code and sent straight to the agent (18 Sep), and an app-front-page Video Feed (12 Oct) shown to a random 50% of app viewers, with all viewers expected in November. The pricing page did not cover them.",
+      "why": "These change what agents buy and what leads look like: a pay-as-you-go entry point, phone-verified leads, and a video ranking surface with no paid slots. Whether the feed reached all viewers is not confirmed.",
+      "pages": ["business/agent-products-and-pricing", "competitors/feature-matrix"],
+      "sources": [
+        { "title": "Pay Per Post (For Existing Agents)", "publisher": "PropertyGuru Group Malaysia", "url": "https://myagentofferings.propertygurugroup.com/help-centre/welcome-to-agentnet/new-products/pay-per-post-for-existing-agents/", "date": "2026-09-15" },
+        { "title": "Every Lead, Verified: WhatsApp OTP Launch", "publisher": "PropertyGuru Group Malaysia", "url": "https://myagentofferings.propertygurugroup.com/help-centre/welcome-to-agentnet/new-products/every-lead-verified-whatsapp-otp-launch/", "date": "2026-09-18" },
+        { "title": "Video Feed Launch", "publisher": "PropertyGuru Group Malaysia", "url": "https://myagentofferings.propertygurugroup.com/help-centre/welcome-to-agentnet/new-products/video-feed-launch/", "date": "2026-10-12" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "sales-malaysia-11-11-superboost-and-partners-club",
+      "kind": "new",
+      "area": "sales",
+      "countries": ["MY"],
+      "date": "2026-11-04",
+      "title": "Malaysia posts terms for a one-day 11.11 SuperBoost credit rebate and updates its Partners Club page",
+      "plain": "Terms updated on 4 November 2026 set a one-off promotion for 11 November: Universal Credits spent on SuperBoost that day are credited back on 15 December 2026 and expire 30 days later. The Partners Club page (last modified 4 November) offers Gold and Elite members co-marketing that PropertyGuru says it funds by half, a personal performance report and the Group Agent Awards.",
+      "why": "A shopping-day style promotion that pulls credit spending forward and returns credits later, so agents must spend again to use them (Inference). The rebate table is not shown on the page.",
+      "pages": ["business/agent-products-and-pricing"],
+      "sources": [
+        { "title": "Terms and Conditions (11.11 SuperBoost Deal)", "publisher": "PropertyGuru Group Malaysia", "url": "https://myagentofferings.propertygurugroup.com/help-centre/welcome-to-agentnet/payments/terms-and-conditions-1111-superboost-deal/", "date": "2026-11-04" },
+        { "title": "Partners Club", "publisher": "PropertyGuru Group Malaysia", "url": "https://myagentofferings.propertygurugroup.com/partners-club/", "date": "2026-11-04" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "engineering-careers-board-29-roles",
+      "kind": "new",
+      "area": "engineering",
+      "countries": ["VN", "MY", "SG", "TH"],
+      "date": "2026-11-24",
+      "title": "Careers board grows from 23 to 29 open roles; technology roles rise from 2 to 5",
+      "plain": "On 24 November 2026 the public Workday board listed 29 open roles (23 on 3 November): sales 12, technology 5, marketing 4, people and culture 3, product 2, finance 2, corporate management 1. Vietnam has 13 roles (45%). New technology roles are a Head of Engineering for Vietnam (about 50 engineers), an Engineering Manager (Consumer) and a Cloud & AI Security Architect. No role mentions loans, mortgages, banks or fintech.",
+      "why": "Hiring is adding engineering leadership and security around the core marketplace, with no lending signal. Inference from one board on two days; reposts reset posting ages.",
+      "pages": ["engineering/hiring-signals", "operations/operating-model-and-teams", "sales/sales-organization-and-process", "business/strategy-2025-2027", "business/fintech-and-mortgages"],
+      "sources": [
+        { "title": "PropertyGuru public careers board on Workday (29 postings)", "publisher": "PropertyGuru Group", "url": "https://propertyguru.wd105.myworkdayjobs.com/en-US/PropertyGuru/", "date": "2026-11-24" },
+        { "title": "Head of Engineering (Vietnam), posting JR100999", "publisher": "PropertyGuru Group (Workday)", "url": "https://propertyguru.wd105.myworkdayjobs.com/en-US/PropertyGuru/job/Ha-Noi/Head-of-Engineering_JR100999", "date": "2026-11-12" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "engineering-job-ad-confirms-consumer-stack",
+      "kind": "new",
+      "area": "engineering",
+      "countries": ["ALL"],
+      "date": "2026-11-12",
+      "title": "Job ad names React Native app, Next.js monorepo, Kong gateway and weekly releases",
+      "plain": "A 12 November 2026 Engineering Manager (Consumer) ad lists web on TypeScript, React and Next.js in a shared monorepo, the app on React Native, a backend-for-frontend layer behind a Kong gateway, Elasticsearch, Redis, Kubernetes with one deployment per market, and Datadog and Kibana. It says the team releases to web and app every week. The Oracle had called React Native a guess and the monorepo and release pace undisclosed.",
+      "why": "First company statement of the app framework and release pace. One cross-platform code base likely explains the shared app versions (Inference). The ad covers the Consumer tribe, not Vietnam.",
+      "pages": ["engineering/mobile-engineering", "engineering/tech-stack", "engineering/engineering-culture", "engineering/architecture-inferred"],
+      "sources": [
+        { "title": "Engineering Manager (Consumer tribe), Bengaluru, posting JR100973", "publisher": "PropertyGuru Group (Workday)", "url": "https://propertyguru.wd105.myworkdayjobs.com/en-US/PropertyGuru/job/Bengaluru/Engineering-Manager_JR100973", "date": "2026-11-12" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "engineering-cloud-ai-security-ad",
+      "kind": "new",
+      "area": "engineering",
+      "countries": ["ALL"],
+      "date": "2026-11-04",
+      "title": "Security job ad names AWS and GCP, AWS Bedrock and agentic-AI tooling such as MCP servers",
+      "plain": "A Cloud & AI Security Architect ad (Bengaluru, posted 4 November 2026) describes securing AWS and GCP estates, Kubernetes on EKS and GKE, Terraform and CloudFormation, and AI platforms including AWS Bedrock and agentic AI parts such as 'MCP servers and tool integrations'. It cites the NIST AI risk framework, OWASP's LLM top 10 and MITRE ATLAS.",
+      "why": "Shows PropertyGuru runs two clouds and is building or planning agent-style AI features that need their own security controls. Inference: the ad states aims, not what is live.",
+      "pages": ["engineering/hiring-signals", "engineering/tech-stack"],
+      "sources": [
+        { "title": "Cloud & AI Security Architect, Bengaluru, posting JR100919", "publisher": "PropertyGuru Group (Workday)", "url": "https://propertyguru.wd105.myworkdayjobs.com/en-US/PropertyGuru/job/Bengaluru/Cloud---AI-Security-Architect_JR100919", "date": "2026-11-04" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "marketing-seo-job-ad-targets-ai-search",
+      "kind": "new",
+      "area": "marketing",
+      "countries": ["VN"],
+      "date": "2026-11-12",
+      "title": "SEO job ad asks for 'Generative Engine Optimization' to win traffic from ChatGPT and Google AI mode",
+      "plain": "A Ho Chi Minh City SEO Specialist ad (12 November 2026) asks for SEO and Generative Engine Optimization (GEO) to drive organic traffic across search engines and AI platforms such as ChatGPT and Google AI mode, plus A/B tests and technical SEO with Product and Tech.",
+      "why": "PropertyGuru treats AI answer engines as a traffic channel to win, not only a threat (Inference from one ad).",
+      "pages": ["marketing/traffic-and-seo", "engineering/hiring-signals"],
+      "sources": [
+        { "title": "SEO Specialist, Ho Chi Minh City, posting JR101001", "publisher": "PropertyGuru Group (Workday)", "url": "https://propertyguru.wd105.myworkdayjobs.com/en-US/PropertyGuru/job/HCM/SEO-Specialist_JR101001", "date": "2026-11-12" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "marketing-semrush-october-2026-visits",
+      "kind": "new",
+      "area": "marketing",
+      "countries": ["SG", "MY", "TH", "VN"],
+      "date": "2026-11-11",
+      "title": "Outside estimates for October 2026: about 14 million web visits across four main sites",
+      "plain": "Semrush's public pages (updated 11 November 2026) put October 2026 visits at 4.44M for propertyguru.com.sg, 2.73M for propertyguru.com.my, 1.13M for ddproperty.com and 6M for batdongsan.com.vn, about 14.3M together. That is under half of the company's 'over 30 million' monthly seekers. Month-on-month swings of up to +252% mean the model is unstable.",
+      "why": "A rough outside check on the company claim. The gap may come from other domains, apps and different counting (Inference). Use as an order of magnitude only.",
+      "pages": ["marketing/traffic-and-seo"],
+      "sources": [
+        { "title": "propertyguru.com.sg overview, October 2026 traffic stats", "publisher": "Semrush", "url": "https://www.semrush.com/website/propertyguru.com.sg/overview/", "date": "2026-11-11" },
+        { "title": "batdongsan.com.vn overview, October 2026 traffic stats", "publisher": "Semrush", "url": "https://www.semrush.com/website/batdongsan.com.vn/overview/", "date": "2026-11-11" }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "product-app-refresh-new-look",
+      "kind": "new",
+      "area": "product",
+      "countries": ["SG", "MY", "TH"],
+      "date": "2026-11-12",
+      "title": "Consumer apps ship a 'new look' release: home banner, smoother search, new icons",
+      "plain": "On 12 November 2026 the PropertyGuru Singapore, PropertyGuru Malaysia and DDproperty Thailand iPhone apps (version 2026.11.11) added store notes that announce a new look, a home-screen banner, smoother search results, more accurate suggestions and new icons. iProperty Malaysia shipped search and icon changes. Singapore shipped again on 23 November (2026.11.19). Android apps were updated between 11 and 19 November.",
+      "why": "The first store notes in months that name real changes. Audit screenshots from before 12 November may no longer match the interface. The consumer apps also grew by about 9 MB.",
+      "pages": ["design/mobile-app-audit", "engineering/mobile-engineering", "design/audit-summary", "design/app-store-data", "company/history-timeline"],
+      "sources": [
+        { "title": "App Store: PropertyGuru Singapore, version history", "publisher": "Apple", "url": "https://apps.apple.com/sg/app/propertyguru-singapore/id482524585", "date": "2026-11-24" },
+        { "title": "iTunes lookup: PropertyGuru Malaysia (MY storefront)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=487538098&country=my", "date": "2026-11-24" },
+        { "title": "Google Play: PropertyGuru Singapore", "publisher": "Google", "url": "https://play.google.com/store/apps/details?id=com.allproperty.android.consumer.sg&hl=en&gl=sg", "date": "2026-11-24" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "product-batdongsan-app-3-169-0",
+      "kind": "update",
+      "area": "product",
+      "countries": ["VN"],
+      "date": "2026-11-19",
+      "title": "Batdongsan app moves from 3.165.0 to 3.169.0 in 19 days; iOS rating 4.06 to 4.05",
+      "plain": "Batdongsan's iPhone app shipped 3.166.0 (6 Nov), 3.167.0 (7 Nov), 3.168.0 (12 Nov) and 3.169.0 (19 Nov). Its iOS rating is 4.05 from 1,565 ratings (4.06 from 1,547 on 2 Nov). The Android app is also on 3.169.0 (19 Nov), rated 3.64 from 1,154 ratings (3.59 from 1,138).",
+      "why": "Vietnam ships on its own, faster track. The Oracle's 'version 3.165.0' was out of date.",
+      "pages": ["design/mobile-app-audit", "engineering/mobile-engineering", "engineering/architecture-inferred", "design/voice-of-customer", "marketing/marketing-metrics", "design/app-store-data"],
+      "sources": [
+        { "title": "iTunes lookup: Batdongsan (VN storefront)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=866492094&country=vn", "date": "2026-11-24" },
+        { "title": "Google Play: Batdongsan", "publisher": "Google", "url": "https://play.google.com/store/apps/details?id=vn.com.batdongsan&hl=en&gl=vn", "date": "2026-11-24" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "product-play-ratings-small-moves",
+      "kind": "update",
+      "area": "product",
+      "countries": ["SG", "MY"],
+      "date": "2026-11-24",
+      "title": "Google Play rating for PropertyGuru Singapore slips 2.75 to 2.70, Malaysia 3.66 to 3.61",
+      "plain": "On 24 November 2026 the Singapore-view Google Play rating for PropertyGuru Singapore was 2.70 from 6,293 ratings (2.75 from 6,292 on 3 November). The Malaysia app showed 3.61 from 5,991 (3.66 from 5,992). The US view of the Singapore app is unchanged at 3.86. iOS ratings for Singapore (3.79), Malaysia (4.18) and Thailand (4.12) did not change.",
+      "why": "Play averages move with viewer country and over time, so a 0.05 shift is small. The Singapore Android score remains the lowest of any consumer app in the family.",
+      "pages": ["design/mobile-app-audit", "engineering/mobile-engineering", "design/voice-of-customer", "design/app-store-data"],
+      "sources": [
+        { "title": "Google Play: PropertyGuru Singapore (gl=sg)", "publisher": "Google", "url": "https://play.google.com/store/apps/details?id=com.allproperty.android.consumer.sg&hl=en&gl=sg", "date": "2026-11-24" },
+        { "title": "Google Play: PropertyGuru Singapore (gl=us)", "publisher": "Google", "url": "https://play.google.com/store/apps/details?id=com.allproperty.android.consumer.sg&hl=en&gl=us", "date": "2026-11-24" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "product-catalogue-iproperty-rating-storefront",
+      "kind": "correction",
+      "area": "product",
+      "countries": ["MY"],
+      "date": "2026-11-24",
+      "title": "iProperty Malaysia app rating corrected to the home storefront: 4.49 from 1,364 ratings",
+      "plain": "The product catalogue showed iProperty Malaysia at 4.56 from 89 ratings. That is what Apple's Singapore storefront shows for the same app. The Malaysian storefront, used for the other apps and on the mobile audit page, shows 4.49 from 1,364 ratings. The table now uses the Malaysian figure.",
+      "why": "Keeps the app ratings comparable across pages.",
+      "pages": ["business/product-catalogue"],
+      "sources": [
+        { "title": "iTunes lookup: iProperty Malaysia (MY storefront)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=366785142&country=my", "date": "2026-11-24" },
+        { "title": "iTunes lookup: iProperty Malaysia (SG storefront)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=366785142&country=sg", "date": "2026-11-24" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "product-batdongsan-video-listings",
+      "kind": "correction",
+      "area": "product",
+      "countries": ["VN"],
+      "date": "2026-05-01",
+      "title": "Gap filled: Batdongsan launched video listings with a 'Video Zone' in May 2026",
+      "plain": "Batdongsan.com.vn launched video listings ('Tin đăng Video') from May 2026. Listings with video rank higher and appear in a Video Zone. A June 2026 article, which appears to be sponsored, also quotes the platform's own figures of over 7 million regular users and 70.5 million page views a month. The product catalogue had not listed the feature.",
+      "why": "One more trust and engagement lever for Vietnam after price history, verified listings and the land map. Treat the usage figures as company claims.",
+      "pages": ["business/product-catalogue"],
+      "sources": [
+        { "title": "Nền tảng công nghệ BĐS hàng đầu đưa người dùng 'đi xem nhà' với 'Tin video'", "publisher": "Tuổi Trẻ", "url": "https://tuoitre.vn/nen-tang-cong-nghe-bds-hang-dau-dua-nguoi-dung-di-xem-nha-voi-tin-video-100260629103018456.htm", "date": "2026-06-30" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "company-rumah-closure-date-wording",
+      "kind": "correction",
+      "area": "company",
+      "countries": ["ID"],
+      "date": "2026-11-24",
+      "title": "Rumah.com closing date made consistent: last day 30 Nov 2023, site off from 1 Dec 2023",
+      "plain": "Pages said Rumah.com closed on 30 November 2023, and one cross-country page said 1 December 2023. Both fit the sources: the CEO's 21 August 2023 message says service runs until 30 November, and the Rumah.com farewell page says it stops 'from 1 December 2023'. The company pages now say last day of service 30 November, site off from 1 December.",
+      "why": "One date across the site. The Indonesia country page still says it 'stopped operating on 1 December 2023' (see follow-ups).",
+      "pages": ["company/brands-and-markets", "countries/indonesia"],
+      "sources": [
+        { "title": "A message from Group CEO and Managing Director Hari V. Krishnan", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/a-message-from-group-ceo-and-managing-director-hari-v-krishnan/", "date": "2023-08-21" },
+        { "title": "Ucapan selamat tinggal dari Rumah.com (farewell page)", "publisher": "Rumah.com", "url": "https://www.rumah.com/", "date": "2026-11-24" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "operations-singapore-hq-twenty-anson",
+      "kind": "correction",
+      "area": "operations",
+      "countries": ["SG"],
+      "date": "2026-07-06",
+      "title": "Operating-model page corrected: Singapore head office is Twenty Anson, not Paya Lebar Quarter",
+      "plain": "The operating-model page described the Singapore head office as Paya Lebar Quarter, taken from the FY2023 filing. Other Oracle pages and the group contact page show the team moved to 20 Anson Road, Twenty Anson, in July 2026. The page now gives both, with the move dated.",
+      "why": "Removes a contradiction between pages.",
+      "pages": ["operations/operating-model-and-teams"],
+      "sources": [
+        { "title": "Contact us (PropertyGuru Pte. Ltd., 20 Anson Road #04-01, Twenty Anson)", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/contact-us/", "date": "2026-11-24" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "company-siapkpr-awards-partner-lead",
+      "kind": "new",
+      "area": "company",
+      "countries": ["ID"],
+      "date": "2026-11-13",
+      "title": "Indonesia awards name SiapKPR, a mortgage-readiness start-up, as official partner",
+      "plain": "PropertyGuru's 13 November release lists SiapKPR as an official partner of the Indonesia awards and puts the chief executive of Loan Market Indonesia on the judging panel. SiapKPR says it helps buyers who do not yet qualify for a mortgage (KPR) through rent-to-own (6 to 12 months) and save-to-own (3 to 6 months) paths, with Bank BSN named for savings. No product link to PropertyGuru listings was found.",
+      "why": "A small sign of mortgage-adjacent partners in Indonesia, where PropertyGuru has no portal. Inference: event-level only, not a lending launch.",
+      "pages": ["business/fintech-and-mortgages", "sales/events-awards-and-community-selling", "lending/indonesia-mortgage-market-and-lenders"],
+      "sources": [
+        { "title": "The 12th PropertyGuru Indonesia Property Awards reveals the islands' most excellent developers and projects", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/the-12th-propertyguru-indonesia-property-awards-reveals-the-islands-most-excellent-developers-and-projects/", "date": "2026-11-13" },
+        { "title": "SiapKPR: Siapkan Dirimu, Bisa KPR", "publisher": "SiapKPR", "url": "https://www.siapkpr.com/", "date": "2026-11-24" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "company-boilerplate-figures-nov-2026",
+      "kind": "new",
+      "area": "company",
+      "countries": [],
+      "date": "2026-11-13",
+      "title": "Company blurbs disagree: newsroom says over 30 million seekers, job ads still say over 32 million",
+      "plain": "The 13 November 2026 newsroom boilerplate says over 30 million property seekers a month and close to 2 million listings (2025 data, 19 years since launch). The company's November job ads still say over 32 million seekers, 50,000 agents, more than 2.1 million listings and 18 years. The careers page still says 1,100+ staff.",
+      "why": "Headline figures are marketing text that is not kept in step across channels. Quote the dated newsroom version and say which one you use.",
+      "pages": ["company/at-a-glance", "company/myths-and-surprises", "marketing/traffic-and-seo", "engineering/hiring-signals"],
+      "sources": [
+        { "title": "The 12th PropertyGuru Indonesia Property Awards reveals the islands' most excellent developers and projects (About PropertyGuru Group)", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/the-12th-propertyguru-indonesia-property-awards-reveals-the-islands-most-excellent-developers-and-projects/", "date": "2026-11-13" },
+        { "title": "Head of Engineering (Vietnam), posting JR100999", "publisher": "PropertyGuru Group (Workday)", "url": "https://propertyguru.wd105.myworkdayjobs.com/en-US/PropertyGuru/job/Ha-Noi/Head-of-Engineering_JR100999", "date": "2026-11-12" }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "unchanged": [
+    { "item": "Group newsroom: the 13 November Indonesia awards release is the only item published after 3 November; no layoffs, reorganisation, ownership or office news", "checked": "2026-11-24", "source": { "title": "PropertyGuru Group newsroom and newsroom sitemap", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/", "date": "2026-11-13" } },
+    { "item": "Leaders page still lists the same people: CEO Lewis Ng, CFO Joe Dische, CMO Disha Goenka Das, CPTO Yi-Wei Ang, People head Ruth Kerr, and managing directors Lu Yao (Singapore), Vic Sithasanan (Malaysia) and Duong Bach (Vietnam)", "checked": "2026-11-24", "source": { "title": "About us: Our Leadership", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/about-us/", "date": "2026-11-16" } },
+    { "item": "Careers page still says '1,100+ Gurus from 30 nationalities'", "checked": "2026-11-24", "source": { "title": "Careers", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/careers/", "date": "2026-11-24" } },
+    { "item": "The newest CEO appearance on the group newsroom is still the Economic Times Future Singapore keynote (28 September 2026); web searches found no newer interview", "checked": "2026-11-24", "source": { "title": "Lewis Ng, CEO, on Building Organisations Where AI Works for Humans and Business Wins (newsroom listing)", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/", "date": "2026-09-28" } },
+    { "item": "PropertyGuru is still private with no SEC filings since February 2025 (a Form 15-12G deregistration on 23 December 2024; later items are holders' Schedule 13G/A forms)", "checked": "2026-11-24", "source": { "title": "EDGAR submissions for PropertyGuru Group Ltd (CIK 1873331)", "publisher": "U.S. Securities and Exchange Commission", "url": "https://data.sec.gov/submissions/CIK0001873331.json", "date": "2026-11-24" } },
+    { "item": "Singapore's registered property agents are still 36,816 and agencies 997 as at 1 January 2026 (CEA page last updated 16 January 2026)", "checked": "2026-11-24", "source": { "title": "Industry statistics", "publisher": "Council for Estate Agencies", "url": "https://www.cea.gov.sg/about-cea/newsroom-publications/industry-statistics/", "date": "2026-01-16" } },
+    { "item": "Malaysian agent package prices are unchanged: Bronze RM4,317.84, Silver RM6,737.04, Gold RM12,029.04 and Elite RM21,479.04 a year", "checked": "2026-11-24", "source": { "title": "Agent Packages", "publisher": "PropertyGuru Group Malaysia", "url": "https://myagentofferings.propertygurugroup.com/packages/", "date": "2026-11-24" } },
+    { "item": "iOS ratings are unchanged to two decimals for PropertyGuru Singapore (3.79), Malaysia (4.18), DDproperty Thailand (4.12), iProperty Malaysia (4.49) and the three AgentNet apps", "checked": "2026-11-24", "source": { "title": "iTunes lookup: PropertyGuru Singapore (SG storefront)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=482524585&country=sg", "date": "2026-11-24" } },
+    { "item": "No EQT or BPEA announcement naming PropertyGuru found; the only EQT fund news in the period is the BPEA Fund IX final close at US$15.6 billion, announced on 21 April 2026, a separate and newer fund", "checked": "2026-11-24", "source": { "title": "EQT raises Asia Pacific's largest private equity fund, closing BPEA IX at USD 15.6 billion", "publisher": "PR Newswire APAC", "url": "https://en.prnasia.com/releases/apac/eqt-raises-asia-pacific-s-largest-private-equity-fund-closing-bpea-ix-at-usd-15-6-billion-in-total-commitments-529886.shtml", "date": "2026-04-21" } },
+    { "item": "Awards calendar dates for the other countries are unchanged: Philippines 20 Aug, Australia 4 Sep, Thailand 18 Sep, Malaysia 2 Oct, Vietnam 16 Oct, Singapore 30 Oct; only Indonesia (13 Nov) and the December events fall after 3 November", "checked": "2026-11-24", "source": { "title": "PropertyGuru Asia Property Awards home page (gala calendar)", "publisher": "PropertyGuru Asia Property Awards", "url": "https://www.asiapropertyawards.com/en/", "date": "2026-11-24" } }
+  ],
+  "notConfirmed": [
+    { "item": "Text of the Tech in Asia interview with Lewis Ng (23 September 2026)", "why": "The page returns 403 to automation, so only search snippets were seen and the interview is not used as evidence" },
+    { "item": "Similarweb traffic for propertyguru.com.sg in October 2026 (a search snippet shows rank 10,453 and +2.27%)", "why": "The Similarweb page could not be opened, so the snippet is a lead only and is not used" },
+    { "item": "Whether the Malaysian app Video Feed reached all app viewers in November", "why": "The help page (12 October) says 50% of viewers from 12 October and all viewers 'in November'; no later confirmation found" },
+    { "item": "Singapore agent package prices (a secondary article says Bronze S$2,161 in September 2026)", "why": "The Singapore agent site returns 403 to automation; Wayback has no 2026 copy that could be checked" },
+    { "item": "Whether store screenshots and the live app interface now show the 12 November 'new look'", "why": "Screenshots and the installed app were not re-checked; only store notes, versions and sizes were" },
+    { "item": "The price of Pay Per Post and the rebate table of the 11.11 SuperBoost deal", "why": "Neither help page states an amount" },
+    { "item": "REA Group disclosures about any PropertyGuru holding", "why": "REA's 8 October 2026 AGM results were found only as a search snippet listing other investments, and could not be opened; REA sold its stake in the 2024 take-private" },
+    { "item": "Which Account Manager role left the careers board between 3 and 24 November", "why": "The 3 November list was not saved as job identifiers, so the third removed role (after the Junior Art Director and Strategic Project Specialist roles) is inferred from counts" }
+  ],
+  "followUps": [
+    { "page": "countries/indonesia", "what": "Line 'it stopped operating on 1 December 2023' should read: last day of service 30 November 2023 (CEO message, 21 Aug 2023); the Rumah.com farewell page says it stops 'from 1 December 2023'." },
+    { "page": "competitors/where-competitors-win", "what": "PropertyGuru Singapore iOS ratings count is now 4,253 (rating 3.79 unchanged); Malaysia 1,251; iProperty Malaysia 1,364 (4.49); read 24 Nov 2026." },
+    { "page": "competitors/singapore-competitors", "what": "The comparison '4,251 ratings for PropertyGuru Singapore' is now 4,253 on the iOS App Store (24 Nov 2026)." },
+    { "page": "competitors/malaysia-competitors", "what": "App-store counts for iProperty Malaysia (1,364) and PropertyGuru Malaysia (1,251) changed slightly on 24 Nov 2026." },
+    { "page": "start/executive-summary", "what": "Line 'averages 3.79 stars from 4,251 ratings' is now 4,253 ratings; also optionally add the 12 Nov 'new look' app release and the 29-role careers board." },
+    { "page": "competitors/feature-matrix", "what": "Add video surfaces: Batdongsan video listings with a Video Zone (May 2026) and the PropertyGuru and iProperty Malaysia app Video Feed (12 Oct 2026, rollout to all viewers expected in November)." },
+    { "page": "lending/indonesia-mortgage-market-and-lenders", "what": "Lead: SiapKPR, a KPR-readiness platform (rent-to-own and save-to-own, Bank BSN named), is 'official partner' of PropertyGuru's 13 Nov 2026 Indonesia awards; Loan Market Indonesia's chief executive sat on the judging panel." },
+    { "page": "lending/personas-and-loans", "what": "Footnotes 64 and 66 date the Product Design Manager and Lead Data Analyst postings 2026-10-22 and 2026-10-29. Workday resets the posting date on repost; on 24 Nov both showed 2026-11-16." }
+  ]
+}

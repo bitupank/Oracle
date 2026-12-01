@@ -1,0 +1,5 @@
+{
+  "type": "commonjs",
+  "private": true,
+  "description": "Browser and Node shared modules (UMD). Marked CommonJS so Node can require() them; the browser loads them as classic scripts."
+}

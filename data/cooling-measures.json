@@ -1,0 +1,990 @@
+{
+  "asOf": "2026-11",
+  "measures": [
+    {
+      "date": "2009-01-22",
+      "measure": "Budget 2009 developer assistance",
+      "category": "supply",
+      "direction": "loosen",
+      "summary": "During the downturn the Government gave developers more flexibility: one extra year to finish projects, up to four years to sell units, and property tax deferral on land under development. A market-support package, not a cooling step.",
+      "values": {
+        "example": "Four measures ran 22 Jan 2009 to 21 Jan 2010; tax deferral ran to 21 Jan 2011. MAS later said they would not be extended (Sep 2009)."
+      },
+      "source": {
+        "title": "Assistance Measures For The Property Market In The Economic Slowdown",
+        "publisher": "Ministry of Finance (Singapore)",
+        "url": "https://www.mof.gov.sg/news-resources/newsroom/assistance-measures-for-the-property-market-in-the-economic-slowdown/",
+        "date": "2009-01-22"
+      }
+    },
+    {
+      "date": "2009-09-14",
+      "measure": "Interest absorption and interest-only loans removed",
+      "category": "other",
+      "direction": "tighten",
+      "summary": "MAS banned interest absorption schemes and interest-only housing loans with immediate effect. The Government also reinstated the Confirmed List of land sites for 1H2010 and let the January 2009 developer relief lapse.",
+      "values": {
+        "example": "Developers sold 10,017 uncompleted units in Jan-Jul 2009, against 4,260 in all of 2008 (MAS release)."
+      },
+      "source": {
+        "title": "Measures to Ensure a Stable and Sustainable Property Market (joint press release)",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2009/measures-to-ensure-a-stable-and-sustainable-property-market",
+        "date": "2009-09-14"
+      }
+    },
+    {
+      "date": "2010-02-20",
+      "measure": "Seller's Stamp Duty introduced",
+      "category": "SSD",
+      "direction": "tighten",
+      "summary": "First Seller's Stamp Duty: residential property bought on or after 20 Feb 2010 and sold within one year pays 1%, 2% and 3% by price band. HDB flats were excluded because of their minimum occupation period.",
+      "values": {
+        "example": "Holding period: up to 1 year. MAS said the Sep 2009 measures had helped cool the market, but it was heating up again (Jan 2010 demand tripled from Dec 2009)."
+      },
+      "source": {
+        "title": "Measures To Ensure a Stable and Sustainable Property Market",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2010/measures-to-ensure-a-stable-and-sustainable-property-market",
+        "date": "2010-02-19"
+      }
+    },
+    {
+      "date": "2010-02-20",
+      "measure": "LTV limit cut to 80%",
+      "category": "LTV",
+      "direction": "tighten",
+      "summary": "Maximum loan-to-value for all housing loans from MAS-regulated lenders cut from 90% to 80%, covering private homes, ECs and HDB flats. HDB's own loans for HDB flats stayed at a 90% cap.",
+      "values": {
+        "example": "LTV 90% to 80%."
+      },
+      "source": {
+        "title": "Measures To Ensure a Stable and Sustainable Property Market",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2010/measures-to-ensure-a-stable-and-sustainable-property-market",
+        "date": "2010-02-19"
+      }
+    },
+    {
+      "date": "2010-08-30",
+      "measure": "SSD holding period extended to 3 years",
+      "category": "SSD",
+      "direction": "tighten",
+      "summary": "Seller's Stamp Duty extended from one to three years: full rate in year one, two-thirds in year two, one-third in year three. Private prices had risen 11% in 1H2010 and passed the 2Q1996 peak.",
+      "values": {
+        "example": "Full rate was 1% / 2% / 3% by price band."
+      },
+      "source": {
+        "title": "Joint Press Release on Measures to Maintain a Stable and Sustainable Property Market",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2010/measures-to-maintain-a-stable-and-sustainable-property-market",
+        "date": "2010-08-30"
+      }
+    },
+    {
+      "date": "2010-08-30",
+      "measure": "LTV 70% and 10% minimum cash for buyers with an existing loan",
+      "category": "LTV",
+      "direction": "tighten",
+      "summary": "For buyers with one or more outstanding housing loans, the LTV limit fell from 80% to 70% and minimum cash rose from 5% to 10% of valuation. Buyers with no existing loan kept 80%.",
+      "values": {
+        "example": "LTV 80% to 70%; minimum cash 5% to 10% (existing-loan borrowers)."
+      },
+      "source": {
+        "title": "Joint Press Release on Measures to Maintain a Stable and Sustainable Property Market",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2010/measures-to-maintain-a-stable-and-sustainable-property-market",
+        "date": "2010-08-30"
+      }
+    },
+    {
+      "date": "2011-01-14",
+      "measure": "SSD raised to 16/12/8/4% over four years",
+      "category": "SSD",
+      "direction": "tighten",
+      "summary": "SSD became a flat share of the price: 16%, 12%, 8% and 4% if sold in years one to four, for homes bought on or after 14 Jan 2011. It applies even if the property is sold at a loss.",
+      "values": {
+        "example": "Announced 13 Jan 2011; effective 14 Jan 2011."
+      },
+      "source": {
+        "title": "Measures to Maintain a Stable and Sustainable Property Market",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2011/measures-to-maintain-a-stable-and-sustainable-property-market",
+        "date": "2011-01-13"
+      }
+    },
+    {
+      "date": "2011-01-14",
+      "measure": "LTV cut for companies and multi-loan buyers",
+      "category": "LTV",
+      "direction": "tighten",
+      "summary": "LTV limit set at 50% for buyers that are not individuals (companies, trusts, funds) and cut from 70% to 60% for individuals who already have housing loans.",
+      "values": {
+        "example": "Non-individuals 50%; individuals with outstanding loans 70% to 60%."
+      },
+      "source": {
+        "title": "Measures to Maintain a Stable and Sustainable Property Market",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2011/measures-to-maintain-a-stable-and-sustainable-property-market",
+        "date": "2011-01-13"
+      }
+    },
+    {
+      "date": "2011-12-08",
+      "measure": "Additional Buyer's Stamp Duty (ABSD) introduced",
+      "category": "ABSD",
+      "direction": "tighten",
+      "summary": "New ABSD on top of BSD: 10% for foreigners and companies; 3% for PRs buying a second or later home and citizens buying a third or later home. Foreign buyers were 19% of private purchases in 2H2011.",
+      "values": {
+        "example": "Announced 7 Dec 2011; effective 8 Dec 2011. Citizens' first and second homes were not affected."
+      },
+      "source": {
+        "title": "Additional Buyer's Stamp Duty for a Stable and Sustainable Property Market",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2011/absd-for-a-stable-and-sustainable-property-market",
+        "date": "2011-12-07"
+      }
+    },
+    {
+      "date": "2012-10-06",
+      "measure": "35-year loan tenure cap and lower LTV for long loans",
+      "category": "LTV",
+      "direction": "tighten",
+      "summary": "Maximum tenure of new residential property loans capped at 35 years. Loans over 30 years, or running past age 65, face lower LTV: 60% with no other loan, 40% with one or more.",
+      "values": {
+        "example": "Average new-loan tenure had risen from 25 to 29 years; over 45% of new loans exceeded 30 years (MAS, Oct 2012). Companies' LTV cut from 50% to 40%."
+      },
+      "source": {
+        "title": "MAS Restricts Loan Tenure for Residential Properties",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2012/mas-restricts-loan-tenure-for-residential-properties",
+        "date": "2012-10-06"
+      }
+    },
+    {
+      "date": "2013-01-12",
+      "measure": "ABSD raised 5 to 7 points; extended to PR first homes and citizen second homes",
+      "category": "ABSD",
+      "direction": "tighten",
+      "summary": "ABSD raised by 5 to 7 percentage points across the board. PRs buying a first home and citizens buying a second home started paying ABSD. Cash down payment for second loans rose from 10% to 25%.",
+      "values": {
+        "example": "Foreigners went from 10% to 15%; the Government called the new ABSD and loan rules temporary, to be reviewed (MAS, Jan 2013)."
+      },
+      "source": {
+        "title": "Additional Measures To Ensure A Stable And Sustainable Property Market",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2013/additional-measures-to-ensure-a-stable-and-sustainable-property-market",
+        "date": "2013-01-12"
+      }
+    },
+    {
+      "date": "2013-01-12",
+      "measure": "Mortgage Servicing Ratio cap for HDB flat loans",
+      "category": "MSR",
+      "direction": "tighten",
+      "summary": "MAS capped the mortgage servicing ratio at 30% of gross monthly income for lender loans on HDB flats; HDB's own cap fell from 40% to 35%. PRs buying private property must sell their HDB flat within six months.",
+      "values": {
+        "example": "MSR cap 30% (lenders). HDB's own loan cap 40% to 35% at the time; HDB now states 30% (HDB loan page)."
+      },
+      "source": {
+        "title": "Additional Measures To Ensure A Stable And Sustainable Property Market",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2013/additional-measures-to-ensure-a-stable-and-sustainable-property-market",
+        "date": "2013-01-12"
+      }
+    },
+    {
+      "date": "2013-06-29",
+      "measure": "Total Debt Servicing Ratio (TDSR) introduced at 60%",
+      "category": "TDSR",
+      "direction": "tighten",
+      "summary": "MAS required lenders to count all of a borrower's monthly debt against income for any property loan to an individual. Loans above a 60% TDSR were treated as imprudent. Variable income and rental income took a 30% haircut.",
+      "values": {
+        "example": "Documented effect: URA price index fell about 0.9% in 4Q2013, the first fall since 1Q2012; developer sales fell 30% in 2013 (CNBC citing URA and Barclays, 24 Jan 2014). JLL cites 0.8%."
+      },
+      "source": {
+        "title": "MAS Introduces Debt Servicing Framework for Property Loans",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2013/mas-introduces-debt-servicing-framework-for-property-loans",
+        "date": "2013-06-29"
+      }
+    },
+    {
+      "date": "2017-03-11",
+      "measure": "SSD shortened to three years, rates cut four points",
+      "category": "SSD",
+      "direction": "loosen",
+      "summary": "First easing of the stamp duties: SSD holding period cut from four to three years and rates lowered four points to 12%, 8% and 4%, for homes bought from 11 Mar 2017. ABSD and LTV were kept.",
+      "values": {
+        "example": "MAS later noted prices began rising again in 3Q2017 after nearly four years of decline (Jul 2018 release)."
+      },
+      "source": {
+        "title": "Joint Press Release on Measures Relating to Residential Property",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2017/joint-press-release-on-measures-relating-to-residential-property",
+        "date": "2017-03-10"
+      }
+    },
+    {
+      "date": "2017-03-11",
+      "measure": "TDSR no longer applied to low-LTV equity withdrawal loans",
+      "category": "TDSR",
+      "direction": "loosen",
+      "summary": "MAS stopped applying the TDSR framework to mortgage equity withdrawal loans with LTV of 50% or below, to let retirees borrow against their homes for cash.",
+      "values": {
+        "example": "Same release also extended stamp duty to transfers of equity in residential property-holding entities."
+      },
+      "source": {
+        "title": "Joint Press Release on Measures Relating to Residential Property",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2017/joint-press-release-on-measures-relating-to-residential-property",
+        "date": "2017-03-10"
+      }
+    },
+    {
+      "date": "2018-07-06",
+      "measure": "ABSD raised again",
+      "category": "ABSD",
+      "direction": "tighten",
+      "summary": "ABSD up 5 points for most individuals (citizen second home 12%, third 15%; PR second or later 15%; foreigners 20%) and 10 points for entities (25%). Developers pay an extra 5% that cannot be remitted.",
+      "values": {
+        "example": "Private prices had risen 9.1% in the year to mid-2018 (MAS). Citizens' and PRs' first-home rates stayed 0% and 5%."
+      },
+      "source": {
+        "title": "Raising Additional Buyer's Stamp Duty Rates and Tightening Loan-to-Value Limits to Promote a Stable and Sustainable Property Market",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2018/raising-additional-buyers-stamp-duty-rates-and-tightening-loan-to-value-limits",
+        "date": "2018-07-06"
+      }
+    },
+    {
+      "date": "2018-07-06",
+      "measure": "LTV limits cut by 5 points",
+      "category": "LTV",
+      "direction": "tighten",
+      "summary": "Lender LTV limits cut 5 points: 75% first loan, 45% second, 35% third or later (55%, 25%, 15% for long tenures). Minimum cash: 5% on a first loan, 25% on later loans. HDB loans were not changed.",
+      "values": {
+        "example": "Correlation only: URA prices rose 2.7% in 2019 after 7.9% in 2018; units sold fell 13.5% to 19,150 in 2019 (ST, 23 Jan 2020)."
+      },
+      "source": {
+        "title": "Raising Additional Buyer's Stamp Duty Rates and Tightening Loan-to-Value Limits to Promote a Stable and Sustainable Property Market",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2018/raising-additional-buyers-stamp-duty-rates-and-tightening-loan-to-value-limits",
+        "date": "2018-07-06"
+      }
+    },
+    {
+      "date": "2020-03-31",
+      "measure": "COVID-19 mortgage deferral relief",
+      "category": "other",
+      "direction": "loosen",
+      "summary": "A MAS and banking-industry package let individuals defer residential property loan principal, or principal and interest, until 31 Dec 2020. Lenders approved requests if the borrower was not more than 90 days in arrears.",
+      "values": {
+        "example": "Interest accrued only on deferred principal; applications opened 6 Apr 2020."
+      },
+      "source": {
+        "title": "MAS and financial industry announce measures to support individuals and SMEs affected by Covid-19 pandemic",
+        "publisher": "Allen & Gledhill (law firm legal bulletin)",
+        "url": "https://www.allenandgledhill.com/perspectives/publications/bulletins-singapore/legal-bulletin/mas-and-financial-industry-announce-measures-to-support-individuals-and-smes-affected-by-covid-19-pandemic/",
+        "date": "2020-04-02"
+      }
+    },
+    {
+      "date": "2020-05-06",
+      "measure": "COVID-19 relief for developers and ABSD refund window",
+      "category": "ABSD",
+      "direction": "loosen",
+      "summary": "Project completion deadlines for eligible developments were extended six months. Married Singaporean couples got one year, not six months, to sell a first home and qualify for an ABSD refund on a second.",
+      "values": {
+        "example": "Land bought on or before 1 Jun 2020 with timelines expiring on or after 1 Feb 2020 qualified automatically."
+      },
+      "source": {
+        "title": "Temporary relief measures for property developers, home-buyers of projects disrupted by Covid-19",
+        "publisher": "The Straits Times",
+        "url": "https://www.straitstimes.com/business/temporary-relief-measures-for-property-developers-home-buyers-of-projects-disrupted-by",
+        "date": "2020-05-06"
+      }
+    },
+    {
+      "date": "2020-10-08",
+      "measure": "Second COVID-19 developer relief extension",
+      "category": "ABSD",
+      "direction": "loosen",
+      "summary": "Completion deadlines extended a further six months. Developers under the ABSD remission rules got three years to start building and licensed developers six years to complete; the deadline to sell all units was not extended.",
+      "values": {
+        "example": "Qualifying conditions matched the 6 May 2020 package."
+      },
+      "source": {
+        "title": "Temporary relief measures for property developers of projects disrupted by Covid-19 extended",
+        "publisher": "The Straits Times",
+        "url": "https://www.straitstimes.com/singapore/housing/temporary-relief-measures-for-property-developers-of-projects-disrupted-by-covid",
+        "date": "2020-10-08"
+      }
+    },
+    {
+      "date": "2021-12-16",
+      "measure": "ABSD raised (citizens, PRs, foreigners, entities)",
+      "category": "ABSD",
+      "direction": "tighten",
+      "summary": "Citizen second home 17%, third or later 25%; PR second home 25%, third or later 30%; foreigners 30%; entities and developers 35%. First-home rates unchanged (citizens 0%, PRs 5%).",
+      "values": {
+        "example": "Government cited private prices up about 9% and HDB resale up about 15% since 1Q2020. The Apr 2023 release said this package and Sep 2022 had a moderating effect; URA: prices +8.6% in 2022."
+      },
+      "source": {
+        "title": "Measures To Cool The Property Market",
+        "publisher": "Monetary Authority of Singapore (joint MOF, MND, MAS release)",
+        "url": "https://www.mas.gov.sg/news/media-releases/2021/measures-to-cool-the-property-market",
+        "date": "2021-12-15"
+      }
+    },
+    {
+      "date": "2021-12-16",
+      "measure": "TDSR threshold lowered from 60% to 55%",
+      "category": "TDSR",
+      "direction": "tighten",
+      "summary": "TDSR threshold cut 5 points to 55% of gross monthly income for loans where the option to purchase was granted on or after 16 Dec 2021. Existing borrowers refinancing were not affected.",
+      "values": {
+        "example": "TDSR 60% to 55%."
+      },
+      "source": {
+        "title": "Measures To Cool The Property Market",
+        "publisher": "Monetary Authority of Singapore (joint MOF, MND, MAS release)",
+        "url": "https://www.mas.gov.sg/news/media-releases/2021/measures-to-cool-the-property-market",
+        "date": "2021-12-15"
+      }
+    },
+    {
+      "date": "2021-12-16",
+      "measure": "HDB loan LTV cut from 90% to 85%",
+      "category": "HDB",
+      "direction": "tighten",
+      "summary": "LTV limit for HDB's own housing loans cut 5 points to 85%. The Government also said it would increase public and private housing supply. Lender loans for HDB flats stayed at 75%.",
+      "values": {
+        "example": "HDB loan LTV 90% to 85%."
+      },
+      "source": {
+        "title": "Measures To Cool The Property Market",
+        "publisher": "Monetary Authority of Singapore (joint MOF, MND, MAS release)",
+        "url": "https://www.mas.gov.sg/news/media-releases/2021/measures-to-cool-the-property-market",
+        "date": "2021-12-15"
+      }
+    },
+    {
+      "date": "2022-02-18",
+      "measure": "Property tax rates raised (Budget 2022)",
+      "category": "other",
+      "direction": "tighten",
+      "summary": "Annual property tax on non-owner-occupied homes rose to 12%-36% (from 10%-20%), and on high-value owner-occupied homes to 6%-32% above S$30,000 annual value. Phased in over 2023 and 2024.",
+      "values": {
+        "example": "Owner-occupied homes with annual value of S$30,000 or less were not affected."
+      },
+      "source": {
+        "title": "Budget 2022: Tax rates for residential properties to be raised, as Singapore adjusts wealth taxes",
+        "publisher": "The Straits Times",
+        "url": "https://www.straitstimes.com/singapore/budget-2022-tax-rates-for-residential-properties-to-be-raised-as-singapore-adjusts-wealth-taxes",
+        "date": "2022-02-18"
+      }
+    },
+    {
+      "date": "2022-05-09",
+      "measure": "ABSD on transfers into living trusts",
+      "category": "ABSD",
+      "direction": "tighten",
+      "summary": "Transfers of residential property into a living trust became subject to the same ABSD rate as entities (35% then, 65% from 27 Apr 2023). A partial refund is possible where the beneficiaries are identifiable individuals.",
+      "values": {
+        "example": "Trustee ABSD 35% (9 May 2022 to 26 Apr 2023); 65% from 27 Apr 2023."
+      },
+      "source": {
+        "title": "Additional Buyer's Stamp Duty (ABSD)",
+        "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+        "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer's-stamp-duty-(absd)",
+        "date": "2026-11-03 (page accessed; no publication date shown)"
+      }
+    },
+    {
+      "date": "2022-09-30",
+      "measure": "TDSR and MSR interest-rate floor raised to 4%",
+      "category": "TDSR",
+      "direction": "tighten",
+      "summary": "Lenders must test residential loans at the higher of a 4% floor (up from 3.5%) or the loan's highest later rate. The same floor feeds the MSR, so the same income supports a smaller loan.",
+      "values": {
+        "example": "Residential floor 3.5% to 4%; non-residential 4.5% to 5%."
+      },
+      "source": {
+        "title": "Measures to Promote Sustainable Conditions in the Property Market by Ensuring Prudent Borrowing and Moderating Demand",
+        "publisher": "Monetary Authority of Singapore (joint MAS-MND-HDB release)",
+        "url": "https://www.mas.gov.sg/news/media-releases/2022/measures-to-promote-sustainable-conditions-in-the-property-market-by-ensuring-prudent-borrowing-and-moderating-demand",
+        "date": "2022-09-29"
+      }
+    },
+    {
+      "date": "2022-09-30",
+      "measure": "HDB loan LTV cut from 85% to 80%; 3% HDB interest floor",
+      "category": "HDB",
+      "direction": "tighten",
+      "summary": "LTV for HDB housing loans cut 5 points to 80%. HDB also began computing eligible loan amounts at an interest rate of at least 3%, without changing the actual concessionary rate charged.",
+      "values": {
+        "example": "HDB concessionary rate stayed at 2.6% a year for Oct-Dec 2022."
+      },
+      "source": {
+        "title": "Measures to Promote Sustainable Conditions in the Property Market by Ensuring Prudent Borrowing and Moderating Demand",
+        "publisher": "Monetary Authority of Singapore (joint MAS-MND-HDB release)",
+        "url": "https://www.mas.gov.sg/news/media-releases/2022/measures-to-promote-sustainable-conditions-in-the-property-market-by-ensuring-prudent-borrowing-and-moderating-demand",
+        "date": "2022-09-29"
+      }
+    },
+    {
+      "date": "2022-09-30",
+      "measure": "15-month wait-out for private owners buying HDB resale",
+      "category": "HDB",
+      "direction": "tighten",
+      "summary": "Private property owners and ex-owners had to wait 15 months after selling before buying a non-subsidised HDB resale flat. Citizens aged 55 and above moving to a 4-room or smaller flat were exempt. Removed 27 Jul 2026.",
+      "values": {
+        "example": "Temporary measure to be reviewed as conditions changed; HDB resale prices rose 10.4% in 2022 (HDB, Aug 2024)."
+      },
+      "source": {
+        "title": "Measures to Promote Sustainable Conditions in the Property Market by Ensuring Prudent Borrowing and Moderating Demand",
+        "publisher": "Monetary Authority of Singapore (joint MAS-MND-HDB release)",
+        "url": "https://www.mas.gov.sg/news/media-releases/2022/measures-to-promote-sustainable-conditions-in-the-property-market-by-ensuring-prudent-borrowing-and-moderating-demand",
+        "date": "2022-09-29"
+      }
+    },
+    {
+      "date": "2023-02-15",
+      "measure": "Residential BSD top rates raised (Budget 2023)",
+      "category": "BSD",
+      "direction": "tighten",
+      "summary": "Buyer's Stamp Duty gained two higher residential bands: 5% on the part of the price between S$1.5 million and S$3 million, and 6% above S$3 million. Previously the top rate was 4% above S$1 million.",
+      "values": {
+        "example": "Non-residential top rate is 5% (no 6% band)."
+      },
+      "source": {
+        "title": "Buyer's Stamp Duty (BSD)",
+        "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+        "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/buyer's-stamp-duty-(bsd)",
+        "date": "2026-11-03 (page accessed; no publication date shown)"
+      }
+    },
+    {
+      "date": "2023-04-27",
+      "measure": "ABSD raised sharply for foreigners and entities",
+      "category": "ABSD",
+      "direction": "tighten",
+      "summary": "Citizen second home 20%, third or later 30%; PR first 5%, second 30%, third or later 35%; foreigners 60% (from 30%); entities and trusts 65% (from 35%). Government said it affects about 10% of transactions.",
+      "values": {
+        "example": "First-home purchases (about 90% of 2022 deals) unaffected. Foreign share of non-landed private resale deals fell from 5% (Jan 2023) to 1.1% (Oct 2023) per PropNex via ST, 10 Dec 2023."
+      },
+      "source": {
+        "title": "Measures for a Sustainable Property Market",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2023/measures-for-a-sustainable-property-market",
+        "date": "2023-04-26"
+      }
+    },
+    {
+      "date": "2023-10-13",
+      "measure": "ABSD on in-specie distributions on liquidation",
+      "category": "ABSD",
+      "direction": "tighten",
+      "summary": "ABSD became applicable when residential property is distributed in specie to a shareholder in connection with a company liquidation, for transfers on or after 13 Oct 2023.",
+      "values": {
+        "example": "IRAS states the rule; it does not give the policy reason."
+      },
+      "source": {
+        "title": "Buyer's Stamp Duty (BSD)",
+        "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+        "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/buyer's-stamp-duty-(bsd)",
+        "date": "2026-11-03 (page accessed; no publication date shown)"
+      }
+    },
+    {
+      "date": "2024-08-20",
+      "measure": "HDB loan LTV cut from 80% to 75%",
+      "category": "HDB",
+      "direction": "tighten",
+      "summary": "LTV limit for HDB housing loans lowered five points to 75%, matching lender loans. Applies to complete resale applications from 20 Aug 2024 and BTO from the October 2024 exercise.",
+      "values": {
+        "example": "HDB resale prices rose 4.9% in 2023 and over 4% in 1H2024. HDB later reported five quarters of slower or no growth from 4Q2024 to 4Q2025 (HDB, Jul 2026)."
+      },
+      "source": {
+        "title": "Measures to Cool the HDB Resale Market and Provide More Support for First-Time Home Buyers",
+        "publisher": "Housing & Development Board",
+        "url": "https://www.hdb.gov.sg/hdb-pulse/news/2024/measures-to-cool-the-hdb-resale-market-and-provide-more-support-for-first-time-home-buyers",
+        "date": "2024-08-18"
+      }
+    },
+    {
+      "date": "2024-08-20",
+      "measure": "Enhanced CPF Housing Grant increased",
+      "category": "HDB",
+      "direction": "loosen",
+      "summary": "Maximum Enhanced CPF Housing Grant raised to S$120,000 for first-timer families (from S$80,000) and S$60,000 for singles (from S$40,000), offsetting the lower LTV for lower-to-middle income buyers.",
+      "values": {
+        "example": "Resale grants for first-timer families can total up to S$230,000 with the CPF Housing Grant and Proximity Housing Grant."
+      },
+      "source": {
+        "title": "Measures to Cool the HDB Resale Market and Provide More Support for First-Time Home Buyers",
+        "publisher": "Housing & Development Board",
+        "url": "https://www.hdb.gov.sg/hdb-pulse/news/2024/measures-to-cool-the-hdb-resale-market-and-provide-more-support-for-first-time-home-buyers",
+        "date": "2024-08-18"
+      }
+    },
+    {
+      "date": "2025-03-06",
+      "measure": "ABSD remission timeline extension framework for complex projects",
+      "category": "ABSD",
+      "direction": "loosen",
+      "summary": "Licensed developers of qualifying complex projects (large en bloc, complex infrastructure, SDI-approved, high-productivity construction) get six months more, or twelve months if two categories apply, to meet ABSD remission timelines.",
+      "values": {
+        "example": "Standard developer ABSD: 5% non-remittable plus 35% remittable if building starts within 2 years and completion and sales are within 5 years."
+      },
+      "source": {
+        "title": "Revisions to Additional Buyer's Stamp Duty Regime to Support Housing Developers Undertaking Large-scale En Bloc Redevelopments",
+        "publisher": "Ministry of Finance (Singapore)",
+        "url": "https://www.mof.gov.sg/news-resources/newsroom/revisions-to-additional-buyer-s-stamp-duty-regime-to-support-housing-developers-undertaking-large-scale-en-bloc-redevelopments/",
+        "date": "2026-07-28"
+      }
+    },
+    {
+      "date": "2025-07-04",
+      "measure": "SSD back to four years with rates up four points",
+      "category": "SSD",
+      "direction": "tighten",
+      "summary": "SSD holding period extended from three to four years and rates raised to 16%, 12%, 8%, 4% for homes bought from 4 Jul 2025 (announced 3 Jul). MAS cited a sharp rise in short-holding sales, especially sub-sales of uncompleted units.",
+      "values": {
+        "example": "URA sub-sales: 269 in 2Q2025 (5.2% of sales), 235 in 3Q2025 (3.2%), 162 in 3Q2026 (3.1%). Correlation only; causation not established."
+      },
+      "source": {
+        "title": "Extension of the Holding Period of Seller's Stamp Duty (SSD) and Higher SSD Rates for Residential Properties",
+        "publisher": "Monetary Authority of Singapore",
+        "url": "https://www.mas.gov.sg/news/media-releases/2025/extension-of-the-holding-period-of-sellers-stamp-duty-and-higher-ssd-rates",
+        "date": "2025-07-03"
+      }
+    },
+    {
+      "date": "2026-05-08",
+      "measure": "Executive condominium rules tightened for new EC sites",
+      "category": "other",
+      "direction": "tighten",
+      "summary": "For new EC land-sale sites: minimum occupation period doubled from five to ten years, first-timer reservation raised from 70% to 90% with priority extended from one month to two years, and the Deferred Payment Scheme ended.",
+      "values": {
+        "example": "Applies to EC Government Land Sales sites with tenders closing on or after 8 May 2026."
+      },
+      "source": {
+        "title": "Minimum occupation period for executive condos doubled; first-timer quota, priority expanded",
+        "publisher": "CNA",
+        "url": "https://www.channelnewsasia.com/singapore/executive-condominiums-ec-mop-doubled-first-timer-quota-priority-expand-no-dps-6106466",
+        "date": "2026-05-08"
+      }
+    },
+    {
+      "date": "2026-07-28",
+      "measure": "15-month HDB wait-out period removed",
+      "category": "HDB",
+      "direction": "loosen",
+      "summary": "Private property owners and ex-owners buying a non-subsidised HDB resale flat without an HDB loan no longer wait 15 months. The 30-month wait-out for subsidised flats, ECs and HDB loans remains.",
+      "values": {
+        "example": "HDB Resale Price Index fell 0.1% in 1Q2026 and 0.3% in 2Q2026. Buyers must sell any private property within six months of completion."
+      },
+      "source": {
+        "title": "Removal of the 15-month Wait-out Period for Private Residential Property Owners Purchasing Non-Subsidised HDB Resale Flats",
+        "publisher": "Ministry of National Development, with HDB",
+        "url": "https://www.mnd.gov.sg/newsroom/press-releases/view/removal-of-the-15-month-wait-out-period-for-private-residential-property-owners-purchasing-non-subsidised-hdb-resale-flats",
+        "date": "2026-07-28"
+      }
+    },
+    {
+      "date": "2026-07-29",
+      "measure": "Longer ABSD remission timelines for large en bloc sites",
+      "category": "ABSD",
+      "direction": "loosen",
+      "summary": "For en bloc sites bought from 29 Jul 2026, large sites (700 to 1,399 units) get six years to complete and sell; mega sites (1,400 or more) get seven, with at least 50% sold by year six.",
+      "values": {
+        "example": "Previously 5.5 years for large en bloc sites; commencement timeline unchanged at 2.5 years. Announced 28 Jul 2026."
+      },
+      "source": {
+        "title": "Revisions to Additional Buyer's Stamp Duty Regime to Support Housing Developers Undertaking Large-scale En Bloc Redevelopments",
+        "publisher": "Ministry of Finance (Singapore)",
+        "url": "https://www.mof.gov.sg/news-resources/newsroom/revisions-to-additional-buyer-s-stamp-duty-regime-to-support-housing-developers-undertaking-large-scale-en-bloc-redevelopments/",
+        "date": "2026-07-28"
+      }
+    },
+    {
+      "date": "2026-08-24",
+      "measure": "HDB and EC income ceilings raised",
+      "category": "HDB",
+      "direction": "loosen",
+      "summary": "Income ceiling for subsidised HDB flats, CPF-grant resale purchases and HDB loans rises from S$14,000 to S$16,000 a month for families and S$7,000 to S$8,000 for singles. New EC ceiling rises from S$16,000 to S$18,000.",
+      "values": {
+        "example": "Applies to HFE letter applications from 24 Aug 2026; EC ceiling applies to land tenders closing from that date. Announced at the National Day Rally, 23 Aug 2026. Last adjusted in 2019."
+      },
+      "source": {
+        "title": "Increase in Income Ceilings and Greater Support for Families with Children",
+        "publisher": "Housing & Development Board",
+        "url": "https://www.hdb.gov.sg/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children",
+        "date": "2026-08-22"
+      }
+    }
+  ],
+  "currentRates": {
+    "asOf": "2026-11",
+    "absd": [
+      {
+        "buyer": "Singapore Citizen (SC)",
+        "property": "First residential property",
+        "rate": "0%",
+        "note": "No ABSD. Rate fixed by buyer profile on the date of the option or purchase agreement.",
+        "source": {
+          "title": "Additional Buyer's Stamp Duty (ABSD)",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer's-stamp-duty-(absd)",
+          "date": "2026-11-03 (page accessed; rates effective 27 Apr 2023)"
+        }
+      },
+      {
+        "buyer": "Singapore Citizen (SC)",
+        "property": "Second residential property",
+        "rate": "20%",
+        "note": "Married couples with at least one SC spouse may apply for a refund if they sell the first home within the prescribed period (MAS, Apr 2023).",
+        "source": {
+          "title": "Additional Buyer's Stamp Duty (ABSD)",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer's-stamp-duty-(absd)",
+          "date": "2026-11-03 (page accessed; rates effective 27 Apr 2023)"
+        }
+      },
+      {
+        "buyer": "Singapore Citizen (SC)",
+        "property": "Third and subsequent residential property",
+        "rate": "30%",
+        "note": "Properties owned wholly, partly or jointly all count; overseas homes are excluded from the count.",
+        "source": {
+          "title": "Additional Buyer's Stamp Duty (ABSD)",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer's-stamp-duty-(absd)",
+          "date": "2026-11-03 (page accessed; rates effective 27 Apr 2023)"
+        }
+      },
+      {
+        "buyer": "Singapore Permanent Resident (SPR)",
+        "property": "First residential property",
+        "rate": "5%",
+        "note": "PRs pay on a first home; SPR status must be granted by ICA on the purchase date.",
+        "source": {
+          "title": "Additional Buyer's Stamp Duty (ABSD)",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer's-stamp-duty-(absd)",
+          "date": "2026-11-03 (page accessed; rates effective 27 Apr 2023)"
+        }
+      },
+      {
+        "buyer": "Singapore Permanent Resident (SPR)",
+        "property": "Second residential property",
+        "rate": "30%",
+        "note": "",
+        "source": {
+          "title": "Additional Buyer's Stamp Duty (ABSD)",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer's-stamp-duty-(absd)",
+          "date": "2026-11-03 (page accessed; rates effective 27 Apr 2023)"
+        }
+      },
+      {
+        "buyer": "Singapore Permanent Resident (SPR)",
+        "property": "Third and subsequent residential property",
+        "rate": "35%",
+        "note": "",
+        "source": {
+          "title": "Additional Buyer's Stamp Duty (ABSD)",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer's-stamp-duty-(absd)",
+          "date": "2026-11-03 (page accessed; rates effective 27 Apr 2023)"
+        }
+      },
+      {
+        "buyer": "Foreigner (FR)",
+        "property": "Any residential property",
+        "rate": "60%",
+        "note": "Joint buyers of different profiles pay the highest applicable rate on the whole property. US nationals and Iceland, Liechtenstein, Norway and Switzerland nationals and PRs are treated like citizens under free trade agreement remission rules (IRAS FTA page).",
+        "source": {
+          "title": "Additional Buyer's Stamp Duty (ABSD)",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer's-stamp-duty-(absd)",
+          "date": "2026-11-03 (page accessed; rates effective 27 Apr 2023)"
+        }
+      },
+      {
+        "buyer": "Entity (company, partnership, unincorporated association, etc.)",
+        "property": "Any residential property",
+        "rate": "65%",
+        "note": "Entities other than housing developers.",
+        "source": {
+          "title": "Additional Buyer's Stamp Duty (ABSD)",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer's-stamp-duty-(absd)",
+          "date": "2026-11-03 (page accessed; rates effective 27 Apr 2023)"
+        }
+      },
+      {
+        "buyer": "Trustee of a trust (ABSD Trust)",
+        "property": "Any residential property",
+        "rate": "65%",
+        "note": "Partial refund possible where the trust is for identifiable individual beneficiaries only; refund claim within six months.",
+        "source": {
+          "title": "Additional Buyer's Stamp Duty (ABSD)",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer's-stamp-duty-(absd)",
+          "date": "2026-11-03 (page accessed; rates effective 27 Apr 2023)"
+        }
+      },
+      {
+        "buyer": "Housing developer",
+        "property": "Residential land or property for development",
+        "rate": "40% (5% non-remittable + 35% remittable)",
+        "note": "The 35% is refunded if timelines are met (commence within 2 years, complete and sell within 5 years; longer for qualifying en bloc and complex projects).",
+        "source": {
+          "title": "Additional Buyer's Stamp Duty (ABSD)",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer's-stamp-duty-(absd)",
+          "date": "2026-11-03 (page accessed; rates effective 27 Apr 2023)"
+        }
+      }
+    ],
+    "bsd": [
+      {
+        "band": "First S$180,000 of price or market value (higher of the two)",
+        "rate": "1%",
+        "source": {
+          "title": "Buyer's Stamp Duty (BSD)",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/buyer's-stamp-duty-(bsd)",
+          "date": "2026-11-03 (page accessed; residential rates effective 15 Feb 2023)"
+        }
+      },
+      {
+        "band": "Next S$180,000",
+        "rate": "2%",
+        "source": {
+          "title": "Buyer's Stamp Duty (BSD)",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/buyer's-stamp-duty-(bsd)",
+          "date": "2026-11-03 (page accessed; residential rates effective 15 Feb 2023)"
+        }
+      },
+      {
+        "band": "Next S$640,000",
+        "rate": "3%",
+        "source": {
+          "title": "Buyer's Stamp Duty (BSD)",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/buyer's-stamp-duty-(bsd)",
+          "date": "2026-11-03 (page accessed; residential rates effective 15 Feb 2023)"
+        }
+      },
+      {
+        "band": "Next S$500,000",
+        "rate": "4%",
+        "source": {
+          "title": "Buyer's Stamp Duty (BSD)",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/buyer's-stamp-duty-(bsd)",
+          "date": "2026-11-03 (page accessed; residential rates effective 15 Feb 2023)"
+        }
+      },
+      {
+        "band": "Next S$1,500,000",
+        "rate": "5%",
+        "source": {
+          "title": "Buyer's Stamp Duty (BSD)",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/buyer's-stamp-duty-(bsd)",
+          "date": "2026-11-03 (page accessed; residential rates effective 15 Feb 2023)"
+        }
+      },
+      {
+        "band": "Remaining amount above S$3,000,000 (residential only)",
+        "rate": "6%",
+        "source": {
+          "title": "Buyer's Stamp Duty (BSD)",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/buyer's-stamp-duty-(bsd)",
+          "date": "2026-11-03 (page accessed; residential rates effective 15 Feb 2023)"
+        }
+      }
+    ],
+    "ssd": [
+      {
+        "holding": "Residential property bought on or after 4 Jul 2025: sold within 1 year",
+        "rate": "16%",
+        "source": {
+          "title": "Seller's Stamp Duty (SSD) for Residential Property",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/selling-or-disposing-property/seller's-stamp-duty-(ssd)-for-residential-property",
+          "date": "2026-11-03 (page accessed; rates effective 4 Jul 2025)"
+        }
+      },
+      {
+        "holding": "Bought on or after 4 Jul 2025: more than 1 and up to 2 years",
+        "rate": "12%",
+        "source": {
+          "title": "Seller's Stamp Duty (SSD) for Residential Property",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/selling-or-disposing-property/seller's-stamp-duty-(ssd)-for-residential-property",
+          "date": "2026-11-03 (page accessed; rates effective 4 Jul 2025)"
+        }
+      },
+      {
+        "holding": "Bought on or after 4 Jul 2025: more than 2 and up to 3 years",
+        "rate": "8%",
+        "source": {
+          "title": "Seller's Stamp Duty (SSD) for Residential Property",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/selling-or-disposing-property/seller's-stamp-duty-(ssd)-for-residential-property",
+          "date": "2026-11-03 (page accessed; rates effective 4 Jul 2025)"
+        }
+      },
+      {
+        "holding": "Bought on or after 4 Jul 2025: more than 3 and up to 4 years",
+        "rate": "4%",
+        "source": {
+          "title": "Seller's Stamp Duty (SSD) for Residential Property",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/selling-or-disposing-property/seller's-stamp-duty-(ssd)-for-residential-property",
+          "date": "2026-11-03 (page accessed; rates effective 4 Jul 2025)"
+        }
+      },
+      {
+        "holding": "Bought on or after 4 Jul 2025: more than 4 years",
+        "rate": "0% (no SSD)",
+        "source": {
+          "title": "Seller's Stamp Duty (SSD) for Residential Property",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/selling-or-disposing-property/seller's-stamp-duty-(ssd)-for-residential-property",
+          "date": "2026-11-03 (page accessed; rates effective 4 Jul 2025)"
+        }
+      },
+      {
+        "holding": "Bought 11 Mar 2017 to 3 Jul 2025 (older schedule still applies): up to 1 / 1-2 / 2-3 years; none after 3 years",
+        "rate": "12% / 8% / 4%",
+        "source": {
+          "title": "Seller's Stamp Duty (SSD) for Residential Property",
+          "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+          "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/selling-or-disposing-property/seller's-stamp-duty-(ssd)-for-residential-property",
+          "date": "2026-11-03 (page accessed; rates effective 4 Jul 2025)"
+        }
+      }
+    ],
+    "loanLimits": [
+      {
+        "rule": "Lender LTV limit, borrower with no other housing loan (tenure 30 years or less and loan ends by age 65)",
+        "value": "75%; 55% if tenure is over 30 years or runs past age 65. Minimum cash 5% (10% for long tenure).",
+        "source": {
+          "title": "Raising Additional Buyer's Stamp Duty Rates and Tightening Loan-to-Value Limits to Promote a Stable and Sustainable Property Market",
+          "publisher": "Monetary Authority of Singapore",
+          "url": "https://www.mas.gov.sg/news/media-releases/2018/raising-additional-buyers-stamp-duty-rates-and-tightening-loan-to-value-limits",
+          "date": "2018-07-06 (limits effective 6 Jul 2018; no later change found)"
+        }
+      },
+      {
+        "rule": "Lender LTV limit, borrower with one outstanding housing loan",
+        "value": "45%; 25% for long tenure. Minimum cash 25%.",
+        "source": {
+          "title": "Raising Additional Buyer's Stamp Duty Rates and Tightening Loan-to-Value Limits to Promote a Stable and Sustainable Property Market",
+          "publisher": "Monetary Authority of Singapore",
+          "url": "https://www.mas.gov.sg/news/media-releases/2018/raising-additional-buyers-stamp-duty-rates-and-tightening-loan-to-value-limits",
+          "date": "2018-07-06 (limits effective 6 Jul 2018; no later change found)"
+        }
+      },
+      {
+        "rule": "Lender LTV limit, borrower with two or more outstanding housing loans",
+        "value": "35%; 15% for long tenure. Minimum cash 25%.",
+        "source": {
+          "title": "Raising Additional Buyer's Stamp Duty Rates and Tightening Loan-to-Value Limits to Promote a Stable and Sustainable Property Market",
+          "publisher": "Monetary Authority of Singapore",
+          "url": "https://www.mas.gov.sg/news/media-releases/2018/raising-additional-buyers-stamp-duty-rates-and-tightening-loan-to-value-limits",
+          "date": "2018-07-06 (limits effective 6 Jul 2018; no later change found)"
+        }
+      },
+      {
+        "rule": "Lender LTV limit, borrowers that are not individuals",
+        "value": "15%",
+        "source": {
+          "title": "Raising Additional Buyer's Stamp Duty Rates and Tightening Loan-to-Value Limits to Promote a Stable and Sustainable Property Market",
+          "publisher": "Monetary Authority of Singapore",
+          "url": "https://www.mas.gov.sg/news/media-releases/2018/raising-additional-buyers-stamp-duty-rates-and-tightening-loan-to-value-limits",
+          "date": "2018-07-06 (limit effective 6 Jul 2018; no later change found)"
+        }
+      },
+      {
+        "rule": "HDB housing loan LTV limit",
+        "value": "75% (since 20 Aug 2024). Loan period is the shortest of 25 years, 65 minus average age, or remaining lease minus 20 years.",
+        "source": {
+          "title": "Housing Loan from HDB",
+          "publisher": "Housing & Development Board",
+          "url": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/housing-loan/housing-loan-from-hdb",
+          "date": "2026-11-03 (page accessed)"
+        }
+      },
+      {
+        "rule": "Maximum tenure of a new residential property loan",
+        "value": "35 years (rule since 6 Oct 2012)",
+        "source": {
+          "title": "MAS Restricts Loan Tenure for Residential Properties",
+          "publisher": "Monetary Authority of Singapore",
+          "url": "https://www.mas.gov.sg/news/media-releases/2012/mas-restricts-loan-tenure-for-residential-properties",
+          "date": "2012-10-06"
+        }
+      },
+      {
+        "rule": "Total Debt Servicing Ratio (TDSR) threshold",
+        "value": "55% of gross monthly income (since 16 Dec 2021). If TDSR exceeds 55% the loan must be reduced.",
+        "source": {
+          "title": "Calculating TDSR for Property Loans (MAS explainer, archived copy of 2025-06-13)",
+          "publisher": "Monetary Authority of Singapore",
+          "url": "https://www.mas.gov.sg/regulation/explainers/tdsr-for-property-loans/calculating-tdsr",
+          "date": "2018-07-05 (page first published; read in 2025-06-13 archive snapshot)"
+        }
+      },
+      {
+        "rule": "Medium-term interest rate floor used to test residential purchase loans (TDSR and MSR)",
+        "value": "Higher of 4% a year or the loan's highest later rate (since 30 Sep 2022)",
+        "source": {
+          "title": "Measures to Promote Sustainable Conditions in the Property Market by Ensuring Prudent Borrowing and Moderating Demand",
+          "publisher": "Monetary Authority of Singapore (joint MAS-MND-HDB release)",
+          "url": "https://www.mas.gov.sg/news/media-releases/2022/measures-to-promote-sustainable-conditions-in-the-property-market-by-ensuring-prudent-borrowing-and-moderating-demand",
+          "date": "2022-09-29"
+        }
+      },
+      {
+        "rule": "Mortgage Servicing Ratio (MSR) for HDB flat and executive condominium loans from lenders",
+        "value": "30% of gross monthly income",
+        "source": {
+          "title": "MAS Notice 645 (Amendment) 2025 - Computation of Total Debt Servicing Ratio for Property Loans",
+          "publisher": "Monetary Authority of Singapore",
+          "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/ppd/notice-645/21082025-notice-645_tdsr---amendment-notice-2025-clean.pdf",
+          "date": "2025-08-21"
+        }
+      },
+      {
+        "rule": "HDB housing loan monthly instalment limit and eligible-loan interest floor",
+        "value": "Instalments up to 30% of monthly income; eligible loan computed at the higher of 3.0% a year or HDB's rate",
+        "source": {
+          "title": "Housing Loan from HDB",
+          "publisher": "Housing & Development Board",
+          "url": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/housing-loan/housing-loan-from-hdb",
+          "date": "2026-11-03 (page accessed)"
+        }
+      },
+      {
+        "rule": "HDB housing loan income ceiling (families, extended families, singles)",
+        "value": "S$16,000 / S$24,000 / S$8,000 a month (families from 24 Aug 2026 HFE applications)",
+        "source": {
+          "title": "Increase in Income Ceilings and Greater Support for Families with Children",
+          "publisher": "Housing & Development Board",
+          "url": "https://www.hdb.gov.sg/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children",
+          "date": "2026-08-22"
+        }
+      }
+    ]
+  }
+}

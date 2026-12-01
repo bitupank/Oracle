@@ -1,0 +1,47 @@
+{
+  "country": "SG", "asOf": "2026-11", "currency": "SGD", "currencySymbol": "S$",
+  "headline": "Demo fixture used only by the engine tests. Not real rules.",
+  "repayment": { "defaultMethod": "annuity", "methodsOffered": ["annuity"], "interestCalc": "monthly rests", "paymentFrequency": "monthly" },
+  "affordability": {
+    "incomeDefinition": "gross monthly income",
+    "rules": [
+      { "id": "msr", "name": "MSR", "plain": "x", "basis": "regulator-rule", "includesOtherDebts": false, "limit": 0.30, "stressRate": 0.04, "numerator": "mortgage payment", "denominator": "income",
+        "appliesWhen": { "propertyTypes": ["public"] }, "incomeRecognition": { "fixed": 1, "variable": 0.7, "rental": 0.7 } },
+      { "id": "tdsr", "name": "TDSR", "plain": "x", "basis": "regulator-rule", "includesOtherDebts": true, "limit": 0.55, "stressRate": 0.04, "numerator": "all debts", "denominator": "income",
+        "incomeRecognition": { "fixed": 1, "variable": 0.7, "rental": 0.7 } }
+    ]
+  },
+  "ltv": { "basis": "price", "tiers": [
+    { "id": "first-private", "label": "First loan private", "basis": "regulator-rule", "appliesWhen": { "propertyTypes": ["private"], "loanCount": { "min": 0, "max": 0 } }, "maxLtv": 0.75, "minCash": 0.05, "reducedLtv": { "value": 0.55, "when": "tenure above cap" } },
+    { "id": "public", "label": "Public", "basis": "government-scheme", "appliesWhen": { "propertyTypes": ["public"] }, "maxLtv": 0.75, "minCash": 0 },
+    { "id": "second", "label": "Second loan", "basis": "regulator-rule", "appliesWhen": { "loanCount": { "min": 1, "max": 1 } }, "maxLtv": 0.45, "minCash": 0.25 }
+  ]},
+  "tenure": { "rules": [
+    { "id": "bank", "label": "Bank", "basis": "regulator-rule", "appliesWhen": {}, "maxYears": 30, "maxYearsStretch": 35, "maxAgeAtMaturity": 65, "minAge": 21 }
+  ]},
+  "rates": {
+    "benchmarks": [ { "id": "sora", "name": "SORA", "plain": "x", "latest": 1.5, "unit": "% p.a.", "asOf": "2026-10" } ],
+    "products": [
+      { "id": "fixed2", "label": "Fixed 2y", "lenderType": "bank", "structure": "hybrid", "phases": [ { "years": 2, "rateType": "fixed", "rate": 0.026 }, { "years": null, "rateType": "floating", "benchmark": "sora", "spread": 0.0055 } ], "asOf": "2026-10" },
+      { "id": "float", "label": "Floating", "lenderType": "bank", "structure": "floating", "phases": [ { "years": null, "rateType": "floating", "benchmark": "sora", "spread": 0.0075 } ], "asOf": "2026-10" }
+    ]
+  },
+  "upfront": { "charges": [
+    { "id": "absd", "name": "ABSD", "kind": "tax", "payer": "buyer", "base": "price", "whenDue": "14 days", "plain": "x",
+      "variants": [
+        { "label": "Foreigner", "when": { "residency": ["foreigner"] }, "calc": { "type": "flat", "rate": 0.6 } },
+        { "label": "Citizen first home", "when": { "residency": ["citizen"], "propertiesOwned": { "min": 0, "max": 0 } }, "calc": { "type": "flat", "rate": 0 } },
+        { "label": "Citizen second", "when": { "residency": ["citizen"], "propertiesOwned": { "min": 1, "max": 1 } }, "calc": { "type": "flat", "rate": 0.2 } }
+      ] },
+    { "id": "bsd", "name": "BSD", "kind": "tax", "payer": "buyer", "base": "price", "whenDue": "14 days", "plain": "x",
+      "variants": [ { "label": "All", "when": {}, "calc": { "type": "progressive", "bands": [ { "upTo": 180000, "rate": 0.01 }, { "upTo": 360000, "rate": 0.02 }, { "upTo": 1000000, "rate": 0.03 }, { "upTo": 1500000, "rate": 0.04 }, { "upTo": 3000000, "rate": 0.05 }, { "upTo": null, "rate": 0.06 } ] } } ] },
+    { "id": "legal", "name": "Legal", "kind": "fee", "payer": "buyer", "base": "fixed", "whenDue": "completion", "plain": "x",
+      "variants": [ { "label": "All", "when": {}, "calc": { "type": "range", "low": 2500, "high": 3500, "unit": "amount" } } ] },
+    { "id": "mortgage-fee", "name": "Mortgage registration", "kind": "fee", "payer": "buyer", "base": "loan", "whenDue": "drawdown", "plain": "x",
+      "variants": [ { "label": "All", "when": {}, "calc": { "type": "flat", "rate": 0.001, "cap": 500, "min": 50 } } ] },
+    { "id": "agent", "name": "Seller agent fee", "kind": "fee", "payer": "seller", "base": "price", "whenDue": "sale", "plain": "x",
+      "variants": [ { "label": "All", "when": {}, "calc": { "type": "flat", "rate": 0.02 } } ] }
+  ]},
+  "recurring": [], "refinancing": { "typicalLockIn": "2y", "typicalPenalty": "1.5%", "switchingCostsPlain": "x", "breakEvenNote": "x" },
+  "foreignBorrowers": { "canBorrowLocally": "yes", "rules": "x" }, "schemes": [], "lenders": [], "bureaus": [], "regulators": [], "complaints": [], "calculatorNotes": [], "knownGaps": []
+}

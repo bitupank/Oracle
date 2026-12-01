@@ -1,0 +1,187 @@
+{
+  "batch": "2026-11-24",
+  "agent": "upd-my",
+  "scope": "Malaysia: regulation, country page, lending pages and lending data. Checked Budget 2027 and the Finance Bill 2026, Bank Negara's 5 November rate decision and policy documents, bank packages, foreign-buyer rules, PDPA, the Online Safety Act, tax, LPPSA and NAPIC Q3 2026.",
+  "entries": [
+    {
+      "id": "my-opr-held-5-nov-2026",
+      "kind": "update",
+      "area": "lending-rates",
+      "countries": ["MY"],
+      "date": "2026-11-05",
+      "title": "Bank Negara holds the policy rate at 2.75% on 5 November 2026",
+      "plain": "Bank Negara's Monetary Policy Committee kept the Overnight Policy Rate at 2.75% on 5 November 2026, the last meeting of the year. The Standardised Base Rate, which follows it, also stays at 2.75%. The Oracle still listed 5 November as a coming meeting. The 2027 meetings run from 21 January to 4 November.",
+      "why": "Floating-rate instalments did not change. Inference: the next date a floating instalment could move is after the 21 January 2027 meeting.",
+      "pages": ["countries/malaysia", "lending/malaysia-mortgage-market-and-lenders", "lending/malaysia-tracking-and-after-completion", "lending/malaysia-lending-rules-and-ratios", "lending/rates-and-benchmarks", "regulations/overview", "regulations/mortgage-lending-rules-compared", "countries/market-trends-2025-2027", "countries/regional-overview", "lending/kit-data-and-integrations"],
+      "sources": [
+        { "title": "Monetary Policy Statement, 5 November 2026", "publisher": "Bank Negara Malaysia", "url": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026", "date": "2026-11-05" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "my-open-finance-policy-final",
+      "kind": "update",
+      "area": "regulation",
+      "countries": ["MY"],
+      "date": "2026-11-17",
+      "title": "Bank Negara issues the final Open Finance policy document, in force 17 November 2026",
+      "plain": "BNM replaced its November 2025 exposure draft with the final Open Finance policy document (BNM/RH/PD 028-145), effective on issue. Mandated banks must share 12 months of account and transaction data when a customer asks: banks with over 1 million active customers by 1 January 2028, banks with over 250,000 and large e-money issuers by 1 January 2029, and large development finance institutions by 1 January 2030.",
+      "why": "A loan tool could one day use consented bank data instead of PDF statements. The policy document defines data consumers as licensed financial institutions, so Inference: a portal would need a bank partner, and not before 2028.",
+      "pages": ["lending/malaysia-rules-for-a-lending-portal", "lending/malaysia-lending-rules-and-ratios", "regulations/regulatory-watchlist", "lending/kit-portal-rules-compared", "lending/kit-data-and-integrations"],
+      "sources": [
+        { "title": "Policy Document on Open Finance (BNM/RH/PD 028-145)", "publisher": "Bank Negara Malaysia", "url": "https://www.bnm.gov.my/-/pd-openfinance", "date": "2026-11-17" },
+        { "title": "Open Finance policy document, full text (PDF)", "publisher": "Bank Negara Malaysia", "url": "https://www.bnm.gov.my/documents/20124/938039/pd-openfinance-nov26.pdf", "date": "2026-11-17" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "my-finance-bill-2026-stamp-act",
+      "kind": "new",
+      "area": "regulation",
+      "countries": ["MY"],
+      "date": "2026-11-16",
+      "title": "Finance Bill 2026 tabled: Stamp Act schedule rewritten and 8% foreigner duty kept",
+      "plain": "The Finance Bill 2026 and a tax-collection bill were tabled for first reading on 16 November 2026. Clause 24 replaces the First Schedule of the Stamp Act 1949 and keeps 8% duty on homes bought by non-citizens and foreign companies under agreements from 1 January 2026. A law-firm summary says the new schedule starts on 1 July 2027. No report of the final vote was found as at 24 November.",
+      "why": "The 8% foreigner duty is being written into the restructured Act, so foreign buyers should keep budgeting for it. The reports do not mention the Budget 2027 first-home relief. Inference: calculators should still treat that relief as a proposal.",
+      "pages": ["regulations/malaysia-property-and-agent-rules", "countries/malaysia", "lending/malaysia-costs-taxes-and-fees", "lending/malaysia-lending-rules-and-ratios", "lending/malaysia-mortgage-market-and-lenders", "regulations/regulatory-watchlist", "regulations/foreign-buyer-rules-compared", "countries/market-trends-2025-2027"],
+      "sources": [
+        { "title": "Two MoF Bills Tabled For First Reading", "publisher": "Bernama", "url": "https://www.bernama.com/en/news.php?id=2635089", "date": "2026-11-16" },
+        { "title": "Finance Bill proposes higher personal tax relief, lower rates for small businesses", "publisher": "The Star", "url": "https://www.thestar.com.my/news/nation/2026/11/16/finance-bill-proposes-higher-personal-tax-relief-lower-rates-for-small-businesses", "date": "2026-11-16" },
+        { "title": "Tax cuts, expanded reliefs mooted for Finance Bill 2026", "publisher": "The Star", "url": "https://www.thestar.com.my/news/nation/2026/11/17/tax-cuts-expanded-reliefs-mooted-forfinance-bill2026", "date": "2026-11-17" },
+        { "title": "Key Highlights of Malaysia's 2026 Tax Legislative Measures", "publisher": "Crowe Malaysia", "url": "https://www.crowe.com/my/news/key-highlights-of-malaysias-2026-tax-legislative-measures", "date": "2026-11-17" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "my-budget-2027-housing-package-gap",
+      "kind": "correction",
+      "area": "regulation",
+      "countries": ["MY"],
+      "date": "2026-10-09",
+      "title": "Budget 2027 housing package completed: abandoned-project duty exemption and RM20 billion SJKP guarantee",
+      "plain": "The Oracle covered only the first-home stamp-duty relief. The Budget 2027 tax measures also restore a full stamp-duty exemption on loan agreements and transfers that rescue abandoned housing projects (1 January 2027 to 31 December 2030). The Budget speech provides up to RM20 billion of SJKP guarantees for about 80,000 first-home buyers, mainly people without fixed pay slips. All are proposals.",
+      "why": "The guarantee targets self-employed and gig-income buyers, which matches the Oracle's credit-bottleneck view. Inference: a loan tool should be ready to show SJKP eligibility if the scheme widens.",
+      "pages": ["countries/malaysia", "regulations/malaysia-property-and-agent-rules", "lending/malaysia-costs-taxes-and-fees", "lending/malaysia-mortgage-market-and-lenders"],
+      "sources": [
+        { "title": "Budget 2027 Tax Measures (Appendices 16 and 17)", "publisher": "Ministry of Finance Malaysia", "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf", "date": "2026-10-09" },
+        { "title": "Belanjawan 2027: Jaminan Pembiayaan Perumahan RM20 Bilion, Bantu 80,000 Pembeli Rumah Pertama", "publisher": "Bernama", "url": "https://www.bernama.com/bm/am/news.php?id=2617671", "date": "2026-10-09" },
+        { "title": "Budget 2027: Stamp Duty Exemption For First Home, Revival Of Abandoned Housing Projects", "publisher": "Bernama", "url": "https://web26.bernama.com/en/news.php?id=2619254", "date": "2026-10-12" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "my-napic-q3-2026-market",
+      "kind": "new",
+      "area": "market",
+      "countries": ["MY"],
+      "date": "2026-11-13",
+      "title": "NAPIC Q3 2026: prices +0.5%, 33,598 unsold completed homes, new launches 7.1% sold",
+      "plain": "NAPIC's third-quarter 2026 release shows 108,990 property transactions worth RM60.31 billion, 0.7% more than a year earlier. The house price index grew 0.5% to 235.4 points (average RM507,809 a unit), down from 0.9% in Q2. New residential launches were 19,642 units with 7.1% sold. Unsold completed homes reached 33,598 units worth RM19.55 billion, from 33,094 at mid-year.",
+      "why": "Prices are flat and unsold stock is still rising, which supports the Oracle's view that credit access, not the policy rate, limits demand. Inference: expect more developer promotions and weak new-launch conversion.",
+      "pages": ["countries/malaysia", "lending/malaysia-mortgage-market-and-lenders", "countries/market-trends-2025-2027", "countries/regional-overview"],
+      "sources": [
+        { "title": "Press release: Property transactions record 0.7 per cent growth in the third quarter of 2026", "publisher": "NAPIC / JPPH", "url": "https://napic.jpph.gov.my/storage/app/media/3-penerbitan/Shahrul/Kenyataan%20Media/Q3%202026/PRESS%20RELEASE%20PROPERTY%20MARKET%20FOR%20THE%20THIRD%20QUARTER%20OF%202026.pdf", "date": "2026-11-13" },
+        { "title": "Malaysia's 3Q26 property reality check", "publisher": "The Star", "url": "https://www.thestar.com.my/business/business-news/2026/11/22/malaysias-3q26-property-reality-check", "date": "2026-11-22" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "my-online-safety-plan-deadline",
+      "kind": "new",
+      "area": "regulation",
+      "countries": ["MY"],
+      "date": "2026-11-11",
+      "title": "Licensed platforms must file Online Safety Plans with MCMC by 28 December 2026",
+      "plain": "On 11 November 2026 the deputy communications minister told the Dewan Rakyat that licensed platform providers must send online safety plans to MCMC by 28 December 2026. A breach can mean a fine of up to RM1 million plus up to RM100,000 a day, and MCMC can add a penalty of up to RM10 million. The Risk Mitigation Code and Child Protection Code have applied since 1 June 2026.",
+      "why": "The duty attaches to licensed providers, not automatically to a property portal. Inference: PropertyGuru should confirm with counsel whether any service is licensed, and expect scam-listing takedown duties to grow.",
+      "pages": ["regulations/malaysia-data-tax-and-online-rules", "regulations/regulatory-watchlist"],
+      "sources": [
+        { "title": "Licensed platform service providers must submit online safety plans by Dec 28 this year, says Teo", "publisher": "The Star", "url": "https://www.thestar.com.my/news/nation/2026/11/11/licensed-platform-service-providers-must-submit-online-safety-plans-by-dec-28-this-year-says-teo", "date": "2026-11-11" },
+        { "title": "MCMC issues Risk Mitigation Code and Child Protection Code under the Online Safety Act 2025", "publisher": "Allen & Gledhill", "url": "https://www.allenandgledhill.com/perspectives/publications/bulletins-malaysia/2026/mcmc-issues-risk-mitigation-code-and-child-protection-code-under-the-online-safety-act-2025/", "date": "2026-06-03" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "my-pdpc-dpia-admp-guidelines",
+      "kind": "correction",
+      "area": "regulation",
+      "countries": ["MY"],
+      "date": "2026-04-30",
+      "title": "Missed rule: PDP Commissioner's April 2026 guidelines on impact assessments and automated decisions",
+      "plain": "On 30 April 2026 the PDP Commissioner issued guidelines on data protection impact assessments (DPIA), automated decision-making and profiling (ADMP), and data protection by design. A DPIA is expected above 20,000 people, or 10,000 for sensitive data such as financial data. The ADMP guideline names credit eligibility as a significant outcome. The Oracle listed only the 2025 DPO and breach guidelines.",
+      "why": "A loan-eligibility estimate on a portal is the kind of automated outcome these guidelines target. Inference: build a DPIA and a plain automated-decision notice into the lending tool plan.",
+      "pages": ["regulations/malaysia-data-tax-and-online-rules", "lending/malaysia-rules-for-a-lending-portal"],
+      "sources": [
+        { "title": "PDP Commissioner launches Guidelines on Data Protection Impact Assessment, Automated Decision-Making and Profiling, and Data Protection by Design", "publisher": "Allen & Gledhill", "url": "https://www.allenandgledhill.com/perspectives/publications/bulletins-malaysia/2026/pdp-commissioner-launches-guidelines-on-data-protection-impact-assessment-automated-decision-making-and-profiling-and-data-protection-by-design/", "date": "2026-05-06" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "my-sme-tax-rate-cut-proposed",
+      "kind": "new",
+      "area": "regulation",
+      "countries": ["MY"],
+      "date": "2026-11-16",
+      "title": "Malaysia proposes cutting small-company tax tiers to 14% and 16% from 2027",
+      "plain": "Budget 2027 and the Finance Bill 2026 (tabled 16 November 2026) propose cutting the tax rate for qualifying small companies by one point: 14% on the first RM150,000 and 16% on the next RM450,000 of income, from the 2027 year of assessment. The 24% standard company rate is unchanged. The Oracle's page said no corporate-rate change was found.",
+      "why": "Small agents and developers would pay slightly less tax from 2027 if the Bill passes. It does not change the 24% standard rate. Inference: low direct impact on a large portal group.",
+      "pages": ["regulations/malaysia-data-tax-and-online-rules"],
+      "sources": [
+        { "title": "Budget 2027 Tax Measures (Appendix 11)", "publisher": "Ministry of Finance Malaysia", "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf", "date": "2026-10-09" },
+        { "title": "Finance Bill proposes higher personal tax relief, lower rates for small businesses", "publisher": "The Star", "url": "https://www.thestar.com.my/news/nation/2026/11/16/finance-bill-proposes-higher-personal-tax-relief-lower-rates-for-small-businesses", "date": "2026-11-16" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "my-stamp-duty-self-assessment-scope",
+      "kind": "correction",
+      "area": "regulation",
+      "countries": ["MY"],
+      "date": "2026-11-24",
+      "title": "Stamp duty self-assessment from 1 January 2027 covers only transfers without a JPPH valuation",
+      "plain": "The Oracle said property transfers move to self-assessment on 1 January 2027. The Inland Revenue Board's timeline says that phase covers transfers of real property not involving a valuation by the Valuation and Property Services Department (JPPH). All other instruments follow on 1 January 2028.",
+      "why": "Most price-based sale transfers fall in the 2027 phase, but transfers that need a JPPH valuation stay on the old route. Inference: lawyers' systems and any stamp-duty tracker should branch on this.",
+      "pages": ["regulations/malaysia-property-and-agent-rules", "lending/malaysia-costs-taxes-and-fees", "lending/fees-and-taxes-explorer", "lending/journeys", "regulations/regulatory-watchlist"],
+      "sources": [
+        { "title": "Stamp Duty Self-Assessment System (STSDS): implementation timeline", "publisher": "Inland Revenue Board of Malaysia (HASiL)", "url": "https://www.hasil.gov.my/en/duti-setem/sistem-taksir-sendiri-duti-setem-stsds/", "date": "2026-08-28" }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "unchanged": [
+    { "item": "Bank Negara's base rates: Public Bank group BLR/BFR 6.47%, BR 3.27% and SBR 2.75% since 11 July 2025, consistent with the OPR hold", "checked": "2026-11-24", "source": { "title": "Notice: BLR/BFR, BR and SBR", "publisher": "Public Islamic Bank", "url": "https://www.publicislamicbank.com.my/personal-banking/announcements/notice/", "date": "2025-07-11" } },
+    { "item": "Ten bank disclosure-sheet packages re-read and still matching the data: Public Bank SBR+1.35%, BSN +1.50%, Hong Leong +1.55%, Affin +1.55%, OCBC +1.70%, Muamalat +1.70%, RHB +1.75%, Alliance +2.25%, CIMB +2.35%, HSBC Amanah rental rate 4.00%", "checked": "2026-11-24", "source": { "title": "Product Disclosure Sheet: Home Loan", "publisher": "OCBC Malaysia", "url": "https://www.ocbc.com.my/iwov-resources/my/ocbc/personal/pdf/loans/property/home-loans/pds_hl_eng.pdf", "date": "2026-06" } },
+    { "item": "Johor's foreign-buyer minimum price is still RM1,000,000 for developer and sub-sale purchases, and the approval fee is still 3% (minimum RM30,000) from 1 April 2026. The '4 October 2026 RM1 million' item in the Oracle's data is the LPPSA civil-servant loan limit, not a Johor rule", "checked": "2026-11-24", "source": { "title": "Perolehan hartanah oleh kepentingan asing", "publisher": "Johor Land and Mines Office", "url": "https://ptj.johor.gov.my/pendaftaran/perolehan-hartanah-oleh-kepentingan-asing/", "date": "2026-11-24" } },
+    { "item": "Budget 2027 first-home stamp-duty relief (RM750,000 cap, 1 January 2027 to 31 December 2030) and the abandoned-project exemption are still proposals; the tax measures contain no change to RPGT or to the 8% foreigner duty, and the only service-tax item concerns elderly-care services", "checked": "2026-11-24", "source": { "title": "Budget 2027 Tax Measures", "publisher": "Ministry of Finance Malaysia", "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/tax-measures.pdf", "date": "2026-10-09" } },
+    { "item": "RPGT rates: citizens and permanent residents 30%, 30%, 20%, 15% then 0% from year 6; non-citizens and foreign companies 30% to year 5 then 10%", "checked": "2026-11-24", "source": { "title": "Real Property Gains Tax (RPGT) Rates", "publisher": "Inland Revenue Board of Malaysia (HASiL)", "url": "https://www.hasil.gov.my/en/ckht/kadar-cukai-keuntungan-harta-tanah/", "date": "2026" } },
+    { "item": "Consumer Credit Act 2025: in force since 1 March 2026 (licensing part 1 June 2026); phase two (moneylending, pawnbroking, hire purchase, credit sales moving to SKP) still has no announced date", "checked": "2026-11-24", "source": { "title": "Frequently asked questions on the Consumer Credit Act 2025", "publisher": "Suruhanjaya Kredit Pengguna", "url": "https://www.skp.gov.my/en/reference/faqs", "date": "2026-09-24" } },
+    { "item": "FMOS still handles disputes up to RM250,000, excludes pricing, fees, credit and restructuring decisions, and needs referral within 6 months of the bank's final decision", "checked": "2026-11-24", "source": { "title": "Our Scope", "publisher": "Financial Markets Ombudsman Service (FMOS)", "url": "https://www.fmos.org.my/en/our-scope/", "date": "2026" } },
+    { "item": "MM2H Silver still requires buying a home of at least RM600,000 and bars resale for 10 years", "checked": "2026-11-24", "source": { "title": "MM2H Silver category", "publisher": "Malaysia My Second Home", "url": "https://www.mm2h.gov.my/category/silver", "date": "2026" } },
+    { "item": "E-invoicing: businesses with annual turnover below RM3 million remain exempt; phase dates are unchanged (page updated 30 August 2026)", "checked": "2026-11-24", "source": { "title": "e-Invoice Implementation Timeline", "publisher": "Inland Revenue Board of Malaysia (HASiL)", "url": "https://www.hasil.gov.my/en/e-invois/pelaksanaan-e-invois-di-malaysia/garis-masa-pelaksanaan-e-invois/", "date": "2026-08-30" } },
+    { "item": "Budget 2027 Supply Bill is still in committee stage (scheduled to end 26 November 2026) after passing the policy stage on 29 October 2026", "checked": "2026-11-24", "source": { "title": "Dewan Rakyat passes Budget 2027 at policy stage", "publisher": "The Edge Malaysia", "url": "https://theedgemalaysia.com/node/823823", "date": "2026-10-29" } }
+  ],
+  "notConfirmed": [
+    { "item": "LPPSA's RM1 million eligibility limit start date, and a new rule letting civil servants take a second loan without settling the first", "why": "A Berita Harian branded-content report (20 October 2026) dates LPPSA's notice 25 September 2026 with effect from 4 October 2026; the Oracle says 4 September for the announcement. LPPSA's site and the article text blocked automated access, so only a search snippet was seen." },
+    { "item": "Whether the Dewan Rakyat has passed the Finance Bill 2026", "why": "Tabled on 16 November 2026 with second and third readings expected in the same sitting; no report of the vote or of the Bill's full text was found." },
+    { "item": "Whether the Budget 2027 first-home relief has an exemption order in the Gazette", "why": "No gazetted order was found, and the Finance Bill reports do not mention it. The Gazette was not searched directly." },
+    { "item": "Real Property Development Bill tabling", "why": "Last public status was 'final stage of drafting' on 31 July 2026; no report of tabling was found by 24 November 2026." },
+    { "item": "Bank Negara's Responsible Financing policy document (BNM/RH/PD 028-95, 30 September 2025)", "why": "Its text was still not found; guessed addresses returned 404, so the Oracle's DSR and net-income statements rest on the 2011 to 2016 releases." },
+    { "item": "Bank Rakyat non-citizen financing page (SBR + 1.70% with MRTT)", "why": "The cited address returned 404 on 24 November 2026; a search index copy at irakyat.com.my showed the same rate but could not be opened." },
+    { "item": "September 2026 housing-loan approval rate of 38.36%", "why": "Reported in a Star Biz7 analysis (22 November 2026) but not found in the Bank Negara table; the Oracle's 41.0% (2025, by value) and 40.8% (August 2026) are unchanged." },
+    { "item": "Selangor, Penang and Kuala Lumpur foreign-buyer floors (RM2 million in most of Selangor, RM1 million in KL, Penang island RM1 million strata and RM3 million landed)", "why": "Only secondary summaries dated October 2026 showed no change; the state circulars were not re-read." },
+    { "item": "Maybank, Bank Islam, AmBank, UOB conventional and Standard Chartered home-loan sheets", "why": "Maybank's rate page timed out and the others were blank templates or blocked at baseline, so those spreads stay unverified." },
+    { "item": "Estate-agent fee treatment under service tax, and BOVAEP rule changes", "why": "No primary source found. A training-provider page cites BOVAEP Notification 26/2026 (1 October 2026) on 2027 negotiator renewals; not used." },
+    { "item": "Newer PropertyGuru or iProperty Malaysia consumer or market reports", "why": "Nothing newer than the H1 2026 Consumer Sentiment Study (56% plan to buy within two years) turned up in search; the portals' own sites block automated access, so absence is not proof." }
+  ],
+  "followUps": [
+    { "page": "countries/market-trends-2025-2027", "what": "Malaysia rows: OPR '2.75% (3 Sep 2026)' to 5 Nov 2026; house price index '+0.9% (Q2 2026, prelim.)' to +0.5% (Q3 2026); overhang 33,094 to 33,598 units (Q3 2026); the intro lines 'Malaysia is up 0.9%' and 'completed-unsold stock reached 33,094'; the 'Malaysian overhang, H1 2026' table row. Cite the NAPIC Q3 2026 press release (2026-11-13) and BNM's 5 Nov 2026 statement." },
+    { "page": "countries/regional-overview", "what": "Malaysia policy-rate cell '2.75% (3 Sep 2026)' to 5 Nov 2026 and footnote 11 to https://www.bnm.gov.my/-/monetary-policy-statement-05112026; footnote 24 (Q2 HPI) now has a Q3 release if the text uses the Malaysian index." },
+    { "page": "regulations/mortgage-lending-rules-compared", "what": "Malaysia row 'OPR 2.75% (held 3 Sep 2026)' to 'held 5 Nov 2026'. The '95,000+ buyers' SJKP figure sits beside KPKT's 15 Oct 2026 statement of over 124,000 individuals since 2008; not reconciled." },
+    { "page": "regulations/regulatory-watchlist", "what": "Malaysia section and calendar: add the Finance Bill 2026 (tabled 16 Nov; Stamp Act First Schedule restructured from 1 Jul 2027, 8% foreigner rate kept), Open Finance policy document in force 17 Nov 2026 (data sharing from 1 Jan 2028 to 1 Jan 2030), Online Safety Plans due 28 Dec 2026, the 1 Jan 2027 row should read 'transfers not needing a JPPH valuation', and the Real Property Development Bill still not tabled at 24 Nov." },
+    { "page": "regulations/foreign-buyer-rules-compared", "what": "Malaysia: the 8% foreigner duty is now carried in the Finance Bill 2026 schedule; no change found to state floors or RPGT. The Oracle's data note about a '4 October 2026 RM1 million ceiling' is LPPSA, not a foreign-buyer rule." },
+    { "page": "lending/kit-portal-rules-compared", "what": "Footnote my-open-finance cites the exposure draft BNM/RH/ED 028-36; replace with the final policy document BNM/RH/PD 028-145 (17 Nov 2026) and update any sentence that calls it a draft." },
+    { "page": "lending/kit-data-and-integrations", "what": "Malaysia open API row says OPR 'effective 3 Sep 2026'; re-check the endpoint's effective date after the 5 Nov 2026 hold. Consider adding that open finance data sharing is mandated for large banks only from 1 Jan 2028 and data consumers must be licensed financial institutions." },
+    { "page": "lending/overview", "what": "Check any hard-coded Malaysian OPR date or 'next meeting 5 November' wording; lending/rates-and-benchmarks and lending/country-comparison are generated from lending-params-MY.json, which now shows the 5 Nov 2026 hold." },
+    { "page": "data/lending-params-MY.json", "what": "Source address for Bank Rakyat's non-citizen product returns 404 (page moved); a reviewer with browser access should replace it." }
+  ]
+}

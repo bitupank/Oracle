@@ -1,0 +1,859 @@
+{
+  "country": "MY",
+  "asOf": "2026-11",
+  "currency": "MYR",
+  "currencySymbol": "RM",
+  "headline": "Malaysian home loans are priced as the Standardised Base Rate (SBR, which follows Bank Negara Malaysia's 2.75% policy rate) plus a bank spread, usually over up to 35 years, and Islamic financing is priced the same way but written as a sale or partnership contract. Bank Negara sets only a few hard numbers (35-year maximum tenure, 70% loan-to-value on a third housing loan), so debt-service caps, margins and lock-ins are bank practice, while stamp duty, legal fees and state consent for foreigners are fixed by law.",
+  "localTerms": {
+    "mortgage": "pinjaman perumahan (housing loan); pembiayaan perumahan (home financing, the Islamic term)",
+    "down payment": "wang pendahuluan; in practice the 10% deposit paid when the sale and purchase agreement is signed",
+    "sale and purchase agreement": "perjanjian jual beli (SPA)",
+    "stamp duty": "duti setem",
+    "title deed": "hak milik (title); hak milik strata (strata title)",
+    "charge": "gadaian (the lender's registered security over the title)",
+    "letter of offer": "surat tawaran",
+    "vacant possession": "pemilikan kosong",
+    "real property gains tax": "cukai keuntungan harta tanah (CKHT)",
+    "standardised base rate": "Kadar Asas Standard (SBR)"
+  },
+  "repayment": {
+    "defaultMethod": "annuity",
+    "methodsOffered": ["annuity", "interest-only"],
+    "interestCalc": "Interest (profit, for Islamic financing) is charged on the outstanding balance. Product disclosure sheets state daily rests (Public Bank, RHB, OCBC, Bank Muamalat, HSBC Amanah, UOB) or monthly rests (BSN, AmBank, Affin). A floating rate is SBR plus the bank's spread. On a home under construction the loan is released in stages and the borrower normally pays interest only on the amount released so far.",
+    "dayCount": "actual/365 (some Islamic disclosure sheets use a 360-day year, for example UOB Home Financing-i)",
+    "paymentFrequency": "monthly",
+    "note": "Bank Negara's Reference Rate Framework (issued 27 March 2026; phase 1 effective 1 July 2026, phase 2 on 2 January 2028) requires banks to pass SBR changes into floating-rate loans promptly and to explain any change to the instalment or tenure. Banks may keep the instalment and change the tenure, or change the instalment. The interest-only stage during construction is standard practice but was not quoted from a disclosure sheet in this research."
+  },
+  "affordability": {
+    "incomeDefinition": "Net monthly income after statutory deductions (income tax, EPF, SOCSO). Bank Negara requires lenders to test ability to repay on income after statutory deductions and on all debt commitments, but sets no single debt-service number. Some government schemes quote GROSS income instead: the SJKP guarantee scheme caps total repayments at 65% of gross monthly income.",
+    "rules": [
+      {
+        "id": "dsr-lppsa-instalment",
+        "name": "LPPSA housing instalment cap (civil servants)",
+        "plain": "The public-sector home financing board caps the housing instalment at 60% of net income.",
+        "basis": "government-scheme",
+        "includesOtherDebts": false,
+        "limit": 0.6,
+        "stressRate": null,
+        "typicalStressRate": null,
+        "numerator": "the monthly housing instalment only",
+        "denominator": "net monthly income (after statutory deductions)",
+        "appliesWhen": { "lenderTypes": ["housing-finance"] },
+        "debtsCounted": [],
+        "source": { "title": "LPPSA housing loan in Malaysia: eligibility, rates and limits (summary of LPPSA guideline Bil. 2/2026)", "publisher": "List.my", "url": "https://list.my/learn/lppsa-housing-loan-malaysia", "date": "2026-10-26" },
+        "note": "Secondary summary of LPPSA's guideline; LPPSA's own circular is a scanned PDF that could not be read. Confirm with LPPSA before showing this to a user."
+      },
+      {
+        "id": "dsr-lppsa-total",
+        "name": "LPPSA total debt cap (civil servants)",
+        "plain": "The public-sector home financing board caps all monthly debt payments, including the housing instalment, at 80% of net income.",
+        "basis": "government-scheme",
+        "includesOtherDebts": true,
+        "limit": 0.8,
+        "stressRate": null,
+        "typicalStressRate": null,
+        "numerator": "all monthly debt payments including the new housing instalment",
+        "denominator": "net monthly income (after statutory deductions)",
+        "appliesWhen": { "lenderTypes": ["housing-finance"] },
+        "debtsCounted": ["housing instalment", "car loan", "personal loans", "credit cards", "other commitments"],
+        "source": { "title": "LPPSA housing loan in Malaysia: eligibility, rates and limits (summary of LPPSA guideline Bil. 2/2026)", "publisher": "List.my", "url": "https://list.my/learn/lppsa-housing-loan-malaysia", "date": "2026-10-26" },
+        "note": "Secondary summary; see the instalment-cap rule above."
+      },
+      {
+        "id": "dsr-bank-typical",
+        "name": "Debt service ratio (DSR): typical bank cap",
+        "plain": "A bank adds up every monthly loan commitment, including the new instalment, and divides by net monthly income. Bank Negara requires a 'prudent' ratio but each bank chooses its own cap.",
+        "basis": "bank-practice",
+        "includesOtherDebts": true,
+        "limit": 0.7,
+        "stressRate": null,
+        "typicalStressRate": null,
+        "numerator": "all monthly debt commitments including the new housing instalment",
+        "denominator": "recognised net monthly income (after tax, EPF and SOCSO)",
+        "debtsCounted": ["housing loans (in full)", "car loans and hire purchase", "personal and ASB loans", "PTPTN study loan (counted even if deferred)", "credit cards (minimum payment; some banks use 5% of the balance)", "non-bank instalments (for example AEON Credit)", "loans you guarantee for others"],
+        "incomeRecognition": { "fixed": 1.0, "variable": null, "rental": null, "note": "Banks average commission and overtime over about 6 months and bonuses over 6 to 12 months, then apply their own haircut; the haircuts are not published, so they are left null. Self-employed borrowers usually need SSM registration, 6 to 12 months of business bank statements and 1 to 2 years of tax returns." },
+        "source": { "title": "Measures to Promote Responsible Financing Practices", "publisher": "Bank Negara Malaysia", "url": "https://www.bnm.gov.my/-/measures-to-promote-responsible-financing-practices", "date": "2011-11-18" },
+        "note": "Indicative 70%. A 2019 Bank Negara staff presentation lists an 'implicit DSR limit of 60% for the low income borrowers'; secondary guides differ: PropertySifu (Oct 2026, citing PIDM) says banks generally accept a DSR below 60% and some stretch to 70% for higher earners, while Lewis Chong (Jul 2026) reports 60% to 70% below RM5,000 a month and 80% to 85% above RM10,000. Maybank Islamic advertises financing eligibility of up to 70% of gross income. The SJKP scheme uses 65% of gross income. These are lender policies, not law."
+      }
+    ]
+  },
+  "ltv": {
+    "basis": "lower of purchase price and the bank's valuation (bank practice; confirm with the lender)",
+    "tiers": [
+      {
+        "id": "third-plus-housing-loan",
+        "label": "Third and later housing loan",
+        "basis": "regulator-rule",
+        "appliesWhen": { "loanCount": { "min": 2 } },
+        "maxLtv": 0.7,
+        "minCash": null,
+        "conditions": "Bank Negara capped the third housing financing facility a borrower takes out at 70% of the property value from 3 November 2010. It applies to individuals and no later Bank Negara release withdrawing it was found. Secondary guides read 'facility' as counting existing housing loans rather than properties owned. A 2019 Bank Negara staff presentation lists a 60% cap on any residential property loan to non-individuals (company buyers), introduced in 2011, and higher capital risk weights on housing loans above 90% LTV, which is why banks rarely lend more than 90% without a guarantee.",
+        "source": { "title": "Measures in Promoting a Stable and Sustainable Property Market and Sound Financial and Debt Management of Households", "publisher": "Bank Negara Malaysia", "url": "https://www.bnm.gov.my/-/measures-in-promoting-a-stable-and-sustainable-property-market-and-sound-financial-and-debt-management-of-households", "date": "2010-11-03" },
+        "note": "Applies whatever the buyer's residency. Borrowers with two or more housing loans already."
+      },
+      {
+        "id": "foreign-non-citizen-bank-practice",
+        "label": "Foreign buyer (non-citizen)",
+        "basis": "bank-practice",
+        "appliesWhen": { "residency": ["foreigner"] },
+        "maxLtv": 0.8,
+        "minCash": null,
+        "conditions": "Bank Rakyat's non-citizen home financing offers up to 80% plus 5% for MRTT, legal and valuation costs, for applicants with gross income of at least RM10,000 a month and a work permit. A secondary agent guide reports 60% to 80% across other banks. State consent and the state minimum price still apply. There is no Bank Negara cap specific to foreigners.",
+        "reducedLtv": { "value": 0.6, "when": "Lower end of the 60% to 80% range reported for non-citizens at other banks; ask each lender." },
+        "source": { "title": "Home Financing-i Non Citizen", "publisher": "Bank Rakyat", "url": "https://www.bankrakyat.com.my/rakyat-xclusive/article/home-financing-non-citizen", "date": "2026-11-03" },
+        "note": "Indicative. Lender-specific."
+      },
+      {
+        "id": "first-second-home-bank-practice",
+        "label": "First or second housing loan (citizens and permanent residents)",
+        "basis": "bank-practice",
+        "appliesWhen": { "loanCount": { "min": 0, "max": 1 } },
+        "maxLtv": 0.9,
+        "minCash": null,
+        "conditions": "Bank Negara sets no cap for the first and second housing loans; each bank decides. A margin of 90% is the usual disclosure-sheet example. CIMB and Maybank advertise up to 95% when the MRTA/MRTT premium, legal fees and valuation fees are capitalised. Government-backed programmes allow up to 100% to 110% (see calculatorNotes); the engine cannot express them because they depend on scheme eligibility.",
+        "source": { "title": "Measures in Promoting a Stable and Sustainable Property Market and Sound Financial and Debt Management of Households", "publisher": "Bank Negara Malaysia", "url": "https://www.bnm.gov.my/-/measures-in-promoting-a-stable-and-sustainable-property-market-and-sound-financial-and-debt-management-of-households", "date": "2010-11-03" },
+        "note": "90% is a bank norm, not a rule. The 2010 release confirms first and second homes follow each bank's credit policy."
+      }
+    ]
+  },
+  "tenure": {
+    "rules": [
+      {
+        "id": "lppsa-civil-servant",
+        "label": "LPPSA public-sector housing loan",
+        "basis": "government-scheme",
+        "appliesWhen": { "lenderTypes": ["housing-finance"] },
+        "maxYears": 35,
+        "maxYearsStretch": null,
+        "maxAgeAtMaturity": 90,
+        "minAge": 18,
+        "ageLimitEffect": "hard",
+        "source": { "title": "LPPSA housing loan in Malaysia: eligibility, rates and limits (summary of LPPSA guideline Bil. 2/2026)", "publisher": "List.my", "url": "https://list.my/learn/lppsa-housing-loan-malaysia", "date": "2026-10-26" },
+        "note": "Secondary summary (35 years or age 90). A separate secondary guide mentions a 40-year tenure for a young-buyer scheme. LPPSA is not a bank, so Bank Negara's 35-year rule does not bind it. Confirm with LPPSA."
+      },
+      {
+        "id": "bank-home-loan",
+        "label": "Bank home loan or Islamic home financing",
+        "basis": "regulator-rule",
+        "appliesWhen": {},
+        "maxYears": 35,
+        "maxYearsStretch": null,
+        "maxAgeAtMaturity": 70,
+        "minAge": 18,
+        "ageLimitEffect": "hard",
+        "source": { "title": "Measures to Further Promote a Sound and Sustainable Household Sector", "publisher": "Bank Negara Malaysia", "url": "https://www.bnm.gov.my/-/measures-to-further-promote-a-sound-and-sustainable-household-sector", "date": "2013-07-05" },
+        "note": "The 35-year cap on financing for residential and non-residential property has applied since 5 July 2013; Bank Negara refused to extend it to 40 years in September 2016. The age-70 limit at maturity is bank practice (CIMB, Maybank Islamic, UOB, Standard Chartered state it), not a Bank Negara rule, and some banks accept 18-year-olds while others require 21. Bank Rakyat's non-citizen product requires the financing to end by age 50. A top-up of an existing home loan for personal use is treated as personal financing with a 10-year maximum (Bank Negara Personal Financing policy document, 30 September 2025; the tenure paragraphs take effect on 1 January 2027)."
+      }
+    ]
+  },
+  "rates": {
+    "benchmarks": [
+      {
+        "id": "opr",
+        "name": "Overnight Policy Rate (OPR)",
+        "plain": "Bank Negara Malaysia's policy rate. It was cut from 3.00% to 2.75% on 9 July 2025 and held at every meeting since, most recently on 5 November 2026, the last meeting of the year. The first 2027 meeting is on 21 January 2027.",
+        "latest": 2.75,
+        "unit": "% p.a.",
+        "asOf": "2026-11",
+        "source": { "title": "Monetary Policy Statement, 5 November 2026", "publisher": "Bank Negara Malaysia", "url": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026", "date": "2026-11-05" }
+      },
+      {
+        "id": "sbr",
+        "name": "Standardised Base Rate (SBR)",
+        "plain": "The common base rate for new floating-rate retail loans since 1 August 2022. It is linked solely to the OPR, so it equals the OPR (2.75%, unchanged after the 5 November 2026 decision). Banks quote home loans as SBR plus a spread.",
+        "latest": 2.75,
+        "unit": "% p.a.",
+        "asOf": "2026-11",
+        "source": { "title": "Notice: BLR/BFR, BR and SBR", "publisher": "Public Islamic Bank", "url": "https://www.publicislamicbank.com.my/personal-banking/announcements/notice/", "date": "2025-07-11" }
+      },
+      {
+        "id": "br-public-bank",
+        "name": "Base Rate (BR), Public Bank group, legacy",
+        "plain": "The older bank-specific base rate (2015 framework) still used on loans signed before SBR. Each bank publishes its own. Public Bank group's is 3.27%.",
+        "latest": 3.27,
+        "unit": "% p.a.",
+        "asOf": "2025-07",
+        "source": { "title": "Notice: BLR/BFR, BR and SBR", "publisher": "Public Islamic Bank", "url": "https://www.publicislamicbank.com.my/personal-banking/announcements/notice/", "date": "2025-07-11" }
+      },
+      {
+        "id": "blr-public-bank",
+        "name": "Base Lending Rate (BLR), Public Bank group, legacy",
+        "plain": "The oldest benchmark, bank-specific, found on loans signed before 2015. Public Bank group's BLR/BFR is 6.47%. Banks usually quote old loans as BLR minus a margin.",
+        "latest": 6.47,
+        "unit": "% p.a.",
+        "asOf": "2025-07",
+        "source": { "title": "Notice: BLR/BFR, BR and SBR", "publisher": "Public Islamic Bank", "url": "https://www.publicislamicbank.com.my/personal-banking/announcements/notice/", "date": "2025-07-11" }
+      }
+    ],
+    "products": [
+      {
+        "id": "my-publicbank-home-plan",
+        "label": "Public Bank HOME Plan, floating (illustration: SBR + 1.35%)",
+        "lenderType": "bank",
+        "appliesWhen": { "residency": ["citizen", "pr"] },
+        "structure": "floating",
+        "phases": [{ "years": null, "rateType": "floating", "benchmark": "sbr", "spread": 0.0135, "rate": 0.041 }],
+        "lockInYears": 0,
+        "prepaymentPenalty": "Disclosure sheet: lock-in period and early termination fee 'Not applicable'.",
+        "fees": ["Stamp duty 0.5% of the loan plus RM10", "Processing fee not applicable", "Daily rest"],
+        "asOf": "2026-11",
+        "source": { "title": "Product Disclosure Sheet: HOME Plan (housing loan)", "publisher": "Public Bank", "url": "https://www.pbebank.com/media/1wxbeeax/pds-home-en-bm.pdf", "date": "2026-11-03" },
+        "note": "Indicative. The PDS date field is blank; the example is RM350,000 over 35 years at 4.10% with a stated instalment of RM1,580. At 4.10% the exact instalment is RM1,570.77, so the PDS instalment is rounded up. Non-citizen eligibility not verified for this lender."
+      },
+      {
+        "id": "my-hlb-mortgageplus",
+        "label": "Hong Leong MortgagePlus housing loan, flexi (illustration: SBR + 1.55%)",
+        "lenderType": "bank",
+        "appliesWhen": { "residency": ["citizen", "pr"] },
+        "structure": "floating",
+        "phases": [{ "years": null, "rateType": "floating", "benchmark": "sbr", "spread": 0.0155, "rate": 0.043 }],
+        "lockInYears": 0,
+        "prepaymentPenalty": "Disclosure sheet: lock-in period and early redemption or settlement fee 'Not applicable'.",
+        "fees": ["Processing fee RM200 plus service tax", "Stamp duty per the Stamp Act 1949", "Offset against a linked account (up to 70% of the linked balance, per the PDS)"],
+        "asOf": "2026-11",
+        "source": { "title": "Product Disclosure Sheet: MortgagePlus housing and shop loan", "publisher": "Hong Leong Bank", "url": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Personal/Loan/pds/individual-mortgageplus-housing-shop-loan-pds-en.pdf", "date": "2026-11-03" },
+        "note": "Indicative. The example is RM350,000 over 35 years at 4.30% with a stated instalment of RM1,614; the exact figure is RM1,613.32. The PDS is undated."
+      },
+      {
+        "id": "my-rhb-my1-first-home",
+        "label": "RHB My1 first-home loan (illustration: SBR + 1.75%)",
+        "lenderType": "bank",
+        "appliesWhen": { "firstHome": true, "price": { "max": 500000 }, "residency": ["citizen", "pr"] },
+        "structure": "floating",
+        "phases": [{ "years": null, "rateType": "floating", "benchmark": "sbr", "spread": 0.0175, "rate": 0.045 }],
+        "lockInYears": null,
+        "prepaymentPenalty": "An early repayment fee applies inside the lock-in period; the length is blank in the general disclosure sheet.",
+        "fees": ["Processing fee nil", "Legal fees on the Solicitors' Remuneration Order scale", "Valuation fee on the Board of Valuers scale", "Daily rest", "MRTA/MRTT optional (cash only)"],
+        "asOf": "2026-11",
+        "source": { "title": "General Product Disclosure Sheet: My1 first-home loan", "publisher": "RHB Bank", "url": "https://www.rhbgroup.com/-/media/Assets/Corporate-Website/Document/Disclosure-Sheet/HPFH3_General_PDS.pdf", "date": "2026-11-03" },
+        "note": "Indicative. The example is RM500,000 over 35 years at 4.50% with a stated instalment of RM2,367 (exact RM2,366.28) and a margin of 100%. The eligibility limits in appliesWhen are read from the product description and should be confirmed with RHB."
+      },
+      {
+        "id": "my-cimb-home-loan",
+        "label": "CIMB Home Loan, floating (illustration: SBR + 2.35%)",
+        "lenderType": "bank",
+        "appliesWhen": { "residency": ["citizen", "pr"] },
+        "structure": "floating",
+        "phases": [{ "years": null, "rateType": "floating", "benchmark": "sbr", "spread": 0.0235, "rate": 0.051 }],
+        "lockInYears": null,
+        "prepaymentPenalty": "No lock-in or early-settlement clause found in the disclosure sheet text.",
+        "fees": ["Processing fee RM200 (Islamic version, first disbursement)", "Redraw RM25", "Stamp duty per the Stamp Act 1949", "MRTA/MLTA optional unless a promotion makes it compulsory", "Fire or houseowner insurance required"],
+        "asOf": "2026-11",
+        "source": { "title": "Product Disclosure Sheet: CIMB Home Loan", "publisher": "CIMB Bank", "url": "https://www.cimb.com.my/content/dam/cimb/personal/documents/financing/cimb-my-first-home/home-loan-pds-eng.pdf", "date": "2025-12" },
+        "note": "Indicative and the highest illustration in the sample. The example is RM350,000 over 35 years at 5.10% with a stated instalment of RM1,789 (exact RM1,788.79). A second example in the same PDS shows a RM175,000 loan at a 50% margin priced at 7.25%. CIMB's product page advertises a margin up to 95% including capitalised MRTA/MLTA."
+      },
+      {
+        "id": "my-ocbc-home-loan",
+        "label": "OCBC Home Loan, floating (illustration: SBR + 1.70%)",
+        "lenderType": "bank",
+        "appliesWhen": { "residency": ["citizen", "pr"] },
+        "structure": "floating",
+        "phases": [{ "years": null, "rateType": "floating", "benchmark": "sbr", "spread": 0.017, "rate": 0.0445 }],
+        "lockInYears": null,
+        "prepaymentPenalty": "Not found in the extract read.",
+        "fees": ["Redraw RM10", "Daily rest"],
+        "asOf": "2026-06",
+        "source": { "title": "Product Disclosure Sheet: Home Loan and Term Loan (June 2026 version)", "publisher": "OCBC Bank (Malaysia)", "url": "https://www.ocbc.com.my/iwov-resources/my/ocbc/personal/pdf/loans/property/home-loans/pds_hl_eng.pdf", "date": "2026-06" },
+        "note": "Indicative. The example is RM350,000 over 35 years at 4.45% with an instalment of RM1,645.58, which reproduces exactly."
+      },
+      {
+        "id": "my-bsn-myhome-i",
+        "label": "BSN MyHome-i, Islamic Tawarruq (effective profit rate SBR + 1.50%)",
+        "lenderType": "state-bank",
+        "appliesWhen": { "residency": ["citizen", "pr"] },
+        "structure": "islamic",
+        "phases": [{ "years": null, "rateType": "floating", "benchmark": "sbr", "spread": 0.015, "rate": 0.0425 }],
+        "lockInYears": 0,
+        "prepaymentPenalty": "No lock-in period; BSN grants Ibra' (a rebate of unearned profit) on early settlement.",
+        "fees": ["Ceiling profit rate 12% p.a. written into the contract", "Wakalah fee RM30", "Redraw RM10.80", "Stamp duty RM10 plus RM5 per RM1,000 plus RM10", "Monthly rest"],
+        "asOf": "2026-09",
+        "source": { "title": "Product Disclosure Sheet: MyHome-i (09/2026)", "publisher": "Bank Simpanan Nasional (BSN)", "url": "https://www.bsn.com.my/cms/upload/pdf/islamic/financing/myhome-i_pds_en.pdf", "date": "2026-09" },
+        "note": "Indicative. The example is RM350,000 over 30 years at 4.25% with MRTT: instalment RM1,721.79 and total RM619,844.26, which reproduce exactly (instalment times 360)."
+      },
+      {
+        "id": "my-muamalat-property-financing-i",
+        "label": "Bank Muamalat Property Financing-i, Tawarruq (effective profit rate SBR + 1.70%)",
+        "lenderType": "islamic-bank",
+        "appliesWhen": { "residency": ["citizen", "pr"] },
+        "structure": "islamic",
+        "phases": [{ "years": null, "rateType": "floating", "benchmark": "sbr", "spread": 0.017, "rate": 0.0445 }],
+        "lockInYears": null,
+        "prepaymentPenalty": "Not found in the extract read.",
+        "fees": ["Ceiling profit rate 10.50% p.a.", "Processing fee exempted", "Statement RM10.80", "Daily rest"],
+        "asOf": "2025-12",
+        "source": { "title": "Product Disclosure Sheet: Property Financing-i Tawarruq (Malay version)", "publisher": "Bank Muamalat Malaysia", "url": "https://www.muamalat.com.my/wp-content/uploads/2025/12/PDS-Property-Financing-i-Tawarruq-BM.pdf", "date": "2025-12" },
+        "note": "Indicative. Example RM350,000 over 35 years at 4.45%: instalment RM1,645.58 (reproduces exactly). The Bank's Selling Price of RM1,320,257 is the ceiling-rate contract price, not what is paid."
+      },
+      {
+        "id": "my-affin-islamic-tawarruq",
+        "label": "Affin Islamic Tawarruq Home Financing-i (effective profit rate SBR + 1.55%)",
+        "lenderType": "islamic-bank",
+        "appliesWhen": { "residency": ["citizen", "pr"] },
+        "structure": "islamic",
+        "phases": [{ "years": null, "rateType": "floating", "benchmark": "sbr", "spread": 0.0155, "rate": 0.043 }],
+        "lockInYears": 0,
+        "prepaymentPenalty": "The bank states it does not impose a lock-in period and charges no fee for early settlement before maturity.",
+        "fees": ["Brokerage RM5 per RM1 million", "Legal and valuation fees as charged", "Monthly rest", "MRTT/MLTT optional but strongly encouraged"],
+        "asOf": "2026-04",
+        "source": { "title": "Product Disclosure Sheet: Tawarruq Home Financing-i (10/04/2026)", "publisher": "Affin Islamic Bank", "url": "https://www.affinalways.com/storage/AffinAlways%20Collaterals/Personal%20Collaterals/Loans%20Islamic/AFFINTawarruqHomeFinancing-i-PDS-ENG.pdf", "date": "2026-04-10" },
+        "note": "Indicative. Example RM350,000 over 30 years at 4.30%: stated instalment RM1,733 (exact RM1,732.05). Margin up to 90% plus 5% for individuals; companies up to 60% plus 5%."
+      },
+      {
+        "id": "my-hsbc-amanah-homesmart-i",
+        "label": "HSBC Amanah HomeSmart-i, Diminishing Musharakah (rental rate about SBR + 1.25%)",
+        "lenderType": "islamic-bank",
+        "appliesWhen": { "residency": ["citizen", "pr"] },
+        "structure": "islamic",
+        "phases": [{ "years": null, "rateType": "floating", "benchmark": "sbr", "spread": 0.0125, "rate": 0.04 }],
+        "lockInYears": 3,
+        "prepaymentPenalty": "Lock-in of 36 months from first disbursement. Early settlement fee: 1.75% x facility amount x remaining months of the lock-in / total lock-in months.",
+        "fees": ["Monthly service fee RM10", "Utilisation fee RM40 a month in years 1 to 5", "Daily rest", "Fire takaful compulsory"],
+        "asOf": "2026-02",
+        "source": { "title": "Product Disclosure Sheet: HomeSmart-i (01/02/2026)", "publisher": "HSBC Amanah Malaysia", "url": "https://www.hsbcamanah.com.my/content/dam/hsbc/hbms/documents/help/important-information/hbms-pds-homesmart-i-mh3-mh5-mh6-vJan26.pdf", "date": "2026-02-01" },
+        "note": "Indicative. The PDS shows SBR 2.75% and a lease rental rate of 4.00%; the spread of 1.25% is derived by subtraction. Example RM350,000 over 35 years: instalment RM1,549.71 (reproduces exactly). Shows the lock-in structure some banks use."
+      },
+      {
+        "id": "my-alliance-islamic-home-financing-i",
+        "label": "Alliance Islamic Home Financing-i, Tawarruq (effective profit rate SBR + 2.25%)",
+        "lenderType": "islamic-bank",
+        "appliesWhen": { "residency": ["citizen", "pr"] },
+        "structure": "islamic",
+        "phases": [{ "years": null, "rateType": "floating", "benchmark": "sbr", "spread": 0.0225, "rate": 0.05 }],
+        "lockInYears": null,
+        "prepaymentPenalty": "Not stated in the disclosure sheet text.",
+        "fees": ["Ceiling profit rate 9.90% p.a.", "Valuation fee as charged", "MRTT/MLTT optional but strongly encouraged"],
+        "asOf": "2025-11",
+        "source": { "title": "Product Disclosure Sheet: Home Financing-i", "publisher": "Alliance Islamic Bank", "url": "https://www.alliancebank.com.my/Alliance/media/Documents/Financing/Home-Financing-i-PDS.pdf", "date": "2025-11" },
+        "note": "Indicative. Example RM350,000 over 35 years at 5.00%: stated instalment RM1,767. Margin up to 90% plus 5% per the product page (35 years or age 70)."
+      },
+      {
+        "id": "my-bankrakyat-non-citizen",
+        "label": "Bank Rakyat non-citizen Home Financing-i (as low as SBR + 1.70% with MRTT)",
+        "lenderType": "islamic-bank",
+        "appliesWhen": { "residency": ["foreigner"] },
+        "structure": "islamic",
+        "phases": [{ "years": null, "rateType": "floating", "benchmark": "sbr", "spread": 0.017, "rate": 0.0445 }],
+        "rateRange": { "low": 0.0445, "high": 0.0465 },
+        "lockInYears": null,
+        "prepaymentPenalty": "Not stated on the product page.",
+        "fees": ["Wakalah fee RM28.30", "Margin up to 80% plus 5% for MRTT, legal and valuation costs", "Minimum gross income RM10,000 a month", "Passport and work permit valid for at least 6 months; employer letter"],
+        "asOf": "2026-11",
+        "source": { "title": "Home Financing-i Non Citizen", "publisher": "Bank Rakyat", "url": "https://www.bankrakyat.com.my/rakyat-xclusive/article/home-financing-non-citizen", "date": "2026-11-03" },
+        "note": "Indicative 'as low as' price: SBR + 1.70% with MRTT, SBR + 1.90% without (4.45% to 4.65%). Tawarruq, owner-occupied purchase only, financing must end by age 50. Another Bank Rakyat disclosure sheet (Manzili) shows worked figures that match 4.25% although it labels the rate 4.45%, so treat the exact rate with care. On 24 November 2026 the source URL returned HTTP 404 (the page appears to have moved); a search-index copy of the new page still showed SBR + 1.70% with MRTT and an 80% plus 5% margin, but it could not be opened here."
+      },
+      {
+        "id": "my-lppsa-civil-servant",
+        "label": "LPPSA public-sector housing loan (civil servants only; 4.00% fixed on the first RM750,000)",
+        "lenderType": "housing-finance",
+        "appliesWhen": { "residency": ["citizen"], "loanAmount": { "max": 1000000 } },
+        "structure": "subsidised",
+        "phases": [{ "years": null, "rateType": "fixed", "rate": 0.04 }],
+        "lockInYears": null,
+        "prepaymentPenalty": "Not verified.",
+        "fees": ["Up to 100% margin", "Salary deduction", "4.50% on any amount above RM750,000"],
+        "asOf": "2026-10",
+        "source": { "title": "LPPSA housing loan in Malaysia: eligibility, rates and limits (summary of LPPSA guideline Bil. 2/2026)", "publisher": "List.my", "url": "https://list.my/learn/lppsa-housing-loan-malaysia", "date": "2026-10-26" },
+        "note": "Only for permanent public-sector employees; the calculator cannot test that, so show it with the label. Rate and margin are from a secondary summary. LPPSA announced on 4 September 2026 that its eligibility limit rises to RM1 million (LPPSA announcements page); a Berita Harian report dates the notice 25 September 2026 with effect from 4 October 2026, which could not be confirmed."
+      }
+    ],
+    "sampleDisclosure": "Under Bank Negara's Product Transparency and Disclosure policy document (BNM/RH/PD 028-136, issued 2 December 2024) a bank must give a Product Disclosure Sheet of at most two A4 pages before the contract, in plain language. The housing-loan sheet shows the loan amount, monthly instalment, tenure, Standardised Base Rate, effective financing rate, total payable and fees (stamp duty, processing, Wakalah), and for a floating rate it must explain when the rate may rise and the impact of a rise (the sheets read show the instalment at SBR + 1% and + 2%). Any advertisement that quotes a rate must also give the effective rate so offers can be compared. A calculator should therefore quote the effective rate (EIR, or EPR for Islamic), not a 'from' rate."
+  },
+  "upfront": {
+    "charges": [
+      {
+        "id": "stamp-duty-transfer",
+        "name": "Stamp duty on the memorandum of transfer (MOT)",
+        "kind": "tax",
+        "payer": "buyer",
+        "base": "greater-of-price-and-valuation",
+        "whenDue": "Within 30 days of signing the transfer instrument; transfers that do not need a JPPH valuation move to self-assessment through MyTax from 1 January 2027 (other instruments from 1 January 2028)",
+        "plain": "A tax on the transfer of ownership, charged on the higher of the price and the market value. Citizens and permanent residents pay 1% to 4% in bands. Foreign buyers pay a flat 8% on homes if the sale and purchase agreement was signed from 1 January 2026. A citizen's first home up to RM500,000 is exempt.",
+        "variants": [
+          {
+            "label": "Foreign buyer (not a citizen or PR) or foreign company: land and non-residential property",
+            "when": { "residency": ["foreigner"], "propertyTypes": ["land"] },
+            "calc": { "type": "flat", "rate": 0.04 }
+          },
+          {
+            "label": "Foreign buyer (not a citizen or PR) or foreign company: residential property, SPA signed from 1 Jan 2026",
+            "when": { "residency": ["foreigner"] },
+            "calc": { "type": "flat", "rate": 0.08 }
+          },
+          {
+            "label": "Citizen buying a first home up to RM500,000: exempt (SPA signed 1 Jan 2021 to 31 Dec 2027)",
+            "when": { "residency": ["citizen"], "firstHome": true, "price": { "max": 500000 } },
+            "calc": { "type": "fixed", "amount": 0 }
+          },
+          {
+            "label": "Citizens and permanent residents",
+            "when": {},
+            "calc": { "type": "progressive", "bands": [{ "upTo": 100000, "rate": 0.01 }, { "upTo": 500000, "rate": 0.02 }, { "upTo": 1000000, "rate": 0.03 }, { "upTo": null, "rate": 0.04 }] }
+          }
+        ],
+        "source": { "title": "Malaysian Tax Booklet 2026/2027: Stamp duty", "publisher": "PwC Malaysia", "url": "https://www.pwc.com/my/en/publications/mtb/stamp-duty.html", "date": "2026-10" },
+        "note": "Stamp Act 1949, First Schedule item 32(a) (bands) and item 32(ab) (foreigner rate, Finance Act 2025). Illustrative: RM500,000 costs RM9,000 for a citizen; RM1,500,000 costs RM44,000 for a citizen and RM120,000 for a foreign buyer. Budget 2027 (tabled 9 October 2026) proposes a wider first-home relief for sale and purchase agreements signed from 1 January 2027; it was still not law on 24 November 2026. The Finance Bill 2026 (tabled 16 November 2026) would replace the First Schedule from 1 July 2027 and keeps the 8% foreigner rate, so item numbers may change."
+      },
+      {
+        "id": "stamp-duty-loan",
+        "name": "Stamp duty on the loan agreement",
+        "kind": "tax",
+        "payer": "buyer",
+        "base": "loan",
+        "whenDue": "Within 30 days of signing the loan agreement",
+        "plain": "A tax of 0.5% of the loan on a secured loan agreement. A citizen's first home up to RM500,000 is exempt. Banks also list small fixed duties on subsidiary documents (for example RM10).",
+        "variants": [
+          {
+            "label": "Citizen buying a first home up to RM500,000: exempt (SPA signed 1 Jan 2021 to 31 Dec 2027)",
+            "when": { "residency": ["citizen"], "firstHome": true, "price": { "max": 500000 } },
+            "calc": { "type": "fixed", "amount": 0 }
+          },
+          {
+            "label": "All other secured home loans",
+            "when": {},
+            "calc": { "type": "flat", "rate": 0.005 }
+          }
+        ],
+        "source": { "title": "Malaysian Tax Booklet 2026/2027: Stamp duty", "publisher": "PwC Malaysia", "url": "https://www.pwc.com/my/en/publications/mtb/stamp-duty.html", "date": "2026-10" },
+        "note": "PwC lists loan agreements at 0.5% or 1% (secured or not). Public Bank's disclosure sheet states 0.5% plus RM10. The exemption wording covers both the transfer and the loan agreement."
+      },
+      {
+        "id": "spa-deposit",
+        "name": "Deposit on signing the sale and purchase agreement",
+        "kind": "deposit",
+        "payer": "buyer",
+        "base": "price",
+        "whenDue": "On signing the SPA. A booking fee paid earlier is normally credited against it.",
+        "plain": "10% of the price is paid to the developer or seller when the SPA is signed. For a new home from a licensed developer the 10% is fixed by the statutory SPA (Third Schedule item 1). Resale SPAs commonly use the same 10%. It counts towards the price.",
+        "variants": [
+          { "label": "All purchases (10% on signing)", "when": {}, "calc": { "type": "flat", "rate": 0.1 } }
+        ],
+        "source": { "title": "Housing Development (Control and Licensing) (Amendment) Regulations 2015, Third Schedule", "publisher": "Attorney General's Chambers (Federal Gazette)", "url": "https://e-perundangan.pkns.gov.my/img/P.U.(A)_2015(KAWALAN_DAN_PELESENAN)-PINDAAN.pdf", "date": "2015-07-01" },
+        "note": "No statutory cap on a booking fee was found; about 3% is market practice according to a secondary guide. The 10% for resale homes is practice, not law."
+      },
+      {
+        "id": "legal-fees-spa",
+        "name": "Legal fees for the sale and purchase (conveyancing)",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "price",
+        "whenDue": "Billed around SPA signing and completion; paid to the buyer's lawyer",
+        "plain": "A lawyer's scale fee set by the Solicitors' Remuneration Order 2023. Resale and land: 1.25% of the first RM500,000 and 1% of the next RM7,000,000 (minimum RM500). New homes sold by a licensed developer use a cheaper Table B, which cuts the whole Table A fee to 75%, 70%, 65% or 50% depending on the price band, with no discount allowed. Service tax of 8% is added by firms registered for it.",
+        "variants": [
+          { "label": "New or off-plan home from a developer, price up to RM250,000 (75% of Table A)", "when": { "propertyTypes": ["new", "offplan"], "price": { "max": 250000 } }, "calc": { "type": "flat", "rate": 0.009375, "min": 500 } },
+          { "label": "New or off-plan home from a developer, RM250,001 to RM500,000 (70% of Table A)", "when": { "propertyTypes": ["new", "offplan"], "price": { "min": 250001, "max": 500000 } }, "calc": { "type": "flat", "rate": 0.00875, "min": 500 } },
+          { "label": "New or off-plan home from a developer, RM500,001 to RM1,000,000 (65% of Table A)", "when": { "propertyTypes": ["new", "offplan"], "price": { "min": 500001, "max": 1000000 } }, "calc": { "type": "progressive", "bands": [{ "upTo": 500000, "rate": 0.008125 }, { "upTo": null, "rate": 0.0065 }] } },
+          { "label": "New or off-plan home from a developer, above RM1,000,000 (50% of Table A)", "when": { "propertyTypes": ["new", "offplan"], "price": { "min": 1000001 } }, "calc": { "type": "progressive", "bands": [{ "upTo": 500000, "rate": 0.00625 }, { "upTo": 7500000, "rate": 0.005 }, { "upTo": null, "rate": 0.005 }] } },
+          { "label": "Resale, subsale and land (Table A)", "when": {}, "calc": { "type": "progressive", "bands": [{ "upTo": 500000, "rate": 0.0125 }, { "upTo": 7500000, "rate": 0.01 }, { "upTo": null, "rate": 0.01 }], "min": 500 } }
+        ],
+        "source": { "title": "Circular No 185/2023: Solicitors' Remuneration Order 2023 [P.U.(A) 207], First Schedule", "publisher": "Malaysian Bar", "url": "https://www.malaysianbar.org.my/cms/upload_files/document/Circular%20No%20185-2023.pdf", "date": "2023-07-13" },
+        "note": "In force since 15 July 2023 (it repealed the 2005 order). A lawyer may discount Table A fees by up to 25%, never Table B. Above RM7.5 million the fee is negotiable up to 1% of the excess. Illustrative: RM500,000 resale = RM6,250; RM500,000 new = RM4,375; RM1,000,001 new = RM5,625, lower than RM1,000,000 new at RM7,312.50 because the band cuts the whole fee to 50%. Disbursements (searches, registration) are extra. Service tax at 8% applies where the firm is registered (Bar Circular 078/2024)."
+      },
+      {
+        "id": "legal-fees-loan",
+        "name": "Legal fees for the loan agreement and charge",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "loan",
+        "whenDue": "At loan documentation, before the loan is released",
+        "plain": "The bank's lawyer prepares the loan agreement and charge and the borrower normally pays. The scale is the same as conveyancing, based on the amount financed (Third Schedule): Table A for resale, Table B (75%, 70%, 65% or 50% of Table A) for new homes from developers. Each extra stamped document adds 10% of the full fee (minimum RM500, maximum RM2,000). A buyer's lawyer may also act for the bank.",
+        "variants": [
+          { "label": "New or off-plan home from a developer, loan up to RM250,000 (75% of Table A)", "when": { "propertyTypes": ["new", "offplan"], "loanAmount": { "max": 250000 } }, "calc": { "type": "flat", "rate": 0.009375, "min": 500 } },
+          { "label": "New or off-plan home from a developer, loan RM250,001 to RM500,000 (70% of Table A)", "when": { "propertyTypes": ["new", "offplan"], "loanAmount": { "min": 250001, "max": 500000 } }, "calc": { "type": "flat", "rate": 0.00875, "min": 500 } },
+          { "label": "New or off-plan home from a developer, loan RM500,001 to RM1,000,000 (65% of Table A)", "when": { "propertyTypes": ["new", "offplan"], "loanAmount": { "min": 500001, "max": 1000000 } }, "calc": { "type": "progressive", "bands": [{ "upTo": 500000, "rate": 0.008125 }, { "upTo": null, "rate": 0.0065 }] } },
+          { "label": "New or off-plan home from a developer, loan above RM1,000,000 (50% of Table A)", "when": { "propertyTypes": ["new", "offplan"], "loanAmount": { "min": 1000001 } }, "calc": { "type": "progressive", "bands": [{ "upTo": 500000, "rate": 0.00625 }, { "upTo": 7500000, "rate": 0.005 }, { "upTo": null, "rate": 0.005 }] } },
+          { "label": "Resale, subsale, land and refinancing (Table A)", "when": {}, "calc": { "type": "progressive", "bands": [{ "upTo": 500000, "rate": 0.0125 }, { "upTo": 7500000, "rate": 0.01 }, { "upTo": null, "rate": 0.01 }], "min": 500 } }
+        ],
+        "source": { "title": "Circular No 185/2023: Solicitors' Remuneration Order 2023 [P.U.(A) 207], Third Schedule", "publisher": "Malaysian Bar", "url": "https://www.malaysianbar.org.my/cms/upload_files/document/Circular%20No%20185-2023.pdf", "date": "2023-07-13" },
+        "note": "Table A discounts up to 25% are allowed; Table B none. For Shariah-compliant home financing up to RM500,000 where only the principal instrument pays ad valorem stamp duty, the other Shariah documents count as part of the principal instrument (Third Schedule rule 4). Add 8% service tax if the firm is registered. Illustrative: a RM400,000 loan on a resale home costs RM5,000 before any discount."
+      },
+      {
+        "id": "valuation-fee",
+        "name": "Valuation fee",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "valuation",
+        "whenDue": "When the bank instructs its panel valuer, usually deducted from the loan or paid on approval",
+        "plain": "The bank's valuer is paid on a statutory scale for a mortgage valuation: 0.25% of the first RM100,000, 0.2% of the next RM1.9 million, 0.1667% of the next RM5 million and so on, with a RM400 minimum. Banks pass it to the borrower; some bundle it into a high-margin loan.",
+        "variants": [
+          {
+            "label": "Board of Valuers scale, capital valuation on an improved-value basis (mortgage valuation)",
+            "when": {},
+            "calc": { "type": "progressive", "bands": [{ "upTo": 100000, "rate": 0.0025 }, { "upTo": 2000000, "rate": 0.002 }, { "upTo": 7000000, "rate": 0.0016666667 }, { "upTo": 15000000, "rate": 0.00125 }, { "upTo": 50000000, "rate": 0.001 }, { "upTo": 200000000, "rate": 0.0006666667 }, { "upTo": 500000000, "rate": 0.0005 }, { "upTo": null, "rate": 0.0004 }], "min": 400 }
+          }
+        ],
+        "source": { "title": "Fees: Seventh Schedule (Rule 48), Valuers, Appraisers, Estate Agents and Property Managers Act 1981", "publisher": "Board of Valuers, Appraisers, Estate Agents and Property Managers (LPEPH)", "url": "https://lpeph.gov.my/fees", "date": "2026-11-03" },
+        "note": "Illustrative: RM500,000 = RM250 + RM800 = RM1,050. Banks' disclosure sheets (CIMB, RHB) refer to this scale. Service tax at 8% may apply to a registered valuer. The bank sometimes waives the fee in promotions; none was found waived in the sheets read."
+      },
+      {
+        "id": "bank-processing-fee",
+        "name": "Bank processing or administration fee",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "fixed",
+        "whenDue": "At approval or first drawdown",
+        "plain": "Many banks charge nothing; others charge a flat RM50 to RM200 (Maybank, Hong Leong, CIMB Islamic, UOB). Fee-based financial services pay 8% service tax from 1 October 2025.",
+        "variants": [
+          { "label": "Flat processing fee, bank-dependent", "when": {}, "calc": { "type": "range", "low": 0, "high": 200, "unit": "amount" } }
+        ],
+        "source": { "title": "Product Disclosure Sheet: MortgagePlus housing and shop loan", "publisher": "Hong Leong Bank", "url": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Personal/Loan/pds/individual-mortgageplus-housing-shop-loan-pds-en.pdf", "date": "2026-11-03" },
+        "note": "Public Bank, RHB and Bank Rakyat show nil; Hong Leong shows RM200 plus service tax; CIMB's Islamic sheet shows RM200 on first disbursement. Maybank's range of RM50 to RM200 was read through a search snippet because its PDF blocks automated access."
+      },
+      {
+        "id": "mrta-mlta-premium",
+        "name": "Mortgage life cover (MRTA or MLTA, MRTT for Islamic)",
+        "kind": "insurance",
+        "optional": true,
+        "payer": "buyer",
+        "base": "loan",
+        "whenDue": "A single premium at drawdown; some banks let you capitalise it into the loan (which is how 95% to 105% margins arise)",
+        "plain": "Insurance or takaful that clears the loan if the borrower dies or becomes totally disabled. We found no law that makes it compulsory and most disclosure sheets call it optional. Bank Negara's 2016 guidance does not treat a bank requiring it for home financing as unfair tying, but the borrower may use a non-panel insurer, so check the letter of offer. The premium depends on age, health, tenure and sum assured.",
+        "variants": [
+          { "label": "Single premium, indicative", "when": {}, "calc": { "type": "flat", "rate": 0.021 } }
+        ],
+        "source": { "title": "MRTA vs MLTA: mortgage insurance in Malaysia (guide)", "publisher": "MalaysiaLoanCalculator.com", "url": "https://www.malaysialoancalculator.com/guides/mrta-vs-mlta-mortgage-insurance-malaysia", "date": "2026-11-03" },
+        "note": "Illustrative single secondary data point: about RM10,500 for a RM500,000, 30-year loan (2.1%). No insurer-published table was found. Banks' wording: CIMB 'optional unless made compulsory due to specific promotional criteria'; Public Bank 'optional'; RHB 'optional (cash only)'; UOB 'optional, encouraged'. Bank Negara, Prohibited Business Conduct policy document (15 July 2016), paragraph 11.1(b) and footnote 5: requiring MRTA/MRTT or fire insurance in home financing is not treated as prohibited tying, and the borrower must be allowed to use a non-panel insurer. It is flagged optional so the calculator does not add it to required cash."
+      }
+    ]
+  },
+  "recurring": [
+    {
+      "id": "assessment-rate",
+      "name": "Assessment rate (cukai taksiran)",
+      "plain": "A half-yearly local-authority tax on the property's annual rental value. Each council sets its own rate. Kuala Lumpur City Hall (DBKL) publishes 4% of annual value for residential buildings.",
+      "calc": "Annual value x council rate (DBKL residential 4%), paid to the local authority. No national rate exists.",
+      "source": { "title": "Soalan lazim mengikut jabatan (FAQ by department)", "publisher": "Kuala Lumpur City Hall (DBKL)", "url": "https://www.dbkl.gov.my/en/soalan-lazim-mengikut-jabatan", "date": "2026-11-03" }
+    },
+    {
+      "id": "quit-rent",
+      "name": "Quit rent (cukai tanah)",
+      "plain": "An annual land tax paid to the state land office. The State Authority sets it under the National Land Code and it differs by state, land category and area. Strata owners usually pay it through the management body.",
+      "calc": "Set by each state; read the annual notice from the land office. No state rate could be verified from an official page in this research.",
+      "source": { "title": "Guidelines on Responsible Financing: FAQ on costs of owning a home (summary)", "publisher": "HousingWatch (Khazanah Research Institute)", "url": "https://www.housingwatch.my/policy-measures/guidelines-on-responsible-financing/", "date": "2019-02-28" }
+    },
+    {
+      "id": "strata-maintenance",
+      "name": "Maintenance charge and sinking fund (strata homes)",
+      "plain": "Apartment owners pay a monthly service charge to the joint management body or management corporation. At least 10% of the charges must go into a sinking fund for major repairs.",
+      "calc": "Charge per square foot x built-up area; sinking fund at least 10% of the charges (Strata Management Act 2013 s.61). No statutory cap on the charge was found.",
+      "source": { "title": "Strata Management Act 2013 (Act 757), section 61: sinking fund account (mirror of the Attorney General's Chambers text)", "publisher": "LawPlayer Malaysia", "url": "https://lawplayer.com/my/article/act-757/s-61", "date": "2026-11-03" }
+    },
+    {
+      "id": "fire-insurance",
+      "name": "Fire or houseowner insurance (takaful) renewal",
+      "plain": "Banks require fire or houseowner cover on the property for the whole loan (CIMB, Hong Leong, AmBank, UOB wording). For strata buildings the management body must insure the building itself.",
+      "calc": "Premium by the industry fire tariff and the sum insured; no indicative RM figure was found, so it is not in the cash total.",
+      "source": { "title": "Product Disclosure Sheet: MortgagePlus housing and shop loan", "publisher": "Hong Leong Bank", "url": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Personal/Loan/pds/individual-mortgageplus-housing-shop-loan-pds-en.pdf", "date": "2026-11-03" }
+    },
+    {
+      "id": "rpgt-on-sale",
+      "name": "Real property gains tax (RPGT) when you sell",
+      "plain": "Paid by the seller on the gain. Citizens and permanent residents: 30% in years 1 to 3, 20% in year 4, 15% in year 5, 0% from year 6. Non-citizens: 30% in years 1 to 5, 10% from year 6. Companies: 30%, 30%, 30%, 20%, 15%, then 10%. Individuals who are citizens or PRs can claim a once-in-a-lifetime exemption on one private home.",
+      "calc": "Gain x rate by holding year, after the exemption of RM10,000 or 10% of the gain (whichever is greater) for individuals. The buyer's lawyer keeps 3% (7% for non-citizen sellers) of the price and sends it to the tax authority within 60 days.",
+      "source": { "title": "Real Property Gains Tax (RPGT) Rates", "publisher": "Inland Revenue Board of Malaysia (HASiL)", "url": "https://www.hasil.gov.my/en/ckht/kadar-cukai-keuntungan-harta-tanah/", "date": "2026-11-03" }
+    },
+    {
+      "id": "service-tax-on-fees",
+      "name": "Service tax on professional and bank fees",
+      "plain": "Service tax of 8% applies to taxable services from registered providers: legal fees, valuation fees and fee-based financial services such as processing fees. It is added on top of the scale fees above.",
+      "calc": "8% x the fee. Lawyers' rate moved from 6% to 8% on 1 March 2024; fee-based financial services became taxable from 1 October 2025.",
+      "source": { "title": "Circular No 078/2024: Increase in Rate of Service Tax from 6% to 8% with effect from 1 March 2024", "publisher": "Malaysian Bar", "url": "https://www.malaysianbar.org.my/cms/upload_files/document/Circular%20No%20078-2024.pdf", "date": "2024-03-01" }
+    }
+  ],
+  "refinancing": {
+    "typicalLockIn": "Varies by package. Several disclosure sheets state no lock-in (Public Bank, Hong Leong, Affin Islamic, BSN). Others have one: HSBC Amanah 36 months, UOB's step-up scheme 5 years. The letter of offer sets the real term.",
+    "typicalPenalty": "HSBC Amanah: 1.75% x facility amount x remaining months of the lock-in / total lock-in months. UOB step-up scheme: 2% of the outstanding amount. The often-quoted 2% to 3% is a secondary generalisation; two of five sheets read said 'Not applicable'. Islamic lenders instead give an Ibra' rebate on early settlement.",
+    "switchingCostsPlain": "A new loan agreement carries 0.5% stamp duty on the new loan and a new legal fee on the Solicitors' Remuneration Order scale (1.25% of the first RM500,000, 1% above, minimum RM500, Table A discount up to 25%), plus a new valuation fee, discharge of the old charge, any lock-in penalty and 8% service tax on the fees. Cash-out top-ups for personal use are treated as personal financing with a 10-year limit from 1 January 2027.",
+    "breakEvenNote": "Break-even months = one-off costs / monthly saving. Illustrative: RM400,000 outstanding with 25 years left, moving from 4.50% to 4.10%, cuts the instalment from RM2,223.33 to RM2,133.50 (RM89.83 a month). One-off costs are RM8,534: stamp duty RM2,000, legal RM5,000, valuation RM1,050 on a RM500,000 home and RM484 service tax. Break-even is about 95 months (nearly 8 years), so a small rate gap rarely pays unless the legal fee is discounted or subsidised.",
+    "legalSubsidyCommon": null
+  },
+  "foreignBorrowers": {
+    "canBorrowLocally": "limited",
+    "rules": "Foreign buyers can borrow from Malaysian banks, but the practice is lender by lender. The only bank page found that sets a foreigner margin is Bank Rakyat's non-citizen home financing: up to 80% plus 5% for costs, income of at least RM10,000 a month, a work permit, and financing that ends by age 50. A secondary guide reports 60% to 80% at other banks. Before the loan, the buyer needs written State Authority consent for the transfer (National Land Code s.433B; a transfer without it is void under s.433C) and the price must meet the state's minimum (Bar Council Circular 444/2024). Permanent residents are non-citizens for consent. A bank can take a charge over the property without State Authority approval (s.433B(3)).",
+    "maxLtv": 0.8,
+    "extraRequirements": [
+      "State Authority written consent before the transfer; a PR also needs it",
+      "State minimum price: RM1,000,000 in Kuala Lumpur, Putrajaya, Labuan, Johor, Pahang, Terengganu, Kedah; RM2,000,000 in Selangor zones 1 and 2 (strata only); RM500,000 in Perlis and Kelantan; lower and different figures in Penang, Perak, Melaka and Negeri Sembilan",
+      "Flat 8% stamp duty on residential transfers where the SPA is signed from 1 January 2026 (4% on other property)",
+      "Real property gains tax of 30% on a sale within 5 years and 10% afterwards; the buyer's lawyer retains 7% of the price",
+      "MM2H visa holders must buy and own a residence after approval: at least RM600,000 (Silver), RM1,000,000 (Gold) or RM2,000,000 (Platinum), with no resale for 10 years (upgrading is allowed)",
+      "Bank Rakyat non-citizen product: passport and work permit valid for at least 6 months and an employer letter"
+    ],
+    "source": { "title": "Circular No 444/2024: Restrictions in Respect of Non-Citizens and Foreign Companies pursuant to Part 33A of the National Land Code", "publisher": "Malaysian Bar (Bar Council Conveyancing Practice Committee)", "url": "https://www.malaysianbar.org.my/cms/upload_files/document/Circular%20No%20444-2024.pdf", "date": "2024-12-23" }
+  },
+  "eligibility": [
+    {
+      "id": "foreign-state-consent",
+      "appliesWhen": { "residency": ["foreigner", "pr"] },
+      "status": "approval-needed",
+      "title": "Non-citizens need State Authority consent before the transfer",
+      "plain": "In Peninsular Malaysia a non-citizen, including a permanent resident, may acquire land or a unit only after the State Authority approves in writing (National Land Code s.433B). A transfer made without approval is void (s.433C). Sabah and Sarawak run their own land rules. Consent can take months and some states charge a levy.",
+      "basis": "law",
+      "source": { "title": "Circular No 444/2024: Restrictions in Respect of Non-Citizens and Foreign Companies pursuant to Part 33A of the National Land Code", "publisher": "Malaysian Bar", "url": "https://www.malaysianbar.org.my/cms/upload_files/document/Circular%20No%20444-2024.pdf", "date": "2024-12-23" }
+    },
+    {
+      "id": "foreign-state-price-floors",
+      "appliesWhen": { "residency": ["foreigner", "pr"], "propertyTypes": ["private"] },
+      "status": "restricted",
+      "title": "Each state sets a minimum purchase price for foreign buyers",
+      "plain": "Residential minimums in the Bar Council's December 2024 table: RM1,000,000 in Kuala Lumpur, Putrajaya, Labuan, Johor, Pahang, Terengganu and Kedah; RM2,000,000 in Selangor zones 1 and 2 (RM1,000,000 in zone 3); RM500,000 in Perlis and Kelantan; Penang Island RM1,000,000 strata and RM3,000,000 landed on resale (RM700,000 and RM1,500,000 on developer units in a 2024 campaign), Seberang Perai RM500,000 and RM1,000,000; Melaka RM500,000 strata and RM1,000,000 landed; Negeri Sembilan RM600,000 strata and RM1,000,000 landed; Perak leasehold from developers only, about RM300,000 to RM700,000 by zone. The state, not the national code, sets these figures and they can change.",
+      "basis": "government-scheme",
+      "source": { "title": "Circular No 444/2024: Restrictions in Respect of Non-Citizens and Foreign Companies pursuant to Part 33A of the National Land Code", "publisher": "Malaysian Bar", "url": "https://www.malaysianbar.org.my/cms/upload_files/document/Circular%20No%20444-2024.pdf", "date": "2024-12-23" }
+    },
+    {
+      "id": "foreign-landed-limits",
+      "appliesWhen": { "residency": ["foreigner", "pr"], "propertyTypes": ["landed"] },
+      "status": "restricted",
+      "title": "Landed homes: several states bar or limit foreign purchases",
+      "plain": "Selangor allows only strata and landed-strata titles, not individual-title landed homes. Perak bars freehold and allows leasehold only from developers. Kedah and Johor exclude single-storey and one-and-a-half-storey terrace houses. Melaka limits foreigners to 2 units and puts a 5-year caveat on transfer. Pahang needs state executive council approval for every purchase.",
+      "basis": "government-scheme",
+      "source": { "title": "Circular No 444/2024: Restrictions in Respect of Non-Citizens and Foreign Companies pursuant to Part 33A of the National Land Code", "publisher": "Malaysian Bar", "url": "https://www.malaysianbar.org.my/cms/upload_files/document/Circular%20No%20444-2024.pdf", "date": "2024-12-23" }
+    },
+    {
+      "id": "foreign-affordable-housing",
+      "appliesWhen": { "residency": ["foreigner", "pr"], "propertyTypes": ["public"] },
+      "status": "not-allowed",
+      "title": "Foreigners cannot buy low-cost or government affordable housing",
+      "plain": "Low-cost and low-medium-cost homes are off-limits to foreign buyers in the states that list them, and PR1MA is open to Malaysian citizens only.",
+      "basis": "government-scheme",
+      "source": { "title": "Circular No 444/2024: Restrictions in Respect of Non-Citizens and Foreign Companies pursuant to Part 33A of the National Land Code", "publisher": "Malaysian Bar", "url": "https://www.malaysianbar.org.my/cms/upload_files/document/Circular%20No%20444-2024.pdf", "date": "2024-12-23" }
+    },
+    {
+      "id": "foreign-bumiputera-mrl-auction",
+      "appliesWhen": { "residency": ["foreigner", "pr"] },
+      "status": "restricted",
+      "title": "Bumiputera-quota units, Malay Reserved Land and auction properties are off-limits to foreign buyers",
+      "plain": "Units set aside for Bumiputera buyers in a project, land under a Malay reservation and properties sold at auction cannot be acquired by foreigners without special state approval. Check the title for a Malay Reserved Land endorsement and ask the developer about quota units.",
+      "basis": "law",
+      "source": { "title": "Circular No 444/2024: Restrictions in Respect of Non-Citizens and Foreign Companies pursuant to Part 33A of the National Land Code", "publisher": "Malaysian Bar", "url": "https://www.malaysianbar.org.my/cms/upload_files/document/Circular%20No%20444-2024.pdf", "date": "2024-12-23" }
+    },
+    {
+      "id": "foreign-stamp-duty-8",
+      "appliesWhen": { "residency": ["foreigner"] },
+      "status": "conditions",
+      "title": "Foreign buyers pay 8% stamp duty on homes (SPA signed from 1 January 2026)",
+      "plain": "The transfer duty is a flat 8% on residential property for non-citizens who are not permanent residents and for foreign companies, double the earlier 4%. Other property stays at 4%. Permanent residents pay the 1% to 4% citizen scale.",
+      "basis": "law",
+      "source": { "title": "Malaysian Tax Booklet 2026/2027: Stamp duty", "publisher": "PwC Malaysia", "url": "https://www.pwc.com/my/en/publications/mtb/stamp-duty.html", "date": "2026-10" }
+    },
+    {
+      "id": "mm2h-minimum-value",
+      "appliesWhen": { "residency": ["foreigner"] },
+      "status": "conditions",
+      "title": "MM2H visa holders must buy a home of at least RM600,000 (Silver), RM1,000,000 (Gold) or RM2,000,000 (Platinum) and keep it for 10 years",
+      "plain": "Under the 2024 Malaysia My Second Home programme a participant must buy and own a residence after approval: at least RM600,000 for Silver, RM1,000,000 for Gold and RM2,000,000 for Platinum. The home cannot be sold for 10 years, though it can be swapped for a higher-value home, and breaking the terms can lead to the pass being revoked. State consent and the state price floor still apply.",
+      "basis": "government-scheme",
+      "source": { "title": "MM2H Silver category", "publisher": "Malaysia My Second Home (Ministry of Tourism, Arts and Culture)", "url": "https://www.mm2h.gov.my/category/silver", "date": "2026-11-03" }
+    },
+    {
+      "id": "third-housing-loan-70",
+      "appliesWhen": { "loanCount": { "min": 2 } },
+      "status": "restricted",
+      "title": "A third housing loan is capped at 70% of the value",
+      "plain": "Bank Negara capped the third housing financing facility at 70% LTV from 3 November 2010. First and second homes follow each bank's policy. Company borrowers face a lower cap.",
+      "basis": "regulator-rule",
+      "source": { "title": "Measures in Promoting a Stable and Sustainable Property Market and Sound Financial and Debt Management of Households", "publisher": "Bank Negara Malaysia", "url": "https://www.bnm.gov.my/-/measures-in-promoting-a-stable-and-sustainable-property-market-and-sound-financial-and-debt-management-of-households", "date": "2010-11-03" }
+    },
+    {
+      "id": "melaka-two-units",
+      "appliesWhen": { "residency": ["foreigner", "pr"], "propertiesOwned": { "min": 2 } },
+      "status": "restricted",
+      "title": "Melaka limits foreign buyers to 2 residential units",
+      "plain": "In Melaka a foreign buyer may hold at most 2 residential units and the title carries a 5-year bar on transfer or lease from registration of the transfer.",
+      "basis": "government-scheme",
+      "source": { "title": "Circular No 444/2024: Restrictions in Respect of Non-Citizens and Foreign Companies pursuant to Part 33A of the National Land Code", "publisher": "Malaysian Bar", "url": "https://www.malaysianbar.org.my/cms/upload_files/document/Circular%20No%20444-2024.pdf", "date": "2024-12-23" }
+    },
+    {
+      "id": "first-home-stamp-exemption",
+      "appliesWhen": { "residency": ["citizen"], "firstHome": true, "price": { "max": 500000 } },
+      "status": "conditions",
+      "title": "Stamp duty exemption for a citizen's first home up to RM500,000",
+      "plain": "The transfer and the loan agreement are exempt when a Malaysian citizen buys a first residential home worth no more than RM500,000 under an SPA signed between 1 January 2021 and 31 December 2027. A statutory declaration of first-home status is required. Permanent residents are not covered.",
+      "basis": "law",
+      "source": { "title": "Malaysian Tax Booklet 2026/2027: Stamp duty", "publisher": "PwC Malaysia", "url": "https://www.pwc.com/my/en/publications/mtb/stamp-duty.html", "date": "2026-10" }
+    },
+    {
+      "id": "first-home-guarantee-schemes",
+      "appliesWhen": { "residency": ["citizen"], "firstHome": true },
+      "status": "conditions",
+      "title": "Citizen first-home guarantee schemes (SJKP and First Home MGP) have income and price caps",
+      "plain": "SJKP: main applicant income up to RM11,000 a month, loan up to RM500,000, repayments up to 65% of gross income, no CCRIS arrears over 2 months in 12 months. Cagamas First Home MGP: gross income up to RM15,000 a month, price up to RM1,000,000, financing up to 110% of the value. Both are for Malaysian citizens only.",
+      "basis": "government-scheme",
+      "source": { "title": "Skim Jaminan Kredit Perumahan (SJKP)", "publisher": "Ministry of Finance Malaysia (Manfaat portal)", "url": "https://manfaat.mof.gov.my/bantuan/SJKP-001", "date": "2026-10-11" }
+    },
+    {
+      "id": "pr1ma-affordable-criteria",
+      "appliesWhen": { "residency": ["citizen"], "propertyTypes": ["public"] },
+      "status": "conditions",
+      "title": "PR1MA and other affordable schemes: citizens only, income-banded, price-capped",
+      "plain": "PR1MA is for Malaysian citizens aged 21 or over with combined household income of RM2,500 to RM15,000 a month who do not own more than one property, for homes priced RM100,000 to RM400,000. Rumah Mesra Rakyat serves household income of RM750 to RM5,000. Selangor's Rumah Selangorku sets income caps by home type (up to RM3,500 for type A and RM14,500 for the top types) and bars transfer for 5 years.",
+      "basis": "government-scheme",
+      "source": { "title": "PR1MA frequently asked questions", "publisher": "Perbadanan PR1MA Malaysia", "url": "https://www.pr1ma.my/faq", "date": "2026-11-03" }
+    },
+    {
+      "id": "epf-housing-two-houses",
+      "appliesWhen": { "propertiesOwned": { "min": 2 } },
+      "status": "restricted",
+      "title": "EPF housing withdrawal covers at most two houses",
+      "plain": "EPF members can use Akaun Sejahtera savings for a down payment or to reduce a loan on up to two residential houses, and must sell or dispose of the first before claiming for a second. It cannot be used for a third house or for property overseas.",
+      "basis": "government-scheme",
+      "source": { "title": "House withdrawal: buy house", "publisher": "Employees Provident Fund (KWSP)", "url": "https://www.kwsp.gov.my/en/member/house-withdrawal/buy-house", "date": "2026-11-03" }
+    }
+  ],
+  "schemes": [
+    {
+      "id": "sjkp",
+      "name": "Skim Jaminan Kredit Perumahan (SJKP), Housing Credit Guarantee Scheme",
+      "plain": "A government guarantee that helps first-time buyers qualify for a bank loan, including people who have no payslip, such as the self-employed, gig workers and contract staff.",
+      "forWhom": "Malaysian citizens aged 18 or over buying a first home to live in (new, existing or auction). Main applicant income up to RM11,000 a month. Joint and two-generation loans allowed.",
+      "terms": "Financing up to RM500,000 for up to 35 years. Total loan repayments up to 65% of gross monthly income. No CCRIS arrears of more than 2 months in the last 12. Documents: 6 months of bank statements, or 3 months of payslips with bank statements, or tax or EPF statements; self-employed may use a business licence or a confirmation letter. Apply through a participating bank.",
+      "agency": "Syarikat Jaminan Kredit Perumahan Berhad (SJKP), owned by the Ministry of Finance",
+      "source": { "title": "Skim Jaminan Kredit Perumahan (SJKP)", "publisher": "Ministry of Finance Malaysia (Manfaat portal)", "url": "https://manfaat.mof.gov.my/bantuan/SJKP-001", "date": "2026-10-11" }
+    },
+    {
+      "id": "first-home-mgp",
+      "name": "Cagamas First Home Mortgage Guarantee Programme (First Home MGP)",
+      "plain": "Cagamas SRP covers part of a bank's loss so the bank can lend up to 110% of the home's value to a first-time buyer, which reduces the cash needed up front.",
+      "forWhom": "Malaysian citizens buying a first home priced up to RM1,000,000, with gross monthly income up to RM15,000 (single or combined for joint applicants). Completed and under-construction homes qualify.",
+      "terms": "Cagamas SRP Berhad gives participating banks first-loss protection of up to 20% of the guaranteed portion. Financing up to RM1,000,000 when the loan is up to 100% of value; up to RM500,000 when it is above 100% and up to 110%. The guarantee takes effect on full disbursement. The bank's credit and affordability assessment still applies. Banks listed on the programme site include Affin, Bank Muamalat, BSN, Public Bank and RHB and their Islamic arms.",
+      "agency": "Cagamas SRP Berhad (Cagamas Group)",
+      "source": { "title": "Frequently Asked Questions: First Home Mortgage Guarantee Programme", "publisher": "Cagamas SRP Berhad", "url": "https://csrp.cagamas.com.my/faq/", "date": "2026-11-03" }
+    },
+    {
+      "id": "green-mgp",
+      "name": "Cagamas Green Mortgage Guarantee Programme (Green MGP)",
+      "plain": "The same first-loss guarantee, for green-certified homes, and not limited to first-time buyers.",
+      "forWhom": "Malaysian citizens buying a green-certified home valued up to RM2,000,000, or a home with green enhancements valued up to RM1,000,000.",
+      "terms": "Financing up to 110% from participating banks, with the 20% first-loss protection. The buyer must still meet the bank's criteria.",
+      "agency": "Cagamas SRP Berhad (Cagamas Group)",
+      "source": { "title": "Frequently Asked Questions: Green Mortgage Guarantee Programme", "publisher": "Cagamas SRP Berhad", "url": "https://csrp.cagamas.com.my/faq/", "date": "2026-11-03" }
+    },
+    {
+      "id": "stamp-duty-first-home",
+      "name": "Stamp duty exemption for a first home up to RM500,000",
+      "plain": "No stamp duty on the transfer or the loan agreement for a citizen's first home up to RM500,000.",
+      "forWhom": "Malaysian citizens who have never owned residential property, individually or jointly, buying one home worth RM500,000 or less. A statutory declaration is required. PRs are not covered.",
+      "terms": "SPA signed from 1 January 2021 to 31 December 2027 (Stamp Duty (Exemption) Order 2021, extended by P.U.(A) 448/2025 in force 1 January 2026). Budget 2027 (tabled 9 October 2026) proposes, for SPAs signed 1 January 2027 to 31 December 2030, full exemption up to RM500,000 and, for homes of RM500,001 to RM750,000, full exemption on the first RM500,000 and 50% on the rest. The proposal passed the policy stage on 29 October 2026 and was still not law on 24 November 2026: no gazetted exemption order was found.",
+      "agency": "Inland Revenue Board (HASiL) and Ministry of Finance",
+      "source": { "title": "Malaysian Tax Booklet 2026/2027: Stamp duty", "publisher": "PwC Malaysia", "url": "https://www.pwc.com/my/en/publications/mtb/stamp-duty.html", "date": "2026-10" }
+    },
+    {
+      "id": "pr1ma",
+      "name": "PR1MA affordable homes",
+      "plain": "Government-backed affordable homes with capped prices, sold to middle-income households.",
+      "forWhom": "Malaysian citizens aged 21 or over, combined household income of RM2,500 to RM15,000 a month, applicant and spouse not owning more than one property.",
+      "terms": "Price band RM100,000 to RM400,000; no registration fee. Buyers finance through banks. A secondary source reports a 5-year resale moratorium.",
+      "agency": "Perbadanan PR1MA Malaysia",
+      "source": { "title": "PR1MA frequently asked questions", "publisher": "Perbadanan PR1MA Malaysia", "url": "https://www.pr1ma.my/faq", "date": "2026-11-03" }
+    },
+    {
+      "id": "rumah-mesra-rakyat",
+      "name": "Rumah Mesra Rakyat (RMR)",
+      "plain": "Low-income housing built by SPNB (Syarikat Perumahan Negara Berhad) with a government subsidy.",
+      "forWhom": "Households with monthly income of RM750 to RM5,000, aged 18 or over, with no home or a dilapidated one.",
+      "terms": "Price about RM75,000 on the Peninsula after a RM20,000 subsidy (RM85,000 on islands, from RM80,000 in Sabah, Sarawak and Labuan); instalment about RM300 a month over 16 to 25 years, financed through BSN or Bank Islam.",
+      "agency": "Syarikat Perumahan Negara Berhad (SPNB)",
+      "source": { "title": "Rumah Mesra Rakyat", "publisher": "SPNB", "url": "https://spnb.com.my/rumah-mesra-rakyat/", "date": "2026-11-03" }
+    },
+    {
+      "id": "rumah-selangorku",
+      "name": "Rumah Selangorku (Selangor state affordable homes)",
+      "plain": "State-priced affordable homes in Selangor sold by income band.",
+      "forWhom": "Malaysian citizens aged 18 or over who own no home in Selangor. Income caps by type: A up to RM3,500, B up to RM7,000, C up to RM10,000, D and E up to RM14,500 a month.",
+      "terms": "Price tiers from RM42,000 (type A) to RM250,000 (types D and E). Transfer is barred for 5 years after the SPA.",
+      "agency": "Lembaga Perumahan dan Hartanah Selangor (LPHS)",
+      "source": { "title": "e-Hartanah LPHS frequently asked questions", "publisher": "Lembaga Perumahan dan Hartanah Selangor", "url": "https://ehartanah.lphs.gov.my/faqs", "date": "2026-11-03" }
+    },
+    {
+      "id": "lppsa",
+      "name": "LPPSA public-sector housing loan",
+      "plain": "A government financier for civil servants that lends at a low fixed rate and recovers the instalment through salary deduction.",
+      "forWhom": "Permanent public-sector employees; contract staff are excluded (secondary summary).",
+      "terms": "Eligibility limit RM1,000,000 after an LPPSA announcement of 4 September 2026 (previously RM750,000; one report gives a start date of 4 October 2026, unconfirmed). Fixed 4.00% on the first RM750,000 and 4.50% above it, up to 100% margin, up to 35 years or age 90; instalment up to 60% and total debts up to 80% of net income. The rate and limits come from a secondary summary of LPPSA guideline Bil. 2/2026.",
+      "agency": "Lembaga Pembiayaan Perumahan Sektor Awam (LPPSA); formerly the Treasury's Housing Loan Division, operating since 1 January 2016",
+      "source": { "title": "Corporate profile", "publisher": "LPPSA", "url": "https://www.lppsa.gov.my/v3/en/profil-korporat", "date": "2026-11-03" }
+    },
+    {
+      "id": "epf-housing-withdrawal",
+      "name": "EPF housing withdrawal (Akaun Sejahtera)",
+      "plain": "Members can use retirement-fund savings from the Well-being account to pay the down payment and costs, or to reduce or settle a home loan.",
+      "forWhom": "EPF members (Malaysian or not) with at least RM500 left in Akaun Sejahtera, buying for their own use. Limited to two houses; the first must be sold before using it for a second.",
+      "terms": "Buy-house withdrawal = the gap between the purchase cost and the approved loan plus 10% of the purchase cost, or the whole Akaun Sejahtera balance, whichever is lower. Joint withdrawals with spouse, parents, children or siblings are allowed. A separate 'Flexible Housing' option counts EPF contributions as income to raise loan eligibility (citizens and PRs under 54).",
+      "agency": "Employees Provident Fund (KWSP)",
+      "source": { "title": "House withdrawal: buy house", "publisher": "Employees Provident Fund (KWSP)", "url": "https://www.kwsp.gov.my/en/member/house-withdrawal/buy-house", "date": "2026-11-03" }
+    }
+  ],
+  "lenders": [
+    { "name": "Maybank and Maybank Islamic", "type": "bank", "note": "Maybank Islamic's Commodity Murabahah Home Financing-i advertises up to 95% margin, tenure to 35 years or age 70, no lock-in and rebates on early settlement. Maybank's disclosure sheets blocked automated access, so no rate was verified.", "source": { "title": "Commodity Murabahah Home Financing-i", "publisher": "Maybank Malaysia", "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/loans/home/commodity_murabahah_home_financing_i.page", "date": "2026-04-30" } },
+    { "name": "CIMB Bank and CIMB Islamic", "type": "bank", "note": "Home Loan and Home Flexi Smart packages. The disclosure sheet example prices at SBR + 2.35%, the highest in this sample; the product page advertises margins up to 95% including capitalised MRTA/MLTA and tenure to 35 years or age 70.", "source": { "title": "Product Disclosure Sheet: CIMB Home Loan", "publisher": "CIMB Bank", "url": "https://www.cimb.com.my/content/dam/cimb/personal/documents/financing/cimb-my-first-home/home-loan-pds-eng.pdf", "date": "2025-12" } },
+    { "name": "Public Bank and Public Islamic Bank", "type": "bank", "note": "Conventional lender. The HOME Plan disclosure sheet shows SBR + 1.35% in the example, daily rest and no lock-in; Public Bank runs its own online home-loan application and its group publishes BR 3.27% and BLR 6.47% for older loans.", "source": { "title": "Product Disclosure Sheet: HOME Plan (housing loan)", "publisher": "Public Bank", "url": "https://www.pbebank.com/media/1wxbeeax/pds-home-en-bm.pdf", "date": "2026-11-03" } },
+    { "name": "RHB Bank", "type": "bank", "note": "My1 first-home loan with a 100% margin for lower-priced homes and a MyHome microsite with online application and status tracking.", "source": { "title": "General Product Disclosure Sheet: My1 first-home loan", "publisher": "RHB Bank", "url": "https://www.rhbgroup.com/-/media/Assets/Corporate-Website/Document/Disclosure-Sheet/HPFH3_General_PDS.pdf", "date": "2026-11-03" } },
+    { "name": "Hong Leong Bank", "type": "bank", "note": "MortgagePlus flexi loan with an offset-style linked account; processing fee RM200 plus service tax; no lock-in stated.", "source": { "title": "Product Disclosure Sheet: MortgagePlus housing and shop loan", "publisher": "Hong Leong Bank", "url": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Personal/Loan/pds/individual-mortgageplus-housing-shop-loan-pds-en.pdf", "date": "2026-11-03" } },
+    { "name": "OCBC Bank (Malaysia)", "type": "bank", "note": "Foreign-owned bank; its June 2026 disclosure sheet shows SBR + 1.70% and daily rest.", "source": { "title": "Product Disclosure Sheet: Home Loan and Term Loan (June 2026 version)", "publisher": "OCBC Bank (Malaysia)", "url": "https://www.ocbc.com.my/iwov-resources/my/ocbc/personal/pdf/loans/property/home-loans/pds_hl_eng.pdf", "date": "2026-06" } },
+    { "name": "Bank Simpanan Nasional (BSN)", "type": "state-bank", "note": "Development financial institution on Bank Negara's list, classed here as a state bank. MyHome-i (Tawarruq) has no lock-in and an Ibra' rebate; BSN also finances Rumah Mesra Rakyat buyers and takes part in the Cagamas First Home guarantee.", "source": { "title": "Product Disclosure Sheet: MyHome-i (09/2026)", "publisher": "Bank Simpanan Nasional (BSN)", "url": "https://www.bsn.com.my/cms/upload/pdf/islamic/financing/myhome-i_pds_en.pdf", "date": "2026-09" } },
+    { "name": "Bank Muamalat Malaysia", "type": "islamic-bank", "note": "Full Islamic bank. Property Financing-i uses Tawarruq with a ceiling profit rate of 10.50%.", "source": { "title": "Product Disclosure Sheet: Property Financing-i Tawarruq (Malay version)", "publisher": "Bank Muamalat Malaysia", "url": "https://www.muamalat.com.my/wp-content/uploads/2025/12/PDS-Property-Financing-i-Tawarruq-BM.pdf", "date": "2025-12" } },
+    { "name": "Affin Islamic Bank", "type": "islamic-bank", "note": "Tawarruq home financing with no lock-in and no early-settlement fee stated; Affin also runs a Musharakah Mutanaqisah product.", "source": { "title": "Product Disclosure Sheet: Tawarruq Home Financing-i (10/04/2026)", "publisher": "Affin Islamic Bank", "url": "https://www.affinalways.com/storage/AffinAlways%20Collaterals/Personal%20Collaterals/Loans%20Islamic/AFFINTawarruqHomeFinancing-i-PDS-ENG.pdf", "date": "2026-04-10" } },
+    { "name": "HSBC Amanah Malaysia", "type": "islamic-bank", "note": "Diminishing Musharakah home financing with a 36-month lock-in and a published early-settlement formula.", "source": { "title": "Product Disclosure Sheet: HomeSmart-i (01/02/2026)", "publisher": "HSBC Amanah Malaysia", "url": "https://www.hsbcamanah.com.my/content/dam/hsbc/hbms/documents/help/important-information/hbms-pds-homesmart-i-mh3-mh5-mh6-vJan26.pdf", "date": "2026-02-01" } },
+    { "name": "Bank Rakyat", "type": "cooperative", "note": "Cooperative Islamic bank. Offers a non-citizen home financing product (up to 80% plus 5%), the only bank page found with a foreigner-specific margin.", "source": { "title": "Home Financing-i Non Citizen", "publisher": "Bank Rakyat", "url": "https://www.bankrakyat.com.my/rakyat-xclusive/article/home-financing-non-citizen", "date": "2026-11-03" } },
+    { "name": "Alliance Islamic Bank", "type": "islamic-bank", "note": "Tawarruq Home Financing-i with a ceiling profit rate of 9.90%; margin up to 90% plus 5%.", "source": { "title": "Product Disclosure Sheet: Home Financing-i", "publisher": "Alliance Islamic Bank", "url": "https://www.alliancebank.com.my/Alliance/media/Documents/Financing/Home-Financing-i-PDS.pdf", "date": "2025-11" } },
+    { "name": "LPPSA (Lembaga Pembiayaan Perumahan Sektor Awam)", "type": "housing-finance", "note": "Public-sector home financing board for civil servants; not a bank and not bound by Bank Negara's tenure rule.", "source": { "title": "Corporate profile", "publisher": "LPPSA", "url": "https://www.lppsa.gov.my/v3/en/profil-korporat", "date": "2026-11-03" } },
+    { "name": "Cagamas Berhad and Cagamas SRP", "type": "housing-finance", "note": "National mortgage corporation. It buys housing loans from banks, funds itself in the bond market and, through Cagamas SRP, guarantees high-margin first-home loans.", "source": { "title": "Cagamas Berhad", "publisher": "Cagamas Berhad", "url": "https://www.cagamas.com.my/", "date": "2026-11-03" } }
+  ],
+  "bureaus": [
+    {
+      "name": "CCRIS (Central Credit Reference Information System), Bank Negara Malaysia",
+      "role": "Bank-run record of the last 12 months of loan and card repayments, which banks check before every home loan. It is a factual record, not a blacklist.",
+      "consumerRights": "Free access to your own report through eCCRIS or AKPK kiosks, and a data verification request to correct errors; corrections post on the 10th of the following month.",
+      "url": "https://www.bnm.gov.my/ccris"
+    },
+    {
+      "name": "Credit Bureau Malaysia, CTOS Data Systems and Experian Information Services (Malaysia)",
+      "role": "The three credit reporting agencies approved to provide CCRIS-linked reports and scores to consumers and lenders. The Registrar of Credit Reporting Agencies at the Ministry of Finance registers agencies under the Credit Reporting Agencies Act 2010.",
+      "consumerRights": "Individuals can obtain their own report and dispute errors; fees and procedures differ by agency and were not verified here.",
+      "url": "https://ppapk.treasury.gov.my/index.php/en/registered-credit-reporting-agencies"
+    }
+  ],
+  "regulators": [
+    { "name": "Bank Negara Malaysia (BNM)", "role": "Central bank and regulator of banks, Islamic banks and development financial institutions under the Financial Services Act 2013 and Islamic Financial Services Act 2013; issues the tenure, loan-to-value, responsible-financing, disclosure and reference-rate rules.", "url": "https://www.bnm.gov.my/" },
+    { "name": "Ministry of Housing and Local Government (KPKT)", "role": "Licenses housing developers and enforces the Housing Development (Control and Licensing) Act 1966; runs the Tribunal for Homebuyer Claims.", "url": "https://www.kpkt.gov.my/" },
+    { "name": "Inland Revenue Board of Malaysia (HASiL / LHDN)", "role": "Collects stamp duty and real property gains tax.", "url": "https://www.hasil.gov.my/" },
+    { "name": "Suruhanjaya Kredit Pengguna (Consumer Credit Commission, SKP)", "role": "New regulator under the Consumer Credit Act 2025 (effective 1 March 2026) for consumer credit outside the banks; its first phase covers credit service providers such as debt collectors and debt counselling.", "url": "https://www.skp.gov.my/en/reference/faqs" },
+    { "name": "Board of Valuers, Appraisers, Estate Agents and Property Managers (LPEPH)", "role": "Registers valuers and estate agents and sets the statutory scales of valuation and agency fees.", "url": "https://lpeph.gov.my/" }
+  ],
+  "complaints": [
+    { "body": "The lender's complaints unit, then Bank Negara Malaysia (BNMLINK)", "scope": "First complain to the bank; if unresolved, contact Bank Negara's consumer helpline. The bank's own process must be tried first.", "url": "https://www.bnm.gov.my/" },
+    { "body": "Financial Markets Ombudsman Service (FMOS; the Ombudsman for Financial Services, ofs.org.my, now redirects there)", "scope": "Disputes with banks and Islamic banks up to RM250,000, including loans, mis-selling and unauthorised transactions; excludes pricing, fees and credit decisions.", "url": "https://www.fmos.org.my/en/" },
+    { "body": "AKPK (Agensi Kaunseling dan Pengurusan Kredit)", "scope": "Free credit counselling and a Debt Management Programme for borrowers in difficulty; also runs CCRIS kiosks.", "url": "https://www.akpk.org.my/" },
+    { "body": "Tribunal for Homebuyer Claims (Tribunal Tuntutan Pembeli Rumah, TTPR)", "scope": "Claims by buyers of new homes from licensed developers up to RM50,000 (late delivery damages, defects); RM10 filing fee; claim within 12 months of the completion certificate, of the end of the defect liability period, or of the SPA being terminated before completion, whichever applies (Act 118 s.16N).", "url": "https://www.kpkt.gov.my/index.php/pages/view/292?mid=189" }
+  ],
+  "calculatorNotes": [
+    "Property tags: describe each Malaysian home with sector (private, or public for PR1MA, RMR and low-cost), form (apartment, landed, land) and stage (new = completed developer unit, resale = subsale, offplan = under construction). Legal-fee Table B applies to new and off-plan homes from licensed developers (Act 118); everyone else uses Table A (Solicitors' Remuneration Order 2023).",
+    "Stamp duty on the transfer is charged on the higher of the price and the market value. The 8% foreigner rate depends on the date the SPA was signed (from 1 January 2026) and applies to residential property only; permanent residents are on the citizen scale. The first-home exemption is for citizens only, up to RM500,000, SPA signed by 31 December 2027. Budget 2027's wider relief (to RM750,000, SPAs from 1 January 2027 to 31 December 2030) was still a proposal, not law, on 24 November 2026: do not apply it until gazetted.",
+    "Legal, valuation and processing fees carry 8% service tax when the provider is registered. The scale fees in this file are before service tax; show a tax line or toggle. A lawyer may discount Table A fees by up to 25% (never Table B), so quote the scale as a ceiling.",
+    "Loan-to-value: Bank Negara caps only the third and later housing loan (70%). Banks lend about 90% on first and second loans; 95% to 105% appears when MRTA/MRTT, legal and valuation fees are capitalised. Cagamas First Home MGP allows up to 110% (financing above 100% is capped at RM500,000) and the Green MGP up to 110%; SJKP guarantees loans up to RM500,000. The engine cannot test scheme eligibility, so offer a 'guaranteed scheme' toggle that sets the LTV and shows the income and price caps.",
+    "DSR is bank practice: use net income after tax, EPF and SOCSO. The default 70% is indicative; offer 60% to 85% as a user-adjustable range. SJKP uses 65% of GROSS income; LPPSA uses 60% (instalment) and 80% (total debts) of net income. Self-employed and commission income is averaged over 6 to 12 months and haircut by the bank (unpublished).",
+    "Tenure: 35 years is the Bank Negara maximum for property financing. Age 70 at maturity is a common bank limit (not law). A top-up of an existing home loan for personal use is personal financing with a 10-year maximum from 1 January 2027, so do not model cash-out refinancing at 35 years.",
+    "Rates: price floating loans as SBR (2.75%) plus the spread; SBR equals the OPR. Old loans may be on BR or BLR. Under the Reference Rate Framework (phase 1 from 1 July 2026) the bank must pass SBR changes into the instalment or tenure promptly: show the instalment at SBR + 1% and + 2% as disclosure sheets do. A PDS illustration is not a live offer.",
+    "Islamic financing: calculate the instalment at the effective profit rate (SBR + spread), exactly as for a conventional loan. Show the ceiling profit rate as the contractual maximum. The total payable in an Islamic sheet can be the ceiling-rate contract price minus a rebate (Ibra'), not instalment x months. Early settlement earns an Ibra' rebate rather than a penalty interest; late payment is ta'widh and gharamah, not penalty interest.",
+    "Off-plan: progress payments follow the statutory Third Schedule (10% on signing, then 10% foundation, 15% framework, 10% walls, 10% roof and services, 10% finishes, 5% sewerage, 2.5% drains, 2.5% roads, 17.5% at vacant possession, 2.5% on title, 5% held by the developer's lawyer as stakeholder). Each stage is payable within 30 days of the developer's notice. The bank releases the loan in stages, so interest is on the amount released only. Vacant possession is due within 24 months (landed) or 36 months (strata) of the SPA, with late-delivery damages of 10% a year; the defect liability period is 24 months.",
+    "The 10% SPA deposit is part of the price (kind: deposit). The EPF Akaun Sejahtera can fund the gap between the price and the loan plus 10% of the price, or the whole balance if lower.",
+    "RPGT is paid by the seller, not the buyer: show it only in the sell or refinance journeys. Rates by holding year: citizens and PRs 30/30/30/20/15 then 0; non-citizens 30 for 5 years then 10. The buyer's lawyer retains 3% (7% for a non-citizen seller) and remits it within 60 days.",
+    "Foreign buyers: the engine has no state field, so the state price floors and state-specific bans live in the eligibility entries. Always show state consent, the 8% duty and the RPGT cliff together. Banks' foreigner margins are lender-specific (Bank Rakyat 80% plus 5%; other banks reported at 60% to 80%).",
+    "Company (non-individual) borrowers: a 2019 Bank Negara staff presentation lists a 60% LTV cap on any residential property loan to non-individuals; the engine has no company flag, so warn in text."
+  ],
+  "knownGaps": [
+    "The current text of Bank Negara's Responsible Financing policy document (issued 30 September 2025, BNM/RH/PD 028-95) could not be opened (the PDF page address was not found). The net-income principle and 35-year cap are verified from Bank Negara's 2011, 2013 and 2016 releases and a HousingWatch summary of the 2013 guideline.",
+    "No Bank Negara release withdrawing or changing the 70% third-loan cap (2010) was found; its treatment of Islamic financing and 'facility' versus 'property' counting rests on secondary readings. The 60% company cap comes from a 2019 Bank Negara staff presentation, not from the policy text.",
+    "Typical DSR caps (60% to 85%), income haircuts and credit-card commitment rules are bank practice taken from secondary guides; no bank page opened published a numeric cap. The haircut fields are null for that reason.",
+    "Maybank's and Bank Islam's disclosure sheets blocked automated access (TLS resets and 403), so the largest lender's rates are not verified. Standard Chartered's PDS link could not be found. AmBank's and UOB's conventional sheets are blank templates.",
+    "Disclosure-sheet rates are illustrations under a 2.75% SBR, not live offers; spreads range from 1.35% to 2.35%. Bank Rakyat's Manzili sheet is internally inconsistent (labelled 4.45%, figures match 4.25%).",
+    "Banks' margins for foreigners: only Bank Rakyat's own page gives a figure (80% plus 5%); the 60% to 80% range for other banks is from a secondary agent guide. No bank page stated a margin for permanent residents or MM2H holders.",
+    "State consent fees and approval times are not in the Bar Council circular. Johor's own fee schedule effective 1 April 2026 confirms 3% of the property value with a RM30,000 minimum for homes (RM50,000 minimum for serviced apartments or SOHO units sold below the RM1,000,000 floor) plus RM2,000 to register the application; other states' fees and times were not verified. Perak and Penang thresholds are partly campaign-dated (Penang's lower developer-unit floors applied to SPAs signed in 2024).",
+    "Land office registration fees for the transfer and charge, the nominal stamp duty on the SPA (about RM10 per secondary guides) and the bank's disbursement or CCRIS fees were not verified from an official source.",
+    "Quit rent rates by state could not be verified (state sites unreachable; two secondary sources conflicted). No fire-insurance premium or insurer-published MRTA table was found; the 2.1% MRTA figure is one secondary data point.",
+    "LPPSA's 4.00% rate, 100% margin, age 90 and its 60% and 80% net-income caps come from a secondary summary because LPPSA's circulars are scanned images. The RM1 million eligibility limit is an LPPSA civil-servant loan limit, not a Johor or foreign-buyer rule. A Berita Harian report of 20 October 2026 dates LPPSA's notice 25 September 2026 and the start 4 October 2026, but LPPSA's site blocks automated access and the article text could not be read, so the 4 September and 4 October dates stay unconfirmed.",
+    "Scheme statistics conflict: a minister said 95,000 buyers and RM22 billion of RM40 billion had been used under SJKP (31 July 2026), while Budget coverage says the guarantee ceiling was RM20 billion. KPKT's secretary-general said on 15 October 2026 that SJKP has helped over 124,000 individuals since 2008, and Budget 2027 lists up to RM20 billion of guarantees for about 80,000 first-home buyers. Not reconciled.",
+    "Budget 2027 (tabled 9 October 2026) passed the policy stage on 29 October 2026 and was in committee stage, scheduled to end on 26 November 2026, on 24 November 2026; its first-home stamp duty relief, SJKP changes and other proposals are not law and are excluded from the calculator.",
+    "The Real Property Development Bill (to replace the Housing Development Act) had been reported as in final drafting on 31 July 2026; no report of it being tabled was found by 24 November 2026.",
+    "The interest-only stage during construction, the credit of the booking fee against the 10% deposit and any legal-fee subsidy on refinancing (legalSubsidyCommon) are standard practice or claims in secondary guides that no disclosure sheet read confirms, so legalSubsidyCommon is null."
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "batch": "2026-11-24",
+  "agent": "upd-th",
+  "scope": "Thailand delta refresh since 3 November 2026: Bank of Thailand rate signals and MRRs, REIC and NESDC market data, GHB and fair-season home-loan offers, and the status of the free NCB credit checks. Regulation pages were checked and left unchanged.",
+  "entries": [
+    {
+      "id": "th-free-ncb-checks-status",
+      "kind": "correction",
+      "area": "lending-rules",
+      "countries": ["TH"],
+      "date": "2026-10-29",
+      "title": "Free NCB credit checks are approved but not in force; the Oracle's approval wording was imprecise",
+      "plain": "The Oracle said two free credit-report checks a year were approved in principle on 29 October 2026. The sources say the Credit Information Protection Committee approved them and the Bank of Thailand governor disclosed it that day, after first announcing the plan on 8 October. A hearing was under way and rules were due in December. No start date was found by 24 November. A full report still costs THB 150 by app.",
+      "why": "Borrowers still pay for the full report. Inference: a loan tool should not promise free full-report checks until the rules and start date are published; design the credit step to work with a paid report, the free summary or a future free check.",
+      "pages": ["lending/thailand-tracking-and-after-completion", "lending/thailand-consumer-protection-and-complaints", "lending/journeys", "regulations/regulatory-watchlist", "lending/kit-data-and-integrations"],
+      "sources": [
+        { "title": "ธปท. ให้เช็กข้อมูลเครดิต NCB ได้ฟรีปีละ 2 ครั้ง ลดภาระผู้กู้รายย่อย", "publisher": "LINE TODAY (Money & Banking)", "url": "https://today.line.me/th/v3/article/MLBY530", "date": "2026-10-29" },
+        { "title": "The Bank of Thailand offers free NCB credit checks twice a year, reducing the burden on retail borrowers", "publisher": "Money & Banking Magazine", "url": "https://en.moneyandbanking.co.th/2026/282822/", "date": "2026-10-29" },
+        { "title": "ไทยเตรียมออก Data Exchange Bureau ใช้ข้อมูลทางเลือก ช่วยพิจารณาสินเชื่อ ภายในกลางปีหน้า ธปท.จ่อเปิดทางเช็กเครดิตบูโรฟรี 2 ครั้งต่อปี", "publisher": "THE STANDARD", "url": "https://thestandard.co/data-exchange-bureau-credit-sme/", "date": "2026-10-08" },
+        { "title": "บริการตรวจสอบข้อมูลเครดิตและคะแนนเครดิต (MyMo app, THB 150 and THB 200)", "publisher": "Government Savings Bank", "url": "https://www.gsb.or.th/online_service/ncb/", "date": "2026-11-24" },
+        { "title": "ตรวจเครดิตบูโร (แบบสรุป) ฟรี ผ่านแอป ทางรัฐ (Wayback snapshot of 2024-12-05)", "publisher": "National Credit Bureau", "url": "https://web.archive.org/web/20241205001006/https://www.ncb.co.th/check-your-credit-bureau/_menu_credit_free_summery/", "date": "2024-12-05" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "th-bot-forum-preemptive-hikes",
+      "kind": "new",
+      "area": "lending-rates",
+      "countries": ["TH"],
+      "date": "2026-11-11",
+      "title": "Bank of Thailand says it can raise rates pre-emptively; next policy meeting is 23 December",
+      "plain": "At its 11 November Monetary Policy Forum the Bank of Thailand said its committee need not wait for growth to reach the 2.7% potential before raising rates, and can act pre-emptively if inflation or financial-stability risks build. It saw no significant risk build-up from low rates so far. The policy rate stays at 1.00%; the next scheduled meeting is 23 December 2026.",
+      "why": "Borrowers on floating rates should not assume rates only fall. Inference: the wording opens the door to a rise in 2027 if inflation climbs; it does not signal one for 23 December.",
+      "pages": ["lending/thailand-mortgage-market-and-lenders", "countries/thailand", "lending/rates-and-benchmarks", "regulations/mortgage-lending-rules-compared", "regulations/regulatory-watchlist", "countries/market-trends-2025-2027"],
+      "sources": [
+        { "title": "กนง. ชี้ไม่ต้องรอเศรษฐกิจโตถึงศักยภาพ ก็ขึ้นดอกเบี้ยได้ หากความเสี่ยงต่อเสถียรภาพการเงินเริ่มสะสม (Monetary Policy Forum 3/2569)", "publisher": "ThaiPublica", "url": "https://thaipublica.org/2026/11/bank-of-thailand-monetary-policy-forum-2026-2/", "date": "2026-11-11" },
+        { "title": "การประชุม กนง. (MPC meeting schedule 2026 and 2027)", "publisher": "Bank of Thailand", "url": "https://www.bot.or.th/th/our-roles/monetary-policy/mpc-meeting.html", "date": "2026-11-24" },
+        { "title": "Monetary Policy Committee's Decision 5/2026", "publisher": "Bank of Thailand", "url": "https://www.bot.or.th/en/news-and-media/news/mpc/news-20261028-5FWvBPSf.html", "date": "2026-10-28" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "th-reic-q3-2026-transfers",
+      "kind": "new",
+      "area": "market",
+      "countries": ["TH"],
+      "date": "2026-11-16",
+      "title": "REIC: Q3 2026 transfers fell 10.1% after a Q2 rush; nine-month transfers up 7.3%",
+      "plain": "REIC counted 75,860 residential transfers in Q3 2026 (down 10.1% on a year earlier; THB 204.4 billion, down 9.6%) after a Q2 rush before the fee-cut expiry. Nine-month transfers were 243,525 (up 7.3%). Foreign condo transfers fell 19.7% to 3,085 units. REIC forecasts 324,800 transfers in 2026 (up 2.7%) and about 320,000 in 2027, assuming the fee cut ends on 30 June 2027.",
+      "why": "Shows the 30 June 2027 policy cliff in data: demand was pulled forward last time. Inference: expect a similar rush in H1 2027 unless the cut is extended. Foreign demand is moving from Chinese to Russian buyers and from Bangkok to Phuket and Chonburi.",
+      "pages": ["countries/thailand"],
+      "sources": [
+        { "title": "REIC ชี้มาตรการรัฐหนุนตลาดที่อยู่อาศัย 9 เดือนแรก ปี 69 ยอดโอนฯ โต 7.3% (press release)", "publisher": "REIC (Government Housing Bank)", "url": "https://www.reic.or.th/Upload/2026-11-16-reic-press-release-9m-national-housing-market_40910_1794801375_53753.pdf", "date": "2026-11-16" },
+        { "title": "Unpacking Thailand's Real Estate Market: Loan Growth Contrasts Transfer Volume", "publisher": "Thairath English", "url": "https://en.thairath.co.th/money/economics/thai_economics/2972318", "date": "2026-11-13" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "th-reic-new-housing-loans-refinance",
+      "kind": "new",
+      "area": "market",
+      "countries": ["TH"],
+      "date": "2026-11-13",
+      "title": "REIC: new housing loans THB 146.7 billion in Q3 2026; refinancing now over 30% of new loans",
+      "plain": "A Thairath report of REIC's briefing says new personal housing loans were THB 146.672 billion in Q3 2026 (up 2.4% on a year earlier) and THB 435.986 billion in nine months (up 8.7%). REIC puts refinancing at over 30% of new housing loans, up from about 18% four to five years ago, and expects THB 564.6 billion in 2026 (up 0.2%) and about THB 564 billion in 2027.",
+      "why": "A second measure of refinancing beside the BOT's 49% of new commercial-bank accounts in August. Inference: loan growth is partly debt moving between lenders, so a refinance tool serves a wider audience than a purchase tool alone.",
+      "pages": ["lending/thailand-mortgage-market-and-lenders"],
+      "sources": [
+        { "title": "Unpacking Thailand's Real Estate Market: Loan Growth Contrasts Transfer Volume", "publisher": "Thairath English", "url": "https://en.thairath.co.th/money/economics/thai_economics/2972318", "date": "2026-11-13" },
+        { "title": "REIC press release on the nine-month housing market (2026 and 2027 loan forecasts)", "publisher": "REIC (Government Housing Bank)", "url": "https://www.reic.or.th/Upload/2026-11-16-reic-press-release-9m-national-housing-market_40910_1794801375_53753.pdf", "date": "2026-11-16" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "th-nesdc-q2-2026-household-debt-npl",
+      "kind": "correction",
+      "area": "market",
+      "countries": ["TH"],
+      "date": "2026-11-23",
+      "title": "Household debt Q2 2026: THB 16.43 trillion, 85.2% of GDP; NPLs up to 9.85%, not 9.20%",
+      "plain": "NESDC's 23 November report puts household debt at THB 16.43 trillion in Q2 2026 (85.2% of GDP) and credit-bureau NPLs at THB 1.35 trillion, 9.85% of loans, up from 9.20%. The Oracle's lending page showed THB 16.41 trillion, 85.9% and 9.20% as Q2; they match NESDC's first-quarter readings, which its new report calls the previous quarter.",
+      "why": "Credit quality worsened by 0.65 point in a quarter even as debt to GDP eased. Inference: lenders are likely to stay cautious, which keeps rejection rates high and supports a pre-application check in a loan tool.",
+      "pages": ["lending/thailand-mortgage-market-and-lenders", "countries/thailand"],
+      "sources": [
+        { "title": "สภาพัฒน์ฯชี้สังคมไทย Q3/69 หนี้ครัวเรือนซึมลึก-ขยะพิษล้นเมือง-บ้านแพง ‘Gen Y’ พับแผนซื้อ-เช่าแทน", "publisher": "ThaiPublica (reporting NESDC)", "url": "https://thaipublica.org/2026/11/nesdc-thailand-social-outlook-q3-2026-household-debt-gen-y-renting/", "date": "2026-11-23" },
+        { "title": "สศช. แถลงภาวะสังคมไทย ... หนี้ครัวเรือนพุ่ง 16.41 ล้านล้าน", "publisher": "Matichon (reporting NESDC)", "url": "https://www.matichon.co.th/economy/news_5860429", "date": "2026-08-24" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "th-nesdc-renters-no-plan-to-buy",
+      "kind": "new",
+      "area": "market",
+      "countries": ["TH"],
+      "date": "2026-11-23",
+      "title": "NESDC: 20.4% of Thai households rent, and 56% of people have no plan to buy within five years",
+      "plain": "NESDC's 23 November report says renting households were 20.4% of all households in 2025, up from 16.7% in 2015. The share of people with no plan to buy a home within five years rose to 56.0% in 2026 from 47.0% in 2025. It repeats the 44.9% housing-loan rejection rate for H1 2026 and says almost half of households headed by people aged 30 to 39 still rent.",
+      "why": "Fills the Oracle's renter-share gap. Renting is a lasting segment, not a stop-gap. Inference: NESDC's idea of using rent-payment history in credit checks points to a data source a portal loan tool could one day use.",
+      "pages": ["countries/thailand", "lending/thailand-mortgage-market-and-lenders"],
+      "sources": [
+        { "title": "สภาพัฒน์ฯชี้สังคมไทย Q3/69 หนี้ครัวเรือนซึมลึก-ขยะพิษล้นเมือง-บ้านแพง ‘Gen Y’ พับแผนซื้อ-เช่าแทน", "publisher": "ThaiPublica (reporting NESDC)", "url": "https://thaipublica.org/2026/11/nesdc-thailand-social-outlook-q3-2026-household-debt-gen-y-renting/", "date": "2026-11-23" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "th-ghb-khon-la-lang-plus-full-terms",
+      "kind": "correction",
+      "area": "lending-rates",
+      "countries": ["TH"],
+      "date": "2026-11-18",
+      "title": "GHB 'Khon La Lang PLUS' rates after year 2 are now sourced: MRR-based from year 6",
+      "plain": "GHB's project page gives the full ladder: under normal income criteria 2.60% in years 1 and 2, 3.40% in year 3, 4.00% in years 4 and 5, MRR minus 2.00% in years 6 and 7, then MRR minus 0.75% from year 8; the relaxed group starts at 2.80%. Homes up to THB 3 million, terms of 3 to 40 years, applications to 30 December 2030. The Oracle only had the two-year rates.",
+      "why": "The headline 2.6% to 2.8% covers two years; at today's MRR the rate reaches 5.395% from year 8. Inference: calculators and ads should show the whole ladder, as the Oracle's calculator now does for this scheme.",
+      "pages": ["lending/thailand-mortgage-market-and-lenders", "lending/thailand-lending-rules-and-ratios", "lending/thailand-home-loan-journeys", "lending/rates-and-benchmarks", "lending/calculators", "lending/lenders-and-schemes", "lending/journeys"],
+      "sources": [
+        { "title": "โครงการสินเชื่อบ้านคนละหลัง PLUS (project page)", "publisher": "Government Housing Bank", "url": "https://www.ghbank.co.th/product-detail/one-home-per-person-plus-loan", "date": "2026-11-24" },
+        { "title": "“ธอส.” จัดแคมเปญใหญ่ส่งท้ายปี ชูดอกเบี้ยรีไฟแนนซ์ต่ำ 0.73%", "publisher": "Kaohoon (GHB press release)", "url": "https://www.kaohoon.com/pr/882517", "date": "2026-11-18" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "th-ghb-73rd-year-refinance-offer",
+      "kind": "new",
+      "area": "product",
+      "countries": ["TH"],
+      "date": "2026-11-18",
+      "title": "GHB promotes a 0.73% first-3-months refinance loan at the 19 to 22 November fair",
+      "plain": "GHB's 73rd-year 'Beyond' loan charges 0.73% for months 1 to 3 and 1.73% for months 4 to 9, then MRR minus 3.415% (2.73%) to month 24 and MRR minus 2.415% (3.73%) to year 6, with life cover on GHB's terms. GHB pays the mortgage-registration fee, up to THB 200,000, on refinance-in loans. Applications run to 30 December 2026.",
+      "why": "A very low teaser for borrowers leaving other banks. Inference: refinance-in customers are an active target, in line with the 30% to 49% refinance shares. Rates after month 3 depend on qualifying insurance, and GHB claws back the fee if the borrower leaves within 5 years.",
+      "pages": ["lending/thailand-mortgage-market-and-lenders", "lending/rates-and-benchmarks", "lending/calculators", "lending/lenders-and-schemes"],
+      "sources": [
+        { "title": "สินเชื่อ ธอส. 73 ปี Beyond (product page)", "publisher": "Government Housing Bank", "url": "https://www.ghbank.co.th/product-detail/ghbank-73rd-year", "date": "2026-11-24" },
+        { "title": "“ธอส.” จัดแคมเปญใหญ่ส่งท้ายปี ชูดอกเบี้ยรีไฟแนนซ์ต่ำ 0.73%", "publisher": "Kaohoon (GHB press release)", "url": "https://www.kaohoon.com/pr/882517", "date": "2026-11-18" },
+        { "title": "MONEY EXPO 2026 BANGKOK YEAR-END: promotion listing by bank", "publisher": "Biz Today Station", "url": "https://biztodaystation.co.th/42738/", "date": "2026-11-12" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "th-fair-offers-gsb-krungsri",
+      "kind": "new",
+      "area": "product",
+      "countries": ["TH"],
+      "date": "2026-11-19",
+      "title": "Year-end fair offers: GSB refinance from 0.99% in year 1; Krungsri 0% for the first 3 months",
+      "plain": "At the 19 to 22 November Money Expo, the organiser's listing shows GSB refinance loans with a fixed first-year rate from 0.99% (instalments from THB 2,900 per THB 1 million in year 1, with up to THB 5,000 of appraisal and THB 200,000 of mortgage-fee support) and Krungsri home loans at 0% for the first 3 months plus 0.25 point off year 1.",
+      "why": "Event-only promotions taken from a media listing, not lender pages, so they are not market rates. Inference: heavy teaser pricing on refinancing fits the high refinance share.",
+      "pages": ["lending/thailand-mortgage-market-and-lenders"],
+      "sources": [
+        { "title": "MONEY EXPO 2026 BANGKOK YEAR-END: promotion listing by bank", "publisher": "Biz Today Station", "url": "https://biztodaystation.co.th/42738/", "date": "2026-11-12" }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "unchanged": [
+    { "item": "Bank of Thailand policy rate is still 1.00%: no MPC decision since 28 October 2026; the next scheduled meeting is 23 December 2026", "checked": "2026-11-24", "source": { "title": "MPC meeting schedule 2026 and 2027", "publisher": "Bank of Thailand", "url": "https://www.bot.or.th/th/our-roles/monetary-policy/mpc-meeting.html", "date": "2026-11-24" } },
+    { "item": "Commercial-bank MRRs unchanged between 30 October and 20 November 2026: Bangkok Bank 6.50%, Krungthai 6.845%, KBank 6.58%, SCB 6.575%, Krungsri 6.67%, ttb 7.105%, LH Bank 8.18%", "checked": "2026-11-24", "source": { "title": "อัตราดอกเบี้ยเงินกู้ของธนาคารพาณิชย์ ประจำวันที่ 20 พฤศจิกายน 2569", "publisher": "InfoQuest (Bank of Thailand data)", "url": "https://www.infoquest.co.th/2026/683339", "date": "2026-11-20" } },
+    { "item": "GHB MRR is still 6.145%, as stated in GHB's 18 November campaign release", "checked": "2026-11-24", "source": { "title": "“ธอส.” จัดแคมเปญใหญ่ส่งท้ายปี ชูดอกเบี้ยรีไฟแนนซ์ต่ำ 0.73%", "publisher": "Kaohoon (GHB press release)", "url": "https://www.kaohoon.com/pr/882517", "date": "2026-11-18" } },
+    { "item": "GSB MRR is still 6.045%, in force since 2 March 2026", "checked": "2026-11-24", "source": { "title": "สินเชื่อบ้านเติมตังค์ (GSB PLUS), MRR note", "publisher": "Government Savings Bank", "url": "https://www.gsb.or.th/promotions/gsbplus69/", "date": "2026-11-24" } },
+    { "item": "BOT loan-to-value relaxation still stands: 100% cap for loan contracts signed 1 July 2026 to 30 June 2027; no later BOT notice found", "checked": "2026-11-24", "source": { "title": "แบงก์ชาติต่ออายุมาตรการ LTV ออกไปอีก 1 ปี สิ้นสุดวันที่ 30 มิ.ย. 2570 (BOT news 19/2569)", "publisher": "Bank of Thailand", "url": "https://www.bot.or.th/th/news-and-media/news/news-20260514.html", "date": "2026-05-14" } },
+    { "item": "The 0.01% transfer and mortgage fee cut still runs to 30 June 2027, for Thai individuals only; REIC's November forecast assumes it ends then", "checked": "2026-11-24", "source": { "title": "Unpacking Thailand's Real Estate Market: Loan Growth Contrasts Transfer Volume", "publisher": "Thairath English", "url": "https://en.thairath.co.th/money/economics/thai_economics/2972318", "date": "2026-11-13" } },
+    { "item": "Foreign condo quota is still 49% of a building's area; the 75% quota and 99-year lease ideas are not law and no bill or Cabinet decision was found since 3 November", "checked": "2026-11-24", "source": { "title": "Thailand's 75% Condo Quota and 99-Year Lease: What Is Proposed and What Is Law", "publisher": "ThaiLawOnline", "url": "https://www.thailawonline.com/thailand-condo-foreign-ownership-quota/", "date": "2026-11-02" } },
+    { "item": "GSB home-loan promotion of 16 October 2026 to 31 January 2027 is still listed", "checked": "2026-11-24", "source": { "title": "สินเชื่อบ้านเติมตังค์ (GSB PLUS), related promotions", "publisher": "Government Savings Bank", "url": "https://www.gsb.or.th/promotions/gsbplus69/", "date": "2026-11-24" } }
+  ],
+  "notConfirmed": [
+    { "item": "Draft rules, hearing dates and start date for the two free NCB credit checks a year", "why": "A consultation listing on the government's law portal (law.go.th) blocked automated access (HTTP 403), and the BOT hearing pages are dynamic. No notification, start date or NCB announcement was found by 24 November. Not confirmed whether the free checks cover the full report or only the summary." },
+    { "item": "Credit-report fee by channel", "why": "THB 150 by app is stated by the BOT governor and by GSB's page (THB 200 with score). A magazine note reports THB 100 at service centres and THB 150 by registered mail. NCB's own fee pages did not load." },
+    { "item": "NESDC Q2 2026 household debt (THB 16.43 trillion, 85.2% of GDP, NPL 9.85%) and the renter share", "why": "Read in ThaiPublica's report of NESDC's 23 November briefing; NESDC's own press PDF could not be downloaded. That the August figures (THB 16.41 trillion, 85.9%, 9.20%) are first-quarter readings is inferred from NESDC calling 9.20% the previous quarter." },
+    { "item": "REIC refinance share over 30% and Q3 new-loan values", "why": "Reported by Thairath from REIC's briefing; the REIC press release PDF carries the 2026 and 2027 loan forecasts but not these figures." },
+    { "item": "Consumer Protection Act amendment (consultation ended 10 October 2026): status", "why": "No Cabinet or Parliament step found. Only drafting reports from September turned up." },
+    { "item": "PDPA enforcement, digital-platform law, anti-money-laundering rules for brokers and e-KYC changes since 3 November", "why": "No new PDPC fine, enactment or ETDA decision found in searches; the PDPC site was not opened. Pages left as written." },
+    { "item": "BOT Responsible Lending notification scope for mortgages and any new debt-serviceability rule", "why": "No BOT announcement since 3 November found. A Thai Times item dated 8 November on a BOT review of loan-to-value and card rules is a 2024 story re-dated by the site, so it was ignored." },
+    { "item": "Land and Building Tax, Land Code, Condominium Act and Real Estate Business rules", "why": "No new law or Cabinet decision found since 3 November. Pages left as written." },
+    { "item": "BOT real-estate credit table for September 2026 and KBank, ttb and SCB product changes", "why": "The BOT statistics app is dynamic and the August table (updated 30 October) is the latest read. KBank's 1 October to 31 December campaign still appears at the 6 to 8 November fair; ttb and SCB pages were not re-read." }
+  ],
+  "followUps": [
+    { "page": "lending/kit-data-and-integrations", "what": "Thai bureau row: add the fee (full report THB 150 by app, THB 200 with score at GSB MyMo; free summary via Tang Rat) and say the two free checks a year were approved by the Credit Information Protection Committee, rules due December 2026, not in force on 24 Nov 2026." },
+    { "page": "regulations/mortgage-lending-rules-compared", "what": "Thailand policy-rate line: add the next MPC meeting (23 Dec 2026) and the 11 Nov signal that the Bank can raise rates pre-emptively." },
+    { "page": "countries/market-trends-2025-2027", "what": "Bank of Thailand rows and the 'rates are diverging' bullet: add the 11 Nov pre-emptive signal and the 23 Dec meeting; Thai transfers fell 10.1% in Q3 2026 (nine months up 7.3%)." },
+    { "page": "regulations/regulatory-watchlist", "what": "Add dated Thai items: MPC meeting 23 Dec 2026; free NCB check rules due December 2026; REIC 'Overall Real Estate Market Index' planned for December 2026; fee cut and LTV window end 30 Jun 2027." },
+    { "page": "countries/regional-overview", "what": "If it quotes Thai household debt or the refinance share, use THB 16.43 trillion and 85.2% of GDP (Q2 2026) and REIC's 'over 30%' alongside the BOT's 49% of new accounts." },
+    { "page": "competitors/thailand-competitors", "what": "Portal news for DDproperty, Hipflat and Livinginsider was not researched here by instruction; REIC says second-hand homes are 73% of landed and 52% of condo transfers in 2026, which suits portal positioning." },
+    { "page": "data/acronyms-core.json (NCB entry)", "what": "Optional: say rules for the free checks were not published by 24 Nov 2026 and that a free summary already exists through the Tang Rat app." }
+  ]
+}

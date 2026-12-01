@@ -1,0 +1,217 @@
+{
+  "batch": "2026-12-01",
+  "agent": "ia-main",
+  "scope": "Product map (information architecture) section, prototypes, and the corrections that its evidence forced on existing pages: app store data, agent prices, Finance pages, FastKey, Singapore and Malaysia web audit statements, login.",
+  "entries": [
+    {
+      "id": "ia-product-map-section",
+      "kind": "new",
+      "area": "design",
+      "countries": ["SG", "MY", "TH", "VN"],
+      "date": "2026-12-01",
+      "title": "New section: the whole product map, with persona lenses and a prototype for every journey",
+      "plain": "A new Product map section holds an interactive explorer of PropertyGuru's pages, apps, agent tools and messages with an evidence status on every cell, a lens for each of 33 personas, and a clickable prototype of every user journey in desktop web, mobile web and app. It is rebuilt from dated public captures, not from PropertyGuru's own files.",
+      "why": "Designers need to see the structure from each persona's side and try each journey. Cells marked inferred or proposed are hypotheses, and prototype screens are reconstructions with fictional sample content.",
+      "pages": ["ia/overview", "ia/how-the-prototypes-work", "ia/explorer", "ia/personas", "ia/prototypes", "ia/consumer-site-map", "ia/owner-and-agent-site-map", "ia/mediums-and-navigation", "ia/country-differences", "start/how-to-use"],
+      "sources": [
+        { "title": "PropertyGuru Singapore home page (snapshot 22 Oct 2026)", "publisher": "Internet Archive", "url": "https://web.archive.org/web/20261022071224/https://www.propertyguru.com.sg/", "date": "2026-10-22" },
+        { "title": "PropertyGuru Malaysia home page (snapshot 22 Oct 2026)", "publisher": "Internet Archive", "url": "https://web.archive.org/web/20261022085318/https://www.propertyguru.com.my/", "date": "2026-10-22" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "ia-findings-gaps-loans",
+      "kind": "new",
+      "area": "design",
+      "countries": ["SG", "MY", "TH", "VN"],
+      "date": "2026-12-01",
+      "title": "New pages: structure findings, loans in the architecture, and what could not be confirmed",
+      "plain": "Twelve findings from the structure research, a page on where credit appears in each country's products and which existing screens a loan tool could attach to, and a page listing what could not be confirmed (apps, logged-in areas, sign-in methods, lender hand-offs) and where sources disagree.",
+      "why": "A map is only as honest as its gaps. These pages say which parts are seen, which are reported and which are open.",
+      "pages": ["ia/findings", "ia/loans-in-the-architecture", "ia/evidence-and-gaps"],
+      "sources": [
+        { "title": "PropertyGuru Singapore new-launch project page (snapshot 8 Aug 2026)", "publisher": "Internet Archive", "url": "https://web.archive.org/web/20260808034045/https://www.propertyguru.com.sg/listing/project/for-sale-zyon-grand-60228863", "date": "2026-08-08" },
+        { "title": "PropertyGuru Malaysia home loan tools hub (snapshot 10 Mar 2026)", "publisher": "Internet Archive", "url": "https://web.archive.org/web/20260310093319/https://www.propertyguru.com.my/resources/mortgage-calculator", "date": "2026-03-10" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "sg-calculator-prefill-and-eligible-tab",
+      "kind": "correction",
+      "area": "design",
+      "countries": ["SG"],
+      "date": "2026-12-01",
+      "title": "Website audit: the Singapore calculator does pre-fill, and Eligible Properties is not always shown",
+      "plain": "Page data on a project page captured on 8 August 2026 holds pre-filled values (price 1,450,000, loan 1,087,500 at 75%, rate 2.60%, 30 years) and an Apply today's best rate button. The affordability module asks year of birth, income, expenses, cash and CPF. The Eligible Properties tab showed on a 19 April search but not on the unfiltered 30 September results page.",
+      "why": "The audit had read the calculator fields as empty and treated the tab as always present. Both statements are corrected.",
+      "pages": ["design/website-audit"],
+      "sources": [
+        { "title": "PropertyGuru Singapore new-launch project page (snapshot 8 Aug 2026)", "publisher": "Internet Archive", "url": "https://web.archive.org/web/20260808034045/https://www.propertyguru.com.sg/listing/project/for-sale-zyon-grand-60228863", "date": "2026-08-08" },
+        { "title": "PropertyGuru Singapore unfiltered search results (snapshot 30 Sep 2026)", "publisher": "Internet Archive", "url": "https://web.archive.org/web/20260930195233/https://www.propertyguru.com.sg/property-for-sale", "date": "2026-09-30" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "my-not-fully-the-same-product",
+      "kind": "correction",
+      "area": "design",
+      "countries": ["MY"],
+      "date": "2026-12-01",
+      "title": "Website audit: Malaysia is only partly the same product as Singapore",
+      "plain": "One Malaysian site runs two header generations at once: a five-item menu on newer pages and an eight-item top bar on older ones such as the agent directory. The home search card has only Buy and Rent, and iProperty Malaysia keeps its own six-item header.",
+      "why": "The audit said Malaysia was the same product with different feature flags. That is true of the templates but not of the structure.",
+      "pages": ["design/website-audit"],
+      "sources": [
+        { "title": "PropertyGuru Malaysia agent directory (snapshot 4 Jan 2026)", "publisher": "Internet Archive", "url": "https://web.archive.org/web/20260104041016/https://www.propertyguru.com.my/property-agents", "date": "2026-01-04" },
+        { "title": "iProperty Malaysia home page (snapshot 10 Oct 2026)", "publisher": "Internet Archive", "url": "https://web.archive.org/web/20261010044128/https://www.iproperty.com.my/", "date": "2026-10-10" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "login-not-confirmed-phone-first",
+      "kind": "correction",
+      "area": "engineering",
+      "countries": ["MY", "SG"],
+      "date": "2026-12-01",
+      "title": "Front-end evidence: login is not confirmed as phone-first",
+      "plain": "On the Malaysian home page the mobile-login flag isMobileLoginEnabled is false, the WhatsApp-code experiment has no treatment assigned and its toggle expires on 31 December 2026. A WhatsApp code is shown in the enquiry gate, so it is a gating path with phone verification, not a confirmed default login method.",
+      "why": "The page had said login was already phone-first. The page data does not support that.",
+      "pages": ["engineering/frontend-evidence"],
+      "sources": [
+        { "title": "PropertyGuru Malaysia home page (snapshot 22 Oct 2026)", "publisher": "Internet Archive", "url": "https://web.archive.org/web/20261022085318/https://www.propertyguru.com.my/", "date": "2026-10-22" },
+        { "title": "PropertyGuru Singapore home page (snapshot 22 Oct 2026)", "publisher": "Internet Archive", "url": "https://web.archive.org/web/20261022071224/https://www.propertyguru.com.sg/", "date": "2026-10-22" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "sg-finance-pages-still-online-2026",
+      "kind": "update",
+      "area": "product",
+      "countries": ["SG"],
+      "date": "2026-12-01",
+      "title": "PropertyGuru Finance was announced closed in 2025, yet Finance-branded pages answered in 2026",
+      "plain": "The Singapore home loans page was captured on 4 May 2026 with 130 offers and Enquire Now buttons. A project page captured on 8 August 2026 carried a PropertyGuru Finance banner linking to /mortgage. The footer's Mortgages column was replaced by Directories between 15 August and 21 September. No source explains why the pages stayed.",
+      "why": "The closure notice and these pages do not sit together easily. The page now records the closure as announced and the 2026 pages as unexplained.",
+      "pages": ["business/fintech-and-mortgages", "design/website-audit"],
+      "sources": [
+        { "title": "PropertyGuru Singapore private property home loans page (snapshot 4 May 2026)", "publisher": "Internet Archive", "url": "https://web.archive.org/web/20260504095559/https://www.propertyguru.com.sg/mortgage/home-loan/private-property-loan", "date": "2026-05-04" },
+        { "title": "CDX index of propertyguru.com.sg/mortgage pages answering in 2026", "publisher": "Internet Archive", "url": "https://web.archive.org/cdx/search/cdx?url=propertyguru.com.sg/mortgage*&output=json&fl=timestamp,original,statuscode&from=2026&collapse=urlkey", "date": "2026-12-01" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "sg-agent-prices-and-site-access",
+      "kind": "correction",
+      "area": "sales",
+      "countries": ["SG"],
+      "date": "2026-12-01",
+      "title": "Singapore agent prices are higher than the Oracle's table, and the agent site is readable",
+      "plain": "The agent site's packages page, read on 1 December 2026, lists Bronze at S$180 a month (S$2,161 a year) up to Platinum Plus at S$3,535 (S$42,425), GST included, and Silver with 3,500 credits, not 3,100. The Oracle's 3 November table (Bronze S$1,948.92) was stale, and its note that the site blocks automated access was wrong.",
+      "why": "Replaces a stale table. Credits, slots and top-up prices for the other tiers were not re-read and are marked as possibly stale.",
+      "pages": ["business/agent-products-and-pricing"],
+      "sources": [
+        { "title": "Agent Packages (Singapore agent site)", "publisher": "PropertyGuru Group", "url": "https://www.agentofferings.propertyguru.com.sg/packages/", "date": "2026-12-01" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "th-agent-prices-published",
+      "kind": "correction",
+      "area": "sales",
+      "countries": ["TH"],
+      "date": "2026-12-01",
+      "title": "Thailand publishes annual agent package prices, from 10,250 to 260,130 baht before VAT",
+      "plain": "The Thai agent site's Upsell page lists Starter 10,250, Pro 27,480, Superstar 83,850, Corporate 130,000 and Corporate Plus 260,130 baht a year before VAT. The Oracle had said Thai packages and prices were not disclosed.",
+      "why": "A gap is closed. Credits and listing slots per Thai package are still unknown.",
+      "pages": ["business/agent-products-and-pricing"],
+      "sources": [
+        { "title": "Agent Packages, Upsell (Thailand agent site)", "publisher": "PropertyGuru Group", "url": "https://www.agentofferings.ddproperty.com/upsell/", "date": "2026-12-01" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "sg-featured-agent-credit-back-ended",
+      "kind": "correction",
+      "area": "product",
+      "countries": ["SG"],
+      "date": "2026-12-01",
+      "title": "Singapore ended Featured Agent, Prime Credits and Credit Back Rewards in 2025",
+      "plain": "The Singapore agent help centre says Featured Agent took its last booking on 31 July 2025 and ended on 30 September 2025, Prime Credits were converted on 1 August 2025, and Credit Back Rewards ended on 30 September 2025. The app store text and screenshots still advertise Featured Agent.",
+      "why": "The Oracle listed Credit Back Rewards as a current Singapore tool and repeated the store text. Whether Malaysia still runs it was not confirmed.",
+      "pages": ["business/agent-products-and-pricing", "business/product-catalogue", "design/mobile-app-audit"],
+      "sources": [
+        { "title": "Discontinuation of Featured Agent (Singapore help centre, snapshot 14 Oct 2025)", "publisher": "Internet Archive", "url": "https://web.archive.org/web/20251014172125id_/https://www.agentofferings.propertyguru.com.sg/help-centre/agent-packages/understand-your-package-entitlements/discontinuation-of-featured-agent/", "date": "2025-10-14" },
+        { "title": "Discontinuation of Credit Back Rewards (Singapore help centre, snapshot 14 Oct 2025)", "publisher": "Internet Archive", "url": "https://web.archive.org/web/20251014165117id_/https://www.agentofferings.propertyguru.com.sg/help-centre/agent-packages/understand-your-package-entitlements/discontinuation-of-credit-back-rewards/", "date": "2025-10-14" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "fastkey-projects-still-live",
+      "kind": "correction",
+      "area": "product",
+      "countries": ["TH", "MY"],
+      "date": "2026-12-01",
+      "title": "FastKey: the developer tool closed in 2023, but a FastKey Projects page for agents is live",
+      "plain": "The Thai agent site publishes a FastKey Asia Projects page (footer: Powered by PropertyGuru FastKey), and the Malaysian agent app frames carry a FastKey Projects card. The Oracle said FastKey was decommissioned in 2023. That holds for the developer-side tool. No public self-serve tool for developers was found.",
+      "why": "Both facts can be true if an agent-facing project marketplace outlived the developer tool. No source says so, so the pages state it as an open question.",
+      "pages": ["business/developer-solutions", "business/product-catalogue"],
+      "sources": [
+        { "title": "FastKey Asia Projects (Thailand agent site)", "publisher": "PropertyGuru Group", "url": "https://www.agentofferings.ddproperty.com/fastkeyprojects/?lang=en", "date": "2026-12-01" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "consumer-apps-2026-11-25",
+      "kind": "update",
+      "area": "engineering",
+      "countries": ["SG", "MY", "TH", "VN"],
+      "date": "2026-12-01",
+      "title": "App stores: consumer apps are on 2026.11.25 and Batdongsan is on 3.170.0",
+      "plain": "On 1 December the Singapore, Malaysia and Thailand iOS apps were on 2026.11.25 (released 26 November) and their Android apps on 25 November. Batdongsan was on 3.170.0 (iOS 27 November, Android 26 November). The agent apps and iProperty stayed on 2026.11.11. Singapore iOS is rated 3.78 from 4,256 ratings and Vietnam iOS 4.04 from 1,567.",
+      "why": "Keeps the app tables current. The release-rhythm table and the byte-size tables are dated 24 November and were not recomputed.",
+      "pages": ["design/mobile-app-audit", "design/app-store-data", "engineering/mobile-engineering", "design/audit-summary", "engineering/architecture-inferred"],
+      "sources": [
+        { "title": "iTunes Lookup: PropertyGuru Singapore", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=482524585&country=sg", "date": "2026-12-01" },
+        { "title": "Batdongsan: Mua Bán & Cho Thuê (App Store)", "publisher": "Apple", "url": "https://apps.apple.com/vn/app/batdongsan-mua-b%C3%A1n-cho-thu%C3%AA/id866492094", "date": "2026-12-01" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "app-frames-thai-and-rental-chips",
+      "kind": "correction",
+      "area": "design",
+      "countries": ["TH", "SG"],
+      "date": "2026-12-01",
+      "title": "Mobile app audit: Thai frames show no All | New Project switch or Contact Agent button",
+      "plain": "The five Thai iOS store frames show the splash and home screens only. The All | New Project switch and the full-width Contact Agent button were described for Malaysia and Thailand together; they are visible in the Malaysian frames only. The Singapore rental chips are Rental type (Entire unit, Room only) and No of rooms, not room-type chips.",
+      "why": "Fixes two descriptions of store screenshots that were opened again on 1 December.",
+      "pages": ["design/mobile-app-audit"],
+      "sources": [
+        { "title": "DDproperty Thailand (App Store listing and screenshots)", "publisher": "Apple", "url": "https://apps.apple.com/th/app/ddproperty-thailand/id487558434", "date": "2026-12-01" },
+        { "title": "PropertyGuru Singapore (App Store listing and screenshots)", "publisher": "Apple", "url": "https://apps.apple.com/sg/app/propertyguru-singapore/id482524585", "date": "2026-12-01" }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "unchanged": [
+    {
+      "item": "The Singapore home mega menu has 7 top-level labels, 12 level-2 and 28 level-3 links, as the Oracle already said",
+      "checked": "2026-12-01",
+      "source": { "title": "PropertyGuru Singapore home page (snapshot 22 Oct 2026)", "publisher": "Internet Archive", "url": "https://web.archive.org/web/20261022071224/https://www.propertyguru.com.sg/", "date": "2026-10-22" }
+    },
+    {
+      "item": "The three AgentNet apps and iProperty PRO are still on version 2026.11.11 in both stores",
+      "checked": "2026-12-01",
+      "source": { "title": "AgentNet Singapore (App Store listing)", "publisher": "Apple", "url": "https://apps.apple.com/sg/app/agentnet-singapore/id406066172", "date": "2026-12-01" }
+    }
+  ],
+  "notConfirmed": [
+    { "item": "Whether the Finance pages and calculators on the Singapore site are live products today", "why": "Archive captures show them answering until June 2026, and nothing explains the closure announcement beside them." },
+    { "item": "Whether the Singapore consumer app has a bottom tab bar", "why": "None of the 14 store frames shows one, and no store text names one." },
+    { "item": "Whether Featured Agent and Credit Back Rewards still run in Malaysia and Thailand", "why": "Only the Singapore help centre announces the discontinuation." }
+  ],
+  "followUps": [
+    { "page": "engineering/mobile-engineering", "what": "The byte-size and release tables are dated 24 November. Recompute them for 2026.11.25 (161.7 MB) and Batdongsan 3.170.0 (170.4 MB)." },
+    { "page": "design/mobile-app-audit", "what": "The release-rhythm table (versions listed, spans, identical notes) was not recomputed after the 26 and 27 November releases." }
+  ]
+}

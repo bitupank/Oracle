@@ -1,0 +1,70 @@
+{
+ "title": "PropertyGuru in two minutes",
+ "file": "propertyguru-overview.mp4",
+ "captions": "propertyguru-overview.vtt",
+ "poster": "poster.jpg",
+ "duration": 139,
+ "bytes": 6967296,
+ "chapters": [
+  {
+   "id": "title",
+   "title": "Introduction",
+   "start": 0,
+   "text": "This is PropertyGuru, explained in about two minutes. It is built only from public information."
+  },
+  {
+   "id": "marketplace",
+   "title": "What it is",
+   "start": 7.4,
+   "text": "PropertyGuru runs property listing websites and apps in Southeast Asia. People looking for a home search for free. Agents and developers pay to reach them."
+  },
+  {
+   "id": "markets",
+   "title": "Where it works",
+   "start": 17.8,
+   "text": "It works in four countries. Singapore and Malaysia, under the PropertyGuru and iProperty brands. Thailand, as DDproperty. And Vietnam, as Batdongsan. It closed its Indonesian site in November 2023."
+  },
+  {
+   "id": "money",
+   "title": "How it earns",
+   "start": 33.8,
+   "text": "In 2023 it earned about 150 million Singapore dollars. Agents paid more than four-fifths of that. Developers paid about 15 percent. And Singapore alone brought in 57 percent."
+  },
+  {
+   "id": "story",
+   "title": "Its story",
+   "start": 47.5,
+   "text": "It started in Singapore in 2007. It listed in New York in 2022. In December 2024, funds managed by EQT took it private, for about 1.1 billion US dollars. Since then it has cut 174 jobs and closed three side businesses, including its mortgage arm."
+  },
+  {
+   "id": "competition",
+   "title": "Competition",
+   "start": 67.9,
+   "text": "Its rivals come in six kinds, from other portals to government data, and now AI search. PropertyGuru says it leads four markets. But that is its own measure, and in Thailand the lead is narrow."
+  },
+  {
+   "id": "design",
+   "title": "Design audit",
+   "start": 80.6,
+   "text": "Our design audit finds a strong visible product, and weak foundations. Identity and search score well. Accessibility and page weight score just two out of five. Eight quick fixes could ship in weeks."
+  },
+  {
+   "id": "people",
+   "title": "Who uses it",
+   "start": 93.6,
+   "text": "The people who use it include buyers, renters, investors, locals and foreigners. Agents, developers, banks and regulators sit around them. The site holds 33 personas, each with goals, fears, and what they would do with a loan offer."
+  },
+  {
+   "id": "loans",
+   "title": "Loans and mortgages",
+   "start": 109.9,
+   "text": "Loans are next. The loans section covers Singapore, Malaysia, Thailand, Vietnam and Indonesia. It explains how mortgages work, and adds calculators, step by step journeys and a tracker. It also includes a design kit for the team who will build the tool."
+  },
+  {
+   "id": "close",
+   "title": "Ask the Oracle",
+   "start": 126.9,
+   "text": "Ask the Oracle anything, look up an acronym, or browse by topic. Every claim shows its source. This is a case study, not legal or financial advice."
+  }
+ ]
+}

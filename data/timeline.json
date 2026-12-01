@@ -1,0 +1,862 @@
+[
+  {
+    "date": "2007",
+    "title": "Founders go full-time",
+    "detail": "Stephen Melhuish and Finnish co-founder Jani Rautiainen quit their jobs to build a Singapore property portal and took no salary for 18 months. The operating company, AllProperty Media, had been registered in 2006.",
+    "type": "founding",
+    "country": "SG",
+    "importance": 1,
+    "sources": [
+      {"title": "PropertyGuru's boot-strapped path to success", "publisher": "Digital News Asia", "url": "https://www.digitalnewsasia.com/sizzle-fizzle-slow-burn/propertygurus-boot-strapped-path-to-success", "date": "2012-12-10"}
+    ]
+  },
+  {
+    "date": "2007-12",
+    "title": "PropertyGuru.com.sg goes live",
+    "detail": "The Singapore portal launches in December 2007. Melhuish had found almost nothing online when a collective sale forced him to look for a home. The company's 20-F dates its founding to 2007.",
+    "type": "founding",
+    "country": "SG",
+    "importance": 3,
+    "sources": [
+      {"title": "PropertyGuru's boot-strapped path to success", "publisher": "Digital News Asia", "url": "https://www.digitalnewsasia.com/sizzle-fizzle-slow-burn/propertygurus-boot-strapped-path-to-success", "date": "2012-12-10"},
+      {"title": "Annual Report on Form 20-F for FY2023, Item 4", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}
+    ]
+  },
+  {
+    "date": "2008",
+    "title": "First venture funding, about S$1.8 million",
+    "detail": "Digital News Asia reports about S$1.8 million of early venture funding. No filing confirms the amount.",
+    "type": "funding",
+    "country": "SG",
+    "importance": 2,
+    "sources": [
+      {"title": "PropertyGuru's boot-strapped path to success", "publisher": "Digital News Asia", "url": "https://www.digitalnewsasia.com/sizzle-fizzle-slow-burn/propertygurus-boot-strapped-path-to-success", "date": "2012-12-10"}
+    ]
+  },
+  {
+    "date": "2010",
+    "title": "CommercialGuru and LoanGuru launch",
+    "detail": "PropertyGuru adds CommercialGuru.com.sg for commercial property and the LoanGuru.com.sg mortgage broker in Singapore.",
+    "type": "launch",
+    "country": "SG",
+    "importance": 1,
+    "sources": [
+      {"title": "PropertyGuru's boot-strapped path to success", "publisher": "Digital News Asia", "url": "https://www.digitalnewsasia.com/sizzle-fizzle-slow-burn/propertygurus-boot-strapped-path-to-success", "date": "2012-12-10"}
+    ]
+  },
+  {
+    "date": "2011",
+    "title": "One country to four in a year",
+    "detail": "PropertyGuru expands from Singapore to Malaysia, Thailand and Indonesia within 12 months, mostly by acquisition. Melhuish later called the pace one of the company's biggest mistakes.",
+    "type": "market",
+    "country": "ALL",
+    "importance": 3,
+    "sources": [
+      {"title": "PropertyGuru: yesterday Singapore, today SEA, tomorrow", "publisher": "Digital News Asia", "url": "https://www.digitalnewsasia.com/sizzle-fizzle-slow-burn/propertyguru-yesterday-singapore-today-sea-tomorrow", "date": "2012-12"},
+      {"title": "Annual Report on Form 20-F for FY2023, Item 4", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}
+    ]
+  },
+  {
+    "date": "2011",
+    "title": "Enters Malaysia",
+    "detail": "PropertyGuru starts the HomeGuru.com.my joint venture and buys Penang portal FullHouse. In 2012 it buys the PropertyGuru.com.my domain from a competitor and merges the portals.",
+    "type": "market",
+    "country": "MY",
+    "importance": 2,
+    "sources": [
+      {"title": "PropertyGuru: yesterday Singapore, today SEA, tomorrow", "publisher": "Digital News Asia", "url": "https://www.digitalnewsasia.com/sizzle-fizzle-slow-burn/propertyguru-yesterday-singapore-today-sea-tomorrow", "date": "2012-12"},
+      {"title": "Annual Report on Form 20-F for FY2023, Item 4", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}
+    ]
+  },
+  {
+    "date": "2011",
+    "title": "Buys Rumah.com (Indonesia)",
+    "detail": "PropertyGuru buys Rumah.com as its first step into Indonesia. The price is not disclosed. The business closes in November 2023.",
+    "type": "acquisition",
+    "country": "ID",
+    "importance": 2,
+    "sources": [
+      {"title": "PropertyGuru to exit Indonesian market and cease FastKey service", "publisher": "The Business Times", "url": "https://www.businesstimes.com.sg/companies-markets/propertyguru-exit-indonesian-market-and-cease-fastkey-service", "date": "2023-08-21"},
+      {"title": "PropertyGuru: yesterday Singapore, today SEA, tomorrow", "publisher": "Digital News Asia", "url": "https://www.digitalnewsasia.com/sizzle-fizzle-slow-burn/propertyguru-yesterday-singapore-today-sea-tomorrow", "date": "2012-12"}
+    ]
+  },
+  {
+    "date": "2011-07",
+    "title": "Buys DDProperty (Thailand)",
+    "detail": "PropertyGuru buys Thai portal DDProperty.com in July. The price is not disclosed. The DDproperty brand is still live.",
+    "type": "acquisition",
+    "country": "TH",
+    "importance": 2,
+    "sources": [
+      {"title": "Annual Report on Form 20-F for FY2023, Item 4", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"},
+      {"title": "PropertyGuru: yesterday Singapore, today SEA, tomorrow", "publisher": "Digital News Asia", "url": "https://www.digitalnewsasia.com/sizzle-fizzle-slow-burn/propertyguru-yesterday-singapore-today-sea-tomorrow", "date": "2012-12"}
+    ]
+  },
+  {
+    "date": "2012-06",
+    "title": "S$60m investment from ImmobilienScout24",
+    "detail": "ImmobilienScout24, a Deutsche Telekom subsidiary, invests S$60 million (about US$47 million) in PropertyGuru.",
+    "type": "funding",
+    "country": "ALL",
+    "importance": 3,
+    "sources": [
+      {"title": "PropertyGuru: yesterday Singapore, today SEA, tomorrow", "publisher": "Digital News Asia", "url": "https://www.digitalnewsasia.com/sizzle-fizzle-slow-burn/propertyguru-yesterday-singapore-today-sea-tomorrow", "date": "2012-12"},
+      {"title": "Annual Report on Form 20-F for FY2023, Item 4", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}
+    ]
+  },
+  {
+    "date": "2015",
+    "title": "Buys RumahDijual.com",
+    "detail": "PropertyGuru buys Indonesian classifieds site RumahDijual.com and merges it into Rumah.com.",
+    "type": "acquisition",
+    "country": "ID",
+    "importance": 1,
+    "sources": [
+      {"title": "PropertyGuru to exit Indonesian market and cease FastKey service", "publisher": "The Business Times", "url": "https://www.businesstimes.com.sg/companies-markets/propertyguru-exit-indonesian-market-and-cease-fastkey-service", "date": "2023-08-21"},
+      {"title": "Annual Report on Form 20-F for FY2023, Item 4", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}
+    ]
+  },
+  {
+    "date": "2015",
+    "title": "Buys eProperty Track (later FastKey)",
+    "detail": "PropertyGuru buys eProperty Track, sales-process software later sold as PropertyGuru FastKey. FastKey is wound down in 2024.",
+    "type": "acquisition",
+    "country": null,
+    "importance": 1,
+    "sources": [
+      {"title": "Annual Report on Form 20-F for FY2023, Item 4", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"},
+      {"title": "A message from Group CEO and Managing Director Hari V. Krishnan", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/a-message-from-group-ceo-and-managing-director-hari-v-krishnan/", "date": "2023-08-21"}
+    ]
+  },
+  {
+    "date": "2015-06",
+    "title": "S$175m round: TPG, Emtek, Square Peg",
+    "detail": "TPG, Emtek and Square Peg invest S$175 million (US$129.5 million) to speed up regional growth. TPG stays a shareholder until the 2024 sale to EQT.",
+    "type": "funding",
+    "country": "ALL",
+    "importance": 3,
+    "sources": [
+      {"title": "PropertyGuru Attracts S$175M Investment to Accelerate Growth in Southeast Asia", "publisher": "Business Wire", "url": "https://www.businesswire.com/news/home/20150608006746/en/PropertyGuru-Attracts-S175M-Investment-Accelerate-Growth-Southeast", "date": "2015-06-08"},
+      {"title": "PropertyGuru raises $129.5 mln from investors including TPG", "publisher": "Private Equity International", "url": "https://www.privateequityinternational.com/propertyguru-raises-129-5-mln-from-investors-including-tpg/", "date": "2015-06-09"}
+    ]
+  },
+  {
+    "date": "2016",
+    "title": "Hari Krishnan becomes CEO",
+    "detail": "Hari V. Krishnan becomes CEO as co-founder Stephen Melhuish steps back. Krishnan leads the 2019 IPO attempt, the 2022 SPAC listing and the 2024 sale.",
+    "type": "leadership",
+    "country": "ALL",
+    "importance": 2,
+    "sources": [
+      {"title": "PropertyGuru CEO vows comeback after IPO flop", "publisher": "The Business Times (Bloomberg)", "url": "https://www.businesstimes.com.sg/property/propertyguru-ceo-vows-comeback-after-ipo-flop", "date": "2019-12-18"},
+      {"title": "Annual Report on Form 20-F for FY2023, Item 4", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}
+    ]
+  },
+  {
+    "date": "2016",
+    "title": "Buys the Asia Property Awards",
+    "detail": "PropertyGuru buys the Asia Property Awards, a regional programme for property developers. It still runs the awards, which now include ESG categories.",
+    "type": "acquisition",
+    "country": "ALL",
+    "importance": 1,
+    "sources": [
+      {"title": "Annual Report on Form 20-F for FY2023, Item 4", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"},
+      {"title": "PropertyGuru Sustainability Report 2025: Meeting Change with Resilience", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/wp-content/uploads/2026/06/PropertyGuru-2025-Sustainability-Report.pdf", "date": "2026-06"}
+    ]
+  },
+  {
+    "date": "2016-10-03",
+    "title": "Enters Vietnam via Batdongsan stake",
+    "detail": "PropertyGuru announces a strategic stake of about 20% in Batdongsan.com.vn, Vietnam's largest property portal. The price is not disclosed. It takes full control on 31 October 2018.",
+    "type": "market",
+    "country": "VN",
+    "importance": 3,
+    "sources": [
+      {"title": "Tap doan PropertyGuru bo tien vao Batdongsan.com.vn", "publisher": "Tuoi Tre Online", "url": "https://tuoitre.vn/tap-doan-propertyguru-bo-tien-vao-batdongsancomvn-1182540.htm", "date": "2016-10-04"},
+      {"title": "Annual Report on Form 20-F for FY2023, Item 4", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}
+    ]
+  },
+  {
+    "date": "2017",
+    "title": "Manav Kamboj becomes CTO",
+    "detail": "Manav Kamboj becomes chief technology officer. He leaves at the end of March 2026, after Yi-Wei Ang is named chief product and technology officer.",
+    "type": "leadership",
+    "country": "ALL",
+    "importance": 1,
+    "sources": [
+      {"title": "Annual Report on Form 20-F for FY2023, Item 4", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"},
+      {"title": "PropertyGuru Group appoints Yi-Wei Ang as Chief Product & Technology Officer", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-group-appoints-yi-wei-ang-as-chief-product-technology-officer/", "date": "2026-02-09"}
+    ]
+  },
+  {
+    "date": "2018",
+    "title": "New CFO; founder hands over operations",
+    "detail": "Joe Dische joins as CFO. Co-founder Melhuish hands over all operational duties during 2018 but stays on the board until January 2024.",
+    "type": "leadership",
+    "country": "ALL",
+    "importance": 1,
+    "sources": [
+      {"title": "Annual Report on Form 20-F for FY2023, Item 4", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"},
+      {"title": "Resignation of Stephen Melhuish from the Board of Directors", "publisher": "SEC EDGAR (Form 6-K)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024003513/pgru_6-k_-_steve_resigna.htm", "date": "2024-01-10"}
+    ]
+  },
+  {
+    "date": "2018-03-09",
+    "title": "High Court rules in PropertyGuru v 99.co",
+    "detail": "PropertyGuru wins only on breach of a settlement agreement over one listing with nine photographs. It loses its copyright and inducement claims, and 99.co's counterclaim also fails.",
+    "type": "other",
+    "country": "SG",
+    "importance": 2,
+    "sources": [
+      {"title": "PropertyGuru Pte Ltd v 99 Pte Ltd [2018] SGHC 52", "publisher": "Singapore High Court via eLitigation", "url": "https://www.elitigation.sg/gd/s/2018_SGHC_52", "date": "2018-03-09"}
+    ]
+  },
+  {
+    "date": "2018-04-04",
+    "title": "Brand refresh with AI personalisation",
+    "detail": "PropertyGuru unveils revamped websites and mobile apps with AI-driven personalisation for home seekers.",
+    "type": "launch",
+    "country": "ALL",
+    "importance": 1,
+    "sources": [
+      {"title": "PropertyGuru secures S$200m funding round, bolsters regional leadership across Southeast Asia", "publisher": "PropertyGuru (Internet Archive copy)", "url": "https://web.archive.org/web/20190901190814/https://www.propertyguru.com.sg/property-management-news/2018/10/175858/propertyguru-secures-s200m-funding-round-bolsters-regional-leadership-across-southeast-asia", "date": "2018-10-31"}
+    ]
+  },
+  {
+    "date": "2018-10-31",
+    "title": "KKR invests about S$200m",
+    "detail": "KKR invests about S$200 million (US$144 million). The 20-F records S$188.2 million of cash for the preferred shares. KKR gains board representation alongside TPG.",
+    "type": "funding",
+    "country": "ALL",
+    "importance": 3,
+    "sources": [
+      {"title": "KKR latest Southeast Asia bet is a $144M investment in PropertyGuru", "publisher": "TechCrunch", "url": "https://techcrunch.com/2018/10/31/propertyguru-kkr-144-million/", "date": "2018-10-31"},
+      {"title": "PropertyGuru secures S$200m funding round, bolsters regional leadership across Southeast Asia", "publisher": "PropertyGuru (Internet Archive copy)", "url": "https://web.archive.org/web/20190901190814/https://www.propertyguru.com.sg/property-management-news/2018/10/175858/propertyguru-secures-s200m-funding-round-bolsters-regional-leadership-across-southeast-asia", "date": "2018-10-31"},
+      {"title": "Annual Report on Form 20-F for FY2022", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017023014154/pgru-20221231.htm", "date": "2023-04-25"}
+    ]
+  },
+  {
+    "date": "2018-10-31",
+    "title": "Takes full control of Batdongsan.com.vn",
+    "detail": "On the day of the KKR round PropertyGuru announces full consolidation of Batdongsan.com.vn, which it calls Vietnam's number-one portal. Terms are not disclosed.",
+    "type": "acquisition",
+    "country": "VN",
+    "importance": 2,
+    "sources": [
+      {"title": "PropertyGuru secures S$200m funding round, bolsters regional leadership across Southeast Asia", "publisher": "PropertyGuru (Internet Archive copy)", "url": "https://web.archive.org/web/20190901190814/https://www.propertyguru.com.sg/property-management-news/2018/10/175858/propertyguru-secures-s200m-funding-round-bolsters-regional-leadership-across-southeast-asia", "date": "2018-10-31"},
+      {"title": "KKR latest Southeast Asia bet is a $144M investment in PropertyGuru", "publisher": "TechCrunch", "url": "https://techcrunch.com/2018/10/31/propertyguru-kkr-144-million/", "date": "2018-10-31"}
+    ]
+  },
+  {
+    "date": "2019-09",
+    "title": "Olivier Lim becomes chair",
+    "detail": "Olivier Lim becomes chair of the board. He holds the role until 31 December 2023, through the NYSE listing.",
+    "type": "leadership",
+    "country": "ALL",
+    "importance": 1,
+    "sources": [
+      {"title": "PropertyGuru Appoints Ray Ferguson as Chairman of the Board", "publisher": "SEC EDGAR (company press release)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017023064333/pgru-ex99_1.htm", "date": "2023-11-16"}
+    ]
+  },
+  {
+    "date": "2019-10-23",
+    "title": "ASX IPO cancelled",
+    "detail": "The board cancels a planned Sydney IPO two days before trading. It had targeted a A$1.36 billion valuation and up to A$380 million, with shares offered at the low end of A$3.70 to A$4.50.",
+    "type": "listing",
+    "country": "ALL",
+    "importance": 3,
+    "sources": [
+      {"title": "PropertyGuru's Australian IPO cancelled because of market sentiment, chairman says", "publisher": "Reuters (via Investing.com)", "url": "https://uk.investing.com/news/stock-market-news/private-equity-firms-tpg-kkr-cancel-propertygurus-australian-ipo--sources-1983368", "date": "2019-10-23"},
+      {"title": "PropertyGuru CEO vows comeback after IPO flop", "publisher": "The Business Times (Bloomberg)", "url": "https://www.businesstimes.com.sg/property/propertyguru-ceo-vows-comeback-after-ipo-flop", "date": "2019-12-18"},
+      {"title": "PropertyGuru ditches IPO, says no need for fresh funds", "publisher": "The Edge Singapore", "url": "https://www.theedgesingapore.com/news/ipo/propertyguru-ditches-ipo-says-no-need-fresh-funds", "date": "2019-10-28"}
+    ]
+  },
+  {
+    "date": "2019-12",
+    "title": "Robert Vu hired to run Batdongsan",
+    "detail": "Robert Vu, formerly of Samsung, joins as CEO of Batdongsan.com.vn.",
+    "type": "leadership",
+    "country": "VN",
+    "importance": 1,
+    "sources": [
+      {"title": "PropertyGuru CEO vows comeback after IPO flop", "publisher": "The Business Times (Bloomberg)", "url": "https://www.businesstimes.com.sg/property/propertyguru-ceo-vows-comeback-after-ipo-flop", "date": "2019-12-18"}
+    ]
+  },
+  {
+    "date": "2020-01",
+    "title": "Series E: S$26.9m",
+    "detail": "KKR and TPG subscribe new preference shares at S$317.90 each, raising S$26.9 million.",
+    "type": "funding",
+    "country": "ALL",
+    "importance": 1,
+    "sources": [
+      {"title": "Annual Report on Form 20-F for FY2022", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017023014154/pgru-20221231.htm", "date": "2023-04-25"}
+    ]
+  },
+  {
+    "date": "2020-03",
+    "title": "PropertyGuru Finance launches",
+    "detail": "PropertyGuru Finance, a mortgage marketplace, launches in Singapore. It closes in February 2025.",
+    "type": "launch",
+    "country": "SG",
+    "importance": 1,
+    "sources": [
+      {"title": "Annual Report on Form 20-F for FY2023, Item 4", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"},
+      {"title": "Refining our path forward: a message from Trevor Mather, Executive Chairman", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/refining-our-path-forward-a-message-from-trevor-mather-executive-chairman-of-the-board/", "date": "2025-02"}
+    ]
+  },
+  {
+    "date": "2020-09",
+    "title": "Series F: S$60m at a lower price",
+    "detail": "KKR and TPG subscribe S$60.0 million of preference shares at S$285.00, about 10% below the Series E price (my arithmetic).",
+    "type": "funding",
+    "country": "ALL",
+    "importance": 1,
+    "sources": [
+      {"title": "Annual Report on Form 20-F for FY2022", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017023014154/pgru-20221231.htm", "date": "2023-04-25"}
+    ]
+  },
+  {
+    "date": "2020-11-27",
+    "title": "Buys MyProperty Data (Malaysia)",
+    "detail": "PropertyGuru signs a share purchase agreement for Malaysian property-data company MyProperty Data. The price is not disclosed.",
+    "type": "acquisition",
+    "country": "MY",
+    "importance": 1,
+    "sources": [
+      {"title": "PropertyGuru doubles down on Malaysia with the acquisition of MyProperty Data", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-doubles-down-on-malaysia-with-the-acquisition-of-myproperty-data/", "date": "2020-11-27"}
+    ]
+  },
+  {
+    "date": "2021",
+    "title": "Green Score launches in Singapore",
+    "detail": "PropertyGuru launches Green Score, a 1-to-5 sustainability rating on Singapore listings based on transport access and green-building certification.",
+    "type": "launch",
+    "country": "SG",
+    "importance": 1,
+    "sources": [
+      {"title": "PropertyGuru Sustainability Report 2025: Meeting Change with Resilience", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/wp-content/uploads/2026/06/PropertyGuru-2025-Sustainability-Report.pdf", "date": "2026-06"},
+      {"title": "Sustainability Report 2023", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/wp-content/uploads/2024/09/PropertyGuru-SR_23_Final-new.pdf", "date": "2024-05"}
+    ]
+  },
+  {
+    "date": "2021",
+    "title": "Bengaluru technology centre opens",
+    "detail": "PropertyGuru sets up a technology centre in Bengaluru, India, for engineering hiring. It is still listed among the group's offices in 2026.",
+    "type": "other",
+    "country": null,
+    "importance": 1,
+    "sources": [
+      {"title": "Contact us: offices and legal entities", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/contact-us/", "date": "2026"},
+      {"title": "Annual Report on Form 20-F for FY2023, Item 4", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}
+    ]
+  },
+  {
+    "date": "2021-01-28",
+    "title": "Bridgetown 2 SPAC raises US$299m",
+    "detail": "Bridgetown 2 Holdings, formed by Pacific Century Group and Thiel Capital, raises US$299 million in a Nasdaq IPO. It later merges with PropertyGuru.",
+    "type": "listing",
+    "country": null,
+    "importance": 2,
+    "sources": [
+      {"title": "Form F-4/A, Background of the Business Combination", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000119312522016037/d125138df4a.htm", "date": "2022-01-24"},
+      {"title": "PropertyGuru Successfully Completes Business Combination with Bridgetown 2 Holdings", "publisher": "SEC EDGAR (company press release)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000119312522078439/d328520dex991.htm", "date": "2022-03-18"}
+    ]
+  },
+  {
+    "date": "2021-04-23",
+    "title": "SPAC letter of intent at US$1.1bn",
+    "detail": "Bridgetown 2 and PropertyGuru sign a non-binding letter of intent at an enterprise value of US$1.1 billion. The value is raised to US$1.35 billion on 29 June.",
+    "type": "listing",
+    "country": null,
+    "importance": 1,
+    "sources": [
+      {"title": "Form F-4/A, Background of the Business Combination", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000119312522016037/d125138df4a.htm", "date": "2022-01-24"}
+    ]
+  },
+  {
+    "date": "2021-05-31",
+    "title": "Agrees to buy iProperty and thinkofliving",
+    "detail": "PropertyGuru agrees to buy REA Group's Malaysian and Thai businesses for new shares worth about 18% of the enlarged group. REA gets the right to nominate one director.",
+    "type": "acquisition",
+    "country": "MY",
+    "importance": 2,
+    "sources": [
+      {"title": "PropertyGuru to acquire iProperty Malaysia and thinkofliving Thailand", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-to-acquire-iproperty-malaysia-and-thinkofliving-thailand/", "date": "2021-05-31"},
+      {"title": "PropertyGuru completes acquisition of iProperty Malaysia and thinkofliving Thailand", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-completes-acquisition-of-iproperty-malaysia-and-thinkofliving-thailand/", "date": "2021-08-04"}
+    ]
+  },
+  {
+    "date": "2021-07-23",
+    "title": "SPAC merger agreement signed",
+    "detail": "PropertyGuru and Bridgetown 2 sign the business combination agreement and a private placement, at an enterprise value of about US$1.35 billion.",
+    "type": "listing",
+    "country": null,
+    "importance": 2,
+    "sources": [
+      {"title": "Form F-4/A, Background of the Business Combination", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000119312522016037/d125138df4a.htm", "date": "2022-01-24"}
+    ]
+  },
+  {
+    "date": "2021-08-03",
+    "title": "iProperty and thinkofliving deal closes",
+    "detail": "PropertyGuru completes the purchase of iProperty.com.my, Brickz.my, thinkofliving.com and Prakard.com from REA Group. The brands join the group, and REA becomes a shareholder.",
+    "type": "acquisition",
+    "country": "MY",
+    "importance": 3,
+    "sources": [
+      {"title": "PropertyGuru completes acquisition of iProperty Malaysia and thinkofliving Thailand", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-completes-acquisition-of-iproperty-malaysia-and-thinkofliving-thailand/", "date": "2021-08-04"},
+      {"title": "PropertyGuru Sustainability Report 2025: Meeting Change with Resilience", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/wp-content/uploads/2026/06/PropertyGuru-2025-Sustainability-Report.pdf", "date": "2026-06"}
+    ]
+  },
+  {
+    "date": "2022-03-15",
+    "title": "SPAC holders approve the merger",
+    "detail": "Bridgetown 2 holders approve the deal. Holders of 17,733,926 shares (59.3%) redeem for US$177.4 million, leaving about US$122 million in the trust.",
+    "type": "listing",
+    "country": null,
+    "importance": 2,
+    "sources": [
+      {"title": "Bridgetown 2 Holdings Form 8-K: EGM results and redemptions", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1831236/000119312522076511/d328334d8k.htm", "date": "2022-03-16"},
+      {"title": "PropertyGuru Successfully Completes Business Combination with Bridgetown 2 Holdings", "publisher": "SEC EDGAR (company press release)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000119312522078439/d328520dex991.htm", "date": "2022-03-18"}
+    ]
+  },
+  {
+    "date": "2022-03-18",
+    "title": "Lists on the NYSE as PGRU",
+    "detail": "The merger closes on 17 March and PropertyGuru starts trading on 18 March as PGRU. Shares open at US$8.61 and close at US$8.46, below the SPAC's US$10 price.",
+    "type": "listing",
+    "country": "ALL",
+    "importance": 3,
+    "sources": [
+      {"title": "PropertyGuru Successfully Completes Business Combination with Bridgetown 2 Holdings", "publisher": "SEC EDGAR (company press release)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000119312522078439/d328520dex991.htm", "date": "2022-03-18"},
+      {"title": "Real estate firm PropertyGuru starts trading on New York Stock Exchange", "publisher": "The Straits Times", "url": "https://www.straitstimes.com/business/companies-markets/real-estate-firm-propertyguru-starts-trading-on-new-york-stock-exchange", "date": "2022-03-18"},
+      {"title": "PropertyGuru makes debut on New York Stock Exchange", "publisher": "CNA", "url": "https://www.channelnewsasia.com/business/propertyguru-makes-debut-new-york-stock-exchange-nyse-share-price-2573441", "date": "2022-03-18"}
+    ]
+  },
+  {
+    "date": "2022-09",
+    "title": "Earns ISO/IEC 27001 certification",
+    "detail": "PropertyGuru's information security management system is certified to ISO/IEC 27001 in September 2022.",
+    "type": "other",
+    "country": "ALL",
+    "importance": 1,
+    "sources": [
+      {"title": "Sustainability Report 2024", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/wp-content/uploads/2025/07/PropertyGuru_2024_Sustainability_Report.pdf", "date": "2025-05"}
+    ]
+  },
+  {
+    "date": "2022-10-13",
+    "title": "Buys Sendhelper (Singapore)",
+    "detail": "PropertyGuru buys home-services start-up Sendhelper for S$2.3 million. It closes the unit in February 2025.",
+    "type": "acquisition",
+    "country": "SG",
+    "importance": 1,
+    "sources": [
+      {"title": "PropertyGuru enters home services with the strategic acquisition of Sendhelper in Singapore", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-enters-home-services-with-the-strategic-acquisition-of-sendhelper-in-singapore/", "date": "2022-10-14"},
+      {"title": "Annual Report on Form 20-F for FY2022", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017023014154/pgru-20221231.htm", "date": "2023-04-25"}
+    ]
+  },
+  {
+    "date": "2022-10-17",
+    "title": "EQT completes its combination with BPEA",
+    "detail": "EQT completes its combination with BPEA, the Asian private-equity firm behind BPEA Private Equity Fund VIII. Entities of that fund later fund the PropertyGuru buyout.",
+    "type": "other",
+    "country": null,
+    "importance": 2,
+    "sources": [
+      {"title": "EQT combines with BPEA to capture growth opportunities in Asia", "publisher": "EQT", "url": "https://eqtgroup.com/news/eqt-combines-with-bpea-to-capture-growth-opportunities-in-asia-2022-10-18", "date": "2022-10-17"},
+      {"title": "Notice of EGM and Proxy Statement for the EQT merger", "publisher": "SEC EDGAR (Form 6-K)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000114036124041185/ny20034857x1_ex99-1.htm", "date": "2024-09-16"}
+    ]
+  },
+  {
+    "date": "2022-12",
+    "title": "PropertyGuru For Business launches",
+    "detail": "PropertyGuru launches PropertyGuru For Business as its enterprise brand.",
+    "type": "launch",
+    "country": "ALL",
+    "importance": 1,
+    "sources": [
+      {"title": "Annual Report on Form 20-F for FY2023, Item 4", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}
+    ]
+  },
+  {
+    "date": "2023",
+    "title": "Gurus For Good strategy begins",
+    "detail": "A 2023 materiality assessment leads to the Gurus For Good sustainability strategy. The first sustainability report, for FY2023, follows in 2024.",
+    "type": "other",
+    "country": "ALL",
+    "importance": 1,
+    "sources": [
+      {"title": "Sustainability Report 2023", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/wp-content/uploads/2024/09/PropertyGuru-SR_23_Final-new.pdf", "date": "2024-05"}
+    ]
+  },
+  {
+    "date": "2023-08-21",
+    "title": "Announces Indonesia exit",
+    "detail": "PropertyGuru says it will close Rumah.com and wind down FastKey. The business is closed, not sold. 61 staff are affected. Indonesia was 1.9% of group revenue in 2022.",
+    "type": "divestiture",
+    "country": "ID",
+    "importance": 3,
+    "sources": [
+      {"title": "PropertyGuru to exit Indonesian market and cease FastKey service", "publisher": "The Business Times", "url": "https://www.businesstimes.com.sg/companies-markets/propertyguru-exit-indonesian-market-and-cease-fastkey-service", "date": "2023-08-21"},
+      {"title": "A message from Group CEO and Managing Director Hari V. Krishnan", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/a-message-from-group-ceo-and-managing-director-hari-v-krishnan/", "date": "2023-08-21"}
+    ]
+  },
+  {
+    "date": "2023-11-16",
+    "title": "Ray Ferguson named chair",
+    "detail": "Ray Ferguson, a former Standard Chartered Singapore CEO, is named chair from 1 January 2024, succeeding Olivier Lim. He later chairs the Special Committee that runs the 2024 sale.",
+    "type": "leadership",
+    "country": "ALL",
+    "importance": 1,
+    "sources": [
+      {"title": "PropertyGuru Appoints Ray Ferguson as Chairman of the Board", "publisher": "SEC EDGAR (company press release)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017023064333/pgru-ex99_1.htm", "date": "2023-11-16"},
+      {"title": "Notice of EGM and Proxy Statement for the EQT merger", "publisher": "SEC EDGAR (Form 6-K)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000114036124041185/ny20034857x1_ex99-1.htm", "date": "2024-09-16"}
+    ]
+  },
+  {
+    "date": "2023-11-30",
+    "title": "Rumah.com stops operating",
+    "detail": "Rumah.com ceases operations on 30 November 2023, as announced in August. Fees are refunded to agents and developers.",
+    "type": "divestiture",
+    "country": "ID",
+    "importance": 2,
+    "sources": [
+      {"title": "A message from Group CEO and Managing Director Hari V. Krishnan", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/a-message-from-group-ceo-and-managing-director-hari-v-krishnan/", "date": "2023-08-21"},
+      {"title": "Annual Report on Form 20-F for FY2023, Item 4", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}
+    ]
+  },
+  {
+    "date": "2024-01-10",
+    "title": "Co-founder Melhuish leaves the board",
+    "detail": "Stephen Melhuish resigns from the board, where he had sat since the start and been non-executive since 2020.",
+    "type": "leadership",
+    "country": "ALL",
+    "importance": 1,
+    "sources": [
+      {"title": "Resignation of Stephen Melhuish from the Board of Directors", "publisher": "SEC EDGAR (Form 6-K)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024003513/pgru_6-k_-_steve_resigna.htm", "date": "2024-01-10"}
+    ]
+  },
+  {
+    "date": "2024-02-02",
+    "title": "TPG and KKR notify REA of a possible sale",
+    "detail": "TPG and KKR send REA Group a right-of-first-offer notice, starting the process that ends in the EQT sale. A board Special Committee forms on 6 February.",
+    "type": "other",
+    "country": "ALL",
+    "importance": 2,
+    "sources": [
+      {"title": "Notice of EGM and Proxy Statement for the EQT merger", "publisher": "SEC EDGAR (Form 6-K)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000114036124041185/ny20034857x1_ex99-1.htm", "date": "2024-09-16"}
+    ]
+  },
+  {
+    "date": "2024-02-27",
+    "title": "79 roles cut",
+    "detail": "PropertyGuru cuts 79 roles (about 5% of staff), closes two of nine Vietnamese branches and consolidates technology delivery. The FastKey sunset had been announced earlier.",
+    "type": "restructuring",
+    "country": "ALL",
+    "importance": 2,
+    "sources": [
+      {"title": "Strategic organisational changes to future-proof our business: a message from Hari V. Krishnan", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/strategic-organisational-changes-to-future-proof-our-business-a-message-from-hari-v-krishnan-ceo-md/", "date": "2024-02-27"}
+    ]
+  },
+  {
+    "date": "2024-04-04",
+    "title": "TPG and KKR reject REA's offer",
+    "detail": "TPG and KKR reject REA's offer for their shares, and the price is never shared with the Special Committee. On 3 April they had told the committee they would be sellers only, with no rollover.",
+    "type": "other",
+    "country": "ALL",
+    "importance": 1,
+    "sources": [
+      {"title": "Notice of EGM and Proxy Statement for the EQT merger", "publisher": "SEC EDGAR (Form 6-K)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000114036124041185/ny20034857x1_ex99-1.htm", "date": "2024-09-16"}
+    ]
+  },
+  {
+    "date": "2024-05-22",
+    "title": "Sale process leaks, then begins",
+    "detail": "Bloomberg reports a possible sale on 22 May, when the unaffected close is US$4.41. The Special Committee approves a formal sale process on 28 May and approaches 16 parties from 30 May.",
+    "type": "other",
+    "country": "ALL",
+    "importance": 1,
+    "sources": [
+      {"title": "Notice of EGM and Proxy Statement for the EQT merger", "publisher": "SEC EDGAR (Form 6-K)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000114036124041185/ny20034857x1_ex99-1.htm", "date": "2024-09-16"}
+    ]
+  },
+  {
+    "date": "2024-07-06",
+    "title": "Rival bidder offers up to US$8.00",
+    "detail": "An unnamed strategic bidder, Party J, offers US$6.50 to US$8.00 a share. It withdraws on 27 July, saying the deal no longer fits its priorities. EQT's first range was US$5.55 to US$6.05.",
+    "type": "other",
+    "country": "ALL",
+    "importance": 2,
+    "sources": [
+      {"title": "Notice of EGM and Proxy Statement for the EQT merger", "publisher": "SEC EDGAR (Form 6-K)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000114036124041185/ny20034857x1_ex99-1.htm", "date": "2024-09-16"}
+    ]
+  },
+  {
+    "date": "2024-08-08",
+    "title": "EQT offers US$6.70 a share",
+    "detail": "EQT makes a pre-emptive US$6.70 offer with a two-day deadline. It turns down the committee's request for US$7.08 and calls US$6.70 best and final.",
+    "type": "other",
+    "country": "ALL",
+    "importance": 2,
+    "sources": [
+      {"title": "Notice of EGM and Proxy Statement for the EQT merger", "publisher": "SEC EDGAR (Form 6-K)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000114036124041185/ny20034857x1_ex99-1.htm", "date": "2024-09-16"}
+    ]
+  },
+  {
+    "date": "2024-08-16",
+    "title": "Agrees US$6.70 sale to EQT",
+    "detail": "PropertyGuru signs a merger agreement with EQT Private Capital Asia at US$6.70 cash a share: about US$1.1 billion of equity value and a 52% premium to the unaffected price. TPG and KKR back it.",
+    "type": "acquisition",
+    "country": "ALL",
+    "importance": 3,
+    "sources": [
+      {"title": "PropertyGuru Enters into Definitive Merger Agreement to be Acquired by EQT", "publisher": "SEC EDGAR (company press release)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000119312524201630/d867049dex991.htm", "date": "2024-08-16"},
+      {"title": "Notice of EGM and Proxy Statement for the EQT merger", "publisher": "SEC EDGAR (Form 6-K)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000114036124041185/ny20034857x1_ex99-1.htm", "date": "2024-09-16"},
+      {"title": "REA Group to divest its stake in PropertyGuru Group Limited", "publisher": "REA Group via ASX", "url": "https://announcements.asx.com.au/asxpdf/20240816/pdf/066psw9tn13xtw.pdf", "date": "2024-08-16"}
+    ]
+  },
+  {
+    "date": "2024-10-09",
+    "title": "Shareholders approve the EQT merger",
+    "detail": "At an extraordinary general meeting, more than 96.8% of the votes cast back the merger.",
+    "type": "listing",
+    "country": "ALL",
+    "importance": 2,
+    "sources": [
+      {"title": "PropertyGuru Announces Shareholders' Approval of Merger Agreement", "publisher": "SEC EDGAR (Form 6-K)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000114036124043211/ef20036795_ex99-1.htm", "date": "2024-10-09"}
+    ]
+  },
+  {
+    "date": "2024-10-15",
+    "title": "FastKey service ends",
+    "detail": "FastKey, the sales-process software bought in 2015, ended in Indonesia on 31 July 2024 and in Malaysia and Singapore on 15 October 2024.",
+    "type": "restructuring",
+    "country": null,
+    "importance": 1,
+    "sources": [
+      {"title": "A message from Group CEO and Managing Director Hari V. Krishnan", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/a-message-from-group-ceo-and-managing-director-hari-v-krishnan/", "date": "2023-08-21"}
+    ]
+  },
+  {
+    "date": "2024-12-13",
+    "title": "EQT completes take-private",
+    "detail": "EQT completes the US$6.70-a-share acquisition and PropertyGuru's NYSE listing ends. TPG, KKR and REA, which held about 73% combined (my sum), sell their shares.",
+    "type": "listing",
+    "country": "ALL",
+    "importance": 3,
+    "sources": [
+      {"title": "EQT Completes Acquisition of PropertyGuru", "publisher": "SEC EDGAR (Form 6-K)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000114036124049369/ef20039788_ex99-1.htm", "date": "2024-12-13"},
+      {"title": "Notice of EGM and Proxy Statement for the EQT merger", "publisher": "SEC EDGAR (Form 6-K)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000114036124041185/ny20034857x1_ex99-1.htm", "date": "2024-09-16"},
+      {"title": "REA Group to divest its stake in PropertyGuru Group Limited", "publisher": "REA Group via ASX", "url": "https://announcements.asx.com.au/asxpdf/20240816/pdf/066psw9tn13xtw.pdf", "date": "2024-08-16"}
+    ]
+  },
+  {
+    "date": "2024-12-23",
+    "title": "Ends SEC reporting",
+    "detail": "PropertyGuru files Form 15-12G to deregister its shares with the US SEC. The EDGAR index shows no annual report or 6-K since.",
+    "type": "regulation",
+    "country": "ALL",
+    "importance": 1,
+    "sources": [
+      {"title": "EDGAR filing index for PropertyGuru Group Ltd (CIK 1873331)", "publisher": "SEC EDGAR", "url": "https://data.sec.gov/submissions/CIK0001873331.json", "date": "2024-12-23"}
+    ]
+  },
+  {
+    "date": "2025-01-13",
+    "title": "New CEO and board named",
+    "detail": "Hari Krishnan steps down as CEO and becomes senior adviser. Lewis Ng is named CEO from March. Trevor Mather becomes chair, and Janice Leow and Ed Williams join as directors.",
+    "type": "leadership",
+    "country": "ALL",
+    "importance": 3,
+    "sources": [
+      {"title": "PropertyGuru announces leadership transition and a new Board", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-announces-leadership-transition-and-a-new-board/", "date": "2025-01-13"}
+    ]
+  },
+  {
+    "date": "2025-02-13",
+    "title": "174 jobs cut, three units closed",
+    "detail": "PropertyGuru cuts 174 jobs (under 12%) and closes Sendhelper, Data & Software Solutions and PropertyGuru Finance. Corporate Development and Investor Relations are phased out; 34 people are redeployed.",
+    "type": "restructuring",
+    "country": "ALL",
+    "importance": 3,
+    "sources": [
+      {"title": "Refining our path forward: a message from Trevor Mather, Executive Chairman", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/refining-our-path-forward-a-message-from-trevor-mather-executive-chairman-of-the-board/", "date": "2025-02"},
+      {"title": "PropertyGuru lays off 174 employees, closes 3 units", "publisher": "The Straits Times", "url": "https://www.straitstimes.com/business/propertyguru-lays-off-12-of-staff-closes-3-units", "date": "2025-02-17"},
+      {"title": "PropertyGuru axes 174 employees, shuts 3 business units", "publisher": "The Business Times", "url": "https://www.businesstimes.com.sg/startups-tech/propertyguru-axes-174-employees-shuts-3-business-units", "date": "2025-02-17"}
+    ]
+  },
+  {
+    "date": "2025-03",
+    "title": "Lewis Ng starts as CEO",
+    "detail": "Lewis Ng, who ran Singapore and business operations at PropertyGuru from 2014 to 2019, returns as CEO. He was most recently COO of SEEK Asia.",
+    "type": "leadership",
+    "country": "ALL",
+    "importance": 2,
+    "sources": [
+      {"title": "PropertyGuru announces leadership transition and a new Board", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-announces-leadership-transition-and-a-new-board/", "date": "2025-01-13"},
+      {"title": "Lewis Ng, Chief Executive Officer (leader profile)", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/about-us/leaders/lewis-ng/", "date": "2026"}
+    ]
+  },
+  {
+    "date": "2025-05-14",
+    "title": "Sustainability Report 2024 published",
+    "detail": "The first report under EQT ownership says all office electricity is matched with renewable certificates and includes a note from EQT Private Capital Asia's head of sustainability.",
+    "type": "other",
+    "country": "ALL",
+    "importance": 1,
+    "sources": [
+      {"title": "PropertyGuru's Sustainability Report 2024 charts progress on inclusive listings, sustainable living choices and decarbonisation", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertygurus-sustainability-report-2024-charts-progress-on-inclusive-listings-sustainable-living-choices-and-decarbonisation/", "date": "2025-05-14"},
+      {"title": "Sustainability Report 2024", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/wp-content/uploads/2025/07/PropertyGuru_2024_Sustainability_Report.pdf", "date": "2025-05"}
+    ]
+  },
+  {
+    "date": "2025-09-15",
+    "title": "Lu Yao becomes MD Singapore",
+    "detail": "Lu Yao becomes managing director for Singapore.",
+    "type": "leadership",
+    "country": "SG",
+    "importance": 1,
+    "sources": [
+      {"title": "PropertyGuru appoints Lu Yao as Managing Director for Singapore", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-appoints-lu-yao-as-managing-director-for-singapore/", "date": "2025-09-04"}
+    ]
+  },
+  {
+    "date": "2025-11-20",
+    "title": "Vic Sithasanan named MD Malaysia",
+    "detail": "Vic Sithasanan is appointed managing director for Malaysia.",
+    "type": "leadership",
+    "country": "MY",
+    "importance": 1,
+    "sources": [
+      {"title": "PropertyGuru appoints Vic Sithasanan as Managing Director for Malaysia", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-appoints-vic-sithasanan-as-managing-director-for-malaysia/", "date": "2025-11-20"}
+    ]
+  },
+  {
+    "date": "2026-01-16",
+    "title": "Top Employer certification, Singapore",
+    "detail": "The Top Employers Institute certifies PropertyGuru as a 2026 Top Employer in Singapore.",
+    "type": "other",
+    "country": "SG",
+    "importance": 1,
+    "sources": [
+      {"title": "PropertyGuru recognised as a 2026 Top Employer", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-recognised-as-a-2026-top-employer-highlighting-commitment-to-employee-well-being-and-growth/", "date": "2026-01-16"}
+    ]
+  },
+  {
+    "date": "2026-02-09",
+    "title": "Yi-Wei Ang named CPTO",
+    "detail": "Yi-Wei Ang is named Chief Product & Technology Officer. Manav Kamboj, technology chief since 2017, leaves at the end of March 2026.",
+    "type": "leadership",
+    "country": "ALL",
+    "importance": 2,
+    "sources": [
+      {"title": "PropertyGuru Group appoints Yi-Wei Ang as Chief Product & Technology Officer", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-group-appoints-yi-wei-ang-as-chief-product-technology-officer/", "date": "2026-02-09"}
+    ]
+  },
+  {
+    "date": "2026-05-04",
+    "title": "Best Employer Brand award",
+    "detail": "PropertyGuru wins Best Employer Brand (1,000 to 5,000 employees) at the LinkedIn Talent Awards Singapore 2026.",
+    "type": "other",
+    "country": "SG",
+    "importance": 1,
+    "sources": [
+      {"title": "PropertyGuru named Best Employer Brand at LinkedIn Talent Awards Singapore 2026", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-named-best-employer-brand-at-linkedin-talent-awards-singapore-2026/", "date": "2026-05-04"}
+    ]
+  },
+  {
+    "date": "2026-06-10",
+    "title": "Employer brand refreshed",
+    "detail": "PropertyGuru refreshes its 'Be More, Be a Guru' employer brand around nine 'Moments that Matter' across an employee's career.",
+    "type": "other",
+    "country": "ALL",
+    "importance": 1,
+    "sources": [
+      {"title": "PropertyGuru reaffirms what it means to be a Guru as it enters its next phase of growth", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-reaffirms-what-it-means-to-be-a-guru-as-it-enters-its-next-phase-of-growth/", "date": "2026-06-10"}
+    ]
+  },
+  {
+    "date": "2026-06-17",
+    "title": "Sustainability Report 2025 published",
+    "detail": "'Meeting Change with Resilience' pledges science-based targets, reports 36% lower emissions on a restated 2024 base, and counts 1,200-plus employees at 31 December 2025.",
+    "type": "other",
+    "country": "ALL",
+    "importance": 1,
+    "sources": [
+      {"title": "PropertyGuru Group's 2025 Sustainability Report reinforces its commitment to more resilient and inclusive urban futures across Southeast Asia", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-groups-2025-sustainability-report-reinforces-its-commitment-to-more-resilient-and-inclusive-urban-futures-across-southeast-asia/", "date": "2026-06-17"},
+      {"title": "PropertyGuru Sustainability Report 2025: Meeting Change with Resilience", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/wp-content/uploads/2026/06/PropertyGuru-2025-Sustainability-Report.pdf", "date": "2026-06"}
+    ]
+  },
+  {
+    "date": "2026-07",
+    "title": "Singapore head office moves to Twenty Anson",
+    "detail": "The Singapore team moves from Paya Lebar Quarter to Twenty Anson at 20 Anson Road.",
+    "type": "other",
+    "country": "SG",
+    "importance": 1,
+    "sources": [
+      {"title": "Post announcing the new Singapore home at Twenty Anson", "publisher": "LinkedIn (PropertyGuru Group)", "url": "https://www.linkedin.com/posts/propertyguru_bemorebeaguru-createwhatsnext-activity-7479748991405158400-WMN3", "date": "2026-07"},
+      {"title": "Contact us: offices and legal entities", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/contact-us/", "date": "2026"}
+    ]
+  },
+  {
+    "date": "2026-07-14",
+    "title": "AI Property Assistant launches in Malaysia",
+    "detail": "PropertyGuru Malaysia launches an AI Property Assistant. The group put its GuruGPT chatbot into beta in 2025 and says an image-checking engine reviews over 8 million images a month.",
+    "type": "launch",
+    "country": "MY",
+    "importance": 1,
+    "sources": [
+      {"title": "Meet Your AI Property Assistant", "publisher": "PropertyGuru Malaysia", "url": "https://www.propertyguru.com.my/property-guides/ai-property-assistant-80462", "date": "2026-07-14"},
+      {"title": "AI enters the property hunt: How PropertyGuru is closing the information gap for homebuyers", "publisher": "Deeptech Times", "url": "https://deeptechtimes.com/2026/07/14/ai-enters-the-property-hunt-how-propertyguru-is-closing-the-information-gap-for-homebuyers/", "date": "2026-07-14"}
+    ]
+  },
+  {
+    "date": "2026-09",
+    "title": "CEO interview describes a narrower focus",
+    "detail": "A Tech in Asia interview, summarised by Digg, describes a deliberate focus on the core marketplace, double-digit growth from June 2024 to June 2025 and about 1,100 staff.",
+    "type": "other",
+    "country": "ALL",
+    "importance": 1,
+    "sources": [
+      {"title": "PropertyGuru refocuses on its core marketplace after going private", "publisher": "Digg (summarising Tech in Asia)", "url": "https://digg.com/tech/sr0qmtxw", "date": "2026-09"}
+    ]
+  },
+  {
+    "date": "2026-11-12",
+    "title": "Consumer apps ship a \"new look\" release",
+    "detail": "The PropertyGuru Singapore, PropertyGuru Malaysia and DDproperty Thailand iPhone apps (version 2026.11.11) say they have been refreshed with a new look: a home-screen banner, smoother search results, more accurate suggestions and new icons. iProperty Malaysia gets search and icon changes the same day. Singapore ships the same notes again on 23 November (2026.11.19).",
+    "type": "launch",
+    "country": "ALL",
+    "importance": 1,
+    "sources": [
+      {"title": "App Store: PropertyGuru Singapore, version history", "publisher": "Apple", "url": "https://apps.apple.com/sg/app/propertyguru-singapore/id482524585", "date": "2026-11-24"},
+      {"title": "iTunes lookup: PropertyGuru Malaysia (MY storefront)", "publisher": "Apple", "url": "https://itunes.apple.com/lookup?id=487538098&country=my", "date": "2026-11-24"}
+    ]
+  },
+  {
+    "date": "2026-11-12",
+    "title": "Job ad names the Consumer team's stack and weekly release pace",
+    "detail": "An Engineering Manager ad for the Consumer tribe (Bengaluru) lists TypeScript, React and Next.js in a shared monorepo, React Native for the app, a backend-for-frontend layer behind a Kong gateway, Elasticsearch, Redis, Kubernetes with one deployment per market, and weekly releases to web and app. The group's careers board grows from 23 to 29 roles by 24 November, with technology roles rising from 2 to 5.",
+    "type": "other",
+    "country": "ALL",
+    "importance": 1,
+    "sources": [
+      {"title": "Engineering Manager (Consumer tribe), Bengaluru, posting JR100973", "publisher": "PropertyGuru Group (Workday)", "url": "https://propertyguru.wd105.myworkdayjobs.com/en-US/PropertyGuru/job/Bengaluru/Engineering-Manager_JR100973", "date": "2026-11-12"},
+      {"title": "Public careers board, 29 open roles", "publisher": "PropertyGuru Group (Workday)", "url": "https://propertyguru.wd105.myworkdayjobs.com/en-US/PropertyGuru/", "date": "2026-11-24"}
+    ]
+  },
+  {
+    "date": "2026-11-13",
+    "title": "12th PropertyGuru Indonesia Property Awards held in Jakarta",
+    "detail": "Sinar Mas Land wins Best Developer for a sixth time, Paramount Land wins Best Commercial Developer and Damai Putra Group wins Best Township Developer. The group has run no Indonesian portal since Rumah.com closed in November 2023. The Asia Property Awards Grand Final follows in Bangkok on 11 December.",
+    "type": "other",
+    "country": "ID",
+    "importance": 1,
+    "sources": [
+      {"title": "The 12th PropertyGuru Indonesia Property Awards reveals the islands' most excellent developers and projects", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/the-12th-propertyguru-indonesia-property-awards-reveals-the-islands-most-excellent-developers-and-projects/", "date": "2026-11-13"}
+    ]
+  }
+]

@@ -1,0 +1,100 @@
+{
+  "title": "PropertyGuru in two minutes",
+  "voice": "Samantha",
+  "rate": 186,
+  "scenes": [
+    {
+      "id": "title",
+      "chapter": "Introduction",
+      "sentences": [
+        { "text": "This is PropertyGuru, explained in about two minutes." },
+        { "text": "It is built only from public information." }
+      ]
+    },
+    {
+      "id": "marketplace",
+      "chapter": "What it is",
+      "sentences": [
+        { "text": "PropertyGuru runs property listing websites and apps in Southeast Asia." },
+        { "text": "People looking for a home search for free." },
+        { "text": "Agents and developers pay to reach them." }
+      ]
+    },
+    {
+      "id": "markets",
+      "chapter": "Where it works",
+      "sentences": [
+        { "text": "It works in four countries." },
+        { "text": "Singapore and Malaysia, under the PropertyGuru and iProperty brands.", "say": "Singapore and Malaysia, under the PropertyGuru and eye-Property brands." },
+        { "text": "Thailand, as DDproperty.", "say": "Thailand, as D D property." },
+        { "text": "And Vietnam, as Batdongsan.", "say": "And Vietnam, as Bat dong san." },
+        { "text": "It closed its Indonesian site in November 2023." }
+      ]
+    },
+    {
+      "id": "money",
+      "chapter": "How it earns",
+      "sentences": [
+        { "text": "In 2023 it earned about 150 million Singapore dollars.", "say": "In twenty twenty-three it earned about one hundred and fifty million Singapore dollars." },
+        { "text": "Agents paid more than four-fifths of that. Developers paid about 15 percent.", "say": "Agents paid more than four-fifths of that. Developers paid about fifteen percent." },
+        { "text": "And Singapore alone brought in 57 percent.", "say": "And Singapore alone brought in fifty-seven percent." }
+      ]
+    },
+    {
+      "id": "story",
+      "chapter": "Its story",
+      "sentences": [
+        { "text": "It started in Singapore in 2007.", "say": "It started in Singapore in two thousand and seven." },
+        { "text": "It listed in New York in 2022.", "say": "It listed in New York in twenty twenty-two." },
+        { "text": "In December 2024, funds managed by EQT took it private, for about 1.1 billion US dollars.", "say": "In December twenty twenty-four, funds managed by E Q T took it private, for about one point one billion US dollars." },
+        { "text": "Since then it has cut 174 jobs and closed three side businesses, including its mortgage arm.", "say": "Since then it has cut one hundred and seventy-four jobs and closed three side businesses, including its mortgage arm." }
+      ]
+    },
+    {
+      "id": "competition",
+      "chapter": "Competition",
+      "sentences": [
+        { "text": "Its rivals come in six kinds, from other portals to government data, and now AI search.", "say": "Its rivals come in six kinds, from other portals to government data, and now A I search." },
+        { "text": "PropertyGuru says it leads four markets." },
+        { "text": "But that is its own measure, and in Thailand the lead is narrow." }
+      ]
+    },
+    {
+      "id": "design",
+      "chapter": "Design audit",
+      "sentences": [
+        { "text": "Our design audit finds a strong visible product, and weak foundations." },
+        { "text": "Identity and search score well. Accessibility and page weight score just two out of five." },
+        { "text": "Eight quick fixes could ship in weeks." }
+      ]
+    },
+    {
+      "id": "people",
+      "chapter": "Who uses it",
+      "sentences": [
+        { "text": "The people who use it include buyers, renters, investors, locals and foreigners." },
+        { "text": "Agents, developers, banks and regulators sit around them." },
+        { "text": "The site holds 33 personas, each with goals, fears, and what they would do with a loan offer.", "say": "The site holds thirty-three personas, each with goals, fears, and what they would do with a loan offer." }
+      ]
+    },
+    {
+      "id": "loans",
+      "chapter": "Loans and mortgages",
+      "sentences": [
+        { "text": "Loans are next." },
+        { "text": "The loans section covers Singapore, Malaysia, Thailand, Vietnam and Indonesia." },
+        { "text": "It explains how mortgages work, and adds calculators, step by step journeys and a tracker." },
+        { "text": "It also includes a design kit for the team who will build the tool." }
+      ]
+    },
+    {
+      "id": "close",
+      "chapter": "Ask the Oracle",
+      "sentences": [
+        { "text": "Ask the Oracle anything, look up an acronym, or browse by topic." },
+        { "text": "Every claim shows its source." },
+        { "text": "This is a case study, not legal or financial advice." }
+      ]
+    }
+  ]
+}

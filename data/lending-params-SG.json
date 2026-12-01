@@ -1,0 +1,918 @@
+{
+  "country": "SG",
+  "asOf": "2026-11",
+  "currency": "SGD",
+  "currencySymbol": "S$",
+  "headline": "Singapore home loans come from banks and finance companies, which MAS limits through loan-to-value and debt-servicing rules, and from HDB, which lends to eligible citizen households buying public flats at a rate pegged to the CPF Ordinary Account rate. Most buyers fund part of the down payment with CPF savings, so cash on hand, stamp duties (BSD and ABSD) and the 25% minimum cash on second and later loans decide how much they can really buy.",
+  "localTerms": {
+    "mortgage": "housing loan (also 'home loan')",
+    "down payment": "downpayment, or 'initial payment' on an HDB resale flat",
+    "public housing flat": "HDB flat",
+    "CPF Ordinary Account": "CPF OA (the account used for housing)",
+    "in-principle approval": "IPA from a bank; for HDB, the HDB Flat Eligibility (HFE) letter",
+    "stamp duty": "BSD (buyer), ABSD (additional buyer), SSD (seller)",
+    "letter of offer": "LO, the bank's binding loan offer"
+  },
+  "repayment": {
+    "defaultMethod": "annuity",
+    "methodsOffered": ["annuity"],
+    "interestCalc": "Instalments are equal monthly payments (annuity). HDB charges interest on a monthly-rest basis. Banks quote an annual rate and floating packages reset on a schedule (SORA packages reprice every one or three months) with the instalment revised after each reset. Calculators here use the annual rate divided by 12 on the outstanding balance; the lender's letter of offer governs.",
+    "dayCount": "lender-specific; calculators use monthly rests (annual rate / 12)",
+    "paymentFrequency": "monthly",
+    "note": "HDB instalments are due on the first day of each month, starting on the first day of the second month after the loan is disbursed. Interest-only purchase loans are not allowed for residential property (MAS Notice 632). For uncompleted new-launch homes the bank releases the loan in stages and the borrower pays interest only on the amount released so far, so the instalment rises as each stage is drawn."
+  },
+  "affordability": {
+    "incomeDefinition": "Gross monthly income before tax, excluding employer CPF contributions. Fixed salary counts in full. Variable income (commission, bonus, allowance) is averaged over the previous 12 months, and rental income needs a stamped tenancy agreement with at least 6 months left; both are recognised at no more than 70% (MAS requires a minimum 30% haircut). Eligible financial assets can be turned into an income stream over 48 months with larger haircuts. HDB applies its own assessment of age, income, job stability, commitments, repayment record and cash savings.",
+    "rules": [
+      {
+        "id": "msr-bank-hdb-ec",
+        "name": "Mortgage servicing ratio (MSR), bank loans for HDB flats and executive condominiums",
+        "plain": "For a bank loan on an HDB flat, or on an executive condominium (EC) still inside its minimum occupation period, all property-loan instalments together may not exceed 30% of gross monthly income.",
+        "basis": "regulator-rule",
+        "includesOtherDebts": false,
+        "limit": 0.3,
+        "stressRate": 0.04,
+        "typicalStressRate": null,
+        "numerator": "Monthly instalments on all the borrower's property loans, including the new loan tested at the stress rate, plus at least 20% of the instalment on any property loan the borrower has guaranteed",
+        "denominator": "Recognised gross monthly income",
+        "appliesWhen": { "propertyTypes": ["public"], "lenderTypes": ["bank", "finance-company", "digital-bank"] },
+        "incomeRecognition": { "fixed": 1.0, "variable": 0.7, "rental": 0.7, "note": "Same income recognition and haircuts as TDSR." },
+        "debtsCounted": ["the new housing loan at the stress rate", "all other property loans", "20% of the instalment on any property loan guaranteed for someone else"],
+        "source": { "title": "MSR and TDSR rules (MAS explainer; read via Wayback Machine capture of 2024-02-23)", "publisher": "Monetary Authority of Singapore", "url": "https://www.mas.gov.sg/regulation/explainers/new-housing-loans/msr-and-tdsr-rules", "date": "2024-02-23" },
+        "note": "Applies to loans from banks and finance companies, not to HDB's own loan (see hdb-loan-msr). Also applies to an EC until its minimum occupation period ends; the schema has no EC property type, so calculators should apply this rule to EC purchases by user choice. The 4% floor used in TDSR and MSR has applied to private lenders since 30 Sep 2022 (3.5% before)."
+      },
+      {
+        "id": "hdb-loan-msr",
+        "name": "HDB housing loan instalment limit",
+        "plain": "HDB lets the monthly instalment on its own loan take up to 30% of the applicants' monthly income, tested at the higher of 3.0% a year or HDB's own rate.",
+        "basis": "government-scheme",
+        "includesOtherDebts": false,
+        "limit": 0.3,
+        "stressRate": 0.03,
+        "typicalStressRate": null,
+        "numerator": "Monthly instalment on the HDB housing loan",
+        "denominator": "Applicants' monthly income as assessed by HDB",
+        "appliesWhen": { "propertyTypes": ["public"], "residency": ["citizen"], "lenderTypes": ["housing-finance"] },
+        "debtsCounted": ["the HDB housing loan instalment at the higher of 3.0% and HDB's rate"],
+        "source": { "title": "Housing Loan from HDB (HDB; read via Wayback Machine capture of 2026-04-10)", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/housing-loan/housing-loan-from-hdb", "date": "2026-04-10" },
+        "note": "HDB also reviews current loans and commitments (credit cards, car loans), repayment record and savings in its credit assessment, but its page states only the 30% instalment limit. The page says 'monthly income' without saying gross or net. Eligibility needs an HFE letter: at least one citizen applicant and an average gross monthly household income of at most S$16,000 (families), S$24,000 (extended families) or S$8,000 (singles aged 35 and above) for HFE applications from 24 Aug 2026 (S$14,000, S$21,000 and S$7,000 before)."
+      },
+      {
+        "id": "tdsr",
+        "name": "Total debt servicing ratio (TDSR)",
+        "plain": "All of a borrower's monthly debt payments, including the new home loan tested at a stress rate, may not exceed 55% of gross monthly income.",
+        "basis": "regulator-rule",
+        "includesOtherDebts": true,
+        "limit": 0.55,
+        "stressRate": 0.04,
+        "typicalStressRate": null,
+        "numerator": "Monthly payments on the new loan at the higher of 4% a year and the loan's highest later ('thereafter') rate, plus all other property loans, car loans, student loans, renovation loans, credit-card loans and any other secured or unsecured loans",
+        "denominator": "Recognised gross monthly income",
+        "appliesWhen": { "lenderTypes": ["bank", "finance-company", "digital-bank"] },
+        "incomeRecognition": { "fixed": 1.0, "variable": 0.7, "rental": 0.7, "note": "Variable income = 12-month average, at most 70% counted. Rental income needs a stamped tenancy agreement with at least 6 months to run, at most 70% counted. Financial assets are amortised over 48 months: Singapore-dollar deposits pledged for at least 4 years count in full, other financial assets pledged for 4 years count at 70%, and unpledged assets count at 30%." },
+        "debtsCounted": ["new housing loan (at the stress rate)", "all other property loans", "car loans", "student loans", "renovation loans", "credit-card loans (minimum due on unsecured revolving credit)", "secured revolving loans (stress rate on the drawn amount)", "any other secured or unsecured loan"],
+        "source": { "title": "Calculating TDSR for Property Loans (MAS explainer; read via Wayback Machine capture of 2025-06-13)", "publisher": "Monetary Authority of Singapore", "url": "https://www.mas.gov.sg/regulation/explainers/tdsr-for-property-loans/calculating-tdsr", "date": "2025-06-13" },
+        "note": "Applies to every individual taking a loan to buy a property, or secured on a property, in Singapore or abroad, and to refinancing, for loans applied for on or after 29 Jun 2013. 55% since 16 Dec 2021 (60% before). If TDSR exceeds 55% the loan must be reduced. Exempt: loans to companies; mortgage equity withdrawal loans with total LTV up to 50%; bridging loans repaid within 6 months; refinancing of owner-occupied housing loans. Refinancing an investment-property loan above the limit needs a plan to repay at least 3% of the balance within 3 years. An existing property loan can be left out when the property is being sold and the borrower can show an HDB undertaking or approval letter, or (private property) a signed sale agreement plus IRAS proof of stamping."
+      }
+    ]
+  },
+  "ltv": {
+    "basis": "lower of price and valuation",
+    "tiers": [
+      {
+        "id": "hdb-loan-first-home",
+        "label": "HDB housing loan on an HDB flat (citizen households; a repeat HDB loan has extra conditions)",
+        "basis": "government-scheme",
+        "appliesWhen": { "propertyTypes": ["public"], "residency": ["citizen"], "lenderTypes": ["housing-finance"] },
+        "maxLtv": 0.75,
+        "minCash": 0,
+        "conditions": "HDB loan only. Up to 75% of the purchase price (new flat) or of the lower of the resale price and the flat's value (resale). The limit is pro-rated downward if the flat's remaining lease does not cover the youngest applicant to age 95. The 25% initial payment can come entirely from CPF Ordinary Account savings and CPF housing grants, so HDB sets no minimum cash. Applies to complete resale applications from 20 Aug 2024 and to the October 2024 BTO exercise onward (80% before). A repeat HDB loan is allowed only after the earlier flat's CPF savings are refunded and part of the cash proceeds is used first (HDB page).",
+        "source": { "title": "Housing Loan from HDB (HDB; read via Wayback Machine capture of 2026-04-10)", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/housing-loan/housing-loan-from-hdb", "date": "2026-04-10" },
+        "note": "Matched only when the chosen loan package has lenderType housing-finance (the HDB loan). A buyer who picks a bank loan on an HDB flat gets the bank tiers below instead. The tier is not limited to first-time borrowers, because HDB also lends to repeat borrowers who meet its conditions."
+      },
+      {
+        "id": "bank-first-loan-public",
+        "label": "Bank loan, first housing loan, HDB flat",
+        "basis": "regulator-rule",
+        "appliesWhen": { "propertyTypes": ["public"], "loanCount": { "min": 0, "max": 0 }, "lenderTypes": ["bank", "finance-company", "digital-bank"] },
+        "maxLtv": 0.75,
+        "minCash": 0.05,
+        "conditions": "75% if the tenure is 25 years or less and the loan ends by the borrower's age 65. The limit drops to 55% (minimum cash 10%) if the tenure is over 25 years or the loan runs past age 65. Joint borrowers use their income-weighted average age. Based on the lower of price and valuation.",
+        "reducedLtv": { "value": 0.55, "when": "Tenure over 25 years, or the loan period extends beyond the borrower's age 65" },
+        "source": { "title": "Loan tenure and loan-to-value limits (MAS explainer; read via Wayback Machine capture of 2019-10-15; limits apply to options granted on or after 6 Jul 2018)", "publisher": "Monetary Authority of Singapore", "url": "https://www.mas.gov.sg/regulation/explainers/new-housing-loans/loan-tenure-and-loan-to-value-limits", "date": "2019-10-15" },
+        "note": "HDB's initial-payment table for bank loans shows 25% of the lower of price and value at 75% LTV (minimum 5% in cash) and 45% at 55% LTV (minimum 10% in cash)."
+      },
+      {
+        "id": "bank-first-loan-private",
+        "label": "Bank loan, first housing loan, private home (condo, landed, new launch)",
+        "basis": "regulator-rule",
+        "appliesWhen": { "propertyTypes": ["private"], "loanCount": { "min": 0, "max": 0 }, "lenderTypes": ["bank", "finance-company", "digital-bank"] },
+        "maxLtv": 0.75,
+        "minCash": 0.05,
+        "conditions": "75% if the tenure is 30 years or less and the loan ends by the borrower's age 65. The limit drops to 55% (minimum cash 10%) if the tenure is over 30 years or the loan runs past age 65. Joint borrowers use their income-weighted average age.",
+        "reducedLtv": { "value": 0.55, "when": "Tenure over 30 years, or the loan period extends beyond the borrower's age 65" },
+        "source": { "title": "Loan tenure and loan-to-value limits (MAS explainer; read via Wayback Machine capture of 2019-10-15; limits apply to options granted on or after 6 Jul 2018)", "publisher": "Monetary Authority of Singapore", "url": "https://www.mas.gov.sg/regulation/explainers/new-housing-loans/loan-tenure-and-loan-to-value-limits", "date": "2019-10-15" },
+        "note": "The limits apply to every individual borrower whatever the nationality. A foreign buyer has no CPF, so the whole non-loan share of the price is cash. How the 25-versus-30-year trigger applies to an EC bank loan was not verified."
+      },
+      {
+        "id": "bank-second-loan",
+        "label": "Bank loan, buyer already has one outstanding housing loan",
+        "basis": "regulator-rule",
+        "appliesWhen": { "loanCount": { "min": 1, "max": 1 }, "lenderTypes": ["bank", "finance-company", "digital-bank"] },
+        "maxLtv": 0.45,
+        "minCash": 0.25,
+        "conditions": "45% of price or valuation, with at least 25% of the price in cash. The limit drops to 25% if the tenure is over 30 years (25 years for HDB flats) or the loan runs past age 65.",
+        "reducedLtv": { "value": 0.25, "when": "Tenure over 30 years (25 years for an HDB flat), or the loan period extends beyond the borrower's age 65" },
+        "source": { "title": "Loan tenure and loan-to-value limits (MAS explainer; read via Wayback Machine capture of 2019-10-15; limits apply to options granted on or after 6 Jul 2018)", "publisher": "Monetary Authority of Singapore", "url": "https://www.mas.gov.sg/regulation/explainers/new-housing-loans/loan-tenure-and-loan-to-value-limits", "date": "2019-10-15" },
+        "note": "The count is the number of housing loans the buyer still has outstanding, not the number of properties owned. A property bought for cash does not raise the count."
+      },
+      {
+        "id": "bank-third-plus-loan",
+        "label": "Bank loan, buyer already has two or more outstanding housing loans",
+        "basis": "regulator-rule",
+        "appliesWhen": { "loanCount": { "min": 2, "max": null }, "lenderTypes": ["bank", "finance-company", "digital-bank"] },
+        "maxLtv": 0.35,
+        "minCash": 0.25,
+        "conditions": "35% of price or valuation, with at least 25% of the price in cash. The limit drops to 15% if the tenure is over 30 years (25 years for HDB flats) or the loan runs past age 65.",
+        "reducedLtv": { "value": 0.15, "when": "Tenure over 30 years (25 years for an HDB flat), or the loan period extends beyond the borrower's age 65" },
+        "source": { "title": "Loan tenure and loan-to-value limits (MAS explainer; read via Wayback Machine capture of 2019-10-15; limits apply to options granted on or after 6 Jul 2018)", "publisher": "Monetary Authority of Singapore", "url": "https://www.mas.gov.sg/regulation/explainers/new-housing-loans/loan-tenure-and-loan-to-value-limits", "date": "2019-10-15" },
+        "note": "Borrowers that are not individuals (companies, shell companies) are limited to 15% LTV; this is outside the calculators, which assume individual buyers."
+      }
+    ]
+  },
+  "tenure": {
+    "rules": [
+      {
+        "id": "hdb-loan",
+        "label": "HDB housing loan",
+        "basis": "government-scheme",
+        "appliesWhen": { "propertyTypes": ["public"], "residency": ["citizen"], "lenderTypes": ["housing-finance"] },
+        "maxYears": 25,
+        "maxYearsStretch": null,
+        "stretchCondition": "None. The period is the shortest of 25 years, 65 minus the applicants' average age, and the flat's remaining lease at application minus 20 years.",
+        "maxAgeAtMaturity": 65,
+        "minAge": null,
+        "source": { "title": "Housing Loan from HDB (HDB; read via Wayback Machine capture of 2026-04-10)", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/housing-loan/housing-loan-from-hdb", "date": "2026-04-10" },
+        "note": "Age limit is 65 minus the average age of the applicants, so age 65 is reached at maturity by the average, not by each person."
+      },
+      {
+        "id": "bank-public",
+        "label": "Bank loan, HDB flat",
+        "basis": "regulator-rule",
+        "appliesWhen": { "propertyTypes": ["public"], "lenderTypes": ["bank", "finance-company", "digital-bank"] },
+        "maxYears": 25,
+        "maxYearsStretch": 30,
+        "stretchCondition": "A tenure over 25 years (up to the 30-year cap for HDB flats) is allowed, but the loan-to-value limit falls to the lower tier, for example 55% on a first loan.",
+        "maxAgeAtMaturity": 65,
+        "ageLimitEffect": "reduces-ltv",
+        "minAge": null,
+        "source": { "title": "Loan tenure and loan-to-value limits (MAS explainer; read via Wayback Machine capture of 2019-10-15)", "publisher": "Monetary Authority of Singapore", "url": "https://www.mas.gov.sg/regulation/explainers/new-housing-loans/loan-tenure-and-loan-to-value-limits", "date": "2019-10-15" },
+        "note": "Age 65 triggers the lower LTV tier; it is not a ban on lending past 65. Banks usually require borrowers to be at least 21 (for example CIMB's HDB loan page). DBS's HDB package states 25 years at 75% LTV and 30 years at 55% LTV."
+      },
+      {
+        "id": "bank-private",
+        "label": "Bank loan, private home",
+        "basis": "regulator-rule",
+        "appliesWhen": { "propertyTypes": ["private"], "lenderTypes": ["bank", "finance-company", "digital-bank"] },
+        "maxYears": 30,
+        "maxYearsStretch": 35,
+        "stretchCondition": "A tenure over 30 years (up to the 35-year cap) is allowed, but the loan-to-value limit falls to the lower tier, for example 55% on a first loan.",
+        "maxAgeAtMaturity": 65,
+        "ageLimitEffect": "reduces-ltv",
+        "minAge": null,
+        "source": { "title": "Loan tenure and loan-to-value limits (MAS explainer; read via Wayback Machine capture of 2019-10-15)", "publisher": "Monetary Authority of Singapore", "url": "https://www.mas.gov.sg/regulation/explainers/new-housing-loans/loan-tenure-and-loan-to-value-limits", "date": "2019-10-15" },
+        "note": "35-year cap on new residential loans since 6 Oct 2012. For joint borrowers use the income-weighted average age: sum of (each borrower's age x gross income) divided by total gross income."
+      }
+    ]
+  },
+  "rates": {
+    "benchmarks": [
+      {
+        "id": "sora-3m",
+        "name": "3-month compounded SORA",
+        "plain": "MAS publishes the Singapore Overnight Rate Average (SORA) each business day, with 1-, 3- and 6-month compounded averages. Most bank floating packages are priced as 'compounded SORA plus a spread'. The 3-month average moves slowly, which smooths the instalment.",
+        "latest": 1.3791,
+        "unit": "% p.a.",
+        "asOf": "2026-11",
+        "source": { "title": "SORA today (mirror of MAS Domestic Interest Rates data; SORA for 23 Nov 2026, compounded rates published 24 Nov 2026)", "publisher": "liddat.com (refreshes MAS data daily; MAS's own page was not readable; numbers.sg shows the same rounded values)", "url": "https://liddat.com/sora/", "date": "2026-11-24" }
+      },
+      {
+        "id": "sora-1m",
+        "name": "1-month compounded SORA",
+        "plain": "The compounded average of overnight SORA over the previous month. Some banks reprice monthly against it.",
+        "latest": 1.5527,
+        "unit": "% p.a.",
+        "asOf": "2026-11",
+        "source": { "title": "SORA today (mirror of MAS Domestic Interest Rates data; SORA for 23 Nov 2026, compounded rates published 24 Nov 2026)", "publisher": "liddat.com (refreshes MAS data daily; MAS's own page was not readable; numbers.sg shows the same rounded values)", "url": "https://liddat.com/sora/", "date": "2026-11-24" }
+      },
+      {
+        "id": "sora-6m",
+        "name": "6-month compounded SORA",
+        "plain": "The compounded average of overnight SORA over the previous six months, the slowest-moving SORA benchmark.",
+        "latest": 1.2651,
+        "unit": "% p.a.",
+        "asOf": "2026-11",
+        "source": { "title": "SORA today (mirror of MAS Domestic Interest Rates data; SORA for 23 Nov 2026, compounded rates published 24 Nov 2026)", "publisher": "liddat.com (refreshes MAS data daily; MAS's own page was not readable; numbers.sg shows the same rounded values)", "url": "https://liddat.com/sora/", "date": "2026-11-24" }
+      },
+      {
+        "id": "cpf-oa",
+        "name": "CPF Ordinary Account interest rate",
+        "plain": "The rate CPF pays on Ordinary Account savings, reviewed quarterly, with a legislated minimum of 2.5%. HDB's concessionary loan rate and some bank HDB-loan packages are pegged to it.",
+        "latest": 2.5,
+        "unit": "% p.a.",
+        "asOf": "2026-10",
+        "source": { "title": "CPF interest rates (1 October 2026 to 31 December 2026)", "publisher": "CPF Board", "url": "https://www.cpf.gov.sg/member/growing-your-savings/earning-higher-returns/earning-attractive-interest", "date": "2026-11-03" }
+      },
+      {
+        "id": "hdb-concessionary",
+        "name": "HDB concessionary housing loan rate",
+        "plain": "HDB's own loan rate, set 0.1 percentage point above the CPF Ordinary Account rate and reviewed quarterly. Derived here as 2.5% + 0.1 = 2.6%.",
+        "latest": 2.6,
+        "unit": "% p.a.",
+        "asOf": "2026-10",
+        "source": { "title": "Housing Loan from HDB (peg rule); CPF OA rate from CPF Board for Oct-Dec 2026", "publisher": "Housing & Development Board; CPF Board", "url": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/housing-loan/housing-loan-from-hdb", "date": "2026-04-10" }
+      }
+    ],
+    "products": [
+      {
+        "id": "sg-hdb-concessionary-loan",
+        "label": "HDB concessionary housing loan (HDB flats only)",
+        "lenderType": "housing-finance",
+        "appliesWhen": { "propertyTypes": ["public"], "residency": ["citizen"] },
+        "structure": "subsidised",
+        "phases": [{ "years": null, "rateType": "floating", "benchmark": "cpf-oa", "spread": 0.001, "rate": 0.026 }],
+        "rateRange": { "low": 0.026, "high": 0.026 },
+        "lockInYears": 0,
+        "prepaymentPenalty": "HDB allows partial and early repayment. The HDB pages read state no penalty, but a penalty-free statement was not found.",
+        "fees": ["HDB or private solicitor legal fees", "mortgage stamp duty 0.4% of the loan (maximum S$500)", "land registry fees", "HDB fire insurance (compulsory)", "CPF Home Protection Scheme premium if CPF pays the instalments"],
+        "asOf": "2026-10",
+        "source": { "title": "Housing Loan from HDB (HDB; read via Wayback Machine capture of 2026-04-10)", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/housing-loan/housing-loan-from-hdb", "date": "2026-04-10" },
+        "note": "Pegged 0.1 percentage point above the CPF OA rate, reviewed quarterly. CPF OA is 2.5% for 1 Oct to 31 Dec 2026, so the rate is 2.6% (derived). Interest is charged on a monthly-rest basis. Indicative. Confirm with HDB."
+      },
+      {
+        "id": "sg-dbs-posb-hdb-cpf-oa-3y",
+        "label": "DBS/POSB 3-Year CPF-OA HDB Loan (bank loan for an HDB flat)",
+        "lenderType": "bank",
+        "appliesWhen": { "propertyTypes": ["public"], "residency": ["citizen", "pr"] },
+        "structure": "hybrid",
+        "phases": [
+          { "years": 3, "rateType": "fixed", "rate": 0.0178 },
+          { "years": 2, "rateType": "fixed", "rate": 0.022 },
+          { "years": null, "rateType": "fixed", "rate": 0.024 }
+        ],
+        "rateRange": { "low": 0.0178, "high": 0.024 },
+        "lockInYears": 3,
+        "prepaymentPenalty": "DBS states 'no early repayment fees' for this package, a free switch to a new package after year 3, and a fee waiver if you sell during the lock-in.",
+        "fees": ["cash subsidies on legal and valuation fees if you refinance (per DBS)", "minimum loan S$100,000"],
+        "asOf": "2026-11",
+        "source": { "title": "DBS HDB Loan (3-Year CPF-OA package)", "publisher": "DBS Bank", "url": "https://www.dbs.com.sg/personal/loans/home-loans/hdb-loan", "date": "2026-11-03" },
+        "note": "Rates are pegged 0.72, 0.30 and 0.10 percentage points below the CPF OA rate of 2.50% (years 1-3, years 4-5, thereafter) and are shown at today's CPF OA rate. Maximum tenure 25 years at 75% LTV (age plus tenure up to 65) and 30 years at 55% LTV. Indicative. Confirm with the lender."
+      },
+      {
+        "id": "sg-uob-sora-3m-promo",
+        "label": "UOB 3-month compounded SORA package (promotional tranche, direct-to-bank customers)",
+        "lenderType": "bank",
+        "structure": "floating",
+        "phases": [
+          { "years": 2, "rateType": "floating", "benchmark": "sora-3m", "spread": 0.007, "rate": 0.0208 },
+          { "years": 1, "rateType": "floating", "benchmark": "sora-3m", "spread": 0.008, "rate": 0.0218 },
+          { "years": null, "rateType": "floating", "benchmark": "sora-3m", "spread": 0.01, "rate": 0.0238 }
+        ],
+        "rateRange": { "low": 0.0208, "high": 0.0238 },
+        "lockInYears": 2,
+        "prepaymentPenalty": "During the lock-in the first prepayment each year, up to 20% of the original loan, has no penalty. If redemption is because the property is sold, the fee is cut by 50% (UOB page).",
+        "fees": ["one free conversion after 24 months (UOB page)", "minimum loan S$250,000"],
+        "asOf": "2026-11",
+        "source": { "title": "About SORA home loans (UOB; page labels the rates 'SORA PROMOTIONAL')", "publisher": "United Overseas Bank", "url": "https://www.uob.com.sg/personal/borrow/property-loans/about-sora.page", "date": "2026-11-24" },
+        "note": "The page labels this a limited tranche for new direct-to-bank customers, so it is a promotional price, not the market rate. The spreads (0.70, 0.80 and 1.00 percentage points) were unchanged on 24 Nov 2026. Rates shown are 3M compounded SORA (1.3791% published 24 Nov 2026; 1.3034% on 2 Nov) plus those spreads, rounded to 0.01 point; they move with SORA. Indicative. Confirm with the lender."
+      },
+      {
+        "id": "sg-dbs-green-sora-large",
+        "label": "DBS Green Home Loan, pre-determined SORA package (green-certified projects, loans of S$1,000,000 and above)",
+        "lenderType": "bank",
+        "appliesWhen": { "propertyTypes": ["private"], "price": { "min": 1333334, "max": null }, "loanAmount": { "min": 1000000, "max": null } },
+        "structure": "floating",
+        "phases": [
+          { "years": 2, "rateType": "floating", "benchmark": "sora-3m", "spread": 0.0028, "rate": 0.0166 },
+          { "years": 2, "rateType": "floating", "benchmark": "sora-3m", "spread": 0.003, "rate": 0.0168 },
+          { "years": null, "rateType": "floating", "benchmark": "sora-3m", "spread": 0.006, "rate": 0.0198 }
+        ],
+        "rateRange": { "low": 0.0166, "high": 0.0198 },
+        "lockInYears": 0,
+        "prepaymentPenalty": "Not stated in the extract read.",
+        "fees": ["minimum loan S$1,000,000"],
+        "asOf": "2026-11",
+        "source": { "title": "DBS Green Home Loan (building-under-construction and green-certified properties)", "publisher": "DBS Bank", "url": "https://www.dbs.com.sg/personal/loans/home-loans/dbs-green-home-loan", "date": "2026-11-24" },
+        "note": "Lowest-tier pricing for large loans on green-certified projects, so it is the bottom of the range, not a typical offer. The page (read 24 Nov 2026) shows a pre-determined package of SORA + 0.28% (years 1-2), +0.30% (years 3-4) and +0.60% thereafter, with no lock-in; the all-in rates use 3M SORA of 1.3791% (published 24 Nov 2026). Indicative. Confirm with the lender."
+      },
+      {
+        "id": "sg-dbs-green-fhr6-large",
+        "label": "DBS Green Home Loan, board-rate package (FHR6; green-certified projects, loans of S$1,000,000 and above)",
+        "lenderType": "bank",
+        "appliesWhen": { "propertyTypes": ["private"], "price": { "min": 1333334, "max": null }, "loanAmount": { "min": 1000000, "max": null } },
+        "structure": "floating",
+        "phases": [
+          { "years": 4, "rateType": "floating", "benchmark": "bank-board-rate", "spread": 0.008, "rate": 0.016 },
+          { "years": null, "rateType": "floating", "benchmark": "bank-board-rate", "spread": 0.008, "rate": 0.016 }
+        ],
+        "rateRange": { "low": 0.016, "high": 0.016 },
+        "lockInYears": null,
+        "prepaymentPenalty": "Not stated in the extract read; the four-year pricing tier implies a commitment period.",
+        "fees": ["minimum loan S$1,000,000"],
+        "asOf": "2026-11",
+        "source": { "title": "DBS Green Home Loan (building-under-construction and green-certified properties)", "publisher": "DBS Bank", "url": "https://www.dbs.com.sg/personal/loans/home-loans/dbs-green-home-loan", "date": "2026-11-24" },
+        "note": "FHR6 is DBS's board rate, pegged to its 6-month fixed deposit rate. The page read on 24 Nov 2026 shows FHR6 + 0.80% for years 1-4 and thereafter (all-in 1.60% in both phases). Wayback captures of 4, 7, 14 and 15 Nov 2026 still showed FHR6 + 0.68% for years 1-4 (1.48%) and + 0.70% thereafter (1.50%), so the spread rose between 15 and 24 Nov. A board rate is set by the bank and can change. Indicative. Confirm with the lender."
+      }
+    ],
+    "sampleDisclosure": "A bank must show the nominal and, where it differs, the effective interest rate (EIR), name the reference rate (for example SORA or a bank board rate) and explain the basis for later changes (ABS Code of Consumer Banking Practice, October 2025). Before granting a residential property loan the bank must give and explain a Residential Property Loan Fact Sheet showing tenure, loan amount and repayment schedule, consistent with the letter of offer (MAS Notice 632A). Singapore does not use an 'APR' label for home loans. Floating rates are quoted as a benchmark plus a spread, so the first-year rate and the 'thereafter' rate must both be read."
+  },
+  "eligibility": [
+    {
+      "id": "foreigner-public-housing",
+      "appliesWhen": { "propertyTypes": ["public"], "residency": ["foreigner"] },
+      "status": "not-allowed",
+      "title": "Foreigners cannot buy an HDB flat",
+      "plain": "HDB flats are sold only to households that meet HDB's citizen and permanent resident rules, so a foreigner without PR status cannot buy a new or resale HDB flat. The Residential Property Act does not itself bar foreigners from HDB flats; HDB's eligibility rules do. A foreign buyer's open-market option is a private condominium unit, which needs no approval but carries 60% ABSD.",
+      "basis": "government-scheme",
+      "source": { "title": "Couples and Families: eligibility conditions (HDB; flats are for Singapore Citizen or Singapore Permanent Resident households; read via a search extract)", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/couples-and-families", "date": "2026-11-02" },
+      "note": "SLA's foreign-ownership page lists executive condominium units and HDB flats as not needing Residential Property Act approval and sends buyers to HDB's own eligibility guidelines."
+    },
+    {
+      "id": "landed-foreigner-pr",
+      "appliesWhen": { "propertyTypes": ["landed", "land"], "residency": ["foreigner", "pr"] },
+      "status": "approval-needed",
+      "title": "Landed homes and vacant land need Land Dealings Approval Unit approval",
+      "plain": "Terrace, semi-detached and detached houses, Sentosa Cove homes, strata landed houses outside an approved condominium, and vacant residential land are restricted. Anyone who is not a Singapore citizen or a Singapore company, society or limited liability partnership, including a permanent resident, needs approval from the Singapore Land Authority's Land Dealings Approval Unit before buying. Approval is case by case: SLA looks for at least five years as a PR and an exceptional economic contribution, and the assessment takes about 30 working days.",
+      "basis": "law",
+      "source": { "title": "Foreign ownership of property (Residential Property Act; criteria for approval and property types)", "publisher": "Singapore Land Authority", "url": "https://www.sla.gov.sg/regulatory/foreign-ownership-of-property/", "date": "2026-11-03" }
+    },
+    {
+      "id": "condo-foreigner",
+      "appliesWhen": { "propertyTypes": ["private", "apartment"], "residency": ["foreigner"] },
+      "status": "conditions",
+      "title": "Foreigners may buy a condominium unit, at a high tax cost",
+      "plain": "A foreigner can buy a condominium unit without Residential Property Act approval. The buyer pays 60% ABSD in cash on top of BSD, has no CPF to use, and borrows from a bank under the same MAS limits as a citizen.",
+      "basis": "law",
+      "source": { "title": "Foreign ownership of property (property types a foreign person can buy without approval)", "publisher": "Singapore Land Authority", "url": "https://www.sla.gov.sg/regulatory/foreign-ownership-of-property/", "date": "2026-11-03" },
+      "note": "ABSD of 60% for foreigners: IRAS Additional Buyer's Stamp Duty page. There is no statutory minimum price for foreign buyers."
+    },
+    {
+      "id": "pr-household-public-housing",
+      "appliesWhen": { "propertyTypes": ["public"], "residency": ["pr"] },
+      "status": "restricted",
+      "title": "PR households: resale flats only, with the right household and within the SPR quota",
+      "plain": "New flats from HDB need at least one Singapore citizen in the household, so an all-PR household can only look at resale flats. For a resale flat, HDB's family-scheme rules apply (consultancy guides add that every PR must have held PR status for at least three years and that a single PR cannot buy alone), and non-Malaysian SPR households must fit the SPR quota of the block and neighbourhood.",
+      "basis": "government-scheme",
+      "source": { "title": "Ethnic Integration Policy (EIP) and Singapore Permanent Resident Quota (HDB; read via a search extract)", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/buying-a-flat/resale-flats/process-for-buying-a-resale-flat/resale-flat-planning/eip-and-spr-quota", "date": "2026-11-03" },
+      "note": "The SPR quota and the SC-household condition for new flats are in HDB's pages; the three-year PR holding rule and the single-PR rule come from two consultancy guides (Catalyst Immigration, June 2026; TIP, checked 2 Oct 2026) and were not read on an HDB page."
+    },
+    {
+      "id": "eip-spr-quota",
+      "appliesWhen": { "propertyTypes": ["public", "resale"] },
+      "status": "restricted",
+      "title": "Ethnic Integration Policy and SPR quota apply to every resale flat",
+      "plain": "A resale buyer's household must keep the block and the neighbourhood within the Ethnic Integration Policy (EIP) limits and, for non-Malaysian SPR households, within the SPR quota. HDB checks when the seller grants the option, when the buyer exercises it and when the resale application is submitted, and it updates the quotas on the first day of each month.",
+      "basis": "government-scheme",
+      "source": { "title": "Ethnic Integration Policy (EIP) and Singapore Permanent Resident Quota (HDB; read via a search extract)", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/buying-a-flat/resale-flats/process-for-buying-a-resale-flat/resale-flat-planning/eip-and-spr-quota", "date": "2026-11-03" }
+    },
+    {
+      "id": "hdb-income-ceilings",
+      "appliesWhen": { "propertyTypes": ["public"], "residency": ["citizen", "pr"] },
+      "status": "restricted",
+      "title": "Income ceilings for new HDB flats, the HDB loan and CPF housing grants",
+      "plain": "For HFE applications from 24 Aug 2026 the household income ceiling is S$16,000 a month for families, S$24,000 for extended families and S$8,000 for singles aged 35 and above (S$14,000, S$21,000 and S$7,000 before). A household above the ceiling cannot book a new flat from HDB or use the HDB loan.",
+      "basis": "government-scheme",
+      "source": { "title": "Increase in Income Ceilings and Greater Support for Families with Children (HDB news release; read via a search extract)", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children", "date": "2026-08-22" },
+      "note": "Individual CPF housing grants can have lower income tiers than the HFE ceiling; whether those tiers changed on 24 Aug 2026 was not verified."
+    },
+    {
+      "id": "hdb-resale-no-income-ceiling",
+      "appliesWhen": { "propertyTypes": ["public", "resale"] },
+      "status": "conditions",
+      "title": "Resale flats: the income ceiling applies to the HDB loan and grants, not to the purchase",
+      "plain": "A Standard or Unclassified resale flat has no income ceiling for the purchase itself. The ceiling decides whether you can take the HDB loan and most CPF housing grants, so a higher-income household can still buy resale with a bank loan and no grant, if it meets the other eligibility rules.",
+      "basis": "government-scheme",
+      "source": { "title": "New/Resale Flats (Singles) (SupportGoWhere; Singapore government scheme listing, updated 2026-08-31; read via a search extract)", "publisher": "Singapore Government (SupportGoWhere)", "url": "https://supportgowhere.life.gov.sg/schemes/PUR-NRSF-SIN/newresale-flats-singles?locale=en", "date": "2026-08-31" },
+      "note": "The page read covers singles. Two consultancy guides state the same for families; HDB's family eligibility table was not captured. Plus and Prime resale flats, which were first sold in the October 2024 BTO exercise, have their own conditions."
+    },
+    {
+      "id": "hdb-singles-age",
+      "appliesWhen": { "propertyTypes": ["public"], "residency": ["citizen"], "buyerAge": { "min": 0, "max": 34 } },
+      "status": "restricted",
+      "title": "Buying alone: singles must be 35 or older",
+      "plain": "A single Singapore citizen (unmarried, widowed or divorced) can buy an HDB flat on their own from age 35: a 2-room Flexi flat from HDB, or a resale flat on the open market. Widowed or orphaned singles can buy a resale flat from age 21. Below 35 you need a qualifying household, such as a spouse, fiance or fiancee, or family.",
+      "basis": "government-scheme",
+      "source": { "title": "Singles (HDB; Singapore citizens aged 35 and above buying a flat on their own; read via a search extract)", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/singles", "date": "2026-11-03" },
+      "note": "The age-21 exception for widowed or orphaned singles and the 2-room Flexi route for new flats are from the SupportGoWhere scheme listing (updated 2026-08-31)."
+    },
+    {
+      "id": "hdb-private-property-wait-out",
+      "appliesWhen": { "propertyTypes": ["public"], "propertiesOwned": { "min": 1, "max": null } },
+      "status": "restricted",
+      "title": "Own or recently sold a private home? A 30-month wait-out applies to most HDB routes",
+      "plain": "Owners and ex-owners of private residential property, in Singapore or overseas, must wait 30 months after disposing of it before they can buy a subsidised flat (a new flat from HDB, or a resale flat with a grant), an executive condominium or take an HDB loan. Since late July 2026 (MND's release is dated 28 Jul 2026) a non-subsidised resale flat bought without an HDB loan has no wait-out, but private property must be sold within six months of completing the purchase.",
+      "basis": "government-scheme",
+      "source": { "title": "Removal of the 15-month Wait-out Period for Private Residential Property Owners Purchasing Non-Subsidised HDB Resale Flats (MND/HDB press release; read via a search extract)", "publisher": "Ministry of National Development", "url": "https://www.mnd.gov.sg/newsroom/press-releases/view/removal-of-the-15-month-wait-out-period-for-private-residential-property-owners-purchasing-non-subsidised-hdb-resale-flats", "date": "2026-07-28" }
+    },
+    {
+      "id": "ec-eligibility",
+      "appliesWhen": { "propertyTypes": ["private", "apartment", "new", "offplan"] },
+      "status": "conditions",
+      "title": "Buying an executive condominium (EC) from a developer? Citizen households only, with an income ceiling",
+      "plain": "A new EC needs at least one Singapore citizen plus one other citizen or PR in the household (singles: all citizens, and 35 or older if two or more apply together), and a household income of at most S$18,000 a month for sites with tenders closing on or after 24 Aug 2026 (S$16,000 before). Foreigners cannot buy a new EC from a developer. EC buyers use a bank loan, not an HDB loan, and the 30-month wait-out for private property owners applies.",
+      "basis": "government-scheme",
+      "source": { "title": "Eligibility for Buying an Executive Condominium (HDB; read via a search extract)", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/buying-a-flat/executive-condominiums/eligibility", "date": "2026-11-03" },
+      "note": "For EC sites with tenders closing on or after 8 May 2026 the minimum occupation period rises from 5 to 10 years, the Deferred Payment Scheme is no longer offered, and first-timers get 90% of units in a two-year priority period (MND release of 8 May 2026, read via a search extract). During the MOP the owner cannot rent out the whole unit or buy other residential property, and may sell only to citizens and PRs after the 5-year (old sites) or 10-year (new sites) MOP. The schema cannot tell an EC from another new private apartment, so this entry shows for every new private apartment."
+    },
+    {
+      "id": "hdb-loan-conditions",
+      "appliesWhen": { "propertyTypes": ["public"], "lenderTypes": ["housing-finance"] },
+      "status": "conditions",
+      "title": "The HDB loan needs an HFE letter and has its own conditions",
+      "plain": "HDB lends only to households with at least one citizen applicant, an HFE letter, a household income within the HFE ceiling and applicants who are working when they apply and when HDB disburses; core members must have taken fewer than two earlier HDB loans. It is not available for short-lease 2-room Flexi flats, Community Care Apartments or executive condominiums.",
+      "basis": "government-scheme",
+      "source": { "title": "Housing Loan from HDB (HDB; read via Wayback Machine capture of 2026-04-10)", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/housing-loan/housing-loan-from-hdb", "date": "2026-04-10" }
+    },
+    {
+      "id": "hdb-lease-pro-rating",
+      "appliesWhen": { "propertyTypes": ["public", "resale"] },
+      "status": "restricted",
+      "title": "Remaining lease limits the HDB loan and CPF use",
+      "plain": "On a resale flat, both the HDB loan and the use of CPF savings are pro-rated down if the remaining lease will not last until the youngest buyer is 95. The HDB loan period is also limited to the remaining lease minus 20 years.",
+      "basis": "government-scheme",
+      "source": { "title": "How much CPF savings you can use for your home purchase (lease and age 95 rule for CPF use)", "publisher": "CPF Board", "url": "https://www.cpf.gov.sg/member/infohub/educational-resources/how-much-cpf-savings-you-can-use-for-your-home-purchase", "date": "2025-08-04" },
+      "note": "The HDB loan side of the rule (pro-rating by lease to age 95 and loan period of remaining lease minus 20 years) is from HDB's Housing Loan page, read via the Wayback Machine capture of 2026-04-10."
+    },
+    {
+      "id": "private-multiple-homes",
+      "appliesWhen": { "propertyTypes": ["private"], "propertiesOwned": { "min": 1, "max": null } },
+      "status": "conditions",
+      "title": "No cap on private homes found; ABSD and loan limits make each extra home costlier",
+      "plain": "We found no rule that caps how many private homes a citizen or PR may own. The limits are financial: ABSD rises with each home (citizens 20% on the second and 30% on the third or later, PRs 30% and 35%), the loan-to-value limit falls to 45% and then 35% with 25% minimum cash, and TDSR counts every loan.",
+      "basis": "law",
+      "source": { "title": "Additional Buyer's Stamp Duty (ABSD)", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer's-stamp-duty-(absd)", "date": "2026-11-03" },
+      "note": "Absence of a cap is an inference from the pages read, not a statement from a regulator."
+    },
+    {
+      "id": "absd-couple-refund",
+      "appliesWhen": { "propertiesOwned": { "min": 1, "max": 1 }, "residency": ["citizen", "pr"] },
+      "status": "conditions",
+      "title": "Upgraders: ABSD on a second home can be avoided or refunded if you sell the first in time",
+      "plain": "A married couple with at least one citizen who jointly buy a second home can claim back the ABSD if they sell the first home within 6 months of buying the second (6 months of TOP or CSC for an uncompleted home) and claim within 6 months of the sale. A citizen who has already contracted to sell their only home before accepting the option on the next one pays no ABSD on it.",
+      "basis": "law",
+      "source": { "title": "Additional Buyer's Stamp Duty (ABSD): refund and FAQ for citizens and couples", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer's-stamp-duty-(absd)", "date": "2026-11-03" },
+      "note": "The ABSD must be paid within 14 days and is refunded afterwards, so the cash is needed first. The 6-month windows cannot be extended."
+    },
+    {
+      "id": "absd-citizen-spouse-first-home",
+      "appliesWhen": { "propertiesOwned": { "min": 0, "max": 0 }, "residency": ["pr", "foreigner"] },
+      "status": "conditions",
+      "title": "Married to a citizen? ABSD can be remitted on a first home bought jointly",
+      "plain": "A married couple that includes a Singapore citizen and buys its first home jointly, in both names only, can have the ABSD remitted in full even if the other spouse is a PR or a foreigner. IRAS sets further conditions, so check before relying on it.",
+      "basis": "law",
+      "source": { "title": "Additional Buyer's Stamp Duty (ABSD): remission for married couples buying a first property", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer's-stamp-duty-(absd)", "date": "2026-11-03" }
+    },
+    {
+      "id": "absd-single-senior-refund",
+      "appliesWhen": { "propertiesOwned": { "min": 1, "max": 1 }, "residency": ["citizen"], "buyerAge": { "min": 55, "max": null } },
+      "status": "conditions",
+      "title": "Single citizens aged 55 and above may get an ABSD refund on a second home",
+      "plain": "For a second home bought on or after 16 Feb 2024, a single Singapore citizen aged 55 or older may be eligible for a refund of the ABSD paid, subject to IRAS conditions. This helps seniors who want to downsize without selling first.",
+      "basis": "law",
+      "source": { "title": "Additional Buyer's Stamp Duty (ABSD): FAQ for single citizens aged 55 and above", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer's-stamp-duty-(absd)", "date": "2026-11-03" }
+    }
+  ],
+  "upfront": {
+    "charges": [
+      {
+        "id": "hdb-resale-deposit",
+        "name": "HDB resale deposit (option fee plus option exercise fee)",
+        "kind": "deposit",
+        "payer": "buyer",
+        "base": "fixed",
+        "whenDue": "Option fee when the seller grants the Option to Purchase; exercise fee when you exercise it. The option is valid for 21 calendar days.",
+        "plain": "A cash deposit paid to the seller and counted as part of the price. HDB's rule is an option fee of S$1 to S$1,000, with option fee plus exercise fee together no more than S$5,000. It must be paid in cash, not CPF.",
+        "variants": [{ "label": "HDB resale flat", "when": { "propertyTypes": ["public", "resale"] }, "calc": { "type": "range", "low": 2, "high": 5000, "unit": "amount" } }],
+        "source": { "title": "Resale flat planning: mode of financing (HDB; read via Wayback Machine, 2026)", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/buying-a-flat/resale-flats/process-for-buying-a-resale-flat/resale-flat-planning/mode-of-financing", "date": "2026" },
+        "note": "Part of the purchase price, not an extra cost; shown for cash-flow timing. HDB's resale option page (via search extract) gives the 21-day validity."
+      },
+      {
+        "id": "private-deposit",
+        "name": "Private home deposit (option fee plus exercise fee)",
+        "kind": "deposit",
+        "payer": "buyer",
+        "base": "price",
+        "whenDue": "Resale: usually 1% when the option is granted and a further 4% when you exercise it, commonly within 14 days. New launch: a 5% booking fee for the option, then 15% on signing the sale and purchase agreement.",
+        "plain": "A deposit counted as part of the price. The CEA option template leaves the percentage and validity blank, so these are market conventions, not law.",
+        "variants": [
+          { "label": "New launch or completed new unit from a developer: 20% by the time the sale and purchase agreement is signed (5% booking fee + 15%)", "when": { "propertyTypes": ["private", "new", "offplan"] }, "calc": { "type": "flat", "rate": 0.2 } },
+          { "label": "Private resale (market convention: 1% option fee + 4% on exercise)", "when": { "propertyTypes": ["private", "resale"] }, "calc": { "type": "flat", "rate": 0.05 } }
+        ],
+        "source": { "title": "Buying or selling a private residential property (CEA templates and checklists; percentages are not set in the template)", "publisher": "Council for Estate Agencies", "url": "https://www.cea.gov.sg/consumers/transacting-on-your-own/buying-or-selling-a-private-residential-property/", "date": "2026-11-03" },
+        "note": "Estimate for the percentages: two secondary guides agree (1% + 4% for resale; 5% booking fee and 15% on signing for new launches). DBS's new-launch checklist says to proceed with the purchase within 3 weeks of receiving the option, pay stamp duty within 14 days of signing, and pay the remaining 20% of the down payment 8 weeks from the option date (so own funds reach 25% before the bank lends). Part of the price, not an extra cost."
+      },
+      {
+        "id": "bsd",
+        "name": "Buyer's stamp duty (BSD)",
+        "kind": "tax",
+        "payer": "buyer",
+        "base": "greater-of-price-and-valuation",
+        "whenDue": "Within 14 days after signing the document in Singapore (the accepted Option to Purchase or the sale and purchase agreement); within 30 days of receipt if signed overseas.",
+        "plain": "A progressive tax on the higher of the price and the market value. Residential rates apply from 15 Feb 2023. The solicitor normally collects and pays it.",
+        "variants": [
+          {
+            "label": "Residential property, all buyers (from 15 Feb 2023)",
+            "when": {},
+            "calc": { "type": "progressive", "bands": [{ "upTo": 180000, "rate": 0.01 }, { "upTo": 360000, "rate": 0.02 }, { "upTo": 1000000, "rate": 0.03 }, { "upTo": 1500000, "rate": 0.04 }, { "upTo": 3000000, "rate": 0.05 }, { "upTo": null, "rate": 0.06 }] }
+          }
+        ],
+        "source": { "title": "Buyer's Stamp Duty (BSD)", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/buyer's-stamp-duty-(bsd)", "date": "2026-11-03" },
+        "note": "Rounded down to the nearest dollar, minimum S$1. A cash discount stated in the document can be deducted if the net price still reflects market value; non-cash perks cannot. Deadline source: IRAS 'When to pay stamp duty' page."
+      },
+      {
+        "id": "absd",
+        "name": "Additional buyer's stamp duty (ABSD)",
+        "kind": "tax",
+        "payer": "buyer",
+        "base": "greater-of-price-and-valuation",
+        "whenDue": "Within 14 days after signing, the same deadline as BSD; 30 days after receipt if signed overseas.",
+        "plain": "An extra tax on top of BSD that depends on who you are and how many homes you already own. The rate is fixed by your profile on the day you accept the option or sign the sale agreement. If joint buyers have different profiles, the highest rate applies to the whole price.",
+        "variants": [
+          { "label": "Foreigner, any residential property", "when": { "residency": ["foreigner"] }, "calc": { "type": "flat", "rate": 0.6 } },
+          { "label": "Permanent resident, third or later property", "when": { "residency": ["pr"], "propertiesOwned": { "min": 2, "max": null } }, "calc": { "type": "flat", "rate": 0.35 } },
+          { "label": "Permanent resident, second property", "when": { "residency": ["pr"], "propertiesOwned": { "min": 1, "max": 1 } }, "calc": { "type": "flat", "rate": 0.3 } },
+          { "label": "Permanent resident, first property", "when": { "residency": ["pr"], "propertiesOwned": { "min": 0, "max": 0 } }, "calc": { "type": "flat", "rate": 0.05 } },
+          { "label": "Citizen, third or later property", "when": { "residency": ["citizen"], "propertiesOwned": { "min": 2, "max": null } }, "calc": { "type": "flat", "rate": 0.3 } },
+          { "label": "Citizen, second property", "when": { "residency": ["citizen"], "propertiesOwned": { "min": 1, "max": 1 } }, "calc": { "type": "flat", "rate": 0.2 } },
+          { "label": "Citizen, first property", "when": { "residency": ["citizen"], "propertiesOwned": { "min": 0, "max": 0 } }, "calc": { "type": "flat", "rate": 0 } }
+        ],
+        "source": { "title": "Additional Buyer's Stamp Duty (ABSD)", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer's-stamp-duty-(absd)", "date": "2026-11-03" },
+        "note": "Rates on or after 27 Apr 2023. Entities and trustees pay 65% and housing developers 40% (not modelled). Properties owned wholly, partly or jointly all count; overseas homes do not. Refunds: a married couple, including a citizen, buying a second home jointly can claim a refund if the first home is sold within 6 months of purchase (completed property) or of TOP/CSC, whichever is earlier (uncompleted property), with the claim made within 6 months of the sale; a couple including a citizen buying their first home jointly in both names only can get full remission; single citizens aged 55 and above may get a refund on a second home bought from 16 Feb 2024. Whether CPF can pay ABSD was not verified."
+      },
+      {
+        "id": "ssd",
+        "name": "Seller's stamp duty (SSD)",
+        "kind": "tax",
+        "payer": "seller",
+        "base": "greater-of-price-and-valuation",
+        "whenDue": "Within 14 days after the seller signs the sale (acceptance of the option or the sale and purchase agreement).",
+        "plain": "A tax on the seller if a residential property is sold within four years of purchase. It is charged on the higher of the selling price and market value. The holding period starts at the option acceptance, the sale agreement or, for a new HDB flat, the Agreement for Lease.",
+        "variants": [{ "label": "Residential property bought on or after 4 Jul 2025: 16% within 1 year, 12% within 2, 8% within 3, 4% within 4, none after 4 years", "when": {}, "calc": { "type": "range", "low": 0, "high": 0.16, "unit": "rate" } }],
+        "source": { "title": "Seller's Stamp Duty (SSD) for Residential Property", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/selling-or-disposing-property/seller's-stamp-duty-(ssd)-for-residential-property", "date": "2026-11-03" },
+        "note": "The holding period cannot be expressed in the 'when' vocabulary, so this is a range. Schedule for purchases on or after 4 Jul 2025: up to 1 year 16%, over 1 to 2 years 12%, over 2 to 3 years 8%, over 3 to 4 years 4%, over 4 years nil. For purchases from 11 Mar 2017 to 3 Jul 2025: 12%, 8%, 4% and nil after 3 years. No transition period applied."
+      },
+      {
+        "id": "mortgage-stamp-duty",
+        "name": "Mortgage stamp duty",
+        "kind": "tax",
+        "payer": "buyer",
+        "base": "loan",
+        "whenDue": "Within 14 days after the mortgage is signed; the solicitor collects it.",
+        "plain": "Stamp duty on the mortgage document, charged on the loan amount. It reaches the S$500 cap at a loan of S$125,000.",
+        "variants": [{ "label": "Mortgage of property to a bank or HDB (from 22 Feb 2014)", "when": {}, "calc": { "type": "flat", "rate": 0.004, "cap": 500 } }],
+        "source": { "title": "Stamp duty tax rates: Mortgage Duty", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/quick-links/tax-rates/stamp-duty", "date": "2026-11-03" },
+        "note": "An equitable mortgage pays 0.2% of the loan, also capped at S$500. Rounded down, minimum S$1. HDB's resale page lists the same 0.40% (maximum S$500) for HDB mortgages."
+      },
+      {
+        "id": "hdb-legal-fee-transfer",
+        "name": "Legal fee for transfer of an HDB flat when HDB acts as your solicitor",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "price",
+        "whenDue": "After you endorse the resale documents, by HDB's deadline; payable from CPF savings or cash.",
+        "plain": "HDB's scale fee for the transfer, shown here with 9% GST included. You can instead appoint a private solicitor, whose fee is not set by HDB.",
+        "variants": [{ "label": "HDB resale flat, HDB acting (scale rates below include 9% GST)", "when": { "propertyTypes": ["public", "resale"] }, "calc": { "type": "progressive", "bands": [{ "upTo": 30000, "rate": 0.0014715 }, { "upTo": 60000, "rate": 0.0011772 }, { "upTo": null, "rate": 0.000981 }], "min": 21.8 } }],
+        "source": { "title": "Resale flat application: approval of application (legal fees, stamp duty, initial payment)", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/buying-a-flat/resale-flats/process-for-buying-a-resale-flat/resale-flat-application/approval-of-application", "date": "2026" },
+        "note": "HDB's scale is 13.50 cents per S$100 on the first S$30,000, 10.80 cents on the next S$30,000 and 9 cents on the rest, plus GST; the calculator uses the same scale with 9% GST built in (14.715, 11.772 and 9.81 cents per S$100) and a minimum of S$21.80 including GST (S$20 before GST). Example: S$600,000 gives S$558.90 before GST and S$609.20 with GST. HDB says fees are rounded up to the next dollar; the calculator does not round. A new BTO flat also carries HDB legal fees that are not modelled."
+      },
+      {
+        "id": "hdb-legal-fee-mortgage",
+        "name": "Legal fee for the mortgage to HDB when HDB acts as your solicitor",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "loan",
+        "whenDue": "After you endorse the resale documents, by HDB's deadline.",
+        "plain": "HDB's scale fee on the loan amount, shown here with 9% GST included, if you take an HDB loan and HDB acts.",
+        "variants": [{ "label": "HDB loan on an HDB flat, HDB acting (scale rates below include 9% GST)", "when": { "propertyTypes": ["public"], "lenderTypes": ["housing-finance"] }, "calc": { "type": "progressive", "bands": [{ "upTo": 30000, "rate": 0.0014715 }, { "upTo": 60000, "rate": 0.0011772 }, { "upTo": null, "rate": 0.000981 }], "min": 43.6 } }],
+        "source": { "title": "Resale flat application: approval of application (legal fees, stamp duty, initial payment)", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/buying-a-flat/resale-flats/process-for-buying-a-resale-flat/resale-flat-application/approval-of-application", "date": "2026" },
+        "note": "Same scale as the transfer fee, with 9% GST built in. HDB states a minimum mortgagee fee of S$43.60 including GST for 3-room and larger flats (S$21.80 for 1- and 2-room flats) plus a minimum mortgagor's fee of S$21.80; the calculator uses the S$43.60 minimum. Example: a S$450,000 loan gives S$423.90 before GST and S$462.05 with GST. The HDB page does not say whether the scale is applied once or to each party's fee. The fee applies to the HDB loan only: a bank loan on an HDB flat uses the bank's panel solicitor, whose fee is not set by HDB."
+      },
+      {
+        "id": "private-legal-fee",
+        "name": "Conveyancing (legal) fee, private home",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "fixed",
+        "whenDue": "Part paid on engagement; the rest, with disbursements, at completion.",
+        "plain": "Lawyers negotiate their fees. The Law Society withdrew its recommended conveyancing fee guidelines on 1 Oct 2009 and scale fees ended in 2003. Banks often pay part of the legal fee on refinancing (a legal subsidy) but rarely on a new purchase. Professional fees carry 9% GST on top.",
+        "variants": [{ "label": "Private resale or new launch, buyer's lawyer, with 9% GST (estimate: S$2,500 to S$5,000 before GST)", "when": { "propertyTypes": ["private"] }, "calc": { "type": "range", "low": 2725, "high": 5450, "unit": "amount" } }],
+        "source": { "title": "Conveyancing Fees Singapore 2026: What a Lawyer Costs (secondary guide: S$2,500 to S$5,000 plus GST for a resale condo)", "publisher": "Invest Singapore", "url": "https://invest-singapore.com/guides/legal-fees-conveyancing-singapore-property-guide/", "date": "2026-06-25" },
+        "note": "Estimate: the S$2,500 to S$5,000 range (before 9% GST) comes from secondary guides; the calculator range includes GST (S$2,500 x 1.09 = S$2,725; S$5,000 x 1.09 = S$5,450). A research agent's earlier reading gave S$2,500 to S$4,000. Neither was confirmed on a law firm's own fee page. The Law Society's withdrawal of fee guidelines (Practice Direction 4 of 2009, read by a research agent) means there is no official scale. Disbursements such as stamp duty and registry fees are extra. Get at least two quotes."
+      },
+      {
+        "id": "land-registry-fees",
+        "name": "Singapore Land Authority registration and caveat fees",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "fixed",
+        "whenDue": "On registration of the transfer, the mortgage and the buyer's caveat, handled by the solicitor.",
+        "plain": "Fixed government fees to record your ownership and the lender's mortgage on the land register.",
+        "variants": [
+          { "label": "HDB flat with a loan: title search S$32 + transfer S$38.30 + mortgage S$38.30 + buyer's caveat S$64.45 + mortgagee's caveat S$64.45 (a bank loan may omit the mortgagee's caveat)", "when": { "propertyTypes": ["public"] }, "calc": { "type": "fixed", "amount": 237.5 } },
+          { "label": "Private home: transfer S$68.30 + mortgage S$68.30 + buyer's caveat S$64.45", "when": { "propertyTypes": ["private"] }, "calc": { "type": "fixed", "amount": 201.05 } }
+        ],
+        "source": { "title": "Fees for Property Registration Services", "publisher": "Singapore Land Authority", "url": "https://www.sla.gov.sg/regulatory/property-ownership/fees-for-property-registration-services/", "date": "2026-11-03" },
+        "note": "SLA charges S$68.30 to register a transfer or a mortgage, S$64.45 to lodge a caveat and S$45.30 to discharge a mortgage; HDB flats pay S$38.30 for registration. A bank loan on an HDB flat may omit the mortgagee's caveat. The private-property title search and official search fees (S$54.25 and S$69.55) are not included."
+      },
+      {
+        "id": "valuation-fee",
+        "name": "Valuation fee",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "fixed",
+        "whenDue": "When the valuation is ordered, after the option is exercised and before completion.",
+        "plain": "HDB resale buyers who use CPF or a loan request a valuation from HDB for a processing fee. For private homes the bank's panel valuer charges a fee, usually non-refundable even if the loan is not drawn.",
+        "variants": [
+          { "label": "HDB resale flat: Request for Value processing fee", "when": { "propertyTypes": ["public", "resale"] }, "calc": { "type": "fixed", "amount": 120 } },
+          { "label": "Private home: bank panel valuer (estimate)", "when": { "propertyTypes": ["private"] }, "calc": { "type": "range", "low": 300, "high": 700, "unit": "amount" } }
+        ],
+        "source": { "title": "Resale flat planning: mode of financing (HDB; read via Wayback Machine, 2026)", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/buying-a-flat/resale-flats/process-for-buying-a-resale-flat/resale-flat-planning/mode-of-financing", "date": "2026" },
+        "note": "The S$120 HDB fee (including GST) is a fact from HDB's pages; the Request for Value can be made only once you hold an option, by the next working day (HDB: Request for Value for a Resale Flat). The S$300 to S$700 private range is an estimate from secondary guides (condo; landed costs more) and was not taken from a bank page."
+      },
+      {
+        "id": "hdb-resale-application-fee",
+        "name": "HDB resale application fee",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "fixed",
+        "whenDue": "When the buyer submits their part of the resale application on My Flat Dashboard.",
+        "plain": "An administrative fee paid in cash.",
+        "variants": [{ "label": "HDB resale flat (S$80; S$40 for 1- and 2-room flats)", "when": { "propertyTypes": ["public", "resale"] }, "calc": { "type": "fixed", "amount": 80 } }],
+        "source": { "title": "Resale flat planning: mode of financing (HDB; read via Wayback Machine, 2026)", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/buying-a-flat/resale-flats/process-for-buying-a-resale-flat/resale-flat-planning/mode-of-financing", "date": "2026" },
+        "note": "S$40 for 1- and 2-room flats."
+      },
+      {
+        "id": "agent-commission-buyer",
+        "name": "Buyer's property agent commission (optional)",
+        "optional": true,
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "price",
+        "whenDue": "As agreed in the prescribed estate agency agreement, usually on completion.",
+        "plain": "CEA says there are no fixed commission rates. In practice the seller pays the agent on most private resales and developers pay on new launches; buyers sometimes pay about 1% on an HDB resale if they engage an agent.",
+        "variants": [{ "label": "HDB resale, buyer engages an agent (optional; estimate)", "when": { "propertyTypes": ["public", "resale"] }, "calc": { "type": "range", "low": 0, "high": 0.01, "unit": "rate" } }],
+        "source": { "title": "Estate agents: buying or selling (commission is not fixed or prescribed)", "publisher": "Council for Estate Agencies", "url": "https://www.cea.gov.sg/consumers/engaging-a-property-agent/buying-or-selling/", "date": "2025-08-18" },
+        "note": "The 1% norm is an estimate from two secondary guides. Commission must be paid to the agency, not the agent personally. GST of 9% applies on top if the agency is GST-registered (not verified)."
+      }
+    ]
+  },
+  "recurring": [
+    {
+      "id": "mortgage-instalment",
+      "name": "Monthly loan instalment",
+      "plain": "The equal monthly payment on the housing loan. HDB instalments are due on the first day of each month; bank due dates are in the letter of offer.",
+      "calc": "Instalment = loan x r / (1 - (1 + r)^-n), where r is the annual rate divided by 12 and n is the number of months. HDB: first payment on the first day of the second month after disbursement. CPF OA can pay instalments within CPF limits; cash pays the rest.",
+      "source": { "title": "Housing Loan from HDB: servicing an HDB housing loan", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/housing-loan/housing-loan-from-hdb", "date": "2026-04-10" }
+    },
+    {
+      "id": "property-tax-owner-occupier",
+      "name": "Property tax, owner-occupied home",
+      "plain": "Charged once a year on the property's Annual Value (AV) at progressive rates. Owner-occupied homes get lower rates. HDB flats usually have a low AV, and one- and two-room flats pay no property tax.",
+      "calc": "Tax = sum of slices of AV x rate (from 1 Jan 2025): first S$12,000 at 0%; next S$28,000 at 4%; next S$10,000 at 6%; next S$25,000 at 10%; next S$10,000 at 14%; next S$15,000 at 20%; next S$40,000 at 26%; above S$140,000 at 32%. Example: AV S$36,000 gives S$960. A one-off 2027 rebate applies to the 2027 bill, due 31 Jan 2027 (HDB owner-occupiers 15%; private owner-occupiers 10%, capped at S$100; MOF and IRAS, 23 Nov 2026). The 2026 rebate was 15% and 10% capped at S$500.",
+      "source": { "title": "Property Tax Rates; 2027 Property Tax Bill (one-off rebate)", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/property-tax/property-owners/property-tax-rates", "date": "2026-11-24" }
+    },
+    {
+      "id": "property-tax-non-owner-occupier",
+      "name": "Property tax, rented or vacant residential property",
+      "plain": "Homes you do not live in (investment, rented out or vacant) pay higher progressive rates on their Annual Value.",
+      "calc": "Tax = sum of slices of AV x rate (from 1 Jan 2024): first S$30,000 at 12%; next S$15,000 at 20%; next S$15,000 at 28%; above S$60,000 at 36%.",
+      "source": { "title": "Property Tax Rates", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/property-tax/property-owners/property-tax-rates", "date": "2026-11-03" }
+    },
+    {
+      "id": "property-fire-insurance",
+      "name": "Fire insurance on the mortgaged property",
+      "plain": "A bank requires you to insure a mortgaged private property against risks. You may choose any insurer; a bank may charge a fee if you use one outside its panel and must explain it. HDB loan borrowers must buy HDB Fire Insurance instead, renewed every five years.",
+      "calc": "Premium depends on the sum insured and insurer; HDB's five-year premium table for flats is on HDB's fire-insurance page (not read in full). Banks may package fire cover with the loan (DBS says its home loans are packaged with fire insurance).",
+      "source": { "title": "Code of Consumer Banking Practice (housing loans: insurance of mortgaged property), effective October 2025", "publisher": "Association of Banks in Singapore", "url": "https://abs.org.sg/docs/library/code-of-consumer-banking-practices.pdf", "date": "2025-10" }
+    },
+    {
+      "id": "home-protection-scheme",
+      "name": "CPF Home Protection Scheme (HPS) premium",
+      "plain": "Compulsory mortgage-reducing insurance for HDB flat owners who use CPF Ordinary Account savings to pay the instalments on an HDB loan. It pays off the loan if the owner dies or is permanently incapacitated.",
+      "calc": "Premium depends on age, loan amount and loan period; CPF Board publishes a premium calculator but not a public table. Health declaration required at the resale documents stage. Private-property buyers can buy optional mortgage-reducing term assurance (MRTA) instead.",
+      "source": { "title": "Housing Loan from HDB: insurance for HDB housing loan (Home Protection Scheme)", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/housing-loan/housing-loan-from-hdb", "date": "2026-04-10" }
+    },
+    {
+      "id": "cpf-accrued-interest",
+      "name": "CPF accrued interest owed on housing withdrawals",
+      "plain": "When you sell, you refund the CPF savings you used plus the interest they would have earned. The interest is not billed monthly; it accrues until the sale.",
+      "calc": "Refund = principal withdrawn (P) + accrued interest (I). Refunds go back to your OA (below age 55) or first top up your Retirement Account (age 55 and above). Voluntary housing refunds can reduce the amount. The CPF OA rate is 2.5% a year for Oct-Dec 2026.",
+      "source": { "title": "CPF refund when selling or transferring property", "publisher": "CPF Board", "url": "https://www.cpf.gov.sg/member/home-ownership/using-your-cpf-to-buy-a-home/cpf-refund-when-selling-or-transferring-property", "date": "2026-11-03" }
+    }
+  ],
+  "refinancing": {
+    "typicalLockIn": "Most packages carry a lock-in of two to three years; DBS's HDB package states three years and UOB's promotional SORA package two. After the lock-in the bank can reprice or you can move without a redemption fee.",
+    "typicalPenalty": "About 1.5% of the amount redeemed during the lock-in at DBS and Standard Chartered. Some packages allow free partial prepayment (UOB: first prepayment each year up to 20% of the original loan during the lock-in; OCBC: up to 50% in the first two years) or waive the fee if you sell. DBS's HDB package states no early repayment fee. HDB does not state a penalty on its loan.",
+    "switchingCostsPlain": "Repricing with the same bank costs an admin fee of about S$800 (DBS) to S$1,000 (Standard Chartered), with no legal or valuation fee, and takes about one to five weeks. Refinancing to another bank means a legal and valuation bill (DBS says S$3,000 and above) unless the new bank pays a subsidy, and about nine to thirteen weeks. Full redemption needs two months' notice or two months' interest in lieu (DBS); partial redemption starts at S$10,000. You may refinance an HDB loan to a bank loan, but you cannot move a bank loan back to HDB.",
+    "breakEvenNote": "Switching pays if the interest saved before the new package's lock-in ends is greater than the fees you pay plus any legal-subsidy clawback and the redemption fee on the old loan. Quick test: monthly instalment saving x months of the new lock-in must exceed (repricing or legal and valuation fee + 1.5% of the balance if still locked in). Include the stress-test rule: a refinancing of an investment property above TDSR needs a debt-reduction plan.",
+    "legalSubsidyCommon": true
+  },
+  "foreignBorrowers": {
+    "canBorrowLocally": "yes",
+    "rules": "Foreigners can take Singapore bank loans for private homes under the same MAS limits as citizens: 75% of the price on a first loan and a 55% TDSR, tested at the 4% floor. They have no CPF, so the whole down payment, the buyer's stamp duty and the 60% ABSD are paid from their own cash, and the ABSD sits on top of the price (the loan is capped by the price). Banks verify income from tax statements and may haircut overseas income and count loans abroad. Foreigners cannot buy HDB flats; landed homes need Land Dealings Approval Unit approval. A foreigner married to a citizen who buys their first home jointly in both names only may qualify for full ABSD remission.",
+    "maxLtv": 0.75,
+    "extraRequirements": ["Passport and valid pass or visa; recent payslips and tax statements (Singapore and overseas)", "Cash for the full non-loan share of the price, BSD and 60% ABSD (no CPF)", "Overseas income is usually haircut by the bank (20% to 30% in broker guides; bank practice, not law)", "Landed homes need Land Dealings Approval Unit approval; condominium units do not"],
+    "source": { "title": "Loan tenure and loan-to-value limits (MAS explainer; LTV limits apply to individuals; ABSD 60% from IRAS)", "publisher": "Monetary Authority of Singapore", "url": "https://www.mas.gov.sg/regulation/explainers/new-housing-loans/loan-tenure-and-loan-to-value-limits", "date": "2019-10-15" }
+  },
+  "schemes": [
+    {
+      "id": "hdb-loan",
+      "name": "HDB housing loan (concessionary loan)",
+      "plain": "A loan from HDB itself to eligible citizen households buying an HDB flat, at a rate pegged just above the CPF Ordinary Account rate.",
+      "forWhom": "Households with at least one citizen applicant, an HFE letter and an average gross monthly household income of at most S$16,000 (families), S$24,000 (extended families) or S$8,000 (singles aged 35 and above) for HFE applications from 24 Aug 2026; core members with fewer than two prior HDB loans; applicants must be working when applying and when HDB disburses. Not available for short-lease 2-room Flexi flats, Community Care Apartments or ECs.",
+      "terms": "Up to 75% of the price (new flat) or of the lower of price and value (resale), pro-rated if the lease does not reach age 95 for the youngest applicant. Period: shortest of 25 years, 65 minus average age and remaining lease minus 20 years. Instalments up to 30% of income, tested at the higher of 3.0% and HDB's rate. Rate 2.6% for Oct-Dec 2026 (CPF OA 2.5% + 0.1 point, reviewed quarterly). Disbursed at key collection for new flats. Applicants may keep up to S$20,000 in CPF OA and must use the rest first. A second HDB loan needs the CPF refund and part of the cash proceeds from the earlier flat to be used first.",
+      "agency": "Housing & Development Board",
+      "source": { "title": "Housing Loan from HDB (HDB; read via Wayback Machine capture of 2026-04-10)", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/housing-loan/housing-loan-from-hdb", "date": "2026-04-10" }
+    },
+    {
+      "id": "hfe-letter",
+      "name": "HDB Flat Eligibility (HFE) letter",
+      "plain": "HDB's up-front eligibility check. It tells you whether you can buy a new or resale flat, which CPF housing grants you qualify for and how much HDB loan you can get.",
+      "forWhom": "Anyone planning to buy an HDB flat with an HDB loan, a CPF housing grant or a new flat from HDB; needed before obtaining an Option to Purchase on a resale flat and again at the resale application.",
+      "terms": "Valid for nine months (extended from six in 2023); HDB says processing typically takes about a month. You can also request a bank In-Principle Approval when you apply. Private-property owners and ex-owners face a 30-month wait for subsidised flats, grants or an HDB loan.",
+      "agency": "Housing & Development Board",
+      "source": { "title": "HDB Flat Eligibility letter: what to know", "publisher": "CPF Board", "url": "https://www.cpf.gov.sg/member/infohub/educational-resources/hdb-flat-eligibility-letter-what-to-know", "date": "2026-05-15" }
+    },
+    {
+      "id": "hdb-flat-portal-fi-loans",
+      "name": "HDB Flat Portal bank loan service",
+      "plain": "HDB's own portal lets flat buyers compare housing loan packages from participating lenders, request an In-Principle Approval with the HFE letter and convert it into a Letter of Offer before exercising the option.",
+      "forWhom": "Buyers of HDB flats who want a bank loan instead of the HDB loan.",
+      "terms": "Participating lenders listed on the portal: DBS, Hong Leong Finance, Maybank, OCBC and UOB (via a search extract of HDB's page). You must hold a valid Letter of Offer before exercising the Option to Purchase. A bank loan can be refinanced to another bank but not to HDB.",
+      "agency": "Housing & Development Board",
+      "source": { "title": "Resale flat planning: mode of financing (HDB; read via Wayback Machine, 2026)", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/buying-a-flat/resale-flats/process-for-buying-a-resale-flat/resale-flat-planning/mode-of-financing", "date": "2026" }
+    },
+    {
+      "id": "cpf-housing-usage",
+      "name": "Use of CPF Ordinary Account savings for housing",
+      "plain": "CPF members can use Ordinary Account (OA) savings for the down payment, stamp fees, legal fees and monthly instalments, within limits that protect retirement savings.",
+      "forWhom": "Citizens and permanent residents with OA savings; foreigners have no CPF.",
+      "terms": "If the remaining lease covers the youngest buyer to age 95, OA use is capped at the lower of price and valuation (Valuation Limit); otherwise the cap is pro-rated. For a bank loan, OA use can go up to 120% of that lower value (Withdrawal Limit) if the Basic Retirement Sum is set aside. A new HDB flat bought with an HDB loan can use OA for the full price. A bank loan needs at least 5% of the price in cash. HDB loan users may keep up to S$20,000 in OA. On sale, refund the principal plus accrued interest. OA earns 2.5% a year (Oct-Dec 2026).",
+      "agency": "CPF Board",
+      "source": { "title": "How much CPF savings you can use for your home purchase", "publisher": "CPF Board", "url": "https://www.cpf.gov.sg/member/infohub/educational-resources/how-much-cpf-savings-you-can-use-for-your-home-purchase", "date": "2025-08-04" }
+    },
+    {
+      "id": "cpf-housing-grants",
+      "name": "CPF housing grants (Enhanced, resale, proximity and step-up grants)",
+      "plain": "Government grants for eligible citizen households buying an HDB flat, paid into the buyer's CPF OA and used for the down payment and loan.",
+      "forWhom": "Eligible citizen families and singles within the income ceiling on their HFE letter; first-timers qualify for the largest grants.",
+      "terms": "Amounts and income tiers are set by HDB and change; secondary calculators report up to S$120,000 for first-timer families and S$60,000 for singles under the Enhanced CPF Housing Grant, up to S$80,000 and S$40,000 under the CPF Housing Grant for resale 2-4 room flats, and S$20,000 to S$30,000 under the Proximity Housing Grant (Estimate, not read from HDB). The income ceiling for grants and new flats rose to S$16,000 (families) and S$8,000 (singles) for HFE applications from 24 Aug 2026.",
+      "agency": "Housing & Development Board",
+      "source": { "title": "Increase in Income Ceilings and Greater Support for Families with Children (HDB news release; read via a search extract)", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children", "date": "2026-08-22" }
+    },
+    {
+      "id": "executive-condominium",
+      "name": "Executive condominium (EC) housing scheme",
+      "plain": "ECs are strata-titled homes built and sold by private developers, priced about 20 to 30 percent below comparable private condominiums because of eligibility and ownership restrictions such as an income ceiling and a minimum occupation period. Buyers use a bank loan, not an HDB loan.",
+      "forWhom": "Households with at least one Singapore citizen and one other citizen or PR (singles: all citizens, and 35 or older if two or more apply together), within an income ceiling of S$18,000 a month for new units in EC projects with tenders closing on or after 24 Aug 2026 (S$16,000 before).",
+      "terms": "A bank loan; MSR 30% applies during the minimum occupation period (MOP). For EC land sites with tenders closing on or after 8 May 2026 the MOP rises from 5 to 10 years, the Deferred Payment Scheme is no longer offered (the Normal Payment Scheme, with progressive payments, applies to all buyers) and developers must keep 90% of units for first-timers during a two-year priority period (70% for one month before). During the MOP owners cannot rent out the whole unit or buy another residential property, and can sell only to citizens and PRs until the MOP ends. Under the earlier rule owners could sell to anyone, including foreigners, after year 10; a secondary source reports that privatisation moves to year 15 for the new sites, which is not in the MND extract read. Foreigners cannot buy a new EC from a developer.",
+      "agency": "Ministry of National Development / HDB",
+      "source": { "title": "Strengthening The Executive Condominium Housing Scheme and Supporting First-Time Home Buyers (MND press release; read via a search extract)", "publisher": "Ministry of National Development", "url": "https://www.mnd.gov.sg/newsroom/press-releases/view/strengthening-the-executive-condominium-housing-scheme-and-supporting-first-time-home-buyers", "date": "2026-05-08" }
+    }
+  ],
+  "lenders": [
+    {
+      "name": "DBS Bank / POSB",
+      "type": "bank",
+      "note": "Largest local bank by its own account. Sells HDB loans under the POSB name and private-property, green, bridging and refinancing loans; offers an in-principle approval tool and a 'My Mortgage Application Status' tracker for new, refinancing and repricing applications; reprices for about S$800.",
+      "source": { "title": "DBS home loans", "publisher": "DBS Bank", "url": "https://www.dbs.com.sg/personal/loans/home-loans/default.page", "date": "2026-11-03" }
+    },
+    {
+      "name": "OCBC Bank",
+      "type": "bank",
+      "note": "Sells SORA and fixed packages for HDB and private purchases and refinancing; states a free switch after year 1 on new loans and free prepayment of up to 50% of the loan in the first two years. On HDB's Flat Portal list.",
+      "source": { "title": "New purchase of HDB and private property home loans", "publisher": "OCBC Bank", "url": "https://www.ocbc.com/personal-banking/loans/new-purchase-of-hdb-private-property", "date": "2026-11-03" }
+    },
+    {
+      "name": "United Overseas Bank (UOB)",
+      "type": "bank",
+      "note": "Sells compounded SORA packages with a stated two-year lock-in on its promotional tranche, limited free prepayment during the lock-in and one free conversion after 24 months. On HDB's Flat Portal list.",
+      "source": { "title": "About SORA home loans", "publisher": "United Overseas Bank", "url": "https://www.uob.com.sg/personal/borrow/property-loans/about-sora.page", "date": "2026-11-03" }
+    },
+    {
+      "name": "Standard Chartered Bank (Singapore)",
+      "type": "bank",
+      "note": "Offers fixed, SORA-floating and fixed-deposit-rate packages (MortgageOne); states a 1.5% redemption fee during the lock-in, a repricing fee of about S$1,000, and that its SORA packages reprice every three months with a two-month lag before the new instalment applies.",
+      "source": { "title": "Mortgage help: repricing, refinancing and redemption", "publisher": "Standard Chartered Bank (Singapore)", "url": "https://www.sc.com/sg/help/mortgage/", "date": "2026-11-03" }
+    },
+    {
+      "name": "HSBC Singapore",
+      "type": "bank",
+      "note": "Advertises SORA-referenced fixed and floating packages; its lowest published rate, 'as low as 1.54%', is for Premier customers with a loan of at least S$900,000 and S$200,000 in relationship balances.",
+      "source": { "title": "HSBC home loans", "publisher": "HSBC Singapore", "url": "https://www.hsbc.com.sg/loans/products/home/", "date": "2026-11-03" }
+    },
+    {
+      "name": "Citibank Singapore",
+      "type": "bank",
+      "note": "Offers Citi Mortgage for new property loans, refinancing and cash-out, with fixed and variable packages referenced to compounded SORA; no numeric rates were found on the page read.",
+      "source": { "title": "Citi Mortgage", "publisher": "Citibank Singapore", "url": "https://www1.citibank.com.sg/loans/mortgage", "date": "2026-11-03" }
+    },
+    {
+      "name": "Maybank Singapore",
+      "type": "bank",
+      "note": "On HDB's Flat Portal list. Publishes board reference rates (for example SRFR 5.10% from 16 Dec 2025 and a 36-month FDMR of 1.30% from 16 Jan 2026) rather than a single package rate; these are reference rates, not an offer.",
+      "source": { "title": "Maybank Singapore lending rates", "publisher": "Maybank Singapore", "url": "https://www.maybank2u.com.sg/en/rates/rates-lending.page", "date": "2026-11-03" }
+    },
+    {
+      "name": "CIMB Bank (Singapore)",
+      "type": "bank",
+      "note": "Sells an HDB home loan with fixed and floating options; the page states a minimum loan of S$200,000, a minimum borrower age of 21 and annual income above S$36,000 for at least one applicant.",
+      "source": { "title": "CIMB HDB Home Loan", "publisher": "CIMB Bank (Singapore)", "url": "https://www.cimb.com.sg/en/personal/banking-with-us/loans-financing/property-loan/cimb-hdb-home-loan.html", "date": "2026-11-03" }
+    },
+    {
+      "name": "Hong Leong Finance",
+      "type": "finance-company",
+      "note": "A finance company on HDB's Flat Portal list. Its pages headline HDB home loans 'from as low as 2.15% p.a.' (fixed) and private property loans 'from as low as 1.85% p.a.', both up to 75% financing; the conditions behind the headline were not captured.",
+      "source": { "title": "Hong Leong Finance HDB home loan", "publisher": "Hong Leong Finance", "url": "https://www.hlf.com.sg/personal/loans/hdb-home-loan.php", "date": "2026-11-03" }
+    },
+    {
+      "name": "Housing & Development Board (HDB)",
+      "type": "housing-finance",
+      "note": "The public housing agency is itself a lender: the concessionary loan for HDB flats at CPF OA rate + 0.1 point. It also runs the Flat Portal that lets buyers compare bank loans and request in-principle approval.",
+      "source": { "title": "Housing Loan from HDB (HDB; read via Wayback Machine capture of 2026-04-10)", "publisher": "Housing & Development Board", "url": "https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/housing-loan/housing-loan-from-hdb", "date": "2026-04-10" }
+    },
+    {
+      "name": "GXS Bank, MariBank, Trust Bank and ANEXT Bank (digital banks)",
+      "type": "digital-bank",
+      "note": "None of the four digital banks showed a home loan on its own website on 3 Nov 2026. GXS lists a personal FlexiLoan, Trust an instant personal loan, MariBank no loan product and ANEXT is a wholesale bank for businesses.",
+      "source": { "title": "GXS Bank products", "publisher": "GXS Bank", "url": "https://gxs.com.sg/", "date": "2026-11-03" }
+    }
+  ],
+  "bureaus": [
+    {
+      "name": "Credit Bureau (Singapore) Pte Ltd (CBS)",
+      "role": "A credit bureau licensed under the Credit Bureau Act 2016. Banks and finance companies check bureau data when assessing a property loan, and repayment conduct on your loans is reported back to it.",
+      "consumerRights": "You can ask for your own credit report and score and ask for errors to be corrected; the Credit Bureau Act sets disclosure, access and correction duties. Fees, retention periods and the dispute process were not read (the bureau's site blocks automated access); check the bureau's site.",
+      "url": "https://www.creditbureau.com.sg/"
+    }
+  ],
+  "regulators": [
+    { "name": "Monetary Authority of Singapore (MAS)", "role": "Central bank and financial regulator. Issues Notice 632 (residential property loans: LTV and tenure), Notice 632A (residential property loan fact sheet), Notice 645 and the TDSR Guidelines (debt servicing), and the Guidelines on Fair Dealing.", "url": "https://www.mas.gov.sg/" },
+    { "name": "Housing & Development Board (HDB)", "role": "Public housing authority and lender: sets flat eligibility (HFE letter), HDB loan terms, grants and resale rules.", "url": "https://www.hdb.gov.sg/" },
+    { "name": "CPF Board", "role": "Administers CPF housing usage limits, accrued interest and refunds, and the Home Protection Scheme.", "url": "https://www.cpf.gov.sg/" },
+    { "name": "Inland Revenue Authority of Singapore (IRAS)", "role": "Collects BSD, ABSD, SSD, mortgage stamp duty and property tax.", "url": "https://www.iras.gov.sg/" },
+    { "name": "Singapore Land Authority (SLA)", "role": "Land register: registers transfers, mortgages, caveats and discharges, and approves foreign purchases of landed property through the Land Dealings Approval Unit.", "url": "https://www.sla.gov.sg/" },
+    { "name": "Council for Estate Agencies (CEA)", "role": "Regulates property agents and publishes the standard option and sale agreement templates.", "url": "https://www.cea.gov.sg/" },
+    { "name": "Personal Data Protection Commission (PDPC)", "role": "Enforces the Personal Data Protection Act, including consent and the Do Not Call rules for loan marketing.", "url": "https://www.pdpc.gov.sg/" },
+    { "name": "Competition and Consumer Commission of Singapore (CCCS)", "role": "Enforces the Consumer Protection (Fair Trading) Act, which covers misleading claims about financial products.", "url": "https://www.ccs.gov.sg/" }
+  ],
+  "complaints": [
+    { "body": "Your bank's complaint channel", "scope": "Step 1: the bank must acknowledge within 2 business days and update you within 14 business days; Step 2: escalate to a designated officer, with a written reply within 14 business days (ABS Code, October 2025).", "url": "https://abs.org.sg/docs/library/code-of-consumer-banking-practices.pdf" },
+    { "body": "Financial Industry Disputes Resolution Centre (FIDReC)", "scope": "Independent dispute resolution for consumers against banks, finance companies and other MAS-regulated firms: early resolution, mediation and adjudication; claims up to S$150,000 per claim; the decision binds the firm, not the consumer. Complain to the firm first.", "url": "https://www.fidrec.com.sg/" },
+    { "body": "Association of Banks in Singapore (ABS)", "scope": "Email banks@abs.org.sg if a bank breaches the Code of Consumer Banking Practice; the bank must answer you within 14 business days of ABS feedback.", "url": "https://abs.org.sg/" },
+    { "body": "HDB (for HDB loan and flat matters)", "scope": "Contact HDB first on instalment arrears, financial assistance and resale or loan problems.", "url": "https://www.hdb.gov.sg/" },
+    { "body": "Personal Data Protection Commission", "scope": "Data misuse, marketing calls or texts without consent, data breaches.", "url": "https://www.pdpc.gov.sg/" },
+    { "body": "ScamShield / Singapore Police Force", "scope": "Loan scams, bank-impersonation phishing and advance-fee 'legal fee' scams; licensed moneylenders never take upfront fees.", "url": "https://www.scamshield.gov.sg/" }
+  ],
+  "calculatorNotes": [
+    "Stress rate: for TDSR and MSR on bank loans, test the new property loan at the higher of 4% a year and the loan's highest later ('thereafter') rate; for a floating thereafter rate use the reference rate on the application date plus the spread. Apply the stress rate only to the loan being applied for, not to existing property loans. Non-residential loans use 5% (MAS Calculating TDSR explainer).",
+    "TDSR: recognise fixed income in full, variable income and rental income at 70% (minimum 30% haircut), and convert eligible assets into an income stream over 48 months with the pledged/unpledged haircuts in the TDSR rule. Count car, student, renovation, card (minimum due) and all other loans. If TDSR exceeds 55% the loan amount must be reduced.",
+    "MSR: for bank loans on HDB flats and ECs inside the minimum occupation period, all property-loan instalments (plus 20% of guaranteed property loans) must stay within 30% of gross monthly income. Run MSR and TDSR together and take the lower loan.",
+    "HDB loan: the instalment must be within 30% of monthly income, tested at the higher of 3.0% and HDB's rate. The loan is also limited by 75% of the lower of price and value (pro-rated if the lease does not reach age 95 for the youngest applicant) and by a period of at most 25 years, 65 minus average age and remaining lease minus 20 years. HDB's 3.0% floor differs from the bank 4% floor.",
+    "LTV tier is chosen by the number of housing loans the buyer already has (0, 1, 2+), not by properties owned. Use the reduced LTV when the tenure exceeds 30 years (25 years for HDB flats) or when the loan period runs beyond age 65. For joint borrowers use the income-weighted average age (sum of age x gross income over total gross income).",
+    "Minimum cash: 5% of the price at 75% LTV, 10% at 55% LTV, 25% on second and later loans. CPF cannot be used for the minimum cash on a bank loan. For an HDB loan the 25% initial payment may be entirely CPF OA and grants.",
+    "Cash over valuation: loan and CPF limits use the lower of price and valuation, so any price above valuation must be paid in cash.",
+    "Rebates and benefits: a cash discount or cash-equivalent reward from the vendor or the bank (for example a lender's home-loan cash reward) is deducted from the purchase price when the bank works out the loan amount (DBS promotion terms; MAS Notice 632 requires a declaration of discounts, rebates and benefits). A vendor cannot pay the buyer's loan interest.",
+    "Borrowers that are not individuals (companies, shell companies) face a 15% LTV cap and different credit rules; the calculators assume individual borrowers.",
+    "CPF: OA use is capped at the lower of price and valuation if the remaining lease covers the youngest buyer to age 95, otherwise pro-rated; with a bank loan OA use can extend to 120% of that value only if the Basic Retirement Sum is set aside. A new HDB flat bought with an HDB loan can use OA for the whole price. HDB loan users may keep up to S$20,000 in OA. Plan for the refund of principal plus accrued interest on sale.",
+    "BSD, ABSD and SSD are charged on the higher of price and market value and rounded down to the dollar. ABSD depends on residency and properties owned at the date of the option acceptance or sale agreement; joint buyers with different profiles pay the highest rate on the whole price; entities and trusts pay 65%; the 60% foreigner rate is paid in cash. A free-trade-agreement remission exists for some nationalities and is not modelled.",
+    "SSD depends on the holding period, which the 'when' vocabulary cannot express: 16% within 1 year, 12% within 2, 8% within 3, 4% within 4 and none after 4 years for purchases on or after 4 Jul 2025. Older purchases follow 12%/8%/4% over three years. The holding period starts at the option acceptance, sale agreement or (new HDB flat) Agreement for Lease.",
+    "ABSD refunds and remission (married couples selling a first home within 6 months, citizens with a foreign spouse buying a first home jointly, single citizens aged 55+) change the net cost; model them as optional scenarios, not as defaults. The 6-month window cannot be extended.",
+    "Stamp-duty deadline is 14 days after signing in Singapore (30 days after receipt if signed overseas), counted in calendar days; IRAS has extended deadlines falling on 22 to 28 Dec 2026 to 5 Jan 2027 because of a system upgrade.",
+    "Bridging loans repaid within 6 months are outside TDSR (MAS). Use the 6-month window together with the 6-month ABSD refund window when modelling an upgrader who buys before selling.",
+    "New launch: the loan is drawn as stages complete (5% booking fee, 15% on signing, then 10%, 10%, 5%, 5%, 5%, 5%, 25% at TOP and 15% at CSC per the Housing Developers Rules, read through secondary guides). The buyer pays the early stages from cash and CPF; interest runs only on drawn amounts. A stage payment is due 14 days after the developer's notice.",
+    "EC distinctions that the 'when' vocabulary cannot express: ECs sit under 'private' here, but MSR 30% applies to an EC bank loan only while the minimum occupation period runs, and HDB loans are not available for ECs. Offer an 'executive condominium' toggle that applies msr-bank-hdb-ec; the ec-eligibility entry shows for every new private apartment because the schema cannot tell an EC from another new launch.",
+    "Product rates: show the benchmark plus spread and the date; never present a promotional rate (for example UOB's limited tranche or DBS large-loan green packages) as the market rate. Floating phases use 3M compounded SORA; add the spread to the benchmark on the as-of date.",
+    "HDB loan vs bank loan on an HDB flat: the HDB loan is the package with lenderType housing-finance (sg-hdb-concessionary-loan, offered to citizens buying public housing). Its 30% instalment rule (hdb-loan-msr), LTV tier (hdb-loan-first-home), tenure rule (hdb-loan) and mortgage legal fee carry lenderTypes ['housing-finance']. The bank rules (msr-bank-hdb-ec, tdsr, the four bank LTV tiers and the two bank tenure rules) carry ['bank','finance-company','digital-bank']. TDSR does not apply to the HDB loan.",
+    "Age 65: the two bank tenure rules use ageLimitEffect 'reduces-ltv' because MAS lowers the LTV tier (75% to 55%, 45% to 25%, 35% to 15%) when the loan runs past age 65 or beyond the 30-year (25 for HDB flats) tenure; it is not a ban, so a 54-year-old asking for 20 years keeps 20 years at the reduced LTV. The HDB loan rule is a hard cap: the shortest of 25 years, 65 minus the average age of the applicants, and the remaining lease minus 20 years.",
+    "Optional and range charges: agent-commission-buyer is optional and excluded from the cash total. The private-legal-fee range (S$2,725 to S$5,450) and the HDB legal-fee scale rates already include 9% GST, so the calculator total matches the page examples. Range charges are estimates; the engine shows the midpoint in the total.",
+    "Package filters: the two DBS Green packages (minimum loan S$1,000,000) carry appliesWhen with a price of at least S$1,333,334, because a S$1,000,000 loan at the maximum 75% LTV needs at least that price, and with loanAmount of at least S$1,000,000 for engines that size the loan first. A buyer whose loan ends up below S$1,000,000 (for example because TDSR binds) cannot get the package even above that price, so show the minimum loan next to it.",
+    "Foreign buyers: same LTV and TDSR as citizens, no CPF, 60% ABSD, no HDB flats. Treat the full non-loan share of the price as cash."
+  ],
+  "knownGaps": [
+    "mas.gov.sg and hdb.gov.sg block automated access. MAS rules were read from Wayback Machine captures (TDSR 2025-06-13, MSR 2024-02-23, LTV and tenure 2019-10-15); the 2026 captures were error pages. MAS Notice 632 and Notice 645 as re-issued on 21 Aug 2025 were not read in full, so a changed limit would not show here. HDB figures come from a Wayback capture of 2026-04-10 and from search extracts of HDB news.",
+    "The 3-month compounded SORA (1.3791%, SORA for 23 Nov 2026, published 24 Nov 2026) comes from a mirror site that refreshes MAS data daily (liddat.com; numbers.sg shows the same rounded values and says it checked MAS at 11:20 SGT on 24 Nov), because MAS's own page did not render. It was 1.3034% on 2 Nov 2026 and about 1.24% in mid-October. Verify against MAS before launch.",
+    "Bank rate evidence is thin: DBS and UOB published numbers on their own pages; OCBC, Standard Chartered, Citibank, Maybank and CIMB rate tables were not captured (OCBC's page renders its rate table with scripts; HSBC's page shows only a Premier 'as low as 1.60%' headline for loans of S$900,000 and above; Hong Leong Finance shows 2.15% for a two-year fixed HDB loan, published as of 27 Oct 2026); RHB and Bank of China mortgage pages were not found. No fixed-rate private-property package from a lender's own page is included.",
+    "No bank processing or application fee for a new home loan was found on any lender page, so none is modelled; cancellation, partial-redemption and late-payment fees exist at some banks but are not quantified.",
+    "Legal fee ranges (S$2,500 to S$5,000 before GST), private valuation fees (S$300 to S$700), the 1% option fee and 4% exercise fee, the buyer-side commission norm and MRTA premiums come from secondary guides and are labelled Estimate. The CEA option template leaves the percentages and validity blank.",
+    "The new-launch progress-payment percentages and the 14-day stage deadline were read through secondary guides; the Housing Developers (Control and Licensing) Rules themselves were blocked. The developer's late-completion damages formula was not found. DBS's checklist (read directly) says to proceed within 3 weeks of the option, pay stamp duty within 14 days of signing and pay the remaining 20% of the down payment 8 weeks from the option date; the statutory instalment schedule itself was not read.",
+    "The Housing Developers (Amendment) Rules 2026 start on 31 Dec 2026 (URA/BCA circular of 30 Oct 2026, main text read): new prescribed option and sale agreement forms for projects launched on or after that date, more disclosure before the booking fee, a defects period that starts on possession or day 35 after the TOP payment notice, and a 2% (down from 3%) area-shortfall tolerance reported by Allen & Gledhill. The circular does not mention the progress-payment schedule, so the schedule above is left unchanged, but the new forms themselves were not read.",
+    "HDB fire-insurance and Home Protection Scheme premiums, HDB's early-repayment position, HDB arrears figures, service and conservancy charges by town council, and condominium maintenance fee norms were not captured as primary numbers.",
+    "Grant amounts (Enhanced CPF Housing Grant, resale and proximity grants) were not read from HDB; only the 24 Aug 2026 income-ceiling change is from HDB's news release. Whether the Enhanced CPF Housing Grant's own income tiers changed on 24 Aug 2026 is not verified.",
+    "EC rule changes (10-year minimum occupation period, end of the Deferred Payment Scheme and the 90% first-timer quota for tenders from 8 May 2026) come from MND's 8 May 2026 release, read through a search extract because the MND page rendered no text to the fetch tool. The 15-year privatisation figure is from a secondary source and was not in the extract. How MSR and the 25-versus-30-year tenure trigger apply under the new EC rules is not confirmed.",
+    "Eligibility entries rest on HDB, SLA, IRAS and MND pages read directly or through search extracts, except two points: the three-year PR holding rule for PR-only households and the rule that a single PR cannot buy alone come from consultancy guides, not an HDB page; and the 'no income ceiling for resale' point was read on the government's SupportGoWhere listing for singles. HDB's family eligibility table (resale Standard, Plus and Prime flats) was not captured.",
+    "Whether CPF savings can pay ABSD, the joint-borrower rule for aggregating income and debts in TDSR (only the income-weighted age formula was read), and FTA-based ABSD remission details were not verified.",
+    "Credit Bureau Singapore's ownership, fees, retention periods and dispute process were not verified; the bureau's site blocks automated access.",
+    "Letter-of-offer validity in days, bank application fees and typical legal-subsidy clawback periods are set in each lender's letter of offer and were not found on public pages."
+  ]
+}

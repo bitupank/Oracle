@@ -1,0 +1,915 @@
+{
+  "country": "TH",
+  "asOf": "2026-11",
+  "currency": "THB",
+  "currencySymbol": "฿",
+  "headline": "A Thai home loan is usually a promotional first few years, often fixed or stepped, followed by a floating rate quoted as the lender's own MRR plus or minus a margin. The Bank of Thailand caps the loan-to-value ratio by contract number and price band but sets no debt-service cap, so each bank's income and debt rules decide how much you can borrow.",
+  "localTerms": {
+    "home loan": "สินเชื่อบ้าน (also สินเชื่อเคหะ at GSB; BOT and GHB write สินเชื่อเพื่อที่อยู่อาศัย)",
+    "loan-to-value ratio": "อัตราส่วนเงินให้สินเชื่อต่อมูลค่าหลักประกัน (LTV)",
+    "debt service ratio": "อัตราส่วนภาระหนี้ต่อรายได้ (DSR)",
+    "down payment": "เงินดาวน์",
+    "reservation fee": "เงินจอง",
+    "deposit (legal term)": "เงินมัดจำ",
+    "sale and purchase agreement": "สัญญาจะซื้อจะขาย",
+    "mortgage (security over the property)": "จำนอง",
+    "mortgage registration fee": "ค่าจดจำนอง",
+    "redeem (release) a mortgage": "ไถ่ถอนจำนอง",
+    "transfer fee": "ค่าธรรมเนียมการโอน",
+    "specific business tax": "ภาษีธุรกิจเฉพาะ",
+    "stamp duty": "อากรแสตมป์",
+    "withholding tax": "ภาษีเงินได้หัก ณ ที่จ่าย",
+    "appraisal fee": "ค่าประเมินราคาหลักทรัพย์",
+    "co-borrower": "ผู้กู้ร่วม",
+    "guarantor": "ผู้ค้ำประกัน",
+    "credit bureau": "เครดิตบูโร (บริษัท ข้อมูลเครดิตแห่งชาติ จำกัด, NCB)",
+    "refinance": "รีไฟแนนซ์",
+    "loan-protection life insurance (MRTA)": "ประกันชีวิตคุ้มครองสินเชื่อ",
+    "fire insurance": "ประกันอัคคีภัย",
+    "condominium common fee": "ค่าส่วนกลาง",
+    "sinking fund": "เงินกองทุน",
+    "Land and Building Tax": "ภาษีที่ดินและสิ่งปลูกสร้าง",
+    "Minimum Retail Rate (MRR)": "อัตราดอกเบี้ยเงินกู้ลูกค้ารายย่อยชั้นดี"
+  },
+  "repayment": {
+    "defaultMethod": "annuity",
+    "methodsOffered": ["annuity"],
+    "interestCalc": "Interest is charged on the outstanding balance (reducing-balance, ลดต้นลดดอก) and the standard repayment is a fixed monthly instalment. Lenders publish the rate for each year, a 3-year average rate and an effective interest rate (EIR) worked out on an illustrative loan, for example THB 1 million or THB 3 million over 20 years.",
+    "dayCount": "Not stated on the lender pages read; confirm in the loan agreement",
+    "paymentFrequency": "monthly",
+    "note": "GSB also offers a 'low-instalment' promotion (THB 2,900 per million per month in year 1, THB 3,900 in year 2, THB 4,900 in year 3, then the bank's instalment), so the first three years of payments are not a standard annuity. Rates after the promotion float with the lender's MRR."
+  },
+  "affordability": {
+    "incomeDefinition": "Lenders work from documented monthly income. Salaried borrowers show a salary certificate (under 3 months old), the latest pay slip and about 6 months of bank statements; business owners and freelancers show 6 months of statements, a business licence and books, VAT or personal tax filings (GSB). KBank says a net income of THB 15,000 a month is enough to apply. The Bank of Thailand does not define income for housing loans, so the definition (gross or net) is set by each lender and was not stated on most pages read.",
+    "rules": [
+      {
+        "id": "dsr-bank-practice",
+        "name": "Debt service ratio (DSR), lender practice",
+        "plain": "Banks add up every monthly debt payment, including the new home loan, and compare the total with monthly income. LH Bank says the total should generally stay within 40% to 50% of income. This is bank policy, not a Bank of Thailand rule.",
+        "basis": "bank-practice",
+        "includesOtherDebts": true,
+        "limit": 0.4,
+        "stressRate": null,
+        "typicalStressRate": null,
+        "numerator": "all monthly debt payments including the new home loan (credit cards, personal loans, car loan, other housing loans)",
+        "denominator": "documented monthly income",
+        "appliesWhen": {},
+        "incomeRecognition": {
+          "note": "Salaried income is verified from the salary certificate, pay slip and statements; self-employed income from statements, licences and tax or VAT filings. No haircut percentages for bonuses, rental income or income earned abroad were found on the pages read."
+        },
+        "debtsCounted": ["credit cards", "personal loans", "car loan", "other housing loans", "all other monthly debt payments"],
+        "source": {
+          "title": "อยากซื้อบ้าน ต้องมีเงินเดือนเท่าไหร่กู้ซื้อบ้านได้ (LH Bank article)",
+          "publisher": "LH Bank",
+          "url": "https://www.lhbank.co.th/th/personal/loan-contents/2025/15/salary-buying-house/",
+          "date": "2025"
+        },
+        "note": "0.40 is a cautious planning figure; LH Bank's range is 0.40 to 0.50 and high-income tiers may be allowed more. No statutory DSR cap for mortgages was found. The Bank of Thailand's Responsible Lending notification of 31 Jan 2025 has affordability-assessment criteria, but whether they apply to mortgages was not confirmed from the BOT text."
+      }
+    ]
+  },
+  "ltv": {
+    "basis": "price: the Bank of Thailand measures the loan against the actual purchase price (renovation and other costs are excluded); for refinancing and top-up loans it uses the appraised value at underwriting. Banks usually also cap the loan at the appraised value, so in practice the lower of price and appraisal applies.",
+    "tiers": [
+      {
+        "id": "th-ge10m-first",
+        "label": "Home worth THB 10 million or more: first housing loan",
+        "basis": "regulator-rule",
+        "appliesWhen": { "price": { "min": 10000000 }, "loanCount": { "min": 0, "max": 0 } },
+        "maxLtv": 1.0,
+        "minCash": 0,
+        "conditions": "Temporary relaxation for loan contracts signed from 1 July 2026 to 30 June 2027 (BOT news 19/2569, 14 May 2026). The normal cap in Notification FPG. 1/2563 is 90%.",
+        "reducedLtv": { "value": 0.9, "when": "Loan contract signed after 30 June 2027, unless the Bank of Thailand extends the relaxation again" },
+        "source": { "title": "BOT news 19/2569: BOT extends the LTV relaxation by one year to 30 June 2027 (Thai)", "publisher": "Bank of Thailand", "url": "https://www.bot.or.th/th/news-and-media/news/news-20260514.html", "date": "2026-05-14" },
+        "note": "Banks may lend less than the cap: they still test repayment ability and borrower quality. BOT data show the average LTV of new purchase loans at THB 10 million or more was 83.9% in Aug 2026."
+      },
+      {
+        "id": "th-ge10m-second",
+        "label": "Home worth THB 10 million or more: second housing loan",
+        "basis": "regulator-rule",
+        "appliesWhen": { "price": { "min": 10000000 }, "loanCount": { "min": 1, "max": 1 } },
+        "maxLtv": 1.0,
+        "minCash": 0,
+        "conditions": "Same temporary relaxation (loan contracts 1 July 2026 to 30 June 2027). Normal cap 80%.",
+        "reducedLtv": { "value": 0.8, "when": "Loan contract signed after 30 June 2027, unless the relaxation is extended" },
+        "source": { "title": "BOT news 19/2569: BOT extends the LTV relaxation by one year to 30 June 2027 (Thai)", "publisher": "Bank of Thailand", "url": "https://www.bot.or.th/th/news-and-media/news/news-20260514.html", "date": "2026-05-14" },
+        "note": "Contract number counts housing loan contracts, including those where the borrower is a co-borrower; lenders must use reliable sources, in practice the credit bureau."
+      },
+      {
+        "id": "th-ge10m-third-plus",
+        "label": "Home worth THB 10 million or more: third or later housing loan",
+        "basis": "regulator-rule",
+        "appliesWhen": { "price": { "min": 10000000 }, "loanCount": { "min": 2 } },
+        "maxLtv": 1.0,
+        "minCash": 0,
+        "conditions": "Same temporary relaxation (loan contracts 1 July 2026 to 30 June 2027). Normal cap 70%.",
+        "reducedLtv": { "value": 0.7, "when": "Loan contract signed after 30 June 2027, unless the relaxation is extended" },
+        "source": { "title": "BOT news 19/2569: BOT extends the LTV relaxation by one year to 30 June 2027 (Thai)", "publisher": "Bank of Thailand", "url": "https://www.bot.or.th/th/news-and-media/news/news-20260514.html", "date": "2026-05-14" },
+        "note": ""
+      },
+      {
+        "id": "th-lt10m-third-plus",
+        "label": "Home under THB 10 million: third or later housing loan",
+        "basis": "regulator-rule",
+        "appliesWhen": { "price": { "max": 9999999 }, "loanCount": { "min": 2 } },
+        "maxLtv": 1.0,
+        "minCash": 0,
+        "conditions": "Temporary relaxation for loan contracts 1 July 2026 to 30 June 2027 (second and later loans on homes under THB 10 million). Normal cap 70%.",
+        "reducedLtv": { "value": 0.7, "when": "Loan contract signed after 30 June 2027, unless the relaxation is extended" },
+        "source": { "title": "BOT news 19/2569: BOT extends the LTV relaxation by one year to 30 June 2027 (Thai)", "publisher": "Bank of Thailand", "url": "https://www.bot.or.th/th/news-and-media/news/news-20260514.html", "date": "2026-05-14" },
+        "note": ""
+      },
+      {
+        "id": "th-lt10m-second",
+        "label": "Home under THB 10 million: second housing loan",
+        "basis": "regulator-rule",
+        "appliesWhen": { "price": { "max": 9999999 }, "loanCount": { "min": 1, "max": 1 } },
+        "maxLtv": 1.0,
+        "minCash": 0,
+        "conditions": "Temporary relaxation for loan contracts 1 July 2026 to 30 June 2027. Normal cap: 90% if the first mortgage has been paid for at least 2 years, 80% if less than 2 years.",
+        "reducedLtv": { "value": 0.8, "when": "Loan contract signed after 30 June 2027 and the first mortgage has been paid for less than 2 years (the cap is 0.90 if it has been paid for at least 2 years), unless the relaxation is extended" },
+        "source": { "title": "BOT news 19/2569: BOT extends the LTV relaxation by one year to 30 June 2027 (Thai)", "publisher": "Bank of Thailand", "url": "https://www.bot.or.th/th/news-and-media/news/news-20260514.html", "date": "2026-05-14" },
+        "note": "The 2-year test cannot be expressed with the allowed selectors; see calculatorNotes."
+      },
+      {
+        "id": "th-lt10m-first",
+        "label": "Home under THB 10 million: first housing loan",
+        "basis": "regulator-rule",
+        "appliesWhen": { "price": { "max": 9999999 }, "loanCount": { "min": 0, "max": 0 } },
+        "maxLtv": 1.0,
+        "minCash": 0,
+        "conditions": "The cap has been 100% since the BOT's January 2020 revision (Notification FPG. 1/2563) and needs no relaxation. A top-up loan of up to 10% of the collateral value may be added on a first loan under THB 10 million.",
+        "source": { "title": "Notification of the Bank of Thailand No. FPG. 1/2563 (unofficial English translation)", "publisher": "Bank of Thailand", "url": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2563/EngPDF/25630013.pdf", "date": "2020-01-20" },
+        "note": "Lenders set their own lower caps. KBank's general customer tier is 90% of price and appraisal; its top income tiers reach 100%. BOT data show average LTV of 93.0% for new purchase loans under THB 10 million in Aug 2026."
+      }
+    ]
+  },
+  "tenure": {
+    "rules": [
+      {
+        "id": "th-state-bank-term",
+        "label": "State bank home loan (GHB term shown; GSB maximum term not stated)",
+        "basis": "bank-practice",
+        "appliesWhen": { "lenderTypes": ["state-bank"] },
+        "maxYears": 40,
+        "maxYearsStretch": null,
+        "stretchCondition": "GHB: age plus term up to 75 for judges, public prosecutors and others whose retirement age is above 60",
+        "maxAgeAtMaturity": 70,
+        "minAge": 20,
+        "source": { "title": "สินเชื่อเพื่อที่อยู่อาศัย ปี 2569 (GHB home loan 2026), Wayback snapshot of 2026-10-20", "publisher": "Government Housing Bank", "url": "https://web.archive.org/web/20261020184234/https://www.ghbank.co.th/product-detail/home-loan-2569-q1", "date": "2026-10-20" },
+        "note": "GHB: loan term at least 3 years and at most 40 years, age plus term at most 70; the 'Khon La Lang PLUS' scheme also allows up to 40 years. GSB: borrower at least 20 and age plus term at most 70, but its maximum term was not on the page read, so the calculator applies GHB's 40 years to both state banks. Confirm GSB's term. GHB's minimum age is not stated; 20 is GSB's."
+      },
+      {
+        "id": "th-bank-typical",
+        "label": "Home loan at a commercial bank (typical)",
+        "basis": "bank-practice",
+        "appliesWhen": {},
+        "maxYears": 30,
+        "maxYearsStretch": 35,
+        "stretchCondition": "ttb offers up to 35 years. In every case age plus loan term must not exceed 70.",
+        "maxAgeAtMaturity": 70,
+        "minAge": 20,
+        "source": { "title": "สินเชื่อบ้าน เพื่อกู้ซื้อบ้านใหม่ บ้านมือสอง คอนโด (KBank home loan page), Wayback snapshot of 2026-10-20", "publisher": "Kasikornbank", "url": "https://web.archive.org/web/20261020151645/https://www.kasikornbank.com/th/personal/loan/homeloan/pages/home.aspx", "date": "2026-10-20" },
+        "note": "KBank: up to 30 years, borrower aged up to 70 at maturity. ttb: up to 35 years, age at maturity up to 70. No Bank of Thailand tenor cap was found. Minimum age 20 is GSB's stated figure and is used here as a floor."
+      }
+    ]
+  },
+  "rates": {
+    "benchmarks": [
+      {
+        "id": "bot-policy-rate",
+        "name": "Bank of Thailand policy rate (1-day repurchase rate)",
+        "plain": "The central bank's headline rate, set by the Monetary Policy Committee. It moves lenders' MRR only partly: after the 25 Feb 2026 cut of 0.25 point, most banks cut loan rates by 0.05 to 0.15 point. Held on 28 Oct 2026; the next scheduled meeting is 23 Dec 2026. On 11 Nov 2026 the Bank said it could raise the rate pre-emptively if inflation or financial-stability risks build.",
+        "latest": 1.0,
+        "unit": "% p.a.",
+        "asOf": "2026-11",
+        "source": { "title": "Monetary Policy Committee's Decision 5/2026", "publisher": "Bank of Thailand", "url": "https://www.bot.or.th/en/news-and-media/news/mpc/news-20261028-5FWvBPSf.html", "date": "2026-10-28" }
+      },
+      {
+        "id": "mrr-ghb",
+        "name": "GHB Minimum Retail Rate (MRR)",
+        "plain": "The Government Housing Bank's reference rate for retail loans (อัตราดอกเบี้ยเงินกู้ลูกค้ารายย่อยชั้นดี). GHB floating home-loan rates are quoted as MRR minus a margin. GHB's MLR was 6.150% and MOR 5.850% in the same order.",
+        "latest": 6.145,
+        "unit": "% p.a.",
+        "asOf": "2026-03",
+        "source": { "title": "อัตราดอกเบี้ยสินเชื่อ (อัตราดอกเบี้ยอ้างอิง) ประกาศ 119/2569, in force from 4 March 2026", "publisher": "Government Housing Bank", "url": "https://www.ghbank.co.th/information/media/2026/03/%E0%B8%84%E0%B8%B3%E0%B8%AA%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88-119_2569.pdf", "date": "2026-03-02" }
+      },
+      {
+        "id": "mrr-gsb",
+        "name": "GSB Minimum Retail Rate (MRR)",
+        "plain": "The Government Savings Bank's MRR, used for the floating years of its home loans.",
+        "latest": 6.045,
+        "unit": "% p.a.",
+        "asOf": "2026-03",
+        "source": { "title": "ซื้อบ้านตรงใจ ดอกเบี้ยต่ำได้ใจ ด้วยสินเชื่อเคหะ (GSB home loan promotion)", "publisher": "Government Savings Bank", "url": "https://www.gsb.or.th/promotions/homeloan-q4-69/", "date": "2026-10-16" }
+      },
+      {
+        "id": "mrr-kbank",
+        "name": "KBank Minimum Retail Rate (MRR)",
+        "plain": "Kasikornbank's MRR. KBank states MRR was 6.58% on 2 March 2026; the Bank of Thailand's lists for 30 Oct and 20 Nov 2026 show the same figure.",
+        "latest": 6.58,
+        "unit": "% p.a.",
+        "asOf": "2026-11",
+        "source": { "title": "อัตราดอกเบี้ยเงินกู้ของธนาคารพาณิชย์ ประจำวันที่ 20 พฤศจิกายน 2569 (Bank of Thailand data)", "publisher": "InfoQuest", "url": "https://www.infoquest.co.th/2026/683339", "date": "2026-11-20" }
+      },
+      {
+        "id": "mrr-ttb",
+        "name": "ttb Minimum Retail Rate (MRR)",
+        "plain": "TMBThanachart Bank's MRR. It is one of the highest among the large banks. The Bank of Thailand's list for 20 Nov 2026 shows the same figure as 30 Oct.",
+        "latest": 7.105,
+        "unit": "% p.a.",
+        "asOf": "2026-11",
+        "source": { "title": "อัตราดอกเบี้ยเงินกู้ของธนาคารพาณิชย์ ประจำวันที่ 20 พฤศจิกายน 2569 (Bank of Thailand data)", "publisher": "InfoQuest", "url": "https://www.infoquest.co.th/2026/683339", "date": "2026-11-20" }
+      },
+      {
+        "id": "mrr-commercial-lowest",
+        "name": "Lowest MRR among Thai commercial banks",
+        "plain": "The lowest retail reference rate in the Bank of Thailand's commercial-bank table. Bangkok Bank was at 6.50% on 30 Oct 2026; Krungthai 6.845%, SCB 6.575%, Krungsri 6.67%.",
+        "latest": 6.5,
+        "unit": "% p.a.",
+        "asOf": "2026-09",
+        "source": { "title": "FM_RT_001_S4 Interest rates in the money market and of financial institutions (monthly table)", "publisher": "Bank of Thailand", "url": "https://app.bot.or.th/BTWS_STAT/statistics/BOTWEBSTAT.aspx?language=TH&reportID=1033", "date": "2026-10-30" }
+      },
+      {
+        "id": "mrr-commercial-highest",
+        "name": "Highest MRR among Thai commercial banks",
+        "plain": "The highest retail reference rate in the same table. The spread between the cheapest and dearest bank is about 3 percentage points, so the benchmark a loan is priced on matters as much as the margin.",
+        "latest": 9.6,
+        "unit": "% p.a.",
+        "asOf": "2026-09",
+        "source": { "title": "FM_RT_001_S4 Interest rates in the money market and of financial institutions (monthly table)", "publisher": "Bank of Thailand", "url": "https://app.bot.or.th/BTWS_STAT/statistics/BOTWEBSTAT.aspx?language=TH&reportID=1033", "date": "2026-10-30" }
+      }
+    ],
+    "products": [
+      {
+        "id": "th-gsb-home-loan-3y-step",
+        "label": "GSB home loan: stepped 3-year promotion, then MRR minus 0.75%",
+        "lenderType": "state-bank",
+        "structure": "hybrid",
+        "phases": [
+          { "years": 1, "rateType": "fixed", "rate": 0.0229 },
+          { "years": 2, "rateType": "fixed", "rate": 0.03355 },
+          { "years": null, "rateType": "floating", "benchmark": "bank-board-rate", "spread": 0, "rate": 0.05295, "marginVsBenchmark": -0.0075, "marginBenchmark": "mrr-gsb" }
+        ],
+        "rateRange": { "low": 0.0179, "high": 0.0304 },
+        "lockInYears": 3,
+        "prepaymentPenalty": "If the mortgage is redeemed within 3 years of the loan contract to move to another financial institution, a fee applies; the page says it is currently 3.00% of the outstanding principal.",
+        "fees": [
+          "Appraisal-fee support up to THB 5,000 per case (loans of THB 3 million or more), refunded within 30 days",
+          "Mortgage-registration-fee support up to THB 200,000 per case (loans of THB 7 million or more, with the matching rate option); repayable in full if the loan is closed within 5 years; 1% withholding tax on support of THB 10,000 or more"
+        ],
+        "asOf": "2026-10",
+        "source": { "title": "ซื้อบ้านตรงใจ ดอกเบี้ยต่ำได้ใจ ด้วยสินเชื่อเคหะ (GSB home loan promotion, 16 Oct 2026 to 31 Jan 2027)", "publisher": "Government Savings Bank", "url": "https://www.gsb.or.th/promotions/homeloan-q4-69/", "date": "2026-10-16" },
+        "note": "Indicative. Shown for a loan of THB 3 million or more with life insurance covering the loan and income of THB 30,000 or more. Year 1 is the average of 1.790% for months 1 to 4 and 2.540% for months 5 to 12 (2.290%). Years 2 and 3 are 3.355%. From year 4 the rate floats at MRR minus 0.75% (MRR 6.045% from 2 March 2026 gives 5.295%). Without the insurance each rate is 0.50 point higher and the year-4 margin is MRR minus 0.25%. Published 3-year average 3.000%; EIR 4.453% on THB 3 million over 20 years. The floating phase carries the resolved rate and the margin in marginVsBenchmark because the validator does not accept negative spreads."
+      },
+      {
+        "id": "th-ghb-home-loan-2026",
+        "label": "GHB home loan 2026: 2.40% then 3.40%, then MRR-based",
+        "lenderType": "state-bank",
+        "structure": "hybrid",
+        "phases": [
+          { "years": 1, "rateType": "fixed", "rate": 0.024 },
+          { "years": 1, "rateType": "fixed", "rate": 0.034 },
+          { "years": 1, "rateType": "floating", "benchmark": "bank-board-rate", "spread": 0, "rate": 0.037, "marginVsBenchmark": -0.02445, "marginBenchmark": "mrr-ghb" },
+          { "years": null, "rateType": "floating", "benchmark": "bank-board-rate", "spread": 0, "rate": 0.05645, "marginVsBenchmark": -0.005, "marginBenchmark": "mrr-ghb" }
+        ],
+        "rateRange": { "low": 0.024, "high": 0.029 },
+        "lockInYears": null,
+        "prepaymentPenalty": "Not stated on the product page; fees follow GHB's fee announcement, which was not read.",
+        "fees": ["Collateral and other fees follow GHB's announcements", "Extra 0.25 point off year 1 for buyers using GHB's partner property website"],
+        "asOf": "2026-10",
+        "source": { "title": "สินเชื่อเพื่อที่อยู่อาศัย ปี 2569 (GHB home loan 2026), Wayback snapshot of 2026-10-20", "publisher": "Government Housing Bank", "url": "https://web.archive.org/web/20261020184234/https://www.ghbank.co.th/product-detail/home-loan-2569-q1", "date": "2026-10-20" },
+        "note": "Indicative. Rates shown are for borrowers who take loan-protection life insurance (MRTA or MLTA) on GHB's conditions: year 1 2.40%, year 2 3.40%, year 3 MRR minus 2.445% (3.70% at MRR 6.145%), then MRR minus 0.50% (5.645%) for retail customers. Without the insurance: 2.90%, 3.90%, MRR minus 1.945% and the same year-4 margin. Published EIR on THB 1 million over 20 years: 4.78% with insurance and 4.95% without. Applications 5 Jan to 30 Dec 2026; term 3 to 40 years."
+      },
+      {
+        "id": "th-ghb-khon-la-lang-plus-normal",
+        "label": "GHB 'Khon La Lang PLUS' (homes up to THB 3 million): 2.60% for 2 years, stepping up, then MRR-based",
+        "lenderType": "state-bank",
+        "appliesWhen": { "price": { "max": 3000000 } },
+        "structure": "hybrid",
+        "phases": [
+          { "years": 2, "rateType": "fixed", "rate": 0.026 },
+          { "years": 1, "rateType": "fixed", "rate": 0.034 },
+          { "years": 2, "rateType": "fixed", "rate": 0.04 },
+          { "years": 2, "rateType": "floating", "benchmark": "bank-board-rate", "spread": 0, "rate": 0.04145, "marginVsBenchmark": -0.02, "marginBenchmark": "mrr-ghb" },
+          { "years": null, "rateType": "floating", "benchmark": "bank-board-rate", "spread": 0, "rate": 0.05395, "marginVsBenchmark": -0.0075, "marginBenchmark": "mrr-ghb" }
+        ],
+        "rateRange": { "low": 0.026, "high": 0.028 },
+        "lockInYears": null,
+        "prepaymentPenalty": "Not stated on the project page; fees follow GHB's announcements.",
+        "fees": ["Fees follow GHB's announcements"],
+        "asOf": "2026-11",
+        "source": { "title": "โครงการสินเชื่อบ้านคนละหลัง PLUS (GHB project page, accessed 2026-11-24)", "publisher": "Government Housing Bank", "url": "https://www.ghbank.co.th/product-detail/one-home-per-person-plus-loan", "date": "2026-11-24" },
+        "note": "Indicative. Normal income criteria, retail customers, at GHB's MRR of 6.145%: 2.60% in years 1 and 2, 3.40% in year 3, 4.00% in years 4 and 5, MRR minus 2.00% (4.145%) in years 6 and 7, then MRR minus 0.75% (5.395%) from year 8; welfare customers get MRR minus 1.00% from year 8. The relaxed income and cost-of-living group pays 2.80%, 3.50% and 4.00% in the first three steps (rateRange high 2.80%). GHB's published EIR on THB 1 million over 20 years: 4.145% (normal criteria) and 4.199% (relaxed criteria) for retail customers. Price per unit and loan each at most THB 3 million (THB 3.3 million with an equipment loan); term 3 to 40 years; applications 15 Oct 2026 to 30 Dec 2030 or until the THB 50 billion envelope is used."
+      },
+      {
+        "id": "th-ghb-73rd-year-beyond",
+        "label": "GHB 73rd-year 'Beyond' loan (refinance-in and new loans): 0.73% for 3 months, then MRR-based",
+        "lenderType": "state-bank",
+        "structure": "hybrid",
+        "phases": [
+          { "years": 0.25, "rateType": "fixed", "rate": 0.0073 },
+          { "years": 0.5, "rateType": "fixed", "rate": 0.0173 },
+          { "years": 1.25, "rateType": "floating", "benchmark": "bank-board-rate", "spread": 0, "rate": 0.0273, "marginVsBenchmark": -0.03415, "marginBenchmark": "mrr-ghb" },
+          { "years": 4, "rateType": "floating", "benchmark": "bank-board-rate", "spread": 0, "rate": 0.0373, "marginVsBenchmark": -0.02415, "marginBenchmark": "mrr-ghb" },
+          { "years": null, "rateType": "floating", "benchmark": "bank-board-rate", "spread": 0, "rate": 0.05645, "marginVsBenchmark": -0.005, "marginBenchmark": "mrr-ghb" }
+        ],
+        "rateRange": { "low": 0.0073, "high": 0.0098 },
+        "lockInYears": null,
+        "prepaymentPenalty": "If a refinance-in borrower moves the loan to another lender within 5 years, GHB reclaims the mortgage-registration fee it paid (up to THB 200,000).",
+        "fees": ["Appraisal fee THB 1,900 (loan up to THB 500,000) or THB 2,300", "GHB bears the mortgage-registration fee, up to 1% of the loan and THB 200,000, for refinance-in loans"],
+        "asOf": "2026-11",
+        "source": { "title": "สินเชื่อ ธอส. 73 ปี Beyond (GHB product page, accessed 2026-11-24)", "publisher": "Government Housing Bank", "url": "https://www.ghbank.co.th/product-detail/ghbank-73rd-year", "date": "2026-11-24" },
+        "note": "Indicative; promotional. Rates are for borrowers who take loan-protection life insurance on GHB's conditions (full cover for at least 10 years, or a premium loan of up to 5% of the appraised value). At GHB's MRR of 6.145%: months 1 to 3 0.73%, months 4 to 9 1.73%, months 10 to 24 MRR minus 3.415% (2.73%), years 3 to 6 MRR minus 2.415% (3.73%), then MRR minus 0.50% (5.645%) from year 7 for retail customers (MRR minus 1.00% for welfare customers). Without qualifying insurance the steps are 0.98%, 1.98%, MRR minus 3.165% and MRR minus 2.165%. GHB's EIR on THB 1 million over 20 years: 4.18% with insurance and 4.32% without, retail customers. Applications 1 Sep to 30 Dec 2026, approval and signing by 29 Jan 2027, term 3 to 40 years; GHB's 18 Nov 2026 fair release told registrants to file, be approved and sign by 30 Dec 2026."
+      },
+      {
+        "id": "th-ghb-second-hand-npa-0pct",
+        "label": "GHB second-hand (NPA) home loan: 0% for up to 2 years",
+        "lenderType": "state-bank",
+        "appliesWhen": { "propertyTypes": ["resale"] },
+        "structure": "hybrid",
+        "phases": [
+          { "years": 2, "rateType": "fixed", "rate": 0 },
+          { "years": 1, "rateType": "floating", "benchmark": "bank-board-rate", "spread": 0, "rate": 0.03145, "marginVsBenchmark": -0.03, "marginBenchmark": "mrr-ghb" },
+          { "years": 2, "rateType": "floating", "benchmark": "bank-board-rate", "spread": 0, "rate": 0.04145, "marginVsBenchmark": -0.02, "marginBenchmark": "mrr-ghb" },
+          { "years": null, "rateType": "floating", "benchmark": "bank-board-rate", "spread": 0, "rate": 0.05645, "marginVsBenchmark": -0.005, "marginBenchmark": "mrr-ghb" }
+        ],
+        "rateRange": { "low": 0, "high": 0 },
+        "lockInYears": null,
+        "prepaymentPenalty": "Not stated in the press release.",
+        "fees": ["Only for properties that GHB itself holds for sale (NPA), with renovation and extension costs"],
+        "asOf": "2026-06",
+        "source": { "title": "GHB press release: second-hand home loan with 0% for up to 2 years", "publisher": "Government Housing Bank", "url": "https://www.ghbank.co.th/news/detail/public-relations/press-23-06-2026", "date": "2026-06-23" },
+        "note": "Indicative. Announced 23 June 2026 when GHB's MRR was 6.145%. Years 1 and 2: 0%; year 3: MRR minus 3.00%; years 4 and 5: MRR minus 2.00%; year 6 on: MRR minus 0.50% for retail customers (MRR minus 1.00% for welfare customers). GHB quotes a 3-year average of 1.05%: (0 + 0 + 3.145) / 3 = 1.05%. Term up to 40 years. The 'rateRange' of 0 means the promotional years are interest-free."
+      },
+      {
+        "id": "th-kbank-tier-a-3y",
+        "label": "KBank home loan, top income tier: 1.99% year 1, then MRR-based",
+        "lenderType": "bank",
+        "structure": "hybrid",
+        "phases": [
+          { "years": 1, "rateType": "fixed", "rate": 0.0199 },
+          { "years": 2, "rateType": "floating", "benchmark": "bank-board-rate", "spread": 0, "rate": 0.0377, "marginVsBenchmark": -0.0281, "marginBenchmark": "mrr-kbank" },
+          { "years": null, "rateType": "floating", "benchmark": "bank-board-rate", "spread": 0, "rate": 0.0508, "marginVsBenchmark": -0.015, "marginBenchmark": "mrr-kbank" }
+        ],
+        "lockInYears": null,
+        "prepaymentPenalty": "Not stated in the page text read.",
+        "fees": [],
+        "asOf": "2026-10",
+        "source": { "title": "สินเชื่อบ้าน เพื่อกู้ซื้อบ้านใหม่ บ้านมือสอง คอนโด (KBank home loan page), Wayback snapshot of 2026-10-20", "publisher": "Kasikornbank", "url": "https://web.archive.org/web/20261020151645/https://www.kasikornbank.com/th/personal/loan/homeloan/pages/home.aspx", "date": "2026-10-20" },
+        "note": "Indicative. Applies to salaried customers earning THB 100,000 or more a month or business owners earning THB 200,000 or more, for applications 1 Oct to 31 Dec 2026 with the mortgage registered by 31 Jan 2027. Option 1 with loan-protection life insurance (cover of at least 70% of the loan for the full term, or full cover for at least 70% of the term): year 1 1.99%, years 2 and 3 MRR minus 2.81% (3.77% at MRR 6.58%), year 4 on MRR minus 1.50% (5.08%). Published 3-year average 3.18% and EIR 4.34% on THB 1 million over 20 years. Without insurance year 1 is 2.24%. A middle tier (THB 50,000 to under 100,000, or business owners THB 100,000 to 200,000) starts at 2.25%. Maximum loan up to 100% of price and of appraisal; term up to 30 years."
+      },
+      {
+        "id": "th-kbank-general-3y",
+        "label": "KBank home loan, general customers: 4.99% year 1, then MRR plus margin",
+        "lenderType": "bank",
+        "structure": "hybrid",
+        "phases": [
+          { "years": 1, "rateType": "fixed", "rate": 0.0499 },
+          { "years": 2, "rateType": "floating", "benchmark": "mrr-kbank", "spread": 0.0022 },
+          { "years": null, "rateType": "floating", "benchmark": "mrr-kbank", "spread": 0.015 }
+        ],
+        "rateRange": { "low": 0.0499, "high": 0.0633 },
+        "lockInYears": null,
+        "prepaymentPenalty": "Not stated in the page text read.",
+        "fees": [],
+        "asOf": "2026-10",
+        "source": { "title": "สินเชื่อบ้าน เพื่อกู้ซื้อบ้านใหม่ บ้านมือสอง คอนโด (KBank home loan page), Wayback snapshot of 2026-10-20", "publisher": "Kasikornbank", "url": "https://web.archive.org/web/20261020151645/https://www.kasikornbank.com/th/personal/loan/homeloan/pages/home.aspx", "date": "2026-10-20" },
+        "note": "Indicative. The same campaign (1 Oct to 31 Dec 2026) for customers outside the income tiers. Option 1 with loan-protection insurance: year 1 4.99%, years 2 and 3 MRR plus 0.22% (6.80% at MRR 6.58%), year 4 on MRR plus 1.50% (8.08%). Published 3-year average 6.20% and EIR 7.27% on THB 1 million over 20 years. Without insurance year 1 is 5.24%. Maximum loan 90% of price and of appraisal; term up to 30 years. Compare with the top tier's EIR of 4.34%: the rate depends on income."
+      },
+      {
+        "id": "th-ttb-developer-linked-3y",
+        "label": "ttb home loan for bank-selected developers: 3.10% for 3 years, then MRR minus 1.13%",
+        "lenderType": "bank",
+        "appliesWhen": { "propertyTypes": ["new", "offplan"] },
+        "structure": "hybrid",
+        "phases": [
+          { "years": 3, "rateType": "fixed", "rate": 0.031 },
+          { "years": null, "rateType": "floating", "benchmark": "bank-board-rate", "spread": 0, "rate": 0.05975, "marginVsBenchmark": -0.0113, "marginBenchmark": "mrr-ttb" }
+        ],
+        "rateRange": { "low": 0.031, "high": 0.035 },
+        "lockInYears": null,
+        "prepaymentPenalty": "Not stated in the search extract read.",
+        "fees": ["Collateral appraisal fee and fire-insurance premium waived on the stated conditions", "Option 2 includes the mortgage-registration fee, at a higher rate"],
+        "asOf": "2026-10",
+        "source": { "title": "New home - pre-owned home loan", "publisher": "TMBThanachart Bank (ttb)", "url": "https://www.ttbbank.com/en/personal/loans/home-loan/home-loan", "date": "2026-10-26" },
+        "note": "Indicative; read from a search-engine extract of ttb's page, which loads dynamically. Option 1, for homes bought from the bank's selected developers and taken with three add-on products: years 1 to 3 at MRR minus 4.005% (3.10% at MRR 7.105%), then MRR minus 1.130% (5.975%). Published EIR 4.951%. Option 2 (mortgage fee included): MRR minus 3.605% (3.50%). Loan up to 100% or THB 50 million; term up to 35 years; borrower aged no more than 70 at maturity."
+      }
+    ],
+    "sampleDisclosure": "Lender pages show the interest rate for each year, a 3-year average rate and an effective interest rate (EIR) calculated on a stated example loan, usually THB 1 million or THB 3 million over 20 years. Floating years are written as the lender's MRR plus or minus a margin, with the MRR date. The Bank of Thailand's 2025 Responsible Lending notification asks lenders that advertise several credit products together to show minimum and maximum rates, and it polices taglines that push people to borrow more."
+  },
+  "upfront": {
+    "charges": [
+      {
+        "id": "transfer-fee",
+        "name": "Land Office transfer fee (ค่าธรรมเนียมการโอน)",
+        "kind": "fee",
+        "payer": "either",
+        "base": "valuation",
+        "whenDue": "On the transfer day at the Land Office, paid by cash or cashier's cheque",
+        "plain": "A government fee of 2% of the official appraised value (ราคาประเมิน) set by the Treasury Department, not of the price and not of the bank's valuation. From 1 July 2026 to 30 June 2027 it is 0.01% for Thai individuals buying a house, townhouse, shophouse, commercial building, land with a building or a registered condominium unit when the price, the appraised value and the mortgage are each THB 7 million or less. Who pays is set by the sale contract; if the contract is silent, Civil and Commercial Code section 457 splits the cost of the sale equally.",
+        "variants": [
+          {
+            "label": "Thai individual buyer, residential property with price, appraised value and mortgage each up to THB 7 million (reduced rate, to 30 June 2027)",
+            "when": { "residency": ["citizen"], "propertyTypes": ["landed", "apartment"], "price": { "max": 7000000 }, "loanAmount": { "max": 7000000 } },
+            "calc": { "type": "flat", "rate": 0.0001 }
+          },
+          {
+            "label": "All other buyers, including foreigners and any purchase where one of the three figures is above THB 7 million",
+            "when": {},
+            "calc": { "type": "flat", "rate": 0.02 }
+          }
+        ],
+        "source": { "title": "Thailand Extends Reduced Property Transfer and Mortgage Registration Fees", "publisher": "Tilleke & Gibbins", "url": "https://www.tilleke.com/insights/thailand-extends-reduced-property-transfer-and-mortgage-registration-fees/", "date": "2026-07-03" },
+        "note": "The appraised value must itself be THB 7 million or less, which the 'when' selectors cannot test; the 0.01% rate is for the whole transaction only if all three figures qualify. Developers often advertise a free or shared transfer fee. The base is the official appraised value, which is often below the price."
+      },
+      {
+        "id": "mortgage-registration-fee",
+        "name": "Mortgage registration fee (ค่าจดจำนอง)",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "loan",
+        "whenDue": "On the transfer-and-mortgage day, at the Land Office when the mortgage is registered",
+        "plain": "A government fee of 1% of the amount secured, capped at THB 200,000. It is 0.01% for the same qualifying Thai individual buyers, but only if the mortgage is registered at the same time as the sale. There is no stamp duty on the mortgage itself.",
+        "variants": [
+          {
+            "label": "Thai individual buyer, residential property with price, appraised value and mortgage each up to THB 7 million, mortgage registered together with the sale (to 30 June 2027)",
+            "when": { "residency": ["citizen"], "propertyTypes": ["landed", "apartment"], "price": { "max": 7000000 }, "loanAmount": { "max": 7000000 } },
+            "calc": { "type": "flat", "rate": 0.0001 }
+          },
+          {
+            "label": "Everyone else, and every refinancing mortgage",
+            "when": {},
+            "calc": { "type": "flat", "rate": 0.01, "cap": 200000 }
+          }
+        ],
+        "source": { "title": "Mortgage (jamnong) - glossary", "publisher": "ThaiLawOnline", "url": "https://www.thailawonline.com/glossary/mortgage/", "date": "2026-10-19" },
+        "note": "The reduced rate in the first variant is from the Tilleke & Gibbins note of 3 July 2026. A refinancing mortgage is registered without a sale, so the reduced rate does not apply (inferred from the same note). Some banks pay or reimburse the fee in promotions (GSB: up to THB 200,000 for loans of THB 7 million or more)."
+      },
+      {
+        "id": "loan-stamp-duty",
+        "name": "Stamp duty on the loan agreement (อากรแสตมป์)",
+        "kind": "tax",
+        "payer": "buyer",
+        "base": "loan",
+        "whenDue": "When the loan agreement is signed",
+        "plain": "THB 1 for every THB 2,000 (or part) of the loan, which is 0.05%, capped at THB 10,000. The Revenue Code makes the lender liable, but banks list it among customer charges.",
+        "variants": [
+          { "label": "All borrowers", "when": {}, "calc": { "type": "flat", "rate": 0.0005, "cap": 10000 } }
+        ],
+        "source": { "title": "บัญชีอากรแสตมป์ (stamp duty schedule), item 5", "publisher": "Revenue Department of Thailand", "url": "https://www.rd.go.th/6162.html", "date": "2025-09-09" },
+        "note": "Cooperative member loans are exempt. The 0.05% is exact only to the nearest THB 2,000 step."
+      },
+      {
+        "id": "bank-appraisal-fee",
+        "name": "Bank appraisal fee (ค่าประเมินราคาหลักทรัพย์)",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "fixed",
+        "whenDue": "When the bank sends its appraiser, before final approval",
+        "plain": "The lender's own valuation of the home. GSB's published schedule caps the fee at THB 2,000 for a loan of up to THB 1 million, THB 2,800 for THB 1 million to THB 3 million, and THB 3,000 to THB 5,000 above THB 3 million depending on size. Some banks waive it on conditions (ttb) or reimburse it up to a limit (GSB: THB 5,000).",
+        "variants": [
+          { "label": "Loan up to THB 1 million", "when": { "loanAmount": { "max": 1000000 } }, "calc": { "type": "fixed", "amount": 2000 } },
+          { "label": "Loan over THB 1 million up to THB 3 million", "when": { "loanAmount": { "min": 1000001, "max": 3000000 } }, "calc": { "type": "fixed", "amount": 2800 } },
+          { "label": "Loan over THB 3 million (house or condominium by size)", "when": { "loanAmount": { "min": 3000001 } }, "calc": { "type": "range", "low": 3000, "high": 5000, "unit": "amount" } }
+        ],
+        "source": { "title": "ตารางอัตราค่าธรรมเนียมการประเมินหลักทรัพย์ (appraisal fee schedule)", "publisher": "Government Savings Bank", "url": "https://www.gsb.or.th/media/2026/01/%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%AD%E0%B8%B1%E0%B8%95%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B9%88%E0%B8%B2%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%80%E0%B8%99%E0%B8%B5%E0%B8%A2%E0%B8%A1%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%97%E0%B8%A3%E0%B8%B1%E0%B8%9E%E0%B8%A2%E0%B9%8C.pdf", "date": "2026-01" },
+        "note": "Maximum fees from one state bank's schedule (January 2026). Other banks set their own fees. Developer-linked bank offers often waive the fee (ttb: free appraisal and fire insurance on its conditions)."
+      },
+      {
+        "id": "fire-insurance",
+        "name": "Fire insurance (ประกันอัคคีภัย), first year",
+        "kind": "insurance",
+        "payer": "buyer",
+        "base": "price",
+        "whenDue": "At drawdown, then every year",
+        "plain": "Banks require fire cover on the property they hold as security. A ttb fact sheet puts the premium it pays for its customers at about THB 1,000 a year for each THB 1 million of home price, which is 0.1%. Some banks include or waive it on promotion.",
+        "variants": [
+          { "label": "All buyers (indicative annual premium)", "when": {}, "calc": { "type": "flat", "rate": 0.001 } }
+        ],
+        "source": { "title": "สินเชื่อบ้าน ทีเอ็มบี (TMB Home Loan) product fact-sheet data", "publisher": "CheckDi (compiled from lender data)", "url": "https://checkdi.com/th/home-loan/details?id=401&lg=th", "date": "2026" },
+        "note": "One bank's approximation, not a market rate. The page is an older ttb product record, so only the fee structure is used."
+      },
+      {
+        "id": "mrta-premium",
+        "name": "Loan-protection life insurance, MRTA (ประกันชีวิตคุ้มครองสินเชื่อ), optional",
+        "kind": "insurance",
+        "optional": true,
+        "payer": "buyer",
+        "base": "loan",
+        "whenDue": "At drawdown as a single premium, often added to the loan",
+        "plain": "A single-premium life policy whose cover falls as the loan is repaid. Banks offer a rate discount of roughly 0.25 to 0.50 point if you take it, but practitioner sources say a bank cannot make it a condition of approval. The premium is often financed into the loan; the Bank of Thailand excludes such premium loans from the top-up count in the LTV test.",
+        "variants": [
+          { "label": "Single premium for 30 years of cover (practitioner range)", "when": {}, "calc": { "type": "range", "low": 75000, "high": 420000, "unit": "amount" } }
+        ],
+        "source": { "title": "ประกัน MRTA คุ้มไหม? เจาะต้นทุนจริงของประกันคุ้มครองสินเชื่อ", "publisher": "newbaan (บ้านใหม่)", "url": "https://newbaan.com/blog/mrta-guide-th/", "date": "2026-08-26" },
+        "note": "One practitioner article gives THB 75,000 to over THB 420,000 depending on age, loan size and sex (example: a THB 114,000 premium on a THB 3 million loan). Insurer premium tables were not found. Treat as a wide indicative range and confirm with the insurer. The rule that a bank cannot require MRTA is reported by practitioner sources; the BOT text was not read."
+      },
+      {
+        "id": "specific-business-tax",
+        "name": "Specific business tax on the sale (ภาษีธุรกิจเฉพาะ), seller side",
+        "kind": "tax",
+        "payer": "seller",
+        "base": "greater-of-price-and-valuation",
+        "whenDue": "On the transfer day at the Land Office",
+        "plain": "3.3% (including municipal tax) of the higher of the price and the appraised value. It applies to developers on every sale, to anyone who built or subdivided to sell, and to other sellers who have held the property for less than 5 years, unless it was inherited or was their principal home with their name in the house registration (ทะเบียนบ้าน) for at least a year from acquisition. When it applies, stamp duty on the sale does not.",
+        "variants": [
+          { "label": "Developer, builder, or seller who held the property under 5 years (and no exemption)", "when": {}, "calc": { "type": "flat", "rate": 0.033 } }
+        ],
+        "source": { "title": "Property Transfer Fee and Taxes in Thailand (glossary)", "publisher": "ThaiLawOnline", "url": "https://www.thailawonline.com/glossary/property-transfer-taxes/", "date": "2026-10-24" },
+        "note": "Seller-side cost; it matters for the buyer because it is a negotiation item and shapes the price a seller accepts."
+      },
+      {
+        "id": "stamp-duty-sale",
+        "name": "Stamp duty on the sale (อากรแสตมป์), seller side",
+        "kind": "tax",
+        "payer": "seller",
+        "base": "greater-of-price-and-valuation",
+        "whenDue": "On the transfer day, only when specific business tax does not apply",
+        "plain": "0.5% of the higher of the price and the appraised value. It replaces specific business tax when the seller held the property for 5 years or more, or it was the seller's principal home for at least a year.",
+        "variants": [
+          { "label": "Seller held 5 years or more, or principal-home exemption", "when": {}, "calc": { "type": "flat", "rate": 0.005 } }
+        ],
+        "source": { "title": "Property Transfer Fee and Taxes in Thailand (glossary)", "publisher": "ThaiLawOnline", "url": "https://www.thailawonline.com/glossary/property-transfer-taxes/", "date": "2026-10-24" },
+        "note": ""
+      },
+      {
+        "id": "withholding-income-tax",
+        "name": "Withholding income tax on the sale (ภาษีเงินได้หัก ณ ที่จ่าย), seller side",
+        "kind": "tax",
+        "payer": "seller",
+        "base": "valuation",
+        "whenDue": "On the transfer day; the Land Office computes it",
+        "plain": "A prepayment of the seller's income tax. A company seller pays 1% of the higher of the appraised value and the price. For an individual it is worked out on the appraised value after a standard expense deduction (92% for one year held, falling to 50% at eight years or more), spread over the years held (at most ten), taxed at personal rates and capped at 20% of the sale price according to one law-firm summary.",
+        "variants": [
+          { "label": "Individual seller (computed by the Land Office; upper bound shown)", "when": {}, "calc": { "type": "range", "low": 0, "high": 0.2, "unit": "rate" } }
+        ],
+        "source": { "title": "Property Transfer Fee and Taxes in Thailand (glossary)", "publisher": "ThaiLawOnline", "url": "https://www.thailawonline.com/glossary/property-transfer-taxes/", "date": "2026-10-24" },
+        "note": "The range is a legal upper bound, not a typical amount. A company seller pays 1% of the higher of appraised value and price."
+      }
+    ]
+  },
+  "recurring": [
+    {
+      "id": "land-and-building-tax",
+      "name": "Land and Building Tax (ภาษีที่ดินและสิ่งปลูกสร้าง)",
+      "plain": "An annual local tax on the assessed value of the land and building. A first home is exempt up to THB 50 million if you own house and land (THB 10 million if you own only a house or condominium and it is your first home); above that, or for second and later homes, rates run from 0.02% up to 0.10% by value band. Notices arrive by February and payment is due by 30 April, with instalments in April, May and June when the bill is THB 3,000 or more.",
+      "calc": "Assessed value x rate for the band. Second home, assessed value THB 3 million: 0.02% x 3,000,000 = THB 600 a year before any reduction (Illustrative). Krungsri also lists a 50% reduction for individually owned residential property; reductions vary by year, so confirm with the local authority.",
+      "source": { "title": "อัปเดตเกณฑ์ภาษีที่ดินและสิ่งปลูกสร้างประจำปี 2569", "publisher": "Krungsri (Krungsri The COACH)", "url": "https://www.krungsri.com/th/krungsri-the-coach/taxes/tax-knowledge/property-tax-calculation-guide", "date": "2026" }
+    },
+    {
+      "id": "condo-common-fee",
+      "name": "Condominium common fee (ค่าส่วนกลาง)",
+      "plain": "Under section 18 of the Condominium Act each owner pays a share of building running costs, usually charged per square metre of the unit. Many buildings collect a year in advance, and the Land Office will not register a sale without a debt-free certificate from the juristic person (นิติบุคคลอาคารชุด).",
+      "calc": "Monthly fee per square metre x unit area. ThaiLawOnline says the rate runs from a few tens of baht per square metre per month in a basic building to over 100 baht in a luxury one; read the building's approved budget.",
+      "source": { "title": "Condo Common Area Fees and Sinking Fund", "publisher": "ThaiLawOnline", "url": "https://thailawonline.com/glossary/common-area-fees/", "date": "2026-10-11" }
+    },
+    {
+      "id": "condo-sinking-fund",
+      "name": "Condominium sinking fund (เงินกองทุน), one-off",
+      "plain": "A one-off contribution paid at the first transfer of a unit from the developer, at a rate fixed in the sale contract, kept as a reserve for major repairs.",
+      "calc": "Rate per square metre x unit area. The source says several hundred baht per square metre; the exact rate is in the sale contract.",
+      "source": { "title": "Condo Common Area Fees and Sinking Fund", "publisher": "ThaiLawOnline", "url": "https://thailawonline.com/glossary/common-area-fees/", "date": "2026-10-11" }
+    },
+    {
+      "id": "fire-insurance-renewal",
+      "name": "Fire insurance renewal (ประกันอัคคีภัย)",
+      "plain": "The lender requires fire cover for as long as the mortgage lasts. Some banks arrange group cover for customers with a loan and pay the premium on promotion.",
+      "calc": "About THB 1,000 per year per THB 1 million of home price in one bank's data (0.1%), indicative only.",
+      "source": { "title": "สินเชื่อบ้าน ทีเอ็มบี (TMB Home Loan) product fact-sheet data", "publisher": "CheckDi (compiled from lender data)", "url": "https://checkdi.com/th/home-loan/details?id=401&lg=th", "date": "2026" }
+    },
+    {
+      "id": "mortgage-interest-tax-deduction",
+      "name": "Home mortgage interest, personal income tax allowance (a benefit)",
+      "plain": "The Revenue Department's allowance table lists home mortgage interest actually paid, up to THB 100,000 a year, as a deduction from taxable income.",
+      "calc": "Deduction = interest actually paid in the tax year, up to THB 100,000. The tax saved depends on the taxpayer's marginal rate. Conditions were not listed on the page read.",
+      "source": { "title": "Personal Income Tax (PIT)", "publisher": "Revenue Department of Thailand", "url": "https://www.rd.go.th/english/6045.html", "date": "undated" }
+    }
+  ],
+  "refinancing": {
+    "typicalLockIn": "About 3 years. Lenders charge a prepayment fee only if the mortgage is redeemed within roughly 3 years of signing to move to another lender; no fee is stated after year 3.",
+    "typicalPenalty": "2% to 3% of the outstanding principal. GSB states 3.00% for redemption within 3 years to move to another institution; LH Bank describes 2% to 3% as common; an older ttb fact sheet shows 3% with no fee after 3 years.",
+    "switchingCostsPlain": "A new mortgage is registered at the Land Office, so the new lender's mortgage fee of 1% of the new loan (cap THB 200,000) applies again; the 0.01% reduction is for a mortgage registered together with a sale. Add a new appraisal fee, loan stamp duty of 0.05% (cap THB 10,000) and any new insurance. Some banks reimburse or include these costs on promotion.",
+    "breakEvenNote": "Break-even months = switching costs / monthly saving. Illustrative: THB 3 million outstanding over 25 years, rate cut from 8.08% to 5.08%. Instalment falls from about THB 23,314 to THB 17,678, a saving of THB 5,636 a month. Costs: 1% registration THB 30,000 + appraisal THB 2,800 + stamp duty THB 1,500 = THB 34,300, so break-even is about 6 months. If a 3% penalty (THB 90,000) also applies, about 22 months.",
+    "legalSubsidyCommon": true
+  },
+  "foreignBorrowers": {
+    "canBorrowLocally": "rarely",
+    "rules": "No Thai law bars a foreigner from taking a loan secured on a condominium unit they own, and the Bank of Thailand's LTV rules do not mention nationality. In practice, practitioner guides say Thai retail banks generally lend only to foreigners with a Thai work permit, Thai income and a long-term visa; others are declined. Offshore routes exist (UOB Thailand's international property loan and Bangkok Bank's Singapore branch, in SGD or USD) and one non-bank (MBK Guarantee) lends at higher rates. Developers' instalment plans fill much of the gap. Land and houses cannot be mortgaged by a foreigner because a foreigner cannot own the land.",
+    "maxLtv": 0.7,
+    "extraRequirements": [
+      "A condominium unit inside the building's 49% foreign quota (a quota letter from the juristic person)",
+      "Purchase money remitted from abroad in foreign currency; the bank issues a Foreign Exchange Transaction (FET) form for inward remittances of USD 50,000 or more (BOT practice per ThaiLawOnline)",
+      "Reported lender terms: LTV up to 70% with a Thai or Singapore work permit and 60% without, minimum loan about THB 2 million, borrower aged 21 to 65, term up to 30 years (practitioner guide; check with the lender)",
+      "No benefit from the 0.01% transfer and mortgage fee cut, which is for Thai individuals only",
+      "Do not use Thai nominee companies to hold land: the Interior Ministry circular of 25 August 2026 tightened enforcement"
+    ],
+    "source": { "title": "Mortgage (jamnong) - glossary", "publisher": "ThaiLawOnline", "url": "https://www.thailawonline.com/glossary/mortgage/", "date": "2026-10-19" },
+    "sources": [
+      { "title": "Mortgages for foreign buyers in Thailand", "publisher": "IRES Thailand", "url": "https://iresthailand.com/pattaya/mortgages-for-foreign-buyers/", "date": "2026-05-13" },
+      { "title": "FET form - glossary", "publisher": "ThaiLawOnline", "url": "https://www.thailawonline.com/glossary/fet-form/", "date": "2026-09-28" }
+    ]
+  },
+  "eligibility": [
+    {
+      "id": "th-foreigner-land",
+      "appliesWhen": { "propertyTypes": ["landed", "land"], "residency": ["foreigner"] },
+      "status": "not-allowed",
+      "title": "Foreigners cannot own land, or a house on land, in Thailand",
+      "plain": "Land Code section 86 lets a foreigner acquire land only under a treaty that grants the right, with the Interior Minister's permission, and no such treaty operates. A foreigner can instead own a condominium unit, or hold a registered lease of up to 30 years, a usufruct, a superficies right over a building or a sap ing sith right over the land. A Thai spouse can buy in her own name, but that is not foreign ownership.",
+      "basis": "law",
+      "source": { "title": "Foreigners Buying Land in Thailand", "publisher": "ThaiLawOnline", "url": "https://www.thailawonline.com/foreigners-buying-land-in-thailand/", "date": "2026-10-06" }
+    },
+    {
+      "id": "th-foreigner-investor-route",
+      "appliesWhen": { "propertyTypes": ["landed", "land"], "residency": ["foreigner"] },
+      "status": "approval-needed",
+      "title": "The THB 40 million investor route to land needs ministerial permission and is almost never granted",
+      "plain": "Land Code section 96 bis allows up to one rai (1,600 square metres) for a residence on an approved investment of at least THB 40 million kept for at least three years, in Bangkok, Pattaya City, a municipality or a residential zone, with the Minister of Interior's permission. A 2022 Cabinet draft to extend it to long-term-resident visa holders was never enacted.",
+      "basis": "law",
+      "source": { "title": "Foreigners Buying Land in Thailand", "publisher": "ThaiLawOnline", "url": "https://www.thailawonline.com/foreigners-buying-land-in-thailand/", "date": "2026-10-06" }
+    },
+    {
+      "id": "th-foreigner-nominee",
+      "appliesWhen": { "propertyTypes": ["landed", "land"], "residency": ["foreigner"] },
+      "status": "not-allowed",
+      "title": "Holding land through a Thai nominee or a foreign-controlled company is prohibited",
+      "plain": "A company counts as a foreigner for land if foreigners hold more than 49% of its registered capital or outnumber the Thai shareholders (Land Code section 97). A 51/49 company that holds land for a foreigner is a nominee arrangement carrying prison and fines under the Foreign Business Act. Department of Lands circulars from May 2026 and an Interior Ministry letter of 25 August 2026 tightened the checks.",
+      "basis": "law",
+      "source": { "title": "Foreigners Buying Land in Thailand", "publisher": "ThaiLawOnline", "url": "https://www.thailawonline.com/foreigners-buying-land-in-thailand/", "date": "2026-10-06" }
+    },
+    {
+      "id": "th-land-lease-30-years",
+      "appliesWhen": { "propertyTypes": ["landed", "land"], "residency": ["foreigner"] },
+      "status": "restricted",
+      "title": "A land lease cannot run longer than 30 years",
+      "plain": "Civil and Commercial Code section 540 limits a lease of immovable property to 30 years, and a sap ing sith right is also limited to 30 years. Proposals for 99-year terms were not law on 2 November 2026.",
+      "basis": "law",
+      "source": { "title": "Thailand Condo Foreign Ownership Quota", "publisher": "ThaiLawOnline", "url": "https://www.thailawonline.com/thailand-condo-foreign-ownership-quota/", "date": "2026-11-02" }
+    },
+    {
+      "id": "th-land-purchase-scrutiny",
+      "appliesWhen": { "propertyTypes": ["landed", "land"] },
+      "status": "conditions",
+      "title": "Land Offices question the source of money for large cash or high-value land purchases",
+      "plain": "A Department of Lands circular of 15 May 2026 sets two triggers for a closer look under Land Code section 74: a cash purchase of THB 2 million or more, or land whose government appraised value is THB 5 million or more. Officers may ask about the source of money, income and occupation, and refer cases that appear to benefit a foreigner to the Interior Minister. Transfers by inheritance to statutory heirs are excepted.",
+      "basis": "regulator-rule",
+      "source": { "title": "Foreigners Buying Land in Thailand", "publisher": "ThaiLawOnline", "url": "https://www.thailawonline.com/foreigners-buying-land-in-thailand/", "date": "2026-10-06" }
+    },
+    {
+      "id": "th-foreigner-condo-quota",
+      "appliesWhen": { "propertyTypes": ["apartment"], "residency": ["foreigner"] },
+      "status": "restricted",
+      "title": "Foreigners can own condominium units only within the building's 49% quota",
+      "plain": "Condominium Act section 19 bis caps units owned by foreigners at 49% of the combined floor area of the building, and the quota belongs to the building, not to the buyer. Ask the juristic person for the remaining quota in writing before paying. Proposals to raise the cap to 75% were not law on 2 November 2026.",
+      "basis": "law",
+      "source": { "title": "Thailand Condo Foreign Ownership Quota", "publisher": "ThaiLawOnline", "url": "https://www.thailawonline.com/thailand-condo-foreign-ownership-quota/", "date": "2026-11-02" }
+    },
+    {
+      "id": "th-foreigner-condo-funds",
+      "appliesWhen": { "propertyTypes": ["apartment"], "residency": ["foreigner"] },
+      "status": "conditions",
+      "title": "Foreign buyers must bring the purchase money in from abroad",
+      "plain": "Under Condominium Act section 19(5), a foreigner without permanent residence or investment-promotion entry must bring foreign currency into Thailand, or withdraw from a non-resident baht or foreign-currency account, in an amount at least equal to the price, and show the bank's Foreign Exchange Transaction (FET) form at the Land Office. Without it the unit cannot be registered under the foreign quota.",
+      "basis": "law",
+      "source": { "title": "Thailand Condo Foreign Ownership Quota", "publisher": "ThaiLawOnline", "url": "https://www.thailawonline.com/thailand-condo-foreign-ownership-quota/", "date": "2026-11-02" }
+    },
+    {
+      "id": "th-foreigner-bank-loan",
+      "appliesWhen": { "residency": ["foreigner"] },
+      "status": "restricted",
+      "title": "Thai banks rarely lend to foreign buyers",
+      "plain": "No Thai law found bars a foreigner from borrowing against a condominium they own, and the Bank of Thailand's loan-to-value rules do not mention nationality. In practice retail banks generally lend only to foreigners with a Thai work permit, Thai income and a long-term visa. A practitioner guide reports offshore loans (UOB Thailand's international property loan, Bangkok Bank's Singapore branch) and developer instalment plans as the usual alternatives; those terms were not confirmed on lender pages.",
+      "basis": "bank-practice",
+      "source": { "title": "Mortgages for foreign buyers in Thailand", "publisher": "IRES Thailand", "url": "https://iresthailand.com/pattaya/mortgages-for-foreign-buyers/", "date": "2026-05-13" }
+    },
+    {
+      "id": "th-fee-cut-thai-individuals",
+      "appliesWhen": { "residency": ["foreigner"] },
+      "status": "conditions",
+      "title": "The 0.01% transfer and mortgage fees are for Thai individuals only",
+      "plain": "The reduced Land Office fees to 30 June 2027 apply to Thai individuals buying a house, townhouse, shophouse, commercial building, land with a building or a condominium unit with price, official appraised value and mortgage each at or below THB 7 million. A foreigner pays 2% of the appraised value for the transfer and 1% of the loan for the mortgage.",
+      "basis": "government-scheme",
+      "source": { "title": "Thailand Extends Reduced Property Transfer and Mortgage Registration Fees", "publisher": "Tilleke & Gibbins", "url": "https://www.tilleke.com/insights/thailand-extends-reduced-property-transfer-and-mortgage-registration-fees/", "date": "2026-07-03" }
+    },
+    {
+      "id": "th-second-loan-ltv",
+      "appliesWhen": { "loanCount": { "min": 1 } },
+      "status": "conditions",
+      "title": "A second or later housing loan has a lower normal loan-to-value cap",
+      "plain": "The Bank of Thailand caps a second loan on a home under THB 10 million at 90% (80% if the first mortgage has been repaid for under 2 years) and a third or later loan at 70%; for homes of THB 10 million or more the caps are 80% and 70%. A temporary relaxation lifts them to 100% for loan contracts signed 1 July 2026 to 30 June 2027.",
+      "basis": "regulator-rule",
+      "source": { "title": "Notification of the Bank of Thailand No. FPG. 1/2563 (unofficial English translation)", "publisher": "Bank of Thailand", "url": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2563/EngPDF/25630013.pdf", "date": "2020-01-20" }
+    },
+    {
+      "id": "th-state-scheme-ghb",
+      "appliesWhen": { "loanAmount": { "max": 3000000 } },
+      "status": "conditions",
+      "title": "GHB 'Khon La Lang PLUS' is a state-bank scheme for loans up to THB 3 million",
+      "plain": "The Cabinet approved a THB 50 billion programme on 14 October 2026. GHB's project page shows, under normal income criteria, 2.60% in years 1 and 2, 3.40% in year 3 and 4.00% in years 4 and 5, then MRR minus 2.00% in years 6 and 7 and MRR minus 0.75% from year 8 for retail customers; the relaxed income and cost-of-living group starts at 2.80%. Up to THB 3 million per borrower per collateral for homes priced at THB 3 million or less, terms of 3 to 40 years, applications from 15 October 2026 to 30 December 2030 or until the envelope is used. The income and cost-of-living thresholds are not on the page, so ask GHB.",
+      "basis": "government-scheme",
+      "source": { "title": "โครงการสินเชื่อบ้านคนละหลัง PLUS (GHB project page, accessed 2026-11-24)", "publisher": "Government Housing Bank", "url": "https://www.ghbank.co.th/product-detail/one-home-per-person-plus-loan", "date": "2026-11-24" }
+    },
+    {
+      "id": "th-spouse-consent",
+      "appliesWhen": {},
+      "status": "conditions",
+      "title": "A married owner needs the spouse's agreement to sell or mortgage marital property",
+      "plain": "Civil and Commercial Code section 1476 requires both spouses to act or consent when marital immovable property is sold or mortgaged, so expect the spouse to sign or consent in writing to the loan and mortgage documents for such a property.",
+      "basis": "law",
+      "source": { "title": "Transferring property in Thailand", "publisher": "ThaiLawOnline", "url": "https://www.thailawonline.com/transferring-property-in-thailand/", "date": "2026-11-02" }
+    }
+  ],
+  "schemes": [
+    {
+      "id": "ghb-khon-la-lang-plus",
+      "name": "GHB 'Khon La Lang PLUS' housing loan (สินเชื่อบ้านคนละหลัง PLUS)",
+      "plain": "A THB 50 billion state-bank programme approved by the Cabinet on 14 October 2026 to help low- and middle-income people buy a home with a low rate for two years.",
+      "forWhom": "Mainly low- and middle-income people buying a home with a loan of up to THB 3 million per borrower per collateral",
+      "terms": "Normal income criteria: 2.60% in years 1 and 2, 3.40% in year 3, 4.00% in years 4 and 5, MRR minus 2.00% in years 6 and 7, then MRR minus 0.75% for retail customers (MRR minus 1.00% for welfare customers) from year 8. Relaxed income and cost-of-living criteria: 2.80%, 3.50% and 4.00% in the first three steps, then the same floating margins. Published EIR on THB 1 million over 20 years: 4.145% (normal, retail) and 4.199% (relaxed, retail). Price per unit and loan at most THB 3 million; term 3 to 40 years, age plus term at most 70; applications 15 Oct 2026 to 30 Dec 2030 or until the envelope is used. The income and cost-of-living thresholds are not on the page.",
+      "agency": "Government Housing Bank, with the Ministry of Finance",
+      "source": { "title": "โครงการสินเชื่อบ้านคนละหลัง PLUS (GHB project page, accessed 2026-11-24)", "publisher": "Government Housing Bank", "url": "https://www.ghbank.co.th/product-detail/one-home-per-person-plus-loan", "date": "2026-11-24" }
+    },
+    {
+      "id": "ghb-second-hand-npa-loan",
+      "name": "GHB second-hand (NPA) home loan",
+      "plain": "A loan for buying homes that GHB itself holds for sale, with 0% interest for up to two years.",
+      "forWhom": "Buyers of GHB's foreclosed or acquired properties (more than 10,000 listings reported)",
+      "terms": "0% for up to 2 years; year 3 at MRR minus 3.00%; years 4 and 5 at MRR minus 2.00%; then MRR minus 0.50% (retail) or MRR minus 1.00% (welfare customers); term up to 40 years; includes renovation and extension costs",
+      "agency": "Government Housing Bank",
+      "source": { "title": "GHB press release: second-hand home loan with 0% for up to 2 years", "publisher": "Government Housing Bank", "url": "https://www.ghbank.co.th/news/detail/public-relations/press-23-06-2026", "date": "2026-06-23" }
+    },
+    {
+      "id": "gsb-home-loan-2026q4",
+      "name": "GSB home loan promotion, 16 Oct 2026 to 31 Jan 2027",
+      "plain": "A fixed-structure 3-year home loan with an optional low-instalment pattern and fee support for larger loans.",
+      "forWhom": "Individuals aged 20 or over with regular income or self-employed income of THB 30,000 or more, plus professional and agency-MOU groups",
+      "terms": "Rates as in the product list; appraisal-fee support up to THB 5,000 (loan of THB 3 million or more); mortgage-registration support up to THB 200,000 (loan of THB 7 million or more); low-instalment option THB 2,900, 3,900 and 4,900 per million per month in years 1 to 3; approval and legal contract by 28 Feb 2027",
+      "agency": "Government Savings Bank",
+      "source": { "title": "ซื้อบ้านตรงใจ ดอกเบี้ยต่ำได้ใจ ด้วยสินเชื่อเคหะ (GSB home loan promotion)", "publisher": "Government Savings Bank", "url": "https://www.gsb.or.th/promotions/homeloan-q4-69/", "date": "2026-10-16" }
+    },
+    {
+      "id": "reduced-transfer-and-mortgage-fees",
+      "name": "Reduced Land Office transfer and mortgage registration fees",
+      "plain": "A temporary cut of the two largest government fees on a home purchase from 2% and 1% to 0.01% each.",
+      "forWhom": "Thai individuals buying a house, townhouse, shophouse, commercial building, land with a building or a registered condominium unit where the price, the official appraised value and the mortgage are each THB 7 million or less",
+      "terms": "Transfer fee 0.01% of the official appraised value; mortgage fee 0.01% of the mortgage amount, only if the mortgage is registered at the same time as the sale; in force 1 July 2026 to 30 June 2027; foreigners and companies pay the standard rates",
+      "agency": "Ministry of Interior (Department of Lands)",
+      "source": { "title": "Thailand Extends Reduced Property Transfer and Mortgage Registration Fees", "publisher": "Tilleke & Gibbins", "url": "https://www.tilleke.com/insights/thailand-extends-reduced-property-transfer-and-mortgage-registration-fees/", "date": "2026-07-03" }
+    },
+    {
+      "id": "bot-ltv-relaxation",
+      "name": "Bank of Thailand temporary LTV relaxation",
+      "plain": "A central-bank relaxation that lets lenders go up to 100% of the collateral value on second and later loans under THB 10 million and on any loan of THB 10 million or more.",
+      "forWhom": "Housing borrowers whose loan contract is signed between 1 July 2026 and 30 June 2027",
+      "terms": "LTV cap 100% in all categories; normal caps 90%, 80% and 70% return for contracts signed after 30 June 2027 unless extended; lenders still test repayment ability",
+      "agency": "Bank of Thailand (Financial Institutions Policy Committee)",
+      "source": { "title": "BOT news 19/2569: BOT extends the LTV relaxation by one year to 30 June 2027 (Thai)", "publisher": "Bank of Thailand", "url": "https://www.bot.or.th/th/news-and-media/news/news-20260514.html", "date": "2026-05-14" }
+    },
+    {
+      "id": "mortgage-interest-deduction",
+      "name": "Personal income tax allowance for home mortgage interest",
+      "plain": "A tax deduction for the interest you pay on a home loan, up to THB 100,000 a year.",
+      "forWhom": "Individual taxpayers paying home mortgage interest (conditions not listed on the page read)",
+      "terms": "Amount actually paid, up to THB 100,000 a year, deducted from taxable income",
+      "agency": "Revenue Department",
+      "source": { "title": "Personal Income Tax (PIT)", "publisher": "Revenue Department of Thailand", "url": "https://www.rd.go.th/english/6045.html", "date": "undated" }
+    }
+  ],
+  "lenders": [
+    {
+      "name": "Government Housing Bank (GHB, ธนาคารอาคารสงเคราะห์)",
+      "type": "state-bank",
+      "note": "State bank that specialises in housing finance. Offers home loans of 3 to 40 years, the 'Khon La Lang PLUS' scheme, a second-hand NPA property loan and its own property-listing apps. MRR 6.145% from 4 March 2026.",
+      "source": { "title": "สินเชื่อเพื่อที่อยู่อาศัย ปี 2569 (GHB home loan 2026), Wayback snapshot of 2026-10-20", "publisher": "Government Housing Bank", "url": "https://web.archive.org/web/20261020184234/https://www.ghbank.co.th/product-detail/home-loan-2569-q1", "date": "2026-10-20" }
+    },
+    {
+      "name": "Government Savings Bank (GSB, ธนาคารออมสิน)",
+      "type": "state-bank",
+      "note": "State bank with a stepped fixed 3-year home loan (สินเชื่อเคหะ), a low-instalment option and fee support for larger loans. MRR 6.045% from 2 March 2026.",
+      "source": { "title": "ซื้อบ้านตรงใจ ดอกเบี้ยต่ำได้ใจ ด้วยสินเชื่อเคหะ (GSB home loan promotion)", "publisher": "Government Savings Bank", "url": "https://www.gsb.or.th/promotions/homeloan-q4-69/", "date": "2026-10-16" }
+    },
+    {
+      "name": "Krungthai Bank (กรุงไทย)",
+      "type": "bank",
+      "note": "Large commercial bank, treated in the market as state-linked; ownership and product terms were not verified because its site was behind bot protection. MRR 6.845% on 30 Oct 2026 (Bank of Thailand data).",
+      "source": { "title": "อัตราดอกเบี้ยเงินกู้ของธนาคารพาณิชย์ ประจำวันที่ 30 ตุลาคม 2569 (Bank of Thailand data)", "publisher": "InfoQuest", "url": "https://www.infoquest.co.th/2026/671766", "date": "2026-10-30" }
+    },
+    {
+      "name": "Kasikornbank (KBank, กสิกรไทย)",
+      "type": "bank",
+      "note": "Prices home loans by income tier: a 1.99% first-year rate for the highest tier against 4.99% for general customers in the October 2026 campaign. Standard maximum LTV 90%, up to 100% in the campaign tiers; term up to 30 years. MRR 6.58%.",
+      "source": { "title": "สินเชื่อบ้าน เพื่อกู้ซื้อบ้านใหม่ บ้านมือสอง คอนโด (KBank home loan page), Wayback snapshot of 2026-10-20", "publisher": "Kasikornbank", "url": "https://web.archive.org/web/20261020151645/https://www.kasikornbank.com/th/personal/loan/homeloan/pages/home.aspx", "date": "2026-10-20" }
+    },
+    {
+      "name": "Siam Commercial Bank (SCB, ไทยพาณิชย์)",
+      "type": "bank",
+      "note": "Large commercial bank. Its product pages could not be read (HTTP 403); only its MRR of 6.575% on 30 Oct 2026 (Bank of Thailand data) is used.",
+      "source": { "title": "อัตราดอกเบี้ยเงินกู้ของธนาคารพาณิชย์ ประจำวันที่ 30 ตุลาคม 2569 (Bank of Thailand data)", "publisher": "InfoQuest", "url": "https://www.infoquest.co.th/2026/671766", "date": "2026-10-30" }
+    },
+    {
+      "name": "Bangkok Bank (BBL, กรุงเทพ)",
+      "type": "bank",
+      "note": "Large commercial bank with the lowest MRR in the Bank of Thailand's table (6.50%). Its Singapore branch is one of the reported offshore routes for foreign buyers of Thai condominiums (practitioner guide, not confirmed from the bank).",
+      "source": { "title": "อัตราดอกเบี้ยเงินกู้ของธนาคารพาณิชย์ ประจำวันที่ 30 ตุลาคม 2569 (Bank of Thailand data)", "publisher": "InfoQuest", "url": "https://www.infoquest.co.th/2026/671766", "date": "2026-10-30" }
+    },
+    {
+      "name": "Krungsri (Bank of Ayudhya, กรุงศรีอยุธยา)",
+      "type": "bank",
+      "note": "Large commercial bank. Product terms were not read; MRR 6.67% on 30 Oct 2026 (Bank of Thailand data).",
+      "source": { "title": "อัตราดอกเบี้ยเงินกู้ของธนาคารพาณิชย์ ประจำวันที่ 30 ตุลาคม 2569 (Bank of Thailand data)", "publisher": "InfoQuest", "url": "https://www.infoquest.co.th/2026/671766", "date": "2026-10-30" }
+    },
+    {
+      "name": "TMBThanachart Bank (ttb, ทหารไทยธนชาต)",
+      "type": "bank",
+      "note": "Offers a developer-linked home loan at 3.10% for 3 years with free appraisal and fire insurance on conditions; term up to 35 years. MRR 7.105%, among the higher large-bank rates.",
+      "source": { "title": "New home - pre-owned home loan", "publisher": "TMBThanachart Bank (ttb)", "url": "https://www.ttbbank.com/en/personal/loans/home-loan/home-loan", "date": "2026-10-26" }
+    },
+    {
+      "name": "LH Bank (แลนด์ แอนด์ เฮ้าส์)",
+      "type": "bank",
+      "note": "Publishes consumer explainers on DSR (40% to 50% rule of thumb), refinancing within 3 years (2% to 3% penalty) and loan stamp duty. MRR 8.18% on 30 Oct 2026, the highest of the home-loan banks listed.",
+      "source": { "title": "รีไฟแนนซ์บ้านก่อน 3 ปี ได้ไหม? ต้องเตรียมอะไรบ้าง? (LH Bank article)", "publisher": "LH Bank", "url": "https://www.lhbank.co.th/th/personal/loan-contents/2025/16/home-refinance-before-3-years/", "date": "2025" }
+    },
+    {
+      "name": "UOB Thailand (international property loan for non-residents)",
+      "type": "bank",
+      "note": "Reported by practitioner guides as the most active lender to non-resident foreigners buying Thai condominiums, in SGD or USD, LTV up to 70% with a work permit and 60% without; the bank's own page was not read.",
+      "source": { "title": "Mortgages for foreign buyers in Thailand", "publisher": "IRES Thailand", "url": "https://iresthailand.com/pattaya/mortgages-for-foreign-buyers/", "date": "2026-05-13" }
+    },
+    {
+      "name": "MBK Guarantee (non-bank financier)",
+      "type": "finance-company",
+      "note": "Reported as a fallback for foreigners that banks decline: LTV up to 50%, fixed rate from about 12%, term 1 to 10 years, with a 2% commitment fee. Practitioner guide only; terms not verified.",
+      "source": { "title": "Mortgages for foreign buyers in Thailand", "publisher": "IRES Thailand", "url": "https://iresthailand.com/pattaya/mortgages-for-foreign-buyers/", "date": "2026-05-13" }
+    },
+    {
+      "name": "Property developers' instalment plans (down-payment schedules)",
+      "type": "developer-financing",
+      "note": "Developers collect a reservation fee, then a down payment in monthly instalments during construction, with the bank loan arranged near completion. The reservation stage is controlled by the OCPB notification effective 31 January 2025.",
+      "source": { "title": "Thailand Specifies Form of Reservation Contract for Sale of Condo Units", "publisher": "Tilleke & Gibbins", "url": "https://www.tilleke.com/insights/thailand-specifies-form-of-reservation-contract-for-sale-of-condo-units/", "date": "2024-10-15" }
+    }
+  ],
+  "bureaus": [
+    {
+      "name": "National Credit Bureau (NCB, บริษัท ข้อมูลเครดิตแห่งชาติ จำกัด)",
+      "role": "Thailand's credit bureau. Banks and other members submit repayment data and lenders check it before approving a loan, and for counting how many housing loans a borrower already has.",
+      "consumerRights": "Under the Credit Information Business Act B.E. 2545 you may know what data NCB holds, inspect it, ask for correction, dispute it and appeal to the Credit Information Protection Committee (section 25). When a lender refuses credit or raises its price because of your credit data it must give the reasons and the data source in writing, and you can check the data free of charge if you ask within 30 days (section 28). NCB asks the data-sending lender to verify a disputed item and reports back within 30 days. The Bank of Thailand governor said on 29 October 2026 that the Credit Information Protection Committee had approved two free checks a year, with rules expected in December 2026; as of 24 November 2026 this was not in force. A report costs about THB 150 through an app (THB 200 with the credit score at GSB's MyMo); a free summary is available through the government's Tang Rat app but it is not a full report.",
+      "url": "https://www.ncb.co.th/"
+    }
+  ],
+  "regulators": [
+    { "name": "Bank of Thailand (BOT, ธนาคารแห่งประเทศไทย)", "role": "Central bank and supervisor of banks. Sets the LTV rules, market-conduct and responsible-lending rules, runs the Financial Consumer Protection Center and an official home-loan comparison tool.", "url": "https://www.bot.or.th/" },
+    { "name": "Department of Lands (กรมที่ดิน)", "role": "Registers sales and mortgages at Land Offices and collects the transfer and mortgage registration fees.", "url": "https://www.dol.go.th/" },
+    { "name": "Revenue Department (กรมสรรพากร)", "role": "Sets stamp duty on loan agreements and sales, specific business tax and personal income tax on property sales.", "url": "https://www.rd.go.th/" },
+    { "name": "Office of the Consumer Protection Board (OCPB, สำนักงานคณะกรรมการคุ้มครองผู้บริโภค, สคบ.)", "role": "Controls developers' consumer contracts, including the standard condominium reservation contract.", "url": "https://www.ocpb.go.th/" },
+    { "name": "Office of Insurance Commission (OIC, สำนักงานคณะกรรมการกำกับและส่งเสริมการประกอบธุรกิจประกันภัย, คปภ.)", "role": "Regulates insurers and insurance brokers, which matters for MRTA and fire cover sold with a loan.", "url": "https://www.oic.or.th/" },
+    { "name": "Personal Data Protection Committee (PDPC)", "role": "Enforces the Personal Data Protection Act B.E. 2562; its site could not be opened during this research.", "url": "https://www.pdpc.or.th/" }
+  ],
+  "complaints": [
+    { "body": "Bank of Thailand Financial Consumer Protection Center (ศูนย์คุ้มครองผู้ใช้บริการทางการเงิน, ศคง., phone 1213)", "scope": "Complaints about banks and other regulated lenders after the lender's own complaint channel has failed or not replied; also scam reports and debt-help requests", "url": "https://services.bot.or.th/cpm" },
+    { "body": "Office of the Consumer Protection Board (สคบ.)", "scope": "Developer contracts and reservation or sale terms; not for bank lending conduct", "url": "https://www.ocpb.go.th/" },
+    { "body": "National Credit Bureau (NCB)", "scope": "Disputes over credit-report data and correction requests", "url": "https://www.ncb.co.th/" },
+    { "body": "Fiscal Policy Office informal-finance reporting centre (phone 1359)", "scope": "Unlicensed lenders and unlawful debt collection under the Debt Collection Act B.E. 2558", "url": "https://1359.go.th" },
+    { "body": "Office of Insurance Commission (คปภ.)", "scope": "Complaints about insurance sold with a loan, such as MRTA", "url": "https://www.oic.or.th/" }
+  ],
+  "calculatorNotes": [
+    "LTV tiers show the current caps. The 100% relaxation applies to loan contracts signed 1 July 2026 to 30 June 2027 (BOT news 19/2569). Warn when the expected signing date is later, and show the normal cap in reducedLtv: 90% / 80% / 70% by contract number for homes of THB 10 million or more, and 90% (first mortgage paid 2 years or more) or 80% (under 2 years) for a second loan under THB 10 million; third and later loans 70% (BOT Notification FPG. 1/2563).",
+    "Contract number counts every housing loan contract the borrower holds, including as co-borrower, and each co-borrower has their own count. loanCount in the selectors is the number of housing loans already held, so a first loan is 0. The 2-year test on the first mortgage cannot be encoded; ask the user.",
+    "The BOT loan is measured against the purchase price (renovation and other costs excluded). For refinancing the cap is the higher of the outstanding balance and the table LTV on the appraised value, and for building on your own debt-free land the cap is 100% of the appraised land plus the estimated construction cost. These cases are not expressible in the selectors.",
+    "On a first loan under THB 10 million a top-up of up to 10% of the collateral value may be added; loans to pay MRTA or non-life insurance premiums are excluded from the LTV count, which is how banks finance the premium above 100%.",
+    "Lenders set their own, lower caps (KBank general tier 90%) and tier prices by income (KBank 1.99% to 4.99% first-year rates). Show the lender cap, not the BOT cap, when a lender is chosen.",
+    "There is no regulatory DSR. Use 0.40 as a cautious planning limit and show 0.50 as the upper end of the 40% to 50% bank rule of thumb. Count all monthly debt payments. Stress rates are not published; test the instalment at the post-promotion floating rate as well as the promotional rate.",
+    "Floating phases are MRR plus or minus a margin. The validator rejects negative spreads, so MRR-minus products carry the resolved rate in 'rate' with benchmark 'bank-board-rate' and the true margin in marginVsBenchmark and marginBenchmark. Positive-margin products (KBank general tier) use a real benchmark id and spread.",
+    "Do not recompute a lender's published EIR. In a check at the page's stated MRR, an annuity IRR came out about 0.1 to 0.4 point above the published EIR for five products (for example KBank top tier: about 4.47% nominal against 4.34% published). Store the lender's EIR and its stated assumptions (loan size, 20 years) and label them as lender-published.",
+    "GSB's low-instalment option (THB 2,900 / 3,900 / 4,900 per million in years 1 to 3) is not an annuity; model it as a separate repayment path if offered.",
+    "Transfer fee base is the official appraised value, not the price. The 0.01% transfer and mortgage fee applies only if the price, the appraised value and the mortgage are each THB 7 million or less, the buyer is a Thai individual, the property is a house, townhouse, shophouse, commercial building, land with such a building or a registered condominium unit, and the mortgage is registered with the sale; it ends on 30 June 2027. If any figure is above THB 7 million the standard 2% and 1% apply to the whole transaction. Refinancing mortgages pay 1% (cap THB 200,000).",
+    "Who pays the transfer fee is set by the sale contract (default: shared equally under Civil and Commercial Code section 457). Developers often make the buyer pay all of it, or offer a free transfer fee; ask the user.",
+    "Specific business tax (3.3%) and sale stamp duty (0.5%) are alternatives and are paid by the seller; the individual seller's withholding tax is computed by the Land Office and is shown only as an upper bound.",
+    "Foreign buyers: no 0.01% fee, FET form needed for the remitted funds, unit must fit the 49% building quota; Thai bank loans are rare, so default the calculator to cash or developer instalments and show offshore-loan terms as unverified practitioner data.",
+    "Dates: store an end date for every temporary measure (LTV relaxation 30 Jun 2027; fee cut 30 Jun 2027; GSB promotion 31 Jan 2027; KBank campaign 31 Dec 2026 and registration by 31 Jan 2027; GHB 2026 product 30 Dec 2026; GHB 73rd-year 'Beyond' loan applications to 30 Dec 2026 with approval and signing by 29 Jan 2027; GHB 'Khon La Lang PLUS' 30 Dec 2030 or until the THB 50 billion is used). The GHB 'Khon La Lang PLUS' product applies only to homes priced at THB 3 million or less.",
+    "Tenure: the state-bank rule (lenderTypes state-bank) is listed first and gives GHB's 40-year maximum to both GHB and GSB products. GSB's own maximum term was not on the page read, so confirm it. Commercial-bank products fall to the general rule (30 years, 35 at ttb). Age plus term must not exceed 70 in every case.",
+    "Product eligibility: the GHB second-hand (NPA) loan is offered only on resale homes (appliesWhen resale); the ttb developer-linked loan only on new and off-plan homes. KBank's top and middle income tiers depend on income, which the selectors cannot express: ask the user for income before showing the 1.99% or 2.25% first-year rate.",
+    "Eligibility: a foreign buyer of landed property or land gets a not-allowed banner (Land Code section 86); a foreign buyer of a condominium unit gets the 49% building-quota and funds-from-abroad notes. Leases up to 30 years, usufruct, superficies and sap ing sith are the lawful alternatives and are not loan products. Proposals for a 75% quota and 99-year rights are not law and must not be modelled.",
+    "No charge is modelled with kind deposit: the reservation fee and developer down-payment instalments are part of the price, and typical reservation amounts were not found."
+  ],
+  "knownGaps": [
+    "Debt-service ratio: no statutory cap and no published stress rate found; bank DSR figures come from one lender's explainer (LH Bank, 2025). Income haircuts for bonuses, rental income and income earned abroad were not found.",
+    "Whether the affordability criteria in the Bank of Thailand's Responsible Lending notification (31 January 2025) apply to mortgages was not confirmed: the BOT text was not read, only a law-firm summary.",
+    "SCB, Krungsri, Bangkok Bank and Krungthai product pages were not read (HTTP 403, bot protection or dynamic pages). Their MRRs come from the Bank of Thailand rate list as published by InfoQuest. KBank was read through a Wayback snapshot of 20 Oct 2026 and ttb through a search-engine extract of a dynamic page.",
+    "Lock-in and prepayment terms for GHB, KBank and ttb were not on the pages read; only GSB (3.00% within 3 years) and a general LH Bank statement (2% to 3%) are sourced.",
+    "Bank loan-processing or administration fee amounts were not found, so no such charge is modelled. Typical reservation-fee amounts were not found.",
+    "MRTA premiums: only a practitioner range (THB 75,000 to over THB 420,000 for 30 years); insurer rate tables were not found. The rule that a bank cannot make MRTA a condition of approval is reported by practitioner sources, and the BOT text was not read.",
+    "Fire-insurance cost is one bank's approximation of THB 1,000 a year per THB 1 million of price.",
+    "Foreign-borrower terms (UOB, Bangkok Bank Singapore, MBK Guarantee) come from practitioner guides and were not confirmed on lender pages.",
+    "The 'Khon La Lang PLUS' scheme: GHB's project page gives the full rate ladder and EIR, but not the income and cost-of-living thresholds of the relaxed group or the fee amounts. The 0.73% 'Beyond' refinance offer is promotional; its rates after month 3 depend on qualifying life insurance.",
+    "The Bank of Thailand's draft rules for two free NCB credit checks a year were not read: the consultation listing on the government's law portal blocked automated access. Start date, channels, and whether the free report is the full report or a summary are unconfirmed, as is the fee by channel (THB 100 at a service centre and THB 150 by registered mail were reported by one magazine).",
+    "The Treasury Department's official appraised-value tables are not included, so transfer-fee examples use assumed appraised values. The Department of Lands and the Treasury Department run a self-service appraised-value lookup (assessprice.treasury.go.th), but it loads dynamically and was not read.",
+    "Published EIRs could not be reproduced with a standard annuity IRR at the stated MRR; lenders do not state their EIR convention on the pages read.",
+    "The Bank of Thailand's real-estate credit statistics cover commercial banks only; GHB and GSB volumes and market shares were not read.",
+    "The Personal Data Protection Committee website could not be opened; PDPA points rely on law-firm summaries.",
+    "GSB's maximum home-loan term was not on the page read; the state-bank tenure rule uses GHB's 40 years for both state banks.",
+    "Whether a housing loan that has been fully repaid still counts toward the Bank of Thailand's contract number is not stated in the notification text read; banks must count contracts from reliable sources without naming them.",
+    "The eligibility entries for foreign buyers rest on law-firm and practitioner summaries (ThaiLawOnline, Tilleke, an agency guide) and not on the statutes' official Thai text, except the Condominium Act sections quoted on the ThaiLawOnline quota page."
+  ]
+}

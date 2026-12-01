@@ -1,0 +1,24 @@
+{
+  "name": "propertyguru-oracle",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PropertyGuru Oracle - static case-study knowledge site (content in markdown/JSON, built with build.mjs)",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node tools/check.mjs",
+    "serve": "node tools/serve.mjs",
+    "test": "node --test tests/lending-engine.test.mjs",
+    "check:lending": "node tools/check-lending.mjs",
+    "check:acronyms": "node tools/check-acronyms.mjs",
+    "check:updates": "node tools/check-updates.mjs",
+    "check:ia": "node tools/check-ia-evidence.mjs && node tools/check-ia-map.mjs data/ia-map/*.json && node tools/check-proto.mjs",
+    "export:infographics": "node tools/export-infographics.mjs",
+    "video": "node tools/make-video.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.0",
+    "marked": "^18.1.2",
+    "playwright-core": "^1.64.1"
+  }
+}

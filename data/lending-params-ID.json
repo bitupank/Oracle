@@ -1,0 +1,1292 @@
+{
+  "country": "ID",
+  "asOf": "2026-11",
+  "currency": "IDR",
+  "currencySymbol": "Rp",
+  "headline": "Most Indonesian home buyers use a bank mortgage (KPR, kredit pemilikan rumah) or pay a developer in instalments; about 71% of primary-market home purchases in Q3 2026 used KPR. Bank Indonesia allows a loan-to-value ratio of up to 100% for qualifying banks until 31 December 2027 (extended on 21 October 2026), so in practice each bank's own credit policy (income, age, SLIK credit record, collateral) and the state-subsidised FLPP scheme (5% fixed rate, home-price caps of Rp166-240 million) decide who gets a loan.",
+  "localTerms": {
+    "mortgage": "KPR (Kredit Pemilikan Rumah)",
+    "apartment loan": "KPA (Kredit Pemilikan Apartemen)",
+    "down payment": "uang muka / DP",
+    "loan approval letter": "SP3K (Surat Penegasan Persetujuan Penyediaan Kredit)",
+    "credit agreement": "akad kredit",
+    "binding sale agreement": "PPJB (Perjanjian Pengikatan Jual Beli)",
+    "sale deed": "AJB (Akta Jual Beli), made before a PPAT",
+    "security right over the property": "Hak Tanggungan (registered by an APHT deed)",
+    "release of the security right": "roya",
+    "credit record": "SLIK (iDeb report)",
+    "subsidised mortgage": "KPR subsidi / FLPP",
+    "sharia mortgage": "KPR syariah (murabahah, musyarakah mutanaqishah, ijarah muntahiyah bittamlik)",
+    "loan take-over": "take over KPR"
+  },
+  "repayment": {
+    "defaultMethod": "annuity",
+    "methodsOffered": ["annuity"],
+    "interestCalc": "Banks quote an annual 'efektif' rate on the reducing balance and the monthly instalment is a standard annuity. The government's FLPP simulator example reported by Bisnis (Rp164.34 million, 5%, 20 years) gives about Rp1.08 million a month, which matches an annuity with a monthly rate equal to the annual rate divided by 12.",
+    "dayCount": "Not published by the banks read; published examples reproduce annual rate / 12 per month",
+    "paymentFrequency": "monthly",
+    "note": "Conventional KPR usually has a promotional period (1 to 5 years fixed, or stepped 'berjenjang' rates) and then floats; BCA reviews its floating rate every 6 months and charges 0.2% per day on an overdue instalment. Sharia financing (murabahah, IMBT, MMQ) is priced as a margin or ujrah; compare it with conventional loans through an equivalent rate."
+  },
+  "affordability": {
+    "incomeDefinition": "Monthly income after deductions, as shown on payslips and 3 months of bank statements for employees (Mandiri also accepts joint income of spouses), or business documents and at least 2 years of track record for professionals and the self-employed (Mandiri). There is no statutory income-recognition table; each bank applies its own haircuts, which are not published.",
+    "rules": [
+      {
+        "id": "bank-dsr-upper",
+        "name": "Bank debt-service limit, upper end of the typical range (lender practice)",
+        "plain": "Banks usually keep all monthly loan instalments, including the new KPR, at or below about 30-40% of monthly income. This is lender policy, not a law.",
+        "basis": "bank-practice",
+        "includesOtherDebts": true,
+        "limit": 0.4,
+        "stressRate": null,
+        "typicalStressRate": null,
+        "numerator": "all monthly debt instalments including the new KPR (other KPR/KPA, vehicle loans, credit cards, personal loans)",
+        "denominator": "monthly income recognised by the bank (net of deductions)",
+        "incomeRecognition": {
+          "fixed": 1.0,
+          "note": "Bank-specific haircuts for bonuses, commission, rental and self-employed income are not published. Employees show 3 months of payslips and statements; professionals and the self-employed show a 2-year track record (Mandiri)."
+        },
+        "debtsCounted": ["other KPR or KPA loans", "vehicle loans", "credit card bills", "personal loans and any other instalment visible in the SLIK credit report"],
+        "source": {
+          "title": "Perhatian! SLIK tak jadi satu-satunya faktor penilaian KPR bank",
+          "publisher": "Bisnis.com",
+          "url": "https://finansial.bisnis.com/read/20250626/55/1888474/perhatian-slik-tak-jadi-satu-satunya-faktor-penilaian-kpr-bank",
+          "date": "2025-06-26"
+        },
+        "note": "Range 30-40% as stated by a Permata Bank economist (Bisnis, June 2025) and by Kontan citing Bank BTN's own guidance (April 2026). Individual banks may be stricter. No BI or OJK debt-service-ratio cap for KPR was found."
+      },
+      {
+        "id": "planning-30",
+        "name": "Planning guideline: instalments at or below 30% of income",
+        "plain": "The lower end of the range banks quote: keep home-loan and all other instalments within 30% of monthly income. It is guidance, not a rule; the calculator applies the stricter of this and the bank limit above, so its maximum is the cautious figure.",
+        "basis": "bank-practice",
+        "includesOtherDebts": true,
+        "limit": 0.3,
+        "stressRate": null,
+        "typicalStressRate": null,
+        "numerator": "monthly KPR instalment plus other debt instalments",
+        "denominator": "monthly income",
+        "incomeRecognition": {
+          "fixed": 1.0,
+          "note": "Use the lowest realistic monthly income if income is irregular."
+        },
+        "debtsCounted": ["new KPR instalment", "all other debt instalments"],
+        "source": {
+          "title": "Cara hitung cicilan KPR yang aman, simak simulasi bunga dan syaratnya (Bank BTN guidance: instalments 30% to 40% of net monthly income)",
+          "publisher": "Kontan",
+          "url": "https://personalfinance.kontan.co.id/news/cara-hitung-cicilan-kpr-yang-aman-simak-simulasi-bunga-dan-syaratnya",
+          "date": "2026-04-04"
+        },
+        "note": "Planning guide for the calculator's 'comfortable' result; the bank's own limit (up to about 40%) decides approval. Kontan's own example (net income Rp15m, safe instalment Rp4.5m to Rp5.25m) is 30% to 35%."
+      }
+    ]
+  },
+  "ltv": {
+    "basis": "valuation (Bank Indonesia measures the loan, or the financing for sharia banks, against the appraised collateral value; the lower of price and appraisal is the prudent basis, which is bank practice and not verified)",
+    "tiers": [
+      {
+        "id": "flpp-subsidised",
+        "label": "KPR subsidi (FLPP): first home, subsidised landed house or apartment",
+        "basis": "government-scheme",
+        "appliesWhen": { "propertyTypes": ["public"], "residency": ["citizen"], "firstHome": true },
+        "maxLtv": 0.99,
+        "minCash": 0.01,
+        "conditions": "Down payment from 1%. Landed-house price caps: Rp166m Java and Sumatra; Rp173m Sulawesi, Riau Islands, Bangka Belitung, Mentawai; Rp182m Kalimantan; Rp185m Jakarta, Bali, NTB, NTT, Maluku, North Maluku and listed areas; Rp240m Papua (Kepmen PKP 1722/KPTS/M/2026, unchanged from the 2023 caps). Floor area 21-36 m2 on a 60-200 m2 plot. Monthly income caps by zone (Permen PKP 5/2025): single Rp8.5m-12m, married Rp10m-14m. Down-payment aid (SBUM) Rp4m, Rp10m in Papua.",
+        "source": {
+          "title": "Sah, KPR 40 Tahun Rumah Subsidi Prabowo Resmi Berlaku (quotes Kepmen PKP 1722/KPTS/M/2026)",
+          "publisher": "Kompas.com",
+          "url": "https://www.kompas.com/properti/read/2026/08/13/113436521/sah-kpr-40-tahun-rumah-subsidi-prabowo-resmi-berlaku",
+          "date": "2026-08-13"
+        },
+        "note": "Down payment 'from 1%' is stated by Bisnis (20 Oct 2026) and Kompas (4 Jan 2026). Apartment (rusun) price caps and size rules were not found."
+      },
+      {
+        "id": "bi-ceiling-qualifying-banks",
+        "label": "Any home, banks that meet BI's NPL/NPF test: first and later facilities",
+        "basis": "regulator-rule",
+        "appliesWhen": {},
+        "maxLtv": 1.0,
+        "minCash": 0,
+        "conditions": "Bank Indonesia's ceiling is 100% for landed houses, apartments (rumah susun) and shophouses of every size, including green property, for banks that meet the NPL/NPF test (under the 2019 BI rule: gross NPL/NPF below 5% for the whole book and for property credit). In force 1 Jan 2026 to 31 Dec 2026 (PADG 30/2025) and extended by BI's decision of 21 Oct 2026 to 31 Dec 2027 (press release 28/233/DKom; the implementing regulation was not found); the same table applied in 2024 (PADG 19/2023) and 2025 (PADG 19/2024). This is a ceiling for the bank, not an entitlement: lenders set their own down payment (Mandiri advertises 'from 0%'), and BI's structure prohibits lending the down payment itself.",
+        "source": {
+          "title": "BI-Rate Held at 5.75%: Strengthening Stability, Supporting Economic Growth (press release No. 28/233/DKom, item extending the 100% LTV/FTV ceiling to 31 Dec 2027)",
+          "publisher": "Bank Indonesia",
+          "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2823326.aspx",
+          "date": "2026-10-21"
+        },
+        "note": "BI decided on 21 Oct 2026 to extend the 100% ceiling for qualifying banks to 31 Dec 2027. Its press release does not restate the 95% and 90% tiers for other banks or the NPL threshold, and the implementing PADG was not found; the 5% threshold comes from the 2019 PBI summary and the tier table from PADG 30/2025 (https://www.bi.go.id/id/publikasi/peraturan/Pages/PADG_302025.aspx)."
+      },
+      {
+        "id": "bi-ceiling-other-banks-first",
+        "label": "Banks NOT meeting the NPL/NPF test: first facility",
+        "basis": "regulator-rule",
+        "appliesWhen": { "loanCount": { "min": 0, "max": 0 } },
+        "maxLtv": 0.95,
+        "minCash": 0.05,
+        "conditions": "95% for landed houses and apartments above 21 m2 (both the 21-70 m2 and above-70 m2 bands) and for shophouses; 100% for type 21 m2 and below.",
+        "source": {
+          "title": "Peraturan Anggota Dewan Gubernur Nomor 30 Tahun 2025 (PADG Perubahan Ketujuh LTV/FTV dan Uang Muka)",
+          "publisher": "Bank Indonesia",
+          "url": "https://www.bi.go.id/id/publikasi/peraturan/Pages/PADG_302025.aspx",
+          "date": "2025-12-24"
+        },
+        "note": "Shown for completeness. A first-match calculator never reaches this tier because the tier above matches every home; a borrower cannot choose a bank's NPL status."
+      },
+      {
+        "id": "bi-ceiling-other-banks-second-plus",
+        "label": "Banks NOT meeting the NPL/NPF test: second and later facility",
+        "basis": "regulator-rule",
+        "appliesWhen": { "loanCount": { "min": 1 } },
+        "maxLtv": 0.9,
+        "minCash": 0.1,
+        "conditions": "90% for landed houses, apartments and shophouses above 70 m2 (shophouses 90% at any size); 95% for the 21-70 m2 band and for type 21 m2 and below.",
+        "source": {
+          "title": "Peraturan Anggota Dewan Gubernur Nomor 30 Tahun 2025 (PADG Perubahan Ketujuh LTV/FTV dan Uang Muka)",
+          "publisher": "Bank Indonesia",
+          "url": "https://www.bi.go.id/id/publikasi/peraturan/Pages/PADG_302025.aspx",
+          "date": "2025-12-24"
+        },
+        "note": "Display tier only, for the same reason as the tier above."
+      }
+    ]
+  },
+  "tenure": {
+    "rules": [
+      {
+        "id": "flpp-tenor",
+        "label": "KPR subsidi (FLPP): landed house",
+        "basis": "government-scheme",
+        "appliesWhen": { "propertyTypes": ["public"] },
+        "maxYears": 40,
+        "maxYearsStretch": null,
+        "stretchCondition": "40 years is optional. Usual choices are 10, 15, 20, 25 and 30 years. The maximum was 20 years before Kepmen PKP 1722/KPTS/M/2026 (signed 6 Aug 2026).",
+        "maxAgeAtMaturity": null,
+        "minAge": null,
+        "source": {
+          "title": "Sah, KPR 40 Tahun Rumah Subsidi Prabowo Resmi Berlaku",
+          "publisher": "Kompas.com",
+          "url": "https://www.kompas.com/properti/read/2026/08/13/113436521/sah-kpr-40-tahun-rumah-subsidi-prabowo-resmi-berlaku",
+          "date": "2026-08-13"
+        },
+        "note": "The Kepmen text quoted by Kompas: the loan term for a landed public house is 'paling lama 40 tahun'. No age limit and no apartment (rusun) tenor rule were found."
+      },
+      {
+        "id": "bank-conventional-tenor",
+        "label": "Bank KPR (conventional and sharia): typical limits",
+        "basis": "bank-practice",
+        "appliesWhen": {},
+        "maxYears": 25,
+        "maxYearsStretch": 30,
+        "stretchCondition": "Some banks and products: Mandiri up to 30 years for houses (15 for apartments, shophouses and office units); Permata KPR iB up to 30 years on some products. BCA's simulator allows 1 to 25 years; CIMB Niaga KPR XTRA 25 years.",
+        "maxAgeAtMaturity": 55,
+        "minAge": 21,
+        "source": {
+          "title": "Mandiri KPR",
+          "publisher": "Bank Mandiri",
+          "url": "https://www.bankmandiri.co.id/kpr",
+          "date": "2026-11-03"
+        },
+        "note": "Age at the end of the loan: Mandiri 55 (employees) or 60 (professionals, self-employed); CIMB Niaga 58 or the employer's retirement age (employees) or 70 (professionals, self-employed). Minimum age 21, or already married (Mandiri). 55 is the strictest typical value; set it by job type. No BI or OJK cap on KPR tenor or age was found; these are bank credit policies."
+      }
+    ]
+  },
+  "rates": {
+    "benchmarks": [
+      {
+        "id": "bi-rate",
+        "name": "BI-Rate (Bank Indonesia policy rate)",
+        "plain": "The central bank's policy rate. It was 4.75% until April 2026, then rose to 5.25% (20 May), 5.50% (9 June), 5.75% (18 June) and 6.00% (18 November 2026, with the Deposit Facility at 5.25% and the Lending Facility at 6.75%). BI cited Rupiah stability amid global uncertainty and a pre-emptive step to keep inflation within 2.5% plus or minus 1% in 2026 and 2027. KPR rates are set by each bank and float far above it.",
+        "latest": 6.0,
+        "unit": "% p.a.",
+        "asOf": "2026-11",
+        "source": {
+          "title": "BI-Rate Raised 25 bps to 6.00% Strengthening Stability, Supporting Economic Growth (press release No. 28/254/DKom)",
+          "publisher": "Bank Indonesia",
+          "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2825426.aspx",
+          "date": "2026-11-18"
+        }
+      },
+      {
+        "id": "lps-tbp",
+        "name": "LPS deposit guarantee rate (TBP) for rupiah deposits at commercial banks",
+        "plain": "A rate set by the Deposit Insurance Corporation (LPS). Some banks quote their floating KPR rate as 'LPS plus a margin' (CIMB Niaga Smart Rate: LPS + 3.25%; Permata: from LPS + 7.25%). Valid 1 Oct 2026 to 31 Jan 2027.",
+        "latest": 3.75,
+        "unit": "% p.a.",
+        "asOf": "2026-10",
+        "source": {
+          "title": "LPS pertahankan bunga penjaminan simpanan di bank umum dan BPR",
+          "publisher": "ANTARA",
+          "url": "https://www.antaranews.com/berita/5764343/lps-pertahankan-bunga-penjaminan-simpanan-di-bank-umum-dan-bpr",
+          "date": "2026-09-30"
+        }
+      },
+      {
+        "id": "sbdk-cimb-kpr",
+        "name": "CIMB Niaga prime lending rate (SBDK) for KPR/KPA",
+        "plain": "Banks publish a prime lending rate (SBDK) per credit segment on their websites. It is built from the cost of funds, overhead and a profit margin, excludes promotional and fixed-period rates and the borrower's own risk premium, so it is a base, not the rate a borrower pays. For KPR/KPA it is a floating rate. Period 31 Oct to 29 Nov 2026 (data September 2026, so before the 18 Nov BI-Rate rise); the figure has been 8.70% in every period since 31 Mar 2025.",
+        "latest": 8.7,
+        "unit": "% p.a.",
+        "asOf": "2026-10",
+        "source": {
+          "title": "Suku Bunga Dasar Kredit (historical table, KPR/KPA column)",
+          "publisher": "CIMB Niaga",
+          "url": "https://www.cimbniaga.co.id/id/tentang-kami/berita/suku-bunga-dasar-kredit",
+          "date": "2026-10-30"
+        }
+      },
+      {
+        "id": "sbdk-bca-kpr",
+        "name": "BCA prime lending rate (SBDK) for KPR/KPA",
+        "plain": "BCA's SBDK for KPR/KPA, described by BCA as a floating rate. Period from 31 Oct 2026 (data September 2026), up from 9.05% for the period from 30 Sep (data August 2026). It does not yet reflect the 18 Nov 2026 BI-Rate rise.",
+        "latest": 9.07,
+        "unit": "% p.a.",
+        "asOf": "2026-10",
+        "source": {
+          "title": "Suku Bunga Dasar Kredit Rupiah (Prime Lending Rate), table for the period from 31 Oct 2026",
+          "publisher": "BCA",
+          "url": "https://www.bca.co.id/id/informasi/Suku-Bunga-Dasar-Kredit",
+          "date": "2026-10-31"
+        }
+      }
+    ],
+    "products": [
+      {
+        "id": "id-flpp-landed",
+        "label": "KPR subsidi (FLPP), landed house: fixed for the whole tenor",
+        "lenderType": "state-bank",
+        "appliesWhen": { "propertyTypes": ["public"], "residency": ["citizen"], "firstHome": true },
+        "structure": "subsidised",
+        "phases": [
+          { "years": null, "rateType": "fixed", "rate": 0.05 }
+        ],
+        "rateRange": { "low": 0.05, "high": 0.05 },
+        "lockInYears": null,
+        "prepaymentPenalty": "The borrower can repay at any time (Kompas, 13 Aug 2026); no penalty terms were found.",
+        "fees": [
+          "Life, fire and credit insurance premiums are inside the 5% package (BP Tapera, via Kompas 4 Jan 2026)",
+          "VAT-exempt house",
+          "Down-payment aid (SBUM) Rp4m, Rp10m in Papua"
+        ],
+        "asOf": "2026-10",
+        "source": {
+          "title": "Cara Daftar KPR Subsidi FLPP 2026 lewat Tapera Mobile, cek syarat gaji",
+          "publisher": "Bisnis.com",
+          "url": "https://ekonomi.bisnis.com/read/20261020/47/2014039/cara-daftar-kpr-subsidi-flpp-2026-lewat-tapera-mobile-cek-syarat-gaji",
+          "date": "2026-10-20"
+        },
+        "note": "Tenor up to 40 years (optional). Kepmen PKP 1722/KPTS/M/2026 offers either 5% for the whole tenor or a stepped ('berjenjang') scheme set by central-government policy; the stepped terms were not published in the sources read. Subsidised rates did not follow BI-Rate in 2026. lenderType 'state-bank' is the nearest value in the vocabulary: the 43 FLPP banks in 2026 are mostly state-owned and regional development banks (Kompas, 4 Jan 2026)."
+      },
+      {
+        "id": "id-flpp-apartment",
+        "label": "KPR subsidi (FLPP), apartment (rusun) unit: fixed for the whole tenor",
+        "lenderType": "state-bank",
+        "appliesWhen": { "propertyTypes": ["public"], "residency": ["citizen"], "firstHome": true },
+        "structure": "subsidised",
+        "phases": [
+          { "years": null, "rateType": "fixed", "rate": 0.06 }
+        ],
+        "rateRange": { "low": 0.06, "high": 0.06 },
+        "lockInYears": null,
+        "prepaymentPenalty": "Not stated in the sources read.",
+        "fees": [
+          "VAT-exempt unit",
+          "Since 5 Apr 2026 (Permen PKP 2/2026) the government may subsidise processing costs (provision, admin, insurance, notary, credit agreement) for subsidised apartments; guidelines not read"
+        ],
+        "asOf": "2026-10",
+        "source": {
+          "title": "Cara Daftar KPR Subsidi FLPP 2026 lewat Tapera Mobile, cek syarat gaji",
+          "publisher": "Bisnis.com",
+          "url": "https://ekonomi.bisnis.com/read/20261020/47/2014039/cara-daftar-kpr-subsidi-flpp-2026-lewat-tapera-mobile-cek-syarat-gaji",
+          "date": "2026-10-20"
+        },
+        "note": "Bisnis gives 6% for apartments and 5% for landed houses and shows a Rp490.05 million, 6%, 20-year example with a Rp3,510,870 instalment."
+      },
+      {
+        "id": "id-bca-regular-fixed-3y",
+        "label": "BCA regular fixed 3 years, then floating (purchase)",
+        "lenderType": "bank",
+        "appliesWhen": { "propertyTypes": ["private", "landed", "apartment"] },
+        "structure": "hybrid",
+        "phases": [
+          { "years": 3, "rateType": "fixed", "rate": 0.08 },
+          { "years": null, "rateType": "floating", "benchmark": "bank-board-rate", "spread": 0, "rate": 0.11 }
+        ],
+        "rateRange": { "low": 0.07, "high": 0.085 },
+        "lockInYears": null,
+        "prepaymentPenalty": "Early-repayment fee 'as per terms' (amount not shown on the page).",
+        "fees": [
+          "Provision 1% of the limit",
+          "Admin fee Rp500,000 up to Rp500m, 0.10% of the limit above Rp500m to Rp3bn, Rp3m above Rp3bn",
+          "Appraisal Rp1.1m-1.5m",
+          "Life and fire insurance and notary billed separately"
+        ],
+        "asOf": "2026-11",
+        "source": {
+          "title": "Suku Bunga KPR (rates and fees, valid to 30 Nov 2026)",
+          "publisher": "BCA (Rumahsaya)",
+          "url": "https://rumahsaya.bca.co.id/info-kpr/Sukubunga-kpr",
+          "date": "2026-11-03"
+        },
+        "note": "Indicative. Regular fixed rates are 7.00% (1 year), 7.50% (2), 8.00% (3) and 8.50% (5); after the fixed period BCA's floating rate (11% on 3 Nov 2026) is reviewed every 6 months. The rateRange covers the regular 1-5 year fixed rates."
+      },
+      {
+        "id": "id-bca-promo-fixed-3y",
+        "label": "BCA promotional fixed 3 years, rate set by minimum tenor",
+        "lenderType": "bank",
+        "appliesWhen": { "propertyTypes": ["private", "landed", "apartment"] },
+        "structure": "hybrid",
+        "phases": [
+          { "years": 3, "rateType": "fixed", "rate": 0.0481 },
+          { "years": null, "rateType": "floating", "benchmark": "bank-board-rate", "spread": 0, "rate": 0.11 }
+        ],
+        "rateRange": { "low": 0.0275, "high": 0.0681 },
+        "lockInYears": null,
+        "prepaymentPenalty": "Early-repayment fee 'as per terms' (amount not shown on the page).",
+        "fees": ["Provision 1% of the limit (BCA take-over: 75% discount and free admin until 31 Dec 2026)", "Admin, appraisal, insurance and notary as above"],
+        "asOf": "2026-11",
+        "source": {
+          "title": "Suku Bunga KPR (rates and fees, valid to 30 Nov 2026)",
+          "publisher": "BCA (Rumahsaya)",
+          "url": "https://rumahsaya.bca.co.id/info-kpr/Sukubunga-kpr",
+          "date": "2026-11-03"
+        },
+        "note": "Promotional, not the market rate. Fixed 3 years: 2.75% if the loan runs at least 10 years, 4.81% if at least 5 years, 6.81% if at least 3 years. Fixed 1 year ranges from 1.23% (developer purchase, tenor at least 6 years) to 5.81%. Stepped rates for 8 to 20 years: 4.00% in years 1-3, 7.99% in years 4-6, 9.99% after. The 4.81% in phase 1 is the 5-year-minimum choice."
+      },
+      {
+        "id": "id-cimb-smart-rate",
+        "label": "CIMB Niaga KPR Xtra Smart Rate: floating, LPS + 3.25%",
+        "lenderType": "bank",
+        "appliesWhen": { "propertyTypes": ["private", "landed", "apartment"] },
+        "structure": "floating",
+        "phases": [
+          { "years": null, "rateType": "floating", "benchmark": "lps-tbp", "spread": 0.0325, "rate": 0.07 }
+        ],
+        "rateRange": { "low": 0.07, "high": 0.07 },
+        "lockInYears": 0,
+        "prepaymentPenalty": "No early-repayment penalty; a partial prepayment must be at least the larger of 3 times the last instalment or 10% of the outstanding balance; 3% penalty if another bank takes the loan over (base not stated on the page).",
+        "fees": ["Mortgage bundling credit-card programme (limit 5% of the loan, up to Rp250m)"],
+        "asOf": "2026-10",
+        "source": {
+          "title": "KPR Smart Rate",
+          "publisher": "CIMB Niaga",
+          "url": "https://www.cimbniaga.co.id/id/personal/kpr/kpr-smart-rate",
+          "date": "2026-11-03"
+        },
+        "note": "Programme 19 Sep 2026 to 31 Jan 2027; new and second-hand houses, take-over and top-up. Rate = LPS rate (3.75%) + 3.25% = 7.00%, which moves when LPS changes its rate."
+      },
+      {
+        "id": "id-permata-priority-floating",
+        "label": "Permata KPR for Priority customers: floating from LPS + 7.25%",
+        "lenderType": "bank",
+        "appliesWhen": { "propertyTypes": ["private", "landed", "apartment"], "loanAmount": { "min": 2500000000 } },
+        "structure": "floating",
+        "phases": [
+          { "years": null, "rateType": "floating", "benchmark": "lps-tbp", "spread": 0.0725, "rate": 0.11 }
+        ],
+        "rateRange": { "low": 0.11, "high": 0.11 },
+        "lockInYears": null,
+        "prepaymentPenalty": "Not stated on the page read.",
+        "fees": ["Applications must go direct to the bank, not through developers or brokers"],
+        "asOf": "2026-10",
+        "source": {
+          "title": "Permata KPR promotion page (valid to 31 Dec 2026)",
+          "publisher": "PermataBank",
+          "url": "https://www.permatabank.com/en/promotions/rate-permata-kpr-mulai-dari-4-pa-fix-3-tahun",
+          "date": "2026-11-03"
+        },
+        "note": "Floating rate after the fixed period, 'starting from' LPS + 7.25% = 11.00%. The fixed-period promotional rate is not shown on the page text read. Limit from Rp2.5bn and Priority customers only (average balance of at least Rp500m for 3 months). KPR Bijak can cut the rate to 0% if a deposit of 4/3 of the outstanding loan (5/4 of the financing for iB Bijak) is kept."
+      }
+    ],
+    "sampleDisclosure": "Under OJK Regulation 22/2023 a bank must give a product summary (RIPLAY, Ringkasan Informasi Produk dan Layanan): a general version before the customer decides and a personal version before signing, and it must confirm that the customer understood it (Article 33). Banks also publish a prime lending rate (SBDK) on their websites that excludes promotional, special and fixed-period rates and the borrower's risk premium (BCA and CIMB Niaga pages; the regulation behind it was not read). Quoted KPR rates are annual 'efektif' rates on the reducing balance; sharia banks quote a margin or ujrah. No rule requiring a single all-in cost figure like an APR was found."
+  },
+  "upfront": {
+    "charges": [
+      {
+        "id": "bphtb",
+        "name": "Acquisition duty (BPHTB, Bea Perolehan Hak atas Tanah dan Bangunan)",
+        "kind": "tax",
+        "payer": "buyer",
+        "base": "greater-of-price-and-valuation",
+        "whenDue": "Around the sale deed (AJB): normally paid and validated before the PPAT signs and the land office registers the transfer; ATR/BPN's 2026 standard allows 3 days for BPHTB verification.",
+        "plain": "A regional tax paid by the buyer. It is 5% (the legal maximum, set by each city or regency) of the price, or of the government's tax value (NJOP) if that is higher, after a tax-free threshold that each region sets (at least Rp80 million).",
+        "variants": [
+          {
+            "label": "KPR subsidi (low-income housing): waived where the city has issued its regulation under the 25 Nov 2024 joint decree, otherwise up to 5% after the threshold",
+            "when": { "propertyTypes": ["public"] },
+            "calc": { "type": "range", "low": 0, "high": 0.05, "unit": "rate", "deduct": 80000000 }
+          },
+          {
+            "label": "All purchases: legal maximum rate 5% after the minimum threshold of Rp80m (Jakarta Rp250m)",
+            "when": {},
+            "calc": { "type": "flat", "rate": 0.05, "deduct": 80000000 }
+          }
+        ],
+        "source": {
+          "title": "UU 1/2022 on central-regional financial relations, Articles 46-47 (BPHTB), OCR text mirror",
+          "publisher": "peraturan.info",
+          "url": "https://peraturan.info/uu/2022/1/pasal-46",
+          "date": "2022-01-05"
+        },
+        "note": "The statute sets a tax-free threshold of at least Rp80m for a taxpayer's first acquisition in the region and the maximum rate of 5%; each region sets its own. Jakarta: threshold Rp250m, plus a 50% reduction for first-time buyers with a Jakarta ID card on prices up to Rp500m (Kepgub 450/2026). Whether later purchases in the same region get the threshold is set locally and was not verified. A joint decree of 25 Nov 2024 (housing, home affairs and public works ministers) provides for a BPHTB waiver for low-income (MBR) homes, but each region needs its own regulation (Perkada) to apply it, so ask the local tax office (housing ministry news page, 25 Nov 2024; the decree number was not read)."
+      },
+      {
+        "id": "ppn-developer",
+        "name": "VAT (PPN) on a new home bought from a developer",
+        "kind": "tax",
+        "payer": "buyer",
+        "base": "price",
+        "whenDue": "Charged by the developer when the home is delivered. For the 2026 government-borne scheme, the sale deed (AJB) or paid-in-full PPJB AND the handover record (BAST) must both fall between 1 Jan and 31 Dec 2026.",
+        "plain": "VAT is 12% on paper, but ordinary homes pay it on 11/12 of the price, so the effective rate is 11%. In 2026 the government pays all VAT on the first Rp2 billion of the price for new, ready-to-occupy homes priced up to Rp5 billion. Subsidised KPR homes are VAT-exempt.",
+        "variants": [
+          {
+            "label": "KPR subsidi (FLPP) homes: VAT-exempt",
+            "when": { "propertyTypes": ["public"] },
+            "calc": { "type": "flat", "rate": 0 }
+          },
+          {
+            "label": "Resale from an individual: not a developer delivery, no VAT",
+            "when": { "propertyTypes": ["resale"] },
+            "calc": { "type": "flat", "rate": 0 }
+          },
+          {
+            "label": "New home up to Rp5bn, ready to occupy, signed and handed over in 2026: VAT on the first Rp2bn borne by the government",
+            "when": { "propertyTypes": ["new"], "price": { "max": 5000000000 } },
+            "calc": { "type": "progressive", "bands": [ { "upTo": 2000000000, "rate": 0 }, { "upTo": null, "rate": 0.11 } ] }
+          },
+          {
+            "label": "New or off-plan home outside the incentive: 11% effective VAT",
+            "when": { "propertyTypes": ["new", "offplan"] },
+            "calc": { "type": "flat", "rate": 0.11 }
+          },
+          {
+            "label": "Anything else: no developer VAT assumed",
+            "when": {},
+            "calc": { "type": "flat", "rate": 0 }
+          }
+        ],
+        "source": {
+          "title": "PMK 90/2025: PPN atas penyerahan rumah tapak dan satuan rumah susun yang ditanggung pemerintah tahun anggaran 2026",
+          "publisher": "Direktorat Jenderal Pajak",
+          "url": "https://www.pajak.go.id/index.php/id/peraturan/pajak-pertambahan-nilai-atas-penyerahan-rumah-tapak-dan-satuan-rumah-susun-yang-3",
+          "date": "2025-12-17"
+        },
+        "note": "PMK 90/2025 Articles 3-9: one unit per person; no benefit if the down payment or first instalment was paid before 1 Jan 2026; no benefit if the home is transferred within one year of handover; the unit must be new, ready to occupy and carry a house identity code. An off-plan home delivered in 2027 does not qualify. The 11% effective rate (12% x 11/12) applies to non-luxury goods under PMK 131/2024 as explained by the tax office; luxury-classified homes pay 12%."
+      },
+      {
+        "id": "pph-final-seller",
+        "name": "Seller's final income tax on the transfer (PPh final)",
+        "kind": "tax",
+        "payer": "seller",
+        "base": "price",
+        "whenDue": "Paid by the seller to a bank or post office before the deed is signed; the PPAT may sign only after seeing proof (PP 34/2016, Article 3).",
+        "plain": "The seller pays 2.5% of the gross transfer value as final income tax. A developer selling a simple house or simple flat pays 1%. Sellers and buyers sometimes agree to shift the cost in the price, so ask who bears it.",
+        "variants": [
+          {
+            "label": "Simple house or flat sold by a property developer: 1%",
+            "when": { "propertyTypes": ["public"] },
+            "calc": { "type": "flat", "rate": 0.01 }
+          },
+          {
+            "label": "All other transfers: 2.5%",
+            "when": {},
+            "calc": { "type": "flat", "rate": 0.025 }
+          }
+        ],
+        "source": {
+          "title": "PP 34/2016 on income tax from transfers of land and buildings and PPJB",
+          "publisher": "Direktorat Jenderal Pajak",
+          "url": "https://www.pajak.go.id/id/peraturan/pajak-penghasilan-atas-penghasilan-dari-pengalihan-hak-atas-tanah-danatau-bangunan-dan",
+          "date": "2016-08-08"
+        },
+        "note": "Article 2(1): 2.5% of gross value, 1% for simple houses and flats (rumah sederhana, rusun sederhana) sold by taxpayers whose main business is real-estate transfers. Not a buyer cost unless agreed; excluded transfers are listed in Article 6."
+      },
+      {
+        "id": "ppat-ajb-fee",
+        "name": "PPAT fee for the sale deed (AJB), legal maximum",
+        "kind": "fee",
+        "payer": "either",
+        "base": "price",
+        "whenDue": "When the AJB is signed before the land deed official (PPAT).",
+        "plain": "The PPAT's fee, including witness fees, may not exceed 1% of the price written in the deed. Real bills are often lower and can be negotiated. Buyer and seller agree who pays; buyers often pay it.",
+        "variants": [
+          {
+            "label": "KPR subsidi: a PPAT must serve people who cannot pay free of charge; otherwise up to 1% of the price",
+            "when": { "propertyTypes": ["public"] },
+            "calc": { "type": "range", "low": 0, "high": 0.01, "unit": "rate" }
+          },
+          {
+            "label": "Maximum 1% of the price in the deed",
+            "when": {},
+            "calc": { "type": "flat", "rate": 0.01 }
+          }
+        ],
+        "source": {
+          "title": "Pasal 32 PP Nomor 37 Tahun 1998 tentang Peraturan Jabatan Pejabat Pembuat Akta Tanah (amended by PP 24/2016)",
+          "publisher": "Pasal.id",
+          "url": "https://pasal.id/peraturan/pp/pp-no-37-tahun-1998/pasal-32",
+          "date": "1998"
+        },
+        "note": "Article 32(1): a PPAT's fee, witness fee included, may not exceed 1% of the transaction price stated in the deed; a PPAT must serve people who cannot pay free of charge (para 2) and may not charge anything outside the cap (para 3). PP 24/2016 added administrative sanctions for breaches (paras 5-6). The text was read on pasal.id (labelled 'original text, amended by PP 24/2016, consolidation not available'); treat 1% as a ceiling."
+      },
+      {
+        "id": "notary-credit-agreement-apht",
+        "name": "Notary bill for the credit agreement and the security-right deed (APHT), notary-law maximum by loan size",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "loan",
+        "whenDue": "At signing of the credit agreement (akad kredit) before the bank's notary.",
+        "plain": "The bank's notary prepares the credit agreement and the APHT. The notary law caps a notary's fee at 2.5% of the deed value up to Rp100 million, 1.5% from Rp100 million to Rp1 billion, and 1% above Rp1 billion. Banks list this as 'as billed by the notary'.",
+        "variants": [
+          {
+            "label": "Loan up to Rp100m: maximum 2.5%",
+            "when": { "loanAmount": { "max": 100000000 } },
+            "calc": { "type": "flat", "rate": 0.025 }
+          },
+          {
+            "label": "Loan above Rp100m up to Rp1bn: maximum 1.5%",
+            "when": { "loanAmount": { "min": 100000001, "max": 1000000000 } },
+            "calc": { "type": "flat", "rate": 0.015 }
+          },
+          {
+            "label": "Loan above Rp1bn: maximum 1%",
+            "when": { "loanAmount": { "min": 1000000001 } },
+            "calc": { "type": "flat", "rate": 0.01 }
+          }
+        ],
+        "source": {
+          "title": "Pasal 36 UU Nomor 30 Tahun 2004 tentang Jabatan Notaris (honorarium by economic value of the deed)",
+          "publisher": "Pasal.id",
+          "url": "https://pasal.id/peraturan/uu/uu-no-30-tahun-2004/pasal-36",
+          "date": "2004"
+        },
+        "note": "Article 36(3): up to Rp100m, at most 2.5%; above Rp100m to Rp1bn, at most 1.5%; above Rp1bn, by agreement but not above 1% of the deed's object. These are legal maxima, not typical bills; show them as upper bounds. The APHT is a PPAT deed, so the PPAT cap of 1% of the transaction value in the deed (PP 37/1998 Article 32) is the more likely ceiling for it; how that is applied to the value of a security right was not verified. BCA bills 'pengikatan agunan' as the notary invoices it."
+      },
+      {
+        "id": "land-office-transfer-variable",
+        "name": "Land-office fee for transferring the title (balik nama), variable part",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "price",
+        "whenDue": "When the AJB is lodged at the land office; ATR/BPN's standard since 17 Aug 2026 is up to 5 days after complete documents and payment.",
+        "plain": "The state charges 0.1% of the land value plus Rp50,000 to register the transfer. The land value is the ATR/BPN zone value or the NJOP of the land, not the price, so using the price overstates the fee for buildings and apartments.",
+        "variants": [
+          {
+            "label": "0.1% of land value (price used as an upper-bound proxy)",
+            "when": {},
+            "calc": { "type": "flat", "rate": 0.001 }
+          }
+        ],
+        "source": {
+          "title": "PP 128/2015 on types and rates of non-tax state revenue at the Ministry of Agrarian Affairs and Spatial Planning/BPN",
+          "publisher": "JDIH ATR/BPN",
+          "url": "https://jdih.atrbpn.go.id/uploads/974/PP%20Nomor%20128%20Tahun%202015.pdf",
+          "date": "2015"
+        },
+        "note": "Article 16(2): T = (1 per mille x land value) + Rp50,000. ATR/BPN confirmed PP 128/2015 as the basis of land-service fees in July 2026."
+      },
+      {
+        "id": "land-office-transfer-fixed",
+        "name": "Land-office fee for transferring the title (balik nama), fixed part",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "fixed",
+        "whenDue": "With the transfer registration.",
+        "plain": "The fixed Rp50,000 element of the transfer fee.",
+        "variants": [
+          {
+            "label": "Rp50,000 per transfer",
+            "when": {},
+            "calc": { "type": "fixed", "amount": 50000 }
+          }
+        ],
+        "source": {
+          "title": "PP 128/2015 on types and rates of non-tax state revenue at the Ministry of Agrarian Affairs and Spatial Planning/BPN",
+          "publisher": "JDIH ATR/BPN",
+          "url": "https://jdih.atrbpn.go.id/uploads/974/PP%20Nomor%20128%20Tahun%202015.pdf",
+          "date": "2015"
+        },
+        "note": "Add to the variable part above."
+      },
+      {
+        "id": "land-office-apht",
+        "name": "Land-office fee to register the security right (Hak Tanggungan, APHT)",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "loan",
+        "whenDue": "After the APHT is signed; the bank's notary or PPAT files it at the land office.",
+        "plain": "A flat state fee that depends on the value of the security right: Rp50,000 up to Rp250 million, Rp200,000 up to Rp1 billion, Rp2.5 million up to Rp10 billion, Rp25 million up to Rp1 trillion.",
+        "variants": [
+          {
+            "label": "Security right up to Rp250m",
+            "when": { "loanAmount": { "max": 250000000 } },
+            "calc": { "type": "fixed", "amount": 50000 }
+          },
+          {
+            "label": "Above Rp250m up to Rp1bn",
+            "when": { "loanAmount": { "min": 250000001, "max": 1000000000 } },
+            "calc": { "type": "fixed", "amount": 200000 }
+          },
+          {
+            "label": "Above Rp1bn up to Rp10bn",
+            "when": { "loanAmount": { "min": 1000000001, "max": 10000000000 } },
+            "calc": { "type": "fixed", "amount": 2500000 }
+          },
+          {
+            "label": "Above Rp10bn up to Rp1 trillion",
+            "when": { "loanAmount": { "min": 10000000001, "max": 1000000000000 } },
+            "calc": { "type": "fixed", "amount": 25000000 }
+          }
+        ],
+        "source": {
+          "title": "PP 128/2015 on types and rates of non-tax state revenue at the Ministry of Agrarian Affairs and Spatial Planning/BPN",
+          "publisher": "JDIH ATR/BPN",
+          "url": "https://jdih.atrbpn.go.id/uploads/974/PP%20Nomor%20128%20Tahun%202015.pdf",
+          "date": "2015"
+        },
+        "note": "The band is set by the value of the Hak Tanggungan, which a bank may set above the loan amount; check the band edges. Roya (release) later costs Rp50,000 per security-right certificate."
+      },
+      {
+        "id": "stamp-duty",
+        "name": "Stamp duty (bea meterai) on loan and sale documents",
+        "kind": "tax",
+        "payer": "buyer",
+        "base": "fixed",
+        "whenDue": "When each taxable document is signed.",
+        "plain": "Rp10,000 per taxable document, paper or electronic. Several documents are signed (credit agreement, deeds, statements), so the total is a multiple of Rp10,000; the calculator assumes five.",
+        "variants": [
+          {
+            "label": "Rp10,000 per taxable document; five documents assumed (credit agreement, APHT, AJB and statements)",
+            "when": {},
+            "calc": { "type": "fixed", "amount": 50000 }
+          }
+        ],
+        "source": {
+          "title": "Pasal 3 UU Nomor 10 Tahun 2020 tentang Bea Meterai (taxable documents, including notarial and PPAT deeds)",
+          "publisher": "Pasal.id",
+          "url": "https://pasal.id/peraturan/uu/uu-no-10-tahun-2020/pasal-3",
+          "date": "2020-10-26"
+        },
+        "note": "UU 10/2020, effective 1 Jan 2021: a flat Rp10,000 per document (rate read in the BPK legal-database abstract of the law, as a search extract). Article 3(2) makes agreements, notarial deeds, PPAT deeds and documents that record receipt of more than Rp5 million or settlement of a debt taxable. The number of documents in a deal was not verified; five is an assumption used in the Illustrative examples."
+      },
+      {
+        "id": "bank-provision",
+        "name": "Bank provision fee (provisi)",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "loan",
+        "whenDue": "At the credit agreement or disbursement.",
+        "plain": "A fee charged by the bank as a share of the loan limit. BCA lists 1% of the limit; promotions often discount or waive it.",
+        "variants": [
+          {
+            "label": "KPR subsidi: not verified (insurance sits inside the 5% package; provision and admin set by the bank)",
+            "when": { "propertyTypes": ["public"] },
+            "calc": { "type": "range", "low": 0, "high": 0.01, "unit": "rate" }
+          },
+          {
+            "label": "Conventional KPR: 1% of the limit (BCA)",
+            "when": {},
+            "calc": { "type": "flat", "rate": 0.01 }
+          }
+        ],
+        "source": {
+          "title": "Suku Bunga KPR (rates and fees, valid to 30 Nov 2026)",
+          "publisher": "BCA (Rumahsaya)",
+          "url": "https://rumahsaya.bca.co.id/info-kpr/Sukubunga-kpr",
+          "date": "2026-11-03"
+        },
+        "note": "BCA take-over loans get a 75% provision discount for applications realised by 31 Dec 2026. Other banks' provision fees were not verified."
+      },
+      {
+        "id": "bank-admin",
+        "name": "Bank administration fee",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "loan",
+        "whenDue": "At the credit agreement or disbursement.",
+        "plain": "BCA charges Rp500,000 up to a Rp500 million limit, 0.10% of the limit above that up to Rp3 billion, and Rp3 million above Rp3 billion.",
+        "variants": [
+          {
+            "label": "KPR subsidi: admin fee not verified; shown as 0 to the conventional Rp500,000",
+            "when": { "propertyTypes": ["public"] },
+            "calc": { "type": "range", "low": 0, "high": 500000, "unit": "amount" }
+          },
+          {
+            "label": "Limit up to Rp500m: Rp500,000",
+            "when": { "loanAmount": { "max": 500000000 } },
+            "calc": { "type": "fixed", "amount": 500000 }
+          },
+          {
+            "label": "Limit above Rp500m up to Rp3bn: 0.10% of the limit",
+            "when": { "loanAmount": { "min": 500000001, "max": 3000000000 } },
+            "calc": { "type": "flat", "rate": 0.001 }
+          },
+          {
+            "label": "Limit above Rp3bn: Rp3,000,000",
+            "when": { "loanAmount": { "min": 3000000001 } },
+            "calc": { "type": "fixed", "amount": 3000000 }
+          }
+        ],
+        "source": {
+          "title": "Suku Bunga KPR (rates and fees, valid to 30 Nov 2026)",
+          "publisher": "BCA (Rumahsaya)",
+          "url": "https://rumahsaya.bca.co.id/info-kpr/Sukubunga-kpr",
+          "date": "2026-11-03"
+        },
+        "note": "BCA schedule used as the indicative example; other banks' schedules were not verified. Take-over loans at BCA are free of admin fee until 31 Dec 2026."
+      },
+      {
+        "id": "appraisal",
+        "name": "Property appraisal fee (biaya appraisal)",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "fixed",
+        "whenDue": "When the bank values the property, before approval.",
+        "plain": "The bank's valuer inspects the property. BCA lists Rp1.1 million to Rp1.5 million.",
+        "variants": [
+          {
+            "label": "KPR subsidi: appraisal fee not verified; shown as 0 to BCA's Rp1.5m",
+            "when": { "propertyTypes": ["public"] },
+            "calc": { "type": "range", "low": 0, "high": 1500000, "unit": "amount" }
+          },
+          {
+            "label": "BCA: Rp1.1m to Rp1.5m",
+            "when": {},
+            "calc": { "type": "range", "low": 1100000, "high": 1500000, "unit": "amount" }
+          }
+        ],
+        "source": {
+          "title": "Suku Bunga KPR (rates and fees, valid to 30 Nov 2026)",
+          "publisher": "BCA (Rumahsaya)",
+          "url": "https://rumahsaya.bca.co.id/info-kpr/Sukubunga-kpr",
+          "date": "2026-11-03"
+        },
+        "note": "Other lenders' appraisal fees were not verified. Bank Indonesia requires collateral appraisal under its LTV rule; independent appraisers are used for large loans."
+      }
+    ]
+  },
+  "recurring": [
+    {
+      "id": "insurance-life-fire",
+      "name": "Credit-life and building (fire and loss) insurance",
+      "plain": "Banks require life insurance on the borrower and insurance on the building. BCA bills premiums as confirmed by the insurer and after a building inspection; Mandiri lists life and loss premiums among its costs. In FLPP the premiums are inside the 5% package.",
+      "calc": "Premium rates were not found in a primary or reputable source (blog estimates disagree, roughly 0.7-1% versus 1-5% of the limit for a single credit-life premium). Ask the lender for a written quote; do not default a number.",
+      "source": {
+        "title": "Suku Bunga KPR (rates and fees, valid to 30 Nov 2026)",
+        "publisher": "BCA (Rumahsaya)",
+        "url": "https://rumahsaya.bca.co.id/info-kpr/Sukubunga-kpr",
+        "date": "2026-11-03"
+      }
+    },
+    {
+      "id": "pbb-p2",
+      "name": "Annual land and building tax (PBB-P2)",
+      "plain": "A regional tax on the government's tax value (NJOP) of the property, paid every year by the owner. Jakarta waives it for 2026 for landed houses with NJOP up to Rp2 billion and flats with NJOP up to Rp650 million.",
+      "calc": "Rate, tax-free threshold and discounts are set by each region by local regulation; the statutory ceiling is 0.5% of the tax value (UU 1/2022 Article 41(1), read on an OCR text mirror). Jakarta 2026: exempt up to NJOP Rp2bn (landed) or Rp650m (flat) for an individual with a valid NIK, one property per person, applied automatically (Gubernatorial Decision 339/2026).",
+      "source": {
+        "title": "Pemprov DKI kembali gratiskan PBB untuk rumah di bawah Rp 2 miliar",
+        "publisher": "Kompas.com",
+        "url": "https://megapolitan.kompas.com/read/2026/06/19/15534311/pemprov-dki-kembali-gratiskan-pbb-untuk-rumah-di-bawah-rp-2-miliar",
+        "date": "2026-06-19"
+      }
+    },
+    {
+      "id": "late-fee",
+      "name": "Late-payment fee",
+      "plain": "BCA charges 0.2% per day on an overdue instalment. A missed payment also moves the loan down SLIK's collectability scale and affects future credit.",
+      "calc": "late fee per day = 0.2% x overdue instalment (BCA)",
+      "source": {
+        "title": "Suku Bunga KPR (rates and fees, valid to 30 Nov 2026)",
+        "publisher": "BCA (Rumahsaya)",
+        "url": "https://rumahsaya.bca.co.id/info-kpr/Sukubunga-kpr",
+        "date": "2026-11-03"
+      }
+    }
+  ],
+  "refinancing": {
+    "typicalLockIn": "No standard lock-in. Promotional fixed periods last 1 to 5 years (stepped products up to 8-20 years), after which the rate floats. CIMB Niaga's Smart Rate has none; BCA lists an early-repayment fee 'as per terms' without an amount.",
+    "typicalPenalty": "CIMB Niaga: no penalty on prepayment, but 3% if another bank takes the loan over (base not stated on the page). Other banks' penalties were not published on the pages read.",
+    "switchingCostsPlain": "A take-over (take over KPR) is a new credit: new appraisal, provision (BCA 1%, discounted 75% for take-overs until 31 Dec 2026), admin fee, a new notary and APHT, and the release (roya) of the old Hak Tanggungan (BCA charges Rp500,000 admin for HT-el roya in Jabodetabek; land-office roya fee Rp50,000). BCA requires the old loan to be at least 2 years old and a limit of at least Rp500m; Mandiri offers take-over and top-up (top-up needs a loan of at least 1 year with 6 months of clean payments).",
+    "breakEvenNote": "Compare the rate after the promotion ends, not the headline: floating rates were about 11% at BCA in Nov 2026 and LPS + 7.25% at Permata, far above promotional 2-5%. A take-over pays off only if the monthly saving multiplied by the months until the next rate reset exceeds the provision, admin, appraisal, notary, APHT, roya and penalty costs.",
+    "legalSubsidyCommon": false
+  },
+  "foreignBorrowers": {
+    "canBorrowLocally": "limited",
+    "rules": "Foreigners cannot hold hak milik (freehold) or HGB (UU 5/1960 Article 21(1); PP 18/2021 Article 34). With a valid immigration document they may own a landed house or an apartment (strata) unit on hak pakai (right to use), subject to a minimum price, a limit on land area and on the number of units, and residential use only (PP 18/2021 Articles 69-72). The price floors are in Kepmen ATR/BPN 1241/SK-HK.02/IX/2022 and a January 2026 law-firm column still treats them as current: apartments Rp3bn in Jakarta, Rp2bn in Banten, West, Central and East Java, Bali and Yogyakarta, Rp1bn elsewhere; landed houses Rp5bn in Jakarta, Banten, West, Central and East Java, Yogyakarta and Bali, Rp3bn in NTB, Rp2bn in North Sumatra, East Kalimantan, South Sulawesi and Riau Islands, Rp1bn elsewhere. A hak pakai with a term can be security for a loan with a Hak Tanggungan (PP 18/2021 Article 60(1)), and the 2022 decision itself says a foreigner's home can be inherited, mortgaged with a Hak Tanggungan and transferred (Diktum KEDUA), whether it is a new or an existing unit (Diktum KESATU). The decision sets the floor for overseas Indonesians (diaspora) at 75% of these figures. Bank lending is thin: the only foreigner product read is Permata KPR iB IMBT for foreigners (financing up to Rp15 billion, up to 10 years, ready-stock units of selected developers only). No BI or OJK rule on lending to foreigners was found.",
+    "maxLtv": null,
+    "extraRequirements": [
+      "Valid immigration document (PP 18/2021 Article 69); a foreign heir needs one too",
+      "Price at or above the Kepmen 1241/2022 floor for the province and unit type",
+      "Hak pakai title; apartment units on hak pakai or HGB land are limited to special economic, free-trade, industrial and other economic zones (PP 18/2021 Article 71(2))",
+      "A holder who stops qualifying must release or transfer the right within one year or it lapses (PP 18/2021 Article 50)",
+      "Ready-stock unit from a selected developer (Permata KPR iB IMBT)"
+    ],
+    "source": {
+      "title": "Peraturan Pemerintah 18/2021 (land rights, strata units, foreigners' homes), Articles 34, 50, 52, 60, 69-72",
+      "publisher": "JDIH ATR/BPN",
+      "url": "https://jdih.atrbpn.go.id/uploads/946/PP%20Nomor%2018%20Tahun%202021.PDF",
+      "date": "2021-02-02"
+    }
+  },
+  "eligibility": [
+    {
+      "id": "foreigner-landed-hak-pakai",
+      "appliesWhen": { "propertyTypes": ["private", "landed"], "residency": ["foreigner", "pr"] },
+      "status": "restricted",
+      "title": "Foreigners can own a landed house only on hak pakai, at or above a province price floor",
+      "plain": "With a valid immigration document a foreigner (a permanent-stay permit holder counts as a foreigner) may own a landed house on hak pakai, a right to use land, whether the house is new or resale. Freehold (hak milik) and HGB are not open to foreigners. The price must be at or above a floor set by province: Rp5bn in Jakarta, Banten, West, Central and East Java, Yogyakarta and Bali; Rp3bn in NTB; Rp2bn in North Sumatra, East Kalimantan, South Sulawesi and Riau Islands; Rp1bn elsewhere. Overseas Indonesians (diaspora) face 75% of the floor. The home must be for residence, the rules limit land area and the number of homes, and the home can be inherited, mortgaged with a Hak Tanggungan and transferred. One law firm reads a contract below the floor as void.",
+      "basis": "law",
+      "source": {
+        "title": "Keputusan Menteri ATR/Kepala BPN 1241/SK-HK.02/IX/2022 tentang Perolehan dan Harga Rumah Tempat Tinggal/Hunian untuk Orang Asing (price floors, Diktum KETIGA)",
+        "publisher": "JDIH ATR/BPN",
+        "url": "https://jdih.atrbpn.go.id/uploads/1109/Kepmen%20ATR%20KBPN%20Nomor%201241_SK-HK.02_IX_2022.pdf",
+        "date": "2022-09-12"
+      }
+    },
+    {
+      "id": "foreigner-apartment-hak-pakai",
+      "appliesWhen": { "propertyTypes": ["private", "apartment"], "residency": ["foreigner", "pr"] },
+      "status": "restricted",
+      "title": "Foreigners can own an apartment unit on hak pakai or HGB land, at or above a province price floor",
+      "plain": "With a valid immigration document a foreigner may own an apartment (strata) unit built on hak pakai or HGB land, new or resale. PP 18/2021 Article 71(2) limits such apartments to special economic zones, free-trade zones and ports, industrial estates and other economic zones, so ask the developer and a PPAT to confirm that the project qualifies. Price floors: Rp3bn in Jakarta; Rp2bn in Banten, West, Central and East Java, Bali and Yogyakarta; Rp1bn elsewhere, and 75% of that for overseas Indonesians (Kepmen 1241/2022).",
+      "basis": "law",
+      "source": {
+        "title": "Keputusan Menteri ATR/Kepala BPN 1241/SK-HK.02/IX/2022 tentang Perolehan dan Harga Rumah Tempat Tinggal/Hunian untuk Orang Asing (price floors, Diktum KETIGA); zones from PP 18/2021 Article 71(2)",
+        "publisher": "JDIH ATR/BPN",
+        "url": "https://jdih.atrbpn.go.id/uploads/1109/Kepmen%20ATR%20KBPN%20Nomor%201241_SK-HK.02_IX_2022.pdf",
+        "date": "2022-09-12"
+      }
+    },
+    {
+      "id": "foreigner-freehold-and-land-plots",
+      "appliesWhen": { "propertyTypes": ["land"], "residency": ["foreigner", "pr"] },
+      "status": "restricted",
+      "title": "Foreigners cannot own freehold or HGB land; a plot is possible only on hak pakai for a home",
+      "plain": "Only Indonesian citizens can hold hak milik (freehold), and HGB is limited to citizens and Indonesian companies. A foreigner can hold hak pakai on a plot, but it is meant for a residence and is subject to the price, land-area and number-of-units limits of PP 18/2021 Article 72. A citizen with a second nationality also cannot hold freehold.",
+      "basis": "law",
+      "source": {
+        "title": "Pasal 21 UU Nomor 5 Tahun 1960 (Basic Agrarian Law): only citizens can hold hak milik",
+        "publisher": "Pasal.id",
+        "url": "https://pasal.id/peraturan/uu/uu-no-5-tahun-1960/pasal-21",
+        "date": "1960"
+      }
+    },
+    {
+      "id": "foreigner-subsidised-housing",
+      "appliesWhen": { "propertyTypes": ["public"], "residency": ["foreigner", "pr"] },
+      "status": "not-allowed",
+      "title": "Foreigners cannot buy KPR subsidi (FLPP) homes",
+      "plain": "The subsidised mortgage is for Indonesian citizens on a low income who own no home and have never had government housing aid. A foreigner should look at private homes instead.",
+      "basis": "government-scheme",
+      "source": {
+        "title": "Syarat beli rumah subsidi 2026: ketentuan penghasilan dan dokumen",
+        "publisher": "Kompas.com",
+        "url": "https://www.kompas.com/jawa-timur/read/2026/01/04/113000488/syarat-beli-rumah-subsidi-2026--ketentuan-penghasilan-dan-dokumen",
+        "date": "2026-01-04"
+      }
+    },
+    {
+      "id": "foreigner-bank-loan-limited",
+      "appliesWhen": { "residency": ["foreigner", "pr"] },
+      "status": "restricted",
+      "title": "Bank loans to foreigners are rare; the one product found is a sharia lease-to-own (IMBT)",
+      "plain": "No rule found bans lending to foreigners, but few banks offer it. Permata's KPR iB IMBT for foreigners (a sharia lease that ends in ownership) finances up to Rp15bn for up to 10 years on ready-stock units of selected developers. Plan for a cash purchase unless a lender confirms in writing.",
+      "basis": "bank-practice",
+      "source": {
+        "title": "RIPLAY Umum Permata KPR iB IMBT",
+        "publisher": "PermataBank",
+        "url": "https://www.permatabank.com/sites/default/files/2025-10/Riplay%20Umum%20Permata%20KPR%20iB%20IMBT%20Versi%20ID_Ver.10.2025_1.pdf",
+        "date": "2025-10"
+      }
+    },
+    {
+      "id": "foreigner-hak-pakai-term-and-exit",
+      "appliesWhen": { "propertyTypes": ["private"], "residency": ["foreigner", "pr"] },
+      "status": "restricted",
+      "title": "A foreigner's hak pakai is time-limited, needs an immigration document and lapses if you stop qualifying",
+      "plain": "Hak pakai on state land lasts up to 30 years, extendable by 20 and renewable for 30 more. On private (hak milik) land it lasts up to 30 years and is renewed by a new PPAT deed. The owner must hold an immigration document, and so must any foreign heir. A holder who no longer qualifies must transfer or release the right within one year or it lapses by law.",
+      "basis": "law",
+      "source": {
+        "title": "Peraturan Pemerintah 18/2021 (land rights, strata units, foreigners' homes), Articles 50, 52 and 69",
+        "publisher": "JDIH ATR/BPN",
+        "url": "https://jdih.atrbpn.go.id/uploads/946/PP%20Nomor%2018%20Tahun%202021.PDF",
+        "date": "2021-02-02"
+      }
+    },
+    {
+      "id": "citizen-married-to-foreigner",
+      "appliesWhen": { "propertyTypes": ["private"], "residency": ["citizen"] },
+      "status": "conditions",
+      "title": "A citizen married to a foreigner needs a notarial separation-of-property deed to hold land rights",
+      "plain": "A citizen who marries a foreigner may hold the same land rights as any other citizen, but only if the land right is not joint marital property. That is proved by a separation-of-property agreement made by notarial deed. Make the agreement before the purchase and tell the notary.",
+      "basis": "law",
+      "source": {
+        "title": "Peraturan Pemerintah 18/2021 (land rights, strata units, foreigners' homes), Article 70",
+        "publisher": "JDIH ATR/BPN",
+        "url": "https://jdih.atrbpn.go.id/uploads/946/PP%20Nomor%2018%20Tahun%202021.PDF",
+        "date": "2021-02-02"
+      }
+    },
+    {
+      "id": "flpp-citizen-income-caps",
+      "appliesWhen": { "propertyTypes": ["public"], "residency": ["citizen"] },
+      "status": "conditions",
+      "title": "KPR subsidi: citizens on a low income who own no home",
+      "plain": "You must be an Indonesian citizen, single or married, own no home and never have had government housing aid, and earn no more than the cap for your zone (single / married): Rp8.5m / Rp10m (Java outside Jabodetabek, Sumatra, NTT, NTB), Rp9m / Rp11m (Kalimantan, Sulawesi, Bangka Belitung, Riau Islands, Maluku, North Maluku, Bali), Rp10.5m / Rp12m (Papua), Rp12m / Rp14m (Jabodetabek). Income can be fixed or not fixed; for irregular income a statement acknowledged by the village head is accepted.",
+      "basis": "government-scheme",
+      "source": {
+        "title": "Syarat beli rumah subsidi 2026: ketentuan penghasilan dan dokumen",
+        "publisher": "Kompas.com",
+        "url": "https://www.kompas.com/jawa-timur/read/2026/01/04/113000488/syarat-beli-rumah-subsidi-2026--ketentuan-penghasilan-dan-dokumen",
+        "date": "2026-01-04"
+      }
+    },
+    {
+      "id": "flpp-already-owns-home",
+      "appliesWhen": { "propertyTypes": ["public"], "propertiesOwned": { "min": 1 } },
+      "status": "not-allowed",
+      "title": "You cannot use KPR subsidi if you already own a home",
+      "plain": "The subsidy is for people who own no house and have never had government housing aid, and the applicant signs a statement to that effect. If you already own a home, use a normal bank loan on a private home.",
+      "basis": "government-scheme",
+      "source": {
+        "title": "Syarat beli rumah subsidi 2026: ketentuan penghasilan dan dokumen",
+        "publisher": "Kompas.com",
+        "url": "https://www.kompas.com/jawa-timur/read/2026/01/04/113000488/syarat-beli-rumah-subsidi-2026--ketentuan-penghasilan-dan-dokumen",
+        "date": "2026-01-04"
+      }
+    },
+    {
+      "id": "flpp-price-caps-by-region",
+      "appliesWhen": { "propertyTypes": ["public"], "price": { "min": 166000001 } },
+      "status": "restricted",
+      "title": "KPR subsidi: the house price is capped by region (Rp166m to Rp240m)",
+      "plain": "A subsidised landed house must not cost more than the cap for its region: Rp166m (Java outside Jabodetabek, most of Sumatra), Rp173m (Sulawesi, Riau Islands, Bangka Belitung, Mentawai), Rp182m (Kalimantan), Rp185m (Jabodetabek, Bali, Nusa Tenggara, Maluku, North Maluku and listed areas), Rp240m (Papua). The floor area is 21 to 36 m2 on a 60 to 200 m2 plot. Above the cap for the region, use a normal bank loan.",
+      "basis": "government-scheme",
+      "source": {
+        "title": "Pengumuman, Harga Rumah Subsidi Tidak Naik, Ini Rinciannya",
+        "publisher": "Kompas.com",
+        "url": "https://www.kompas.com/properti/read/2026/08/13/180600721/pengumuman-harga-rumah-subsidi-tidak-naik-ini-rinciannya",
+        "date": "2026-08-13"
+      }
+    },
+    {
+      "id": "ppn-dtp-2026",
+      "appliesWhen": { "propertyTypes": ["new", "offplan"], "price": { "max": 5000000000 } },
+      "status": "conditions",
+      "title": "VAT paid by the government in 2026: one unit per person, new and ready to occupy",
+      "plain": "The state pays the VAT on the first Rp2bn of the price of a new, ready-to-occupy home priced up to Rp5bn. The sale deed (AJB) or fully paid sales agreement (PPJB) and the handover record (BAST) must both fall in 2026. The relief is for one unit per person and is lost if the down payment was paid before 1 January 2026 or the home is resold within a year. A foreigner with an NPWP who may legally own the home can qualify. An off-plan unit handed over in 2027 does not.",
+      "basis": "law",
+      "source": {
+        "title": "PMK 90/2025: PPN atas penyerahan rumah tapak dan satuan rumah susun yang ditanggung pemerintah tahun anggaran 2026",
+        "publisher": "Direktorat Jenderal Pajak",
+        "url": "https://www.pajak.go.id/index.php/id/peraturan/pajak-pertambahan-nilai-atas-penyerahan-rumah-tapak-dan-satuan-rumah-susun-yang-3",
+        "date": "2025-12-17"
+      }
+    },
+    {
+      "id": "jakarta-first-home-bphtb",
+      "appliesWhen": { "residency": ["citizen"], "firstHome": true, "price": { "max": 500000000 } },
+      "status": "conditions",
+      "title": "Jakarta only: 50% off acquisition duty (BPHTB) for first-time buyers up to Rp500m",
+      "plain": "Jakarta cuts BPHTB by 50% for a first home bought by a Jakarta ID-card holder aged 18 or married, on a house or apartment priced up to Rp500 million, applied automatically (Kepgub 450/2026). Other regions set their own thresholds and reductions.",
+      "basis": "law",
+      "source": {
+        "title": "Beli rumah pertama di Jakarta? Ada diskon 50% untuk pembayaran BPHTB",
+        "publisher": "Bapenda DKI Jakarta",
+        "url": "https://bapenda.jakarta.go.id/artikel/beli-rumah-pertama-di-jakarta-ada-diskon-50-untuk-pembayaran-bphtb-ini-syaratnya",
+        "date": "2026-07-07"
+      }
+    },
+    {
+      "id": "bank-second-facility-ltv",
+      "appliesWhen": { "loanCount": { "min": 1 } },
+      "status": "conditions",
+      "title": "Second or later home loan: BI's 100% ceiling holds only for banks that meet its bad-loan test",
+      "plain": "BI lets banks that meet its non-performing-loan test lend up to 100% of the value of any home in 2026. A bank that does not meet the test must ask for a larger down payment on a second or later loan: 10% for homes above 70 m2 and 5% for smaller homes. You cannot choose a bank's status, so ask the bank which ceiling it applies.",
+      "basis": "regulator-rule",
+      "source": {
+        "title": "Peraturan Anggota Dewan Gubernur Nomor 30 Tahun 2025 (PADG Perubahan Ketujuh LTV/FTV dan Uang Muka)",
+        "publisher": "Bank Indonesia",
+        "url": "https://www.bi.go.id/id/publikasi/peraturan/Pages/PADG_302025.aspx",
+        "date": "2025-12-24"
+      }
+    },
+    {
+      "id": "mortgageable-title",
+      "appliesWhen": {},
+      "status": "conditions",
+      "title": "Only some land titles can carry a mortgage (Hak Tanggungan)",
+      "plain": "A bank takes a Hak Tanggungan over hak milik, HGB, HGU or a hak pakai with a term. A hak pakai given only for as long as it is used (government and similar holders) cannot be mortgaged. Check the certificate type (SHM, HGB, hak pakai or SHM sarusun) and any expiry date before you rely on a loan.",
+      "basis": "law",
+      "source": {
+        "title": "Peraturan Pemerintah 18/2021 (land rights, strata units, foreigners' homes), Article 60, with UU 4/1996 Article 4",
+        "publisher": "JDIH ATR/BPN",
+        "url": "https://jdih.atrbpn.go.id/uploads/946/PP%20Nomor%2018%20Tahun%202021.PDF",
+        "date": "2021-02-02"
+      }
+    },
+    {
+      "id": "hgb-limited-term",
+      "appliesWhen": { "propertyTypes": ["private"] },
+      "status": "conditions",
+      "title": "HGB homes: the right is for a limited term (30 + 20 + 30 years on state land)",
+      "plain": "Many apartments and estate homes stand on HGB, a building right of up to 30 years on state or management-right (HPL) land, extendable by up to 20 years and renewable for up to 30 more. On private (hak milik) land the right lasts up to 30 years and is renewed by a new deed. Check the expiry date and the extension steps, and whether the remaining term covers the loan.",
+      "basis": "law",
+      "source": {
+        "title": "Peraturan Pemerintah 18/2021 (land rights, strata units, foreigners' homes), Article 37",
+        "publisher": "JDIH ATR/BPN",
+        "url": "https://jdih.atrbpn.go.id/uploads/946/PP%20Nomor%2018%20Tahun%202021.PDF",
+        "date": "2021-02-02"
+      }
+    }
+  ],
+  "schemes": [
+    {
+      "id": "flpp",
+      "name": "KPR subsidi (FLPP, Fasilitas Likuiditas Pembiayaan Perumahan)",
+      "plain": "The government's subsidised mortgage for low-income first-time buyers. The state-run BP Tapera supplies the cheap funds and 43 banks lend them at a fixed rate.",
+      "forWhom": "Indonesian citizens who do not own a home and have never had government housing aid, with monthly income at or below the zone cap (Permen PKP 5/2025 as amended): single Rp8.5m (Zone 1: Java outside Jabodetabek, Sumatra, NTT, NTB), Rp9m (Zone 2: Kalimantan, Sulawesi, Babel, Kepri, Maluku, North Maluku, Bali), Rp10.5m (Zone 3: Papua), Rp12m (Zone 4: Jabodetabek); married Rp10m, Rp11m, Rp12m and Rp14m.",
+      "terms": "Rate 5% fixed for the whole tenor on landed houses (6% on apartments); tenor up to 40 years (optional, common 10-30); down payment from 1%; VAT-exempt; insurance inside the rate; price cap Rp166m-240m by region; floor area 21-36 m2; SBUM down-payment aid Rp4m (Rp10m Papua). 2026 quota 350,000 units; 207,023 units worth Rp25.80 trillion were released from 1 Jan to 17 Nov 2026 (59.15% of the quota; 194,360 units and Rp24.22 trillion to 30 Oct).",
+      "agency": "Ministry of Housing and Settlement Areas (PKP) and BP Tapera; applications through the Tapera Mobile app and 43 banks",
+      "source": {
+        "title": "BP Tapera lapor penyaluran rumah subsidi capai 207.023 unit hingga 17 November 2026 (volume); Cara Daftar KPR Subsidi FLPP 2026 lewat Tapera Mobile (terms, Bisnis.com, 2026-10-20)",
+        "publisher": "Kontan",
+        "url": "https://nasional.kontan.co.id/news/bp-tapera-lapor-penyaluran-rumah-subsidi-capai-207023-unit-hingga-17-november-2026",
+        "date": "2026-11-18"
+      }
+    },
+    {
+      "id": "ppn-dtp-2026",
+      "name": "VAT borne by the government (PPN DTP) for new homes, 2026",
+      "plain": "In 2026 the state pays the VAT on the first Rp2 billion of the price of a new, ready-to-occupy home priced up to Rp5 billion, if the deed and the handover both happen in 2026.",
+      "forWhom": "Individuals (Indonesians with an NPWP or NIK; foreigners with an NPWP who may legally own the home), one unit each.",
+      "terms": "100% of VAT on the first Rp2bn of the price (Articles 7); AJB or paid-in-full PPJB and handover record (BAST) between 1 Jan and 31 Dec 2026; no benefit if the down payment or first instalment was paid before 1 Jan 2026 or the home is resold within one year of handover. A 2027 renewal was announced on 30 Sep 2026; no 2027 PMK had been found by 24 Nov 2026.",
+      "agency": "Ministry of Finance (Directorate General of Taxes), PMK 90/2025",
+      "source": {
+        "title": "PMK 90/2025: PPN atas penyerahan rumah tapak dan satuan rumah susun yang ditanggung pemerintah tahun anggaran 2026",
+        "publisher": "Direktorat Jenderal Pajak",
+        "url": "https://www.pajak.go.id/index.php/id/peraturan/pajak-pertambahan-nilai-atas-penyerahan-rumah-tapak-dan-satuan-rumah-susun-yang-3",
+        "date": "2025-12-17"
+      }
+    },
+    {
+      "id": "tapera",
+      "name": "Tapera (Tabungan Perumahan Rakyat) and BP Tapera",
+      "plain": "BP Tapera manages housing savings and the FLPP funds and runs the Tapera Mobile app that checks subsidy eligibility and tracks the application. Compulsory worker contributions ended when the Constitutional Court struck down the Tapera law's compulsory-participation articles on 29 September 2025.",
+      "forWhom": "Low-income buyers using FLPP; workers who choose to save",
+      "terms": "The Court said participation is no longer compulsory and gave lawmakers up to two years from the ruling to redesign the law. FLPP continues; BP Tapera remains the channel for the subsidy funds.",
+      "agency": "BP Tapera (Badan Pengelola Tabungan Perumahan Rakyat)",
+      "source": {
+        "title": "Ini isi putusan MK soal gugatan uji materi UU Tapera yang dikabulkan",
+        "publisher": "ANTARA",
+        "url": "https://www.antaranews.com/berita/5145669/ini-isi-putusan-mk-soal-gugatan-uji-materi-uu-tapera-yang-dikabulkan",
+        "date": "2025-10-01"
+      }
+    },
+    {
+      "id": "jakarta-bphtb-first-home",
+      "name": "Jakarta BPHTB reduction for first-time buyers (Kepgub 450/2026)",
+      "plain": "Jakarta cuts the acquisition duty by 50% for a first home bought by a Jakarta ID-card holder, applied automatically.",
+      "forWhom": "Jakarta (DKI) ID-card holders aged 18 or married, buying a landed house or apartment unit for the first time through a sale, with a price up to Rp500 million.",
+      "terms": "Normal BPHTB is 5% x (price - Rp250m threshold); the example on Rp500m falls from Rp12.5m to Rp6.25m.",
+      "agency": "Jakarta Regional Revenue Agency (Bapenda DKI Jakarta)",
+      "source": {
+        "title": "Beli rumah pertama di Jakarta? Ada diskon 50% untuk pembayaran BPHTB",
+        "publisher": "Bapenda DKI Jakarta",
+        "url": "https://bapenda.jakarta.go.id/artikel/beli-rumah-pertama-di-jakarta-ada-diskon-50-untuk-pembayaran-bphtb-ini-syaratnya",
+        "date": "2026-07-07"
+      }
+    },
+    {
+      "id": "announced-6pct-fixed-income",
+      "name": "Announced, not in force: 6% subsidised KPR for fixed-income workers (about Rp17m a month)",
+      "plain": "On 30 September 2026 the Coordinating Minister for Economic Affairs said the government is preparing a 6% subsidised mortgage for fixed-income workers earning up to about Rp17 million a month, for homes up to Rp500 million.",
+      "forWhom": "Fixed-income workers earning up to about Rp17m a month (announced)",
+      "terms": "6% rate, homes up to Rp500m. Eligibility rules, start date and lenders were not published in the source read on 3 Nov 2026. It complements a planned scheme for informal and micro-business workers.",
+      "agency": "Coordinating Ministry for Economic Affairs (announcement)",
+      "source": {
+        "title": "Prabowo siapkan KPR subsidi bunga 6% untuk pekerja gaji Rp17 juta",
+        "publisher": "Bisnis.com",
+        "url": "https://ekonomi.bisnis.com/read/20261001/47/2008691/prabowo-siapkan-kpr-subsidi-bunga-6-untuk-pekerja-gaji-rp17-juta",
+        "date": "2026-10-01"
+      }
+    }
+  ],
+  "lenders": [
+    {
+      "name": "Bank Tabungan Negara (BTN)",
+      "type": "state-bank",
+      "note": "The mortgage specialist and largest KPR lender: KPR outstanding Rp309.94 trillion at June 2026 (+5.8% year on year), with non-subsidised KPR up only 2% and subsidised KPR up 8.1%. BTN says it holds 69% of subsidised KPR (Sep 2026). It markets second-hand and take-over KPR through Pinhome and Rumah123.",
+      "source": {
+        "title": "Pertumbuhan KPR perbankan kian melambat pada pertengahan tahun 2026",
+        "publisher": "Kontan",
+        "url": "https://keuangan.kontan.co.id/news/pertumbuhan-kpr-perbankan-kian-melambat-pada-pertengahan-tahun-2026",
+        "date": "2026-07-30"
+      }
+    },
+    {
+      "name": "BCA (Bank Central Asia)",
+      "type": "bank",
+      "note": "Largest private-bank KPR book: Rp143.7 trillion at Sep 2026 (+3.6%). Runs the Rumahsaya portal with a simulator, application tracking, KPR Cerdas (savings offset up to 80% of the average balance), stepped 'Fixed Terencana' products and take-over.",
+      "source": {
+        "title": "Kredit bank besar tumbuh kencang di kuartal III 2026, korporasi jadi penopang utama",
+        "publisher": "Kontan",
+        "url": "https://keuangan.kontan.co.id/news/kredit-bank-besar-tumbuh-kencang-di-kuartal-iii-2026-korporasi-jadi-penopang-utama",
+        "date": "2026-10-29"
+      }
+    },
+    {
+      "name": "Bank Mandiri",
+      "type": "state-bank",
+      "note": "KPR with down payment from 0%, tenor up to 30 years for houses (15 for apartments), joint-income applications, top-up and take-over; minimum income Rp4m-5m a month by region; a FLPP bank. From November 2026 it raised the floating rate of selected KPR and Multiguna borrowers by 0.4-0.5 point (the bank's example: 13.00% to 13.40-13.50%).",
+      "source": {
+        "title": "Mandiri KPR",
+        "publisher": "Bank Mandiri",
+        "url": "https://www.bankmandiri.co.id/kpr",
+        "date": "2026-11-03"
+      }
+    },
+    {
+      "name": "Bank Negara Indonesia (BNI), BNI Griya",
+      "type": "state-bank",
+      "note": "BNI Griya outstanding above Rp76 trillion at Aug 2026 (+9%), advertised from 3.75% effective with fixed-rate choices; KPR Cermat links a savings balance of at least 10% of the loan to a rate discount of up to 1% a year; also a FLPP bank.",
+      "source": {
+        "title": "KPR BNI Griya tumbuh 9% jadi lebih dari Rp76 triliun hingga Agustus 2026",
+        "publisher": "Kontan",
+        "url": "https://keuangan.kontan.co.id/news/kpr-bni-griya-tumbuh-9-jadi-lebih-dari-rp76-triliun-hingga-agustus-2026",
+        "date": "2026-09-10"
+      }
+    },
+    {
+      "name": "Bank Rakyat Indonesia (BRI) and other FLPP banks",
+      "type": "state-bank",
+      "note": "BRI, BNI, Mandiri, BTN, BSI and 33 regional development banks (BPD) distribute KPR subsidi; 43 banks in 2026 including Bank Jakarta, bank bjb and BPD Jawa Timur.",
+      "source": {
+        "title": "Syarat beli rumah subsidi 2026: ketentuan penghasilan dan dokumen (list of 43 FLPP banks)",
+        "publisher": "Kompas.com",
+        "url": "https://www.kompas.com/jawa-timur/read/2026/01/04/113000488/syarat-beli-rumah-subsidi-2026--ketentuan-penghasilan-dan-dokumen",
+        "date": "2026-01-04"
+      }
+    },
+    {
+      "name": "CIMB Niaga",
+      "type": "bank",
+      "note": "KPR Xtra Smart Rate (LPS + 3.25% = 7.00%, no early-repayment penalty, 3% take-over-out penalty), maximum age at maturity 58 for employees and 70 for professionals.",
+      "source": {
+        "title": "KPR Smart Rate",
+        "publisher": "CIMB Niaga",
+        "url": "https://www.cimbniaga.co.id/id/personal/kpr/kpr-smart-rate",
+        "date": "2026-11-03"
+      }
+    },
+    {
+      "name": "PermataBank",
+      "type": "bank",
+      "note": "Premium KPR for Priority customers with floating rates from LPS + 7.25%; KPR iB (sharia, IMBT) with a foreigner (WNA) variant of up to Rp15 billion over 10 years for ready-stock units of selected developers.",
+      "source": {
+        "title": "Permata KPR promotion page (valid to 31 Dec 2026)",
+        "publisher": "PermataBank",
+        "url": "https://www.permatabank.com/en/promotions/rate-permata-kpr-mulai-dari-4-pa-fix-3-tahun",
+        "date": "2026-11-03"
+      }
+    },
+    {
+      "name": "Bank Syariah Indonesia (BSI), BSI Griya",
+      "type": "islamic-bank",
+      "note": "Largest sharia home-financing book read: Rp60.80 trillion at May 2026 (+3.2% from June 2025); bank-wide gross NPF 1.80% (no separate home-financing figure); a FLPP bank (Kompas, 4 Jan 2026). Griya is sold under sharia contracts such as murabahah and musyarakah mutanaqishah; BSI's own product page was blocked to automated reading, so contract mix and margins are not verified.",
+      "source": {
+        "title": "Pembiayaan Griya BSI tembus Rp60,8 triliun per Mei 2026",
+        "publisher": "Kontan",
+        "url": "https://keuangan.kontan.co.id/news/pembiayaan-griya-bsi-tembus-rp-608-triliun-per-mei-2026",
+        "date": "2026-07-20"
+      }
+    }
+  ],
+  "bureaus": [
+    {
+      "name": "SLIK (Sistem Layanan Informasi Keuangan), run by OJK; the debtor report is called iDeb",
+      "role": "The national credit-information system. Lenders check an applicant's SLIK report before approving a KPR; the report shows each loan and its collectability class from 1 (current) to 5 (loss).",
+      "consumerRights": "A debtor can ask for their own debtor report (iDeb) from OJK or from the lender that gave them credit. At OJK it can be requested online through the iDebku application (idebku.ojk.go.id), with a KTP photo and a selfie for identity checks, or in person at the OJK head office in Jakarta or one of the OJK regional offices in 39 cities during working hours. The online queue is often full (Kompas, 15 May 2026). Heirs or family and company debtors can also request it. The report is neutral and is not a blacklist, and the lender, not OJK, takes the credit decision (OJK iDebku page, read as a search extract because ojk.go.id was unreachable from the research environment). Corrections must go through the lender that reported the data. Fees were not stated in the sources read. Since 1 July 2026 a loan that has been repaid must be reported to SLIK within 3 working days (previously one to one and a half months), and credit facilities below Rp1 million no longer appear in the debtor report; the bank still records such a bad debt in its own books (Kompas, 6 Jul 2026).",
+      "url": "https://idebku.ojk.go.id/Public/HomePage"
+    }
+  ],
+  "regulators": [
+    {
+      "name": "Bank Indonesia (BI)",
+      "role": "Central bank: policy rate (BI-Rate) and macroprudential loan-to-value and financing-to-value rules for property credit.",
+      "url": "https://www.bi.go.id"
+    },
+    {
+      "name": "Otoritas Jasa Keuangan (OJK, Financial Services Authority)",
+      "role": "Supervises banks, consumer protection (POJK 22/2023), the SLIK credit-information system and fintech registration.",
+      "url": "https://www.ojk.go.id"
+    },
+    {
+      "name": "Ministry of Housing and Settlement Areas (Kementerian PKP) and BP Tapera",
+      "role": "Sets the rules for subsidised KPR (FLPP: price, income and tenor criteria) and runs the Tapera Mobile application channel.",
+      "url": "https://pkp.go.id"
+    },
+    {
+      "name": "Ministry of Agrarian Affairs and Spatial Planning / National Land Agency (ATR/BPN)",
+      "role": "Registers land titles, transfers and security rights (Hak Tanggungan), supervises land deed officials (PPAT) and sets the foreigner price floors.",
+      "url": "https://www.atrbpn.go.id"
+    },
+    {
+      "name": "Directorate General of Taxes (DJP)",
+      "role": "National taxes on property deals: VAT, seller's final income tax, stamp duty. BPHTB and PBB are regional taxes.",
+      "url": "https://www.pajak.go.id"
+    }
+  ],
+  "complaints": [
+    {
+      "body": "The bank's own complaint unit",
+      "scope": "First step. For a written complaint the bank must resolve it within 10 business days of receiving complete documents, extendable once by 10 business days with written notice (OJK Regulation 22/2023, Article 75).",
+      "url": "https://pasal.id/peraturan/pojk/peraturan-ojk-no-22-tahun-2023/pasal-75"
+    },
+    {
+      "body": "OJK Contact Center 157",
+      "scope": "Phone 157; OJK also lists WhatsApp, e-mail and an online complaint portal (APPK), not re-verified because ojk.go.id was unreachable on 3 Nov 2026. OJK opened a special channel on 157 for problems with KPR applications by low-income buyers and for paid-off statements not yet updated in OJK data (Beritasatu, 9 Jan 2026). In 2025 OJK received 831 KPR complaints, 797 of them answered by the lender and 34 still in process.",
+      "url": "https://kontak157.ojk.go.id/appkpublicportal/Pengaduan"
+    },
+    {
+      "body": "LAPS SJK (Lembaga Alternatif Penyelesaian Sengketa Sektor Jasa Keuangan)",
+      "scope": "Out-of-court mediation and arbitration for financial-sector disputes. Mediation is free for small and retail disputes of up to Rp500 million (banking) or Rp200 million (financing companies, pawnshops and fintech); larger or commercial disputes pay fees by service and value.",
+      "url": "https://lapssjk.id/page/service-mediasi/biaya"
+    }
+  ],
+  "calculatorNotes": [
+    "FLPP eligibility is split between the engine and the text. The two FLPP products carry appliesWhen (public home, citizen, first home), so a non-citizen or a buyer who already owns a home is not offered them; the eligibility array adds the red 'not permitted' banners. What the selectors cannot express: monthly income at or below the zone cap (Zone 1 single Rp8.5m / married Rp10m; Zone 2 Rp9m / Rp11m; Zone 3 Papua Rp10.5m / Rp12m; Zone 4 Jabodetabek Rp12m / Rp14m; Permen PKP 5/2025 as amended), the regional price cap (Rp166m Java and Sumatra; Rp173m Sulawesi, Kepri, Babel, Mentawai; Rp182m Kalimantan; Rp185m Jakarta, Bali, NTB, NTT, Maluku, North Maluku and listed areas; Rp240m Papua) and the floor area of 21-36 m2 on a 60-200 m2 plot. Show these as an income and region check beside the result. Apartment (rusun) price caps were not found.",
+    "FLPP rate options: 5% flat for the whole tenor (landed) or 6% (apartment). Kepmen PKP 1722/KPTS/M/2026 also allows a stepped scheme 'per central government policy' whose steps are unpublished; do not model it until published.",
+    "Residency: Indonesian law has no permanent-resident category for property. Map holders of a permanent-stay permit (KITAP) or a stay permit (KITAS) to 'foreigner' (the eligibility entries list both 'foreigner' and 'pr' so either tag works). An Indonesian with a second nationality also cannot hold freehold (UU 5/1960 Article 21(4)); treat as a foreigner for land.",
+    "Product selection: lenderType is 'state-bank' for the two FLPP packages (the 43 FLPP banks are mostly state-owned and regional banks, which the vocabulary cannot express) and 'bank' for the BCA, CIMB Niaga and Permata packages. The calculator's 'public housing' home type carries only the 'public' tag (no landed or apartment tag), so both FLPP packages match it: the landed package (5%) is the default and the apartment package (6%) must be chosen by hand for a rusun unit. The BCA, CIMB Niaga and Permata packages carry appliesWhen for private houses or apartments (not land plots), and Permata's Priority package needs a loan of at least Rp2.5bn (Priority status cannot be expressed). The LTV and tenure tiers match every lender type; BI's LTV ceilings bind banks.",
+    "Tenure and age: the engine takes one maximum age at maturity (55, the employee limit at Mandiri), so a 45-year-old is limited to 10 years. Professionals and the self-employed can borrow longer at Mandiri (60) and CIMB Niaga (70); say so beside the result.",
+    "Affordability: both rules (40% bank limit, 30% planning guide) apply at once and the engine takes the stricter, so the calculator's maximum is the cautious 30% figure and the 40% line shows what a bank might accept.",
+    "LTV tiers 3 and 4 (banks not meeting the NPL/NPF test) are display-only: a first-match calculator always stops at the qualifying-bank ceiling of 100%. Practical limits come from the bank (Mandiri advertises a down payment from 0%); ask the user to enter the lender's own minimum down payment if known.",
+    "BI's 100% LTV ceiling for qualifying banks is in force to 31 Dec 2027 (BI decision of 21 Oct 2026; PADG 30/2025 covers 2026 and the implementing regulation for 2027 was not found). Show a banner with the end date and say that the 95% and 90% tiers for other banks are those of the 2026 table, because the 2027 decision does not restate them.",
+    "Rates: show the post-promotion rate. After a fixed period of 1-5 years, rates float: BCA states 11% (reviewed every 6 months, read again 24 Nov 2026); Permata floats from LPS + 7.25% (11.00% at LPS 3.75%); CIMB Niaga Smart Rate is LPS + 3.25% (7.00%); Bank Mandiri raised selected borrowers' floating rates by 0.4-0.5 point from Nov 2026 (its example 13.00% to 13.40-13.50%). SBDK 8.70% (CIMB Niaga) to 9.07% (BCA) is a base rate that excludes promotions and risk premium, not a customer rate, and is built on September 2026 data, before the 18 Nov BI-Rate rise to 6.00%. Model stepped 'berjenjang' and 'Fixed Terencana' products as multiple fixed phases.",
+    "Promotional rates carry minimum tenors (BCA: 1.23% only for developer purchases with tenor of at least 6 years; 2.75% for fixed 3 years only if tenor is at least 10 years). A calculator that ignores minimum tenor will understate cost.",
+    "Affordability: banks cap total instalments at about 30-40% of monthly net income and read all debts in SLIK. Show results at 30% and 40%; the default rule is 40% (upper end), the planning guide is 30%. These are lender practice, not law; no BI or OJK ratio exists.",
+    "Age: maximum age at maturity depends on job type (Mandiri 55 employees, 60 professionals and self-employed; CIMB Niaga 58 or employer retirement age, 70 professionals). The tenure rule uses 55; let the user choose job type and apply the larger limit. Minimum age 21 or already married.",
+    "BPHTB uses the statutory minimum threshold of Rp80m as a conservative default. Region matters: Jakarta threshold Rp250m plus 50% reduction for first-time Jakarta ID holders on prices up to Rp500m (Kepgub 450/2026). Other regions set their own thresholds; low-income waivers exist locally. Ask for the city.",
+    "Developer VAT: the 2026 government-borne scheme needs a new, ready-to-occupy unit, price at or below Rp5bn, AJB or paid-in-full PPJB and handover both in 2026, one unit per person, and no earlier payment before 1 Jan 2026. The government said on 30 Sep 2026 that the relief continues in 2027, but PMK 90/2025 covers 2026 only and no 2027 PMK was found by 24 Nov 2026: treat 2027 as announced, not law. Off-plan units delivered in 2027 pay 11% effective VAT unless a 2027 regulation renews the relief. Subsidised homes are VAT-exempt. Resales carry no developer VAT.",
+    "Notary and PPAT lines are legal maxima, not typical bills; present them as upper bounds. The land-office transfer fee uses land value, not price; the calculator's 0.1% of price overstates it for buildings. Stamp duty is Rp10,000 per document; multiply by the number of documents.",
+    "Insurance premiums are mandatory with bank KPR but unpublished; prompt for the bank's quote instead of defaulting. In FLPP they are inside the 5% rate.",
+    "Foreign buyers: price floors vary by province and unit type (Kepmen ATR/BPN 1241/SK-HK.02/IX/2022, Diktum KETIGA, read from the scanned PDF with macOS Vision OCR; apartments Rp1-3bn, landed Rp1-5bn; overseas Indonesians (diaspora) 75% of the floor), which the 'when' keys cannot express; the eligibility entries state them and the calculator should also show a lookup table by province. The decision has no expiry and a January 2026 law-firm column still treats it as current; ATR/BPN's legal database (JDIH) lists it as in force (read 24 Nov 2026) and no replacement was found. The price tables were re-read from the scanned PDF on 24 Nov 2026 and match. Only one foreigner mortgage product (Permata iB IMBT, Rp15bn, 10 years, ready-stock) was found; treat financing as case by case.",
+    "Charges: notary and PPAT lines are flat legal maxima, so the engine adds the full cap. Provision on subsidised homes is a 0% to 1% range (unverified; the engine will show the midpoint) and appraisal is a Rp1.1m to Rp1.5m range read from BCA. No charge is marked optional: insurance is not modelled as a charge because no premium rate was verified (see recurring). No booking fee (deposit) is modelled because no reliable amount was found.",
+    "Sharia products (murabahah, MMQ, IMBT) use a margin or ujrah. Murabahah instalments are fixed by contract; IMBT and MMQ ujrah can be reviewed. No verified current sharia rate was found; do not invent one.",
+    "BCA's KPR Cerdas offsets up to 80% of the average savings balance against the interest base. If modelled, require an account that earns no interest and is in the borrower's name.",
+    "Sale of a mortgaged home: the buyer's bank or the seller's payoff must clear the Hak Tanggungan (roya, about 7 working days after complete files at the land office) before or with the transfer."
+  ],
+  "knownGaps": [
+    "Current sharia KPR margin or ujrah from a bank's own page (BSI's page was blocked to automated reading; older promotional margins had expired).",
+    "Credit-life and fire insurance premium rates from a primary or reputable source.",
+    "Apartment (rusun) FLPP price caps, size rules and any age limit for FLPP.",
+    "Details of the stepped (berjenjang) FLPP rate scheme in Kepmen PKP 1722/KPTS/M/2026 and of the 'Subsidi Biaya Proses' technical guidelines (Permen PKP 2/2026).",
+    "Typical bank minimum down payment for conventional KPR (only Mandiri's 'from 0%' and BCA's simulator limits were read); BI's ceiling is 100% for qualifying banks.",
+    "Bank-by-bank BPHTB thresholds outside Jakarta; whether later purchases in the same region get the threshold; each city's regulation applying the 25 Nov 2024 joint decree that waives BPHTB for low-income homes (the housing ministry's news page was read; the decree number and the local regulations were not).",
+    "BNI, BRI, BTN and BSI product rate sheets and fee schedules (their sites blocked automated reading); SBDK was read only for BCA and CIMB Niaga.",
+    "How the PPAT 1% cap is applied to an APHT (the value of a security right, not a price) and market prices for credit-agreement notary work; both statutory caps (UUJN Article 36(3); PP 37/1998 Article 32(1)) were read as statute text on pasal.id.",
+    "How banks treat foreign-income and overseas-Indonesian applicants, and any loan-to-value limit for foreigners; and whether a later ministerial decision has replaced the 2022 price floors (none found; the decision has no expiry date).",
+    "Booking-fee (deposit) amounts, developer in-house instalment terms (down-payment share, instalment period, price premium) and agent commission rates and who pays them.",
+    "The text of the BI regulation (PADG) that applies the 21 Oct 2026 extension of the 100% LTV ceiling to 2027, and how the 95% and 90% tiers for other banks apply in 2027 (only BI's press release was read).",
+    "The 2027 PMK for the government-borne VAT scheme (announced 30 Sep 2026; none found by 24 Nov 2026), the 2027 FLPP quota, and the legal basis for the announced 6% KPR for workers earning about Rp17m."
+  ]
+}

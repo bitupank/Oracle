@@ -1,0 +1,878 @@
+{
+ "country": "SG",
+ "asOf": "2026-11",
+ "journeys": [
+  {
+   "id": "demo-first-time-private",
+   "title": "Demo: first-time buyer, private resale home, bank loan",
+   "scenario": "first-time-buyer",
+   "personaIds": [],
+   "plain": "Demo fixture for testing the explorer and tracker. Not real rules.",
+   "typicalDuration": "about 10 weeks from option to completion",
+   "stages": [
+    {
+     "id": "budget",
+     "phase": "prepare",
+     "title": "Work out what you can borrow",
+     "startDay": 0,
+     "durationDays": [
+      1,
+      7
+     ],
+     "what": "Check income, debts and savings against the lender's rules to see a loan range before house-hunting.",
+     "who": [
+      "buyer",
+      "bank"
+     ],
+     "buyerActions": [
+      "Run an affordability check",
+      "Gather payslips"
+     ],
+     "documents": [
+      "ID",
+      "Payslips (3 months)",
+      "Bank statements"
+     ],
+     "outputs": [
+      "Approval in principle"
+     ],
+     "legal": [
+      {
+       "point": "Debt-service ratio applies to bank loans",
+       "ref": "Demo notice 1",
+       "sourceUrl": "https://example.org/notice"
+      }
+     ],
+     "costs": [
+      "Valuation fee may apply"
+     ],
+     "deadlines": [],
+     "risks": [
+      "Rates change before you apply"
+     ],
+     "track": [
+      {
+       "event": "Approval in principle",
+       "statuses": [
+        "not started",
+        "submitted",
+        "approved",
+        "declined"
+       ],
+       "tip": "Note the expiry date."
+      }
+     ],
+     "toolOpportunity": "Inference: pre-fill the check from the listing price.",
+     "sources": [
+      {
+       "title": "Demo source",
+       "publisher": "Demo",
+       "url": "https://example.org/demo",
+       "date": "2026-11"
+      }
+     ]
+    },
+    {
+     "id": "option",
+     "phase": "legal",
+     "title": "Option to purchase",
+     "startDay": 7,
+     "durationDays": [
+      1,
+      3
+     ],
+     "what": "Pay the option fee and receive the option from the seller.",
+     "who": [
+      "buyer",
+      "seller",
+      "agent"
+     ],
+     "buyerActions": [
+      "Pay option fee"
+     ],
+     "documents": [
+      "Option form"
+     ],
+     "outputs": [
+      "Signed option"
+     ],
+     "legal": [
+      {
+       "point": "Option is valid for a limited time",
+       "ref": "Demo practice",
+       "sourceUrl": "https://example.org/practice"
+      }
+     ],
+     "costs": [
+      "Option fee"
+     ],
+     "deadlines": [
+      {
+       "label": "Exercise the option",
+       "rule": "within 14 days of grant",
+       "days": 14
+      }
+     ],
+     "risks": [
+      "Option lapses"
+     ],
+     "track": [
+      {
+       "event": "Option exercised",
+       "statuses": [
+        "granted",
+        "exercised",
+        "lapsed"
+       ],
+       "tip": "Diary the last day."
+      }
+     ],
+     "toolOpportunity": "Inference: a deadline reminder.",
+     "sources": [
+      {
+       "title": "Demo source",
+       "publisher": "Demo",
+       "url": "https://example.org/demo",
+       "date": "2026-11"
+      }
+     ]
+    },
+    {
+     "id": "apply",
+     "phase": "apply",
+     "title": "Apply for the loan",
+     "startDay": 10,
+     "durationDays": [
+      3,
+      10
+     ],
+     "what": "Submit the application with documents and the signed option.",
+     "who": [
+      "buyer",
+      "bank"
+     ],
+     "buyerActions": [
+      "Submit application"
+     ],
+     "documents": [
+      "Signed option",
+      "Latest tax notice"
+     ],
+     "outputs": [
+      "Application reference"
+     ],
+     "legal": [],
+     "costs": [
+      "Processing fee"
+     ],
+     "deadlines": [],
+     "risks": [
+      "Missing documents delay approval"
+     ],
+     "track": [
+      {
+       "event": "Application",
+       "statuses": [
+        "submitted",
+        "in review",
+        "info requested",
+        "approved",
+        "declined"
+       ],
+       "tip": "Reply to requests quickly."
+      }
+     ],
+     "toolOpportunity": "Inference: a document checklist.",
+     "sources": [
+      {
+       "title": "Demo source",
+       "publisher": "Demo",
+       "url": "https://example.org/demo",
+       "date": "2026-11"
+      }
+     ]
+    },
+    {
+     "id": "valuation",
+     "phase": "approve",
+     "title": "Valuation and letter of offer",
+     "startDay": 14,
+     "durationDays": [
+      5,
+      14
+     ],
+     "what": "The bank values the home and issues a letter of offer with the final terms.",
+     "who": [
+      "bank",
+      "valuer"
+     ],
+     "buyerActions": [
+      "Review the offer"
+     ],
+     "documents": [
+      "Valuation report"
+     ],
+     "outputs": [
+      "Letter of offer"
+     ],
+     "legal": [],
+     "costs": [
+      "Valuation fee"
+     ],
+     "deadlines": [
+      {
+       "label": "Accept the offer",
+       "rule": "within 14 days",
+       "days": 14
+      }
+     ],
+     "risks": [
+      "Valuation below price means more cash"
+     ],
+     "track": [
+      {
+       "event": "Letter of offer",
+       "statuses": [
+        "awaiting",
+        "received",
+        "accepted",
+        "expired"
+       ],
+       "tip": "Compare to the quote."
+      }
+     ],
+     "toolOpportunity": "Inference: explain valuation gaps.",
+     "sources": [
+      {
+       "title": "Demo source",
+       "publisher": "Demo",
+       "url": "https://example.org/demo",
+       "date": "2026-11"
+      }
+     ]
+    },
+    {
+     "id": "duty",
+     "phase": "legal",
+     "title": "Pay stamp duty",
+     "startDay": 14,
+     "durationDays": [
+      1,
+      14
+     ],
+     "what": "Pay the buyer's duty within the legal deadline.",
+     "who": [
+      "buyer",
+      "lawyer"
+     ],
+     "buyerActions": [
+      "Pay stamp duty"
+     ],
+     "documents": [
+      "Duty assessment"
+     ],
+     "outputs": [
+      "Duty receipt"
+     ],
+     "legal": [
+      {
+       "point": "Duty is due within 14 days",
+       "ref": "Demo Stamp Duties Act",
+       "sourceUrl": "https://example.org/duties"
+      }
+     ],
+     "costs": [
+      "Stamp duty"
+     ],
+     "deadlines": [
+      {
+       "label": "Pay stamp duty",
+       "rule": "within 14 days of the exercise date",
+       "days": 14
+      }
+     ],
+     "risks": [
+      "Late payment penalties"
+     ],
+     "track": [
+      {
+       "event": "Stamp duty",
+       "statuses": [
+        "not due",
+        "due",
+        "paid"
+       ],
+       "tip": "Check the due date."
+      }
+     ],
+     "toolOpportunity": "Inference: cash-flow reminder.",
+     "sources": [
+      {
+       "title": "Demo source",
+       "publisher": "Demo",
+       "url": "https://example.org/demo",
+       "date": "2026-11"
+      }
+     ]
+    },
+    {
+     "id": "completion",
+     "phase": "complete",
+     "title": "Completion and drawdown",
+     "startDay": 56,
+     "durationDays": [
+      7,
+      21
+     ],
+     "what": "Lawyers exchange documents; the bank releases funds and the mortgage is registered.",
+     "who": [
+      "lawyer",
+      "bank",
+      "seller"
+     ],
+     "buyerActions": [
+      "Attend completion"
+     ],
+     "documents": [
+      "Completion statement"
+     ],
+     "outputs": [
+      "Keys",
+      "Registered mortgage"
+     ],
+     "legal": [],
+     "costs": [
+      "Legal fees"
+     ],
+     "deadlines": [
+      {
+       "label": "Complete the purchase",
+       "rule": "around 8 to 10 weeks after exercise",
+       "days": 56
+      }
+     ],
+     "risks": [
+      "Funds not ready"
+     ],
+     "track": [
+      {
+       "event": "Completion",
+       "statuses": [
+        "scheduled",
+        "completed"
+       ],
+       "tip": "Confirm funds a week before."
+      }
+     ],
+     "toolOpportunity": "Inference: completion-day checklist.",
+     "sources": [
+      {
+       "title": "Demo source",
+       "publisher": "Demo",
+       "url": "https://example.org/demo",
+       "date": "2026-11"
+      }
+     ]
+    },
+    {
+     "id": "after",
+     "phase": "after",
+     "title": "First instalment",
+     "startDay": 84,
+     "durationDays": [
+      1,
+      7
+     ],
+     "what": "The first payment is collected.",
+     "who": [
+      "bank"
+     ],
+     "buyerActions": [
+      "Check the standing instruction"
+     ],
+     "documents": [
+      "Payment instruction"
+     ],
+     "outputs": [
+      "First payment"
+     ],
+     "legal": [],
+     "costs": [],
+     "deadlines": [],
+     "risks": [
+      "Missed payments hurt credit"
+     ],
+     "track": [
+      {
+       "event": "First payment",
+       "statuses": [
+        "scheduled",
+        "paid"
+       ],
+       "tip": "Keep funds in the account."
+      }
+     ],
+     "toolOpportunity": "Inference: payment reminders.",
+     "sources": [
+      {
+       "title": "Demo source",
+       "publisher": "Demo",
+       "url": "https://example.org/demo",
+       "date": "2026-11"
+      }
+     ]
+    }
+   ],
+   "afterCompletion": [
+    {
+     "id": "monthly",
+     "title": "Monthly instalment",
+     "cadence": "monthly",
+     "what": "Pay the instalment on time.",
+     "track": "Due date and amount",
+     "legal": "",
+     "risk": "Late fees"
+    },
+    {
+     "id": "reset",
+     "title": "Rate reset",
+     "cadence": "once",
+     "what": "The fixed rate ends and the floating rate starts.",
+     "track": "Reset date",
+     "legal": "",
+     "risk": "Payment can rise"
+    },
+    {
+     "id": "lockin",
+     "title": "Lock-in end",
+     "cadence": "once",
+     "what": "After the lock-in you can refinance without penalty.",
+     "track": "Lock-in end date",
+     "legal": "",
+     "risk": "Penalty if you leave early"
+    },
+    {
+     "id": "insurance",
+     "title": "Insurance renewal",
+     "cadence": "yearly",
+     "what": "Renew fire and mortgage insurance.",
+     "track": "Renewal date",
+     "legal": "",
+     "risk": "Uninsured home"
+    }
+   ]
+  },
+  {
+   "id": "demo-refinance",
+   "title": "Demo: refinance after the lock-in",
+   "scenario": "refinance",
+   "personaIds": [],
+   "plain": "Demo fixture for testing the explorer and tracker. Not real rules.",
+   "typicalDuration": "about 6 weeks",
+   "stages": [
+    {
+     "id": "r-budget",
+     "phase": "apply",
+     "title": "Work out what you can borrow",
+     "startDay": 0,
+     "durationDays": [
+      1,
+      7
+     ],
+     "what": "Check income, debts and savings against the lender's rules to see a loan range before house-hunting.",
+     "who": [
+      "buyer",
+      "bank"
+     ],
+     "buyerActions": [
+      "Run an affordability check",
+      "Gather payslips"
+     ],
+     "documents": [
+      "ID",
+      "Payslips (3 months)",
+      "Bank statements"
+     ],
+     "outputs": [
+      "Approval in principle"
+     ],
+     "legal": [
+      {
+       "point": "Debt-service ratio applies to bank loans",
+       "ref": "Demo notice 1",
+       "sourceUrl": "https://example.org/notice"
+      }
+     ],
+     "costs": [
+      "Valuation fee may apply"
+     ],
+     "deadlines": [],
+     "risks": [
+      "Rates change before you apply"
+     ],
+     "track": [
+      {
+       "event": "Approval in principle",
+       "statuses": [
+        "not started",
+        "submitted",
+        "approved",
+        "declined"
+       ],
+       "tip": "Note the expiry date."
+      }
+     ],
+     "toolOpportunity": "Inference: pre-fill the check from the listing price.",
+     "sources": [
+      {
+       "title": "Demo source",
+       "publisher": "Demo",
+       "url": "https://example.org/demo",
+       "date": "2026-11"
+      }
+     ]
+    },
+    {
+     "id": "r-option",
+     "phase": "refinance",
+     "title": "Option to purchase",
+     "startDay": 7,
+     "durationDays": [
+      1,
+      3
+     ],
+     "what": "Pay the option fee and receive the option from the seller.",
+     "who": [
+      "buyer",
+      "seller",
+      "agent"
+     ],
+     "buyerActions": [
+      "Pay option fee"
+     ],
+     "documents": [
+      "Option form"
+     ],
+     "outputs": [
+      "Signed option"
+     ],
+     "legal": [
+      {
+       "point": "Option is valid for a limited time",
+       "ref": "Demo practice",
+       "sourceUrl": "https://example.org/practice"
+      }
+     ],
+     "costs": [
+      "Option fee"
+     ],
+     "deadlines": [
+      {
+       "label": "Exercise the option",
+       "rule": "within 14 days of grant",
+       "days": 14
+      }
+     ],
+     "risks": [
+      "Option lapses"
+     ],
+     "track": [
+      {
+       "event": "Option exercised",
+       "statuses": [
+        "granted",
+        "exercised",
+        "lapsed"
+       ],
+       "tip": "Diary the last day."
+      }
+     ],
+     "toolOpportunity": "Inference: a deadline reminder.",
+     "sources": [
+      {
+       "title": "Demo source",
+       "publisher": "Demo",
+       "url": "https://example.org/demo",
+       "date": "2026-11"
+      }
+     ]
+    },
+    {
+     "id": "r-apply",
+     "phase": "apply",
+     "title": "Apply for the loan",
+     "startDay": 10,
+     "durationDays": [
+      3,
+      10
+     ],
+     "what": "Submit the application with documents and the signed option.",
+     "who": [
+      "buyer",
+      "bank"
+     ],
+     "buyerActions": [
+      "Submit application"
+     ],
+     "documents": [
+      "Signed option",
+      "Latest tax notice"
+     ],
+     "outputs": [
+      "Application reference"
+     ],
+     "legal": [],
+     "costs": [
+      "Processing fee"
+     ],
+     "deadlines": [],
+     "risks": [
+      "Missing documents delay approval"
+     ],
+     "track": [
+      {
+       "event": "Application",
+       "statuses": [
+        "submitted",
+        "in review",
+        "info requested",
+        "approved",
+        "declined"
+       ],
+       "tip": "Reply to requests quickly."
+      }
+     ],
+     "toolOpportunity": "Inference: a document checklist.",
+     "sources": [
+      {
+       "title": "Demo source",
+       "publisher": "Demo",
+       "url": "https://example.org/demo",
+       "date": "2026-11"
+      }
+     ]
+    },
+    {
+     "id": "r-valuation",
+     "phase": "refinance",
+     "title": "Valuation and letter of offer",
+     "startDay": 14,
+     "durationDays": [
+      5,
+      14
+     ],
+     "what": "The bank values the home and issues a letter of offer with the final terms.",
+     "who": [
+      "bank",
+      "valuer"
+     ],
+     "buyerActions": [
+      "Review the offer"
+     ],
+     "documents": [
+      "Valuation report"
+     ],
+     "outputs": [
+      "Letter of offer"
+     ],
+     "legal": [],
+     "costs": [
+      "Valuation fee"
+     ],
+     "deadlines": [
+      {
+       "label": "Accept the offer",
+       "rule": "within 14 days",
+       "days": 14
+      }
+     ],
+     "risks": [
+      "Valuation below price means more cash"
+     ],
+     "track": [
+      {
+       "event": "Letter of offer",
+       "statuses": [
+        "awaiting",
+        "received",
+        "accepted",
+        "expired"
+       ],
+       "tip": "Compare to the quote."
+      }
+     ],
+     "toolOpportunity": "Inference: explain valuation gaps.",
+     "sources": [
+      {
+       "title": "Demo source",
+       "publisher": "Demo",
+       "url": "https://example.org/demo",
+       "date": "2026-11"
+      }
+     ]
+    },
+    {
+     "id": "r-duty",
+     "phase": "apply",
+     "title": "Pay stamp duty",
+     "startDay": 14,
+     "durationDays": [
+      1,
+      14
+     ],
+     "what": "Pay the buyer's duty within the legal deadline.",
+     "who": [
+      "buyer",
+      "lawyer"
+     ],
+     "buyerActions": [
+      "Pay stamp duty"
+     ],
+     "documents": [
+      "Duty assessment"
+     ],
+     "outputs": [
+      "Duty receipt"
+     ],
+     "legal": [
+      {
+       "point": "Duty is due within 14 days",
+       "ref": "Demo Stamp Duties Act",
+       "sourceUrl": "https://example.org/duties"
+      }
+     ],
+     "costs": [
+      "Stamp duty"
+     ],
+     "deadlines": [
+      {
+       "label": "Pay stamp duty",
+       "rule": "within 14 days of the exercise date",
+       "days": 14
+      }
+     ],
+     "risks": [
+      "Late payment penalties"
+     ],
+     "track": [
+      {
+       "event": "Stamp duty",
+       "statuses": [
+        "not due",
+        "due",
+        "paid"
+       ],
+       "tip": "Check the due date."
+      }
+     ],
+     "toolOpportunity": "Inference: cash-flow reminder.",
+     "sources": [
+      {
+       "title": "Demo source",
+       "publisher": "Demo",
+       "url": "https://example.org/demo",
+       "date": "2026-11"
+      }
+     ]
+    },
+    {
+     "id": "r-completion",
+     "phase": "refinance",
+     "title": "Completion and drawdown",
+     "startDay": 56,
+     "durationDays": [
+      7,
+      21
+     ],
+     "what": "Lawyers exchange documents; the bank releases funds and the mortgage is registered.",
+     "who": [
+      "lawyer",
+      "bank",
+      "seller"
+     ],
+     "buyerActions": [
+      "Attend completion"
+     ],
+     "documents": [
+      "Completion statement"
+     ],
+     "outputs": [
+      "Keys",
+      "Registered mortgage"
+     ],
+     "legal": [],
+     "costs": [
+      "Legal fees"
+     ],
+     "deadlines": [
+      {
+       "label": "Complete the purchase",
+       "rule": "around 8 to 10 weeks after exercise",
+       "days": 56
+      }
+     ],
+     "risks": [
+      "Funds not ready"
+     ],
+     "track": [
+      {
+       "event": "Completion",
+       "statuses": [
+        "scheduled",
+        "completed"
+       ],
+       "tip": "Confirm funds a week before."
+      }
+     ],
+     "toolOpportunity": "Inference: completion-day checklist.",
+     "sources": [
+      {
+       "title": "Demo source",
+       "publisher": "Demo",
+       "url": "https://example.org/demo",
+       "date": "2026-11"
+      }
+     ]
+    }
+   ],
+   "afterCompletion": [
+    {
+     "id": "monthly",
+     "title": "Monthly instalment",
+     "cadence": "monthly",
+     "what": "Pay the instalment on time.",
+     "track": "Due date and amount",
+     "legal": "",
+     "risk": "Late fees"
+    },
+    {
+     "id": "reset",
+     "title": "Rate reset",
+     "cadence": "once",
+     "what": "The fixed rate ends and the floating rate starts.",
+     "track": "Reset date",
+     "legal": "",
+     "risk": "Payment can rise"
+    },
+    {
+     "id": "lockin",
+     "title": "Lock-in end",
+     "cadence": "once",
+     "what": "After the lock-in you can refinance without penalty.",
+     "track": "Lock-in end date",
+     "legal": "",
+     "risk": "Penalty if you leave early"
+    },
+    {
+     "id": "insurance",
+     "title": "Insurance renewal",
+     "cadence": "yearly",
+     "what": "Renew fire and mortgage insurance.",
+     "track": "Renewal date",
+     "legal": "",
+     "risk": "Uninsured home"
+    }
+   ]
+  }
+ ]
+}

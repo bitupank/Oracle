@@ -1,0 +1,2432 @@
+{
+  "asOf": "2026-11",
+  "personas": [
+    {
+      "id": "sg-first-time-hdb-couple",
+      "name": "Wei Ling and Daniel",
+      "group": "home-seeker",
+      "archetype": "First-time HDB buyers",
+      "countries": ["SG"],
+      "tagline": "We want a home of our own, but only when the numbers feel safe.",
+      "snapshot": {
+        "age": "29-33",
+        "occupation": "Illustrative: two full-time office workers, one in a tech-adjacent role",
+        "household": "Newly married or engaged couple, no children yet, parents living in HDB estates elsewhere",
+        "income": "Illustrative: about S$8,000-S$11,000 combined per month. For reference, the enhanced CPF housing grant needs household income of S$9,000 or less, and the HDB ceiling for subsidised flats rose to S$16,000 for applications from 24 Aug 2026",
+        "location": "Singapore; searching in or near their parents' towns",
+        "languages": ["English", "Mandarin"],
+        "devices": ["iPhone", "Laptop for grant calculators and spreadsheets"]
+      },
+      "marketSizeNote": "HDB resale volume was 26,169 cases in 2025 (HDB) and about 19,600 BTO flats are planned for 2026 (CNA/HDB). How many buyers are first-time couples: Not disclosed in the sources opened.",
+      "goals": [
+        "Move out of the parents' flat into a home they own, near family",
+        "Keep monthly repayments inside what both incomes can carry, even if one of them loses a job",
+        "Use every grant and CPF rule properly so they do not leave money on the table"
+      ],
+      "jobsToBeDone": [
+        "When we get engaged, I want to know our real budget including grants, CPF and loan, so I can decide between a BTO wait and a resale flat without guessing.",
+        "When we find a resale flat we like, I want to compare it with similar recent deals, so I can offer a fair price within the 21-day option period.",
+        "When we feel overwhelmed by rules, I want one checklist that tells us what to do next, so I can avoid costly mistakes."
+      ],
+      "frustrations": [
+        "BTO and resale rules, grants and loan limits are spread over many official pages",
+        "Waiting years for a BTO flat while renting or living with parents",
+        "Resale prices that look high compared with their savings",
+        "Not knowing whether an agent's advice is neutral"
+      ],
+      "behaviours": [
+        "Delays the purchase until savings feel adequate: 49% of those delaying in PropertyGuru's 2026 Singapore study cite building savings",
+        "Uses both a BTO application and resale browsing as a hedge",
+        "Likely involves parents in the decision (64.5% of younger married HDB residents live with or near parents)"
+      ],
+      "channels": ["PropertyGuru app and site", "HDB Flat Portal", "WhatsApp with the chosen agent", "Parents and friends", "Telegram or Reddit style communities (Inference)"],
+      "decisionCriteria": [
+        "Total monthly cost after grants and the 2.6% HDB loan or a bank loan",
+        "Distance to parents and workplace",
+        "Remaining lease and the price compared with recent transactions",
+        "Wait time (BTO) versus certainty (resale)"
+      ],
+      "needsFromPropertyGuru": [
+        "A calculator that combines income ceiling, grants, CPF and loan caps in one flow",
+        "Listings that show recent comparable HDB deals and lease left",
+        "A clear next-step checklist for the OTP, resale application and completion"
+      ],
+      "designImplications": [
+        "Offer an affordability check at the start of search and carry the answer into every listing card",
+        "Show the 21-day option clock and option fee range on any saved flat so the couple can plan decisions",
+        "Make it easy to share a shortlist with parents (link or PDF), because the decision is a family decision"
+      ],
+      "successMetrics": [
+        "Share of new searchers who complete an affordability check",
+        "Saved-listing to agent-enquiry conversion for HDB resale",
+        "Time from first search to option exercised (the couple's own timeline)"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Policy parameters (grants, ceilings, loan rules) change often; stale numbers would harm trust",
+        "Couples may be more price-sensitive than the persona implies"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “We keep a spreadsheet open every night. We just need someone to tell us if our numbers are safe.”",
+      "evidence": [
+        {"claim": "HDB raised the monthly household income ceiling for subsidised flats from S$14,000 to S$16,000 for families applying for an HFE letter from 24 Aug 2026.", "source": {"title": "Increase in Income Ceilings and Greater Support for Families with Children", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children", "date": "2026-08-22"}},
+        {"claim": "First-timer families can get an Enhanced CPF Housing Grant of up to S$120,000 if household income is S$9,000 or below, for BTO or resale flats.", "source": {"title": "A guide to the Enhanced CPF Housing Grant and Proximity Grant", "publisher": "CPF Board", "url": "https://www.cpf.gov.sg/member/infohub/educational-resources/a-guide-to-enhanced-cpf-housing-and-proximity-grant", "date": "2025-05-09"}},
+        {"claim": "A resale option to purchase is valid for 21 calendar days; the option fee is between S$1 and S$1,000.", "source": {"title": "Option to Purchase When Buying a Resale Flat", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/buying-a-flat/resale-flats/process-for-buying-a-resale-flat/option-to-purchase", "date": "2026-11-03 (accessed)"}},
+        {"claim": "29% of surveyed citizens and PRs plan to buy within 12-18 months; 49% of those delaying say they are building savings first.", "source": {"title": "PropertyGuru Study Finds Singapore Homebuyers Turning More Pragmatic as Housing Priorities Shift", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-study-finds-singapore-homebuyers-turning-more-pragmatic-as-housing-priorities-shift/", "date": "2026-04-20"}},
+        {"claim": "64.5% of younger married HDB residents lived with or near their parents in 2023/24, up from 57.4% in 2018.", "source": {"title": "Sample Household Survey 2023/24: Family Bonds Remained Strong, With More Living Nearer to Each Other", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/hdb-pulse/news/2025/sample-household-survey-2023-24", "date": "2025-11-26"}},
+        {"claim": "About 19,600 BTO flats will launch in 2026, including more than 4,000 with waiting times under three years.", "source": {"title": "HDB to launch 19,600 BTO flats in 2026, including more than 4,000 shorter waiting time units", "publisher": "CNA", "url": "https://www.channelnewsasia.com/singapore/hdb-bto-19600-launch-2026-including-more-4000-shorter-waiting-time-flats-5836161", "date": "2026-01-08"}}
+      ],
+      "confidence": "medium",
+      "avatarPrompt": "Illustrated couple in their early thirties sitting on a sofa in a small HDB living room, laptop and printed grant leaflets on the coffee table, casual office-casual clothes, thoughtful and hopeful mood, flat vector style, no real people"
+    },
+    {
+      "id": "sg-condo-upgrader-family",
+      "name": "Aisha and Jun Hao",
+      "group": "home-seeker",
+      "archetype": "Private-condo upgrader family",
+      "countries": ["SG"],
+      "tagline": "Our flat has grown in value. Now we want space, but not at any price.",
+      "snapshot": {
+        "age": "35-44",
+        "occupation": "Illustrative: dual-income professionals (finance, healthcare or public sector)",
+        "household": "Married couple with one or two children, current home is a 4-room or 5-room HDB flat",
+        "income": "Illustrative: S$12,000-S$20,000 combined. PropertyGuru defines its DINK segment (no children) as S$10,000 or more combined",
+        "location": "Singapore; targets OCR condos near good schools and MRT",
+        "languages": ["English", "Mandarin", "Malay"],
+        "devices": ["iPhone", "iPad for viewing floor plans with children"]
+      },
+      "marketSizeNote": "Private home sales were 26,492 units in 2025, of which 10,815 were new sales (Cushman & Wakefield, from URA data). Number of HDB-to-private upgraders: Not disclosed in sources opened.",
+      "goals": [
+        "Sell the HDB flat at a good price and buy the condo without a gap in housing",
+        "Get more bedrooms, facilities and perceived long-term value",
+        "Avoid a loan that stretches the household if rates or income move"
+      ],
+      "jobsToBeDone": [
+        "When our flat price looks strong, I want to see what we can afford in a condo after selling, so I can decide whether to upgrade this year.",
+        "When a new launch opens, I want to know the payment schedule and the real total cost, so I can commit without being rushed.",
+        "When we choose between resale and new launch, I want honest comparisons of price per square foot, TOP date and cash needed, so I can pick the right risk."
+      ],
+      "frustrations": [
+        "Timing the sale of the old flat and the purchase of the new home",
+        "Hype and urgency at new launches",
+        "Loan limits (TDSR 55%, 75% LTV for a first housing loan) that cap what they can borrow",
+        "Hard to judge an agent's advice when commission depends on the sale"
+      ],
+      "behaviours": [
+        "Prefers new launches because progressive payment makes large commitments easier to stage (PropertyGuru DINK findings)",
+        "Visits show flats at weekends with children and parents",
+        "Compares several projects in one district on PropertyGuru before asking an agent"
+      ],
+      "channels": ["PropertyGuru app and site", "Project websites and e-brochures", "WhatsApp with the agent", "Show flats", "Family and colleagues"],
+      "decisionCriteria": [
+        "Location (school, MRT, amenities)",
+        "Total cash and CPF needed up front, and the monthly instalment",
+        "Developer reputation and completion date",
+        "Resale value in future"
+      ],
+      "needsFromPropertyGuru": [
+        "Sell-and-buy planning: one view that links the HDB sale, the condo option and the loan",
+        "Unbiased project comparison tools using transaction data",
+        "Clear disclosure of agent and developer relationships"
+      ],
+      "designImplications": [
+        "Build a cash-flow timeline for 'sell then buy' with the dates that matter (option, completion, handover)",
+        "Show total cost including stamp duties next to the price, not hidden in a calculator",
+        "Label new-launch content from developers clearly so buyers can tell advertising from independent analysis"
+      ],
+      "successMetrics": [
+        "Share of upgrader searches that save at least three projects",
+        "Calculator use before agent contact",
+        "Return visits during the sell-and-buy window"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Cooling measures can change the upgrader economics overnight",
+        "New-launch hype may push decisions faster than the household's finances allow"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “The agent says it will sell out this weekend. I just want to know what happens to our cash if the flat sells slowly.”",
+      "evidence": [
+        {"claim": "Among DINKs (married, 30+, S$10,000+ combined), 34% plan to buy in 12-18 months, 44% target private condos and 53% cite value growth; many prefer new launches with progressive payment.", "source": {"title": "PropertyGuru Study Finds Singapore Homebuyers Turning More Pragmatic as Housing Priorities Shift", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-study-finds-singapore-homebuyers-turning-more-pragmatic-as-housing-priorities-shift/", "date": "2026-04-20"}},
+        {"claim": "Private residential sales volume was 26,492 units in 2025 (a 4-year high); new sales rose 67.2% to 10,815 units; 62.5% of major launches sold over half their units in the launch month.", "source": {"title": "Comments on URA Real Estate Statistics for Q4 2025", "publisher": "Cushman & Wakefield Singapore", "url": "https://www.cushmanwakefield.com/en/singapore/insights/comments-on-ura-real-estate-statistics-for-q4-2025", "date": "2026-01-23"}},
+        {"claim": "MAS caps total debt servicing at 55% of income and sets loan-to-value at 75% for a first housing loan, 45% for a second and 35% for a third.", "source": {"title": "Macroprudential Policies in Singapore", "publisher": "Monetary Authority of Singapore (MAS)", "url": "https://www.mas.gov.sg/publications/macroprudential-policies-in-singapore", "date": "2025-02-26"}},
+        {"claim": "ABSD for a Singapore citizen buying a second residential property is 20% (rates in force since 27 Apr 2023).", "source": {"title": "Additional Buyer's Stamp Duty (ABSD)", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer%27s-stamp-duty-%28absd%29", "date": "2026-11-03 (accessed)"}}
+      ],
+      "confidence": "medium",
+      "avatarPrompt": "Illustrated family of four in a bright showroom looking at an architectural model of a condominium, parents in smart casual clothes, a child holding a parent's hand, curious and cautious mood, flat vector style, no real people"
+    },
+    {
+      "id": "sg-multi-property-investor",
+      "name": "Kelvin",
+      "group": "home-seeker",
+      "archetype": "Multi-property investor",
+      "countries": ["SG"],
+      "tagline": "Every extra unit has to earn more than the stamp duty and interest eat.",
+      "snapshot": {
+        "age": "40-55",
+        "occupation": "Illustrative: senior manager or business owner",
+        "household": "Owns a home and one or two investment units",
+        "income": "Illustrative: high income with significant assets; not sourced",
+        "location": "Singapore",
+        "languages": ["English", "Mandarin"],
+        "devices": ["iPhone", "Desktop for transaction data"]
+      },
+      "marketSizeNote": "Not disclosed. No public count of multi-property owners was found in the sources opened; the ABSD schedule is the only hard marker.",
+      "goals": [
+        "Buy or hold units where rent covers financing cost and capital value is protected",
+        "Minimise the stamp-duty and loan-limit drag",
+        "Exit at the right time without a long vacancy"
+      ],
+      "jobsToBeDone": [
+        "When I consider another unit, I want the all-in cost (ABSD, BSD, loan limits) and likely rent in one view, so I can judge net yield before I view anything.",
+        "When a unit is vacant, I want fast tenant leads and a clear rent benchmark, so I can cut idle months.",
+        "When the market turns, I want transaction and rental data by project, so I can decide whether to sell or hold."
+      ],
+      "frustrations": [
+        "ABSD of 20% on a second and 30% on a third property for citizens",
+        "Loan-to-value falls to 45% and then 35% for second and third housing loans",
+        "Noisy or stale listing prices when benchmarking rents"
+      ],
+      "behaviours": [
+        "Uses transaction data and rental trends rather than marketing copy",
+        "Often works with one or two trusted agents repeatedly",
+        "Lists on several portals to maximise tenant reach (Inference)"
+      ],
+      "channels": ["PropertyGuru data pages", "URA data", "Agent WhatsApp groups", "Bank and broker updates"],
+      "decisionCriteria": [
+        "Net rental yield after costs",
+        "Loan eligibility under TDSR and LTV",
+        "Exit liquidity",
+        "Project track record in resale and rental demand"
+      ],
+      "needsFromPropertyGuru": [
+        "Project-level rent and price history",
+        "An 'all-in cost' view of stamp duties and loan limits",
+        "Landlord tools: listing boosts, enquiry quality and tenant screening aids"
+      ],
+      "designImplications": [
+        "Treat landlords as a distinct audience with their own dashboard, not as a variation of buyers",
+        "Show yield ranges with the method visible so investors can trust the numbers",
+        "Give landlords a simple way to manage several units"
+      ],
+      "successMetrics": [
+        "Days to first qualified tenant enquiry per listing",
+        "Repeat listing rate for the same landlord",
+        "Data-page return visits"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Segment size is unknown; may be small but high value",
+        "Policy shifts (cooling measures) change behaviour quickly"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “I don't need a lifestyle video. I need rent history and what I can borrow.”",
+      "evidence": [
+        {"claim": "ABSD for citizens is 20% on a second and 30% on a third or later residential property; for PRs 30% and 35%.", "source": {"title": "Additional Buyer's Stamp Duty (ABSD)", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer%27s-stamp-duty-%28absd%29", "date": "2026-11-03 (accessed)"}},
+        {"claim": "Loan-to-value limits are 75%, 45% and 35% for the first, second and third housing loan; TDSR is capped at 55%.", "source": {"title": "Macroprudential Policies in Singapore", "publisher": "Monetary Authority of Singapore (MAS)", "url": "https://www.mas.gov.sg/publications/macroprudential-policies-in-singapore", "date": "2025-02-26"}},
+        {"claim": "Landlords were the represented party in 48.7% of 2025 salesperson transaction records and rentals were 62.0% of records (author's aggregation of CEA open data).", "source": {"title": "CEA Salespersons’ Property Transaction Records (residential) (open dataset)", "publisher": "Council for Estate Agencies via data.gov.sg", "url": "https://data.gov.sg/datasets/d_ee7e46d3c57f7865790704632b0aef71/view", "date": "2026-10-16"}}
+      ],
+      "confidence": "low",
+      "avatarPrompt": "Illustrated middle-aged man in a smart-casual shirt reviewing charts on a tablet at a home desk with a small model building, calm analytical mood, flat vector style, no real people"
+    },
+    {
+      "id": "sg-retiree-downsizer",
+      "name": "Mr and Mrs Lau",
+      "group": "home-seeker",
+      "archetype": "Retiree downsizer",
+      "countries": ["SG"],
+      "tagline": "We love the neighbourhood. If we move, it must be for a good reason.",
+      "snapshot": {
+        "age": "62-72",
+        "occupation": "Illustrative: retired or semi-retired",
+        "household": "Couple in a 4-room or 5-room HDB flat, adult children living nearby",
+        "income": "Illustrative: modest cash income, most wealth in the flat and CPF",
+        "location": "Singapore; mature estate",
+        "languages": ["English", "Mandarin", "Hokkien or Malay"],
+        "devices": ["Android phone", "Tablet shared with grandchildren"]
+      },
+      "marketSizeNote": "73% of surveyed citizens and PRs aged 55 and above have no plans to move (PropertyGuru 2026, Singapore). Absolute number of senior owners: Not disclosed in sources opened.",
+      "goals": [
+        "Stay close to family, community and clinics",
+        "Release some of the flat's value for retirement without losing a home",
+        "Avoid a messy sale or a move that is hard to undo"
+      ],
+      "jobsToBeDone": [
+        "When our retirement income feels thin, I want to compare selling, right-sizing and lease buyback in plain language, so I can choose without fear of losing my home.",
+        "When my children suggest a move, I want to see what a smaller flat near them would cost and what I would keep, so I can decide as a family.",
+        "When I list or sell, I want an agent I can trust to explain each step, so I do not sign something I do not understand."
+      ],
+      "frustrations": [
+        "Complex schemes with changing ceilings and rules",
+        "Online forms and calculators designed for younger users",
+        "Fear of being pressured by agents"
+      ],
+      "behaviours": [
+        "Most stay put; those who move usually stay in the same housing type (HDB to HDB)",
+        "Rely on children to research and sometimes to talk to agents",
+        "Prefer phone calls or WhatsApp voice notes (Inference)"
+      ],
+      "channels": ["Children's phones", "Agent calls and WhatsApp", "HDB branch or hotline", "Community centres"],
+      "decisionCriteria": [
+        "Closeness to family and healthcare",
+        "Cash released versus lease kept",
+        "Ease and safety of the process",
+        "Trust in the person advising them"
+      ],
+      "needsFromPropertyGuru": [
+        "Large-text, low-jargon guides on right-sizing and lease buyback",
+        "A way to share a shortlist or plan with adult children",
+        "Verified agents with seniors-friendly service"
+      ],
+      "designImplications": [
+        "Offer an accessible mode with larger text and fewer steps; keep WCAG 2.2 AA in mind",
+        "Let a family member act as 'helper' with visible permission, not hidden account sharing",
+        "Show the next official step and who to call for HDB schemes"
+      ],
+      "successMetrics": [
+        "Completion of guided right-sizing explainer",
+        "Share of senior-initiated enquiries with a family helper",
+        "Support contacts about scheme rules"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Over-simplifying official schemes could mislead",
+        "Seniors are a small share of portal users (Inference)"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “My son found the listing. I just want someone to explain what I keep and what I give up.”",
+      "evidence": [
+        {"claim": "73% of respondents aged 55+ have no plans to move; those who do usually stay in the same housing segment.", "source": {"title": "PropertyGuru Study Finds Singapore Homebuyers Turning More Pragmatic as Housing Priorities Shift", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-study-finds-singapore-homebuyers-turning-more-pragmatic-as-housing-priorities-shift/", "date": "2026-04-20"}},
+        {"claim": "HDB raised the income ceiling for the Lease Buyback Scheme and the Silver Housing Bonus from S$14,000 to S$16,000 for eligible seniors.", "source": {"title": "Annex A: Revised Income Ceilings for Citizen Families and Singles", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children/Annex-A.pdf", "date": "2026-08-22"}},
+        {"claim": "HDB's survey monograph notes older residents who preferred to age in place and suggests policy may incentivise one-person households in 3-room or bigger flats to right-size.", "source": {"title": "Sample Household Survey 2023/24 Monograph 1", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/-/media/hdb-pulse/publications/hdb-publications/Sample-Household-Survey-2023-24-Monograph-1.pdf", "date": "2025"}}
+      ],
+      "confidence": "medium",
+      "avatarPrompt": "Illustrated older couple in their late sixties at a dining table with a phone and a leaflet, a younger relative leaning in to help, warm and cautious mood, soft flat vector style, no real people"
+    },
+    {
+      "id": "sg-young-single-renter",
+      "name": "Priya",
+      "group": "home-seeker",
+      "archetype": "Young single renter",
+      "countries": ["SG"],
+      "tagline": "Renting is how I stay independent while I save.",
+      "snapshot": {
+        "age": "25-29",
+        "occupation": "Illustrative: early-career professional or creative",
+        "household": "Single, renting a room or a shared flat with friends",
+        "income": "Illustrative band: S$2,500-S$9,000 per month (PropertyGuru's 2026 renter sample)",
+        "location": "Singapore; east or central, near MRT",
+        "languages": ["English", "Tamil or Mandarin"],
+        "devices": ["Android or iPhone only"]
+      },
+      "marketSizeNote": "Renters aged 25-29 are 42% of rent-intenders in PropertyGuru's 2026 sample of 2,000 citizens and PRs; 8% of the sample were considering renting. Singapore renters who are non-residents are outside that sample.",
+      "goals": [
+        "Find a safe, affordable place close to work and friends",
+        "Keep flexibility while building savings",
+        "Avoid scams and deposit disputes"
+      ],
+      "jobsToBeDone": [
+        "When my lease is ending, I want to see rooms or flats within budget near my commute, so I can move without paying double rent.",
+        "When I see a listing, I want to check it is real and the landlord is allowed to rent it, so I do not lose my deposit.",
+        "When I share with others, I want to know the house rules and occupancy limits, so I do not break any rules."
+      ],
+      "frustrations": [
+        "Fake or already-rented listings",
+        "Landlords' unstated preferences about race or gender",
+        "Rules about who can rent HDB flats and how many occupants are allowed"
+      ],
+      "behaviours": [
+        "Treats renting as a stepping stone (PropertyGuru)",
+        "Contacts agents mostly by WhatsApp and expects quick replies",
+        "Compares rooms in the same building on several apps"
+      ],
+      "channels": ["PropertyGuru app", "WhatsApp", "Instagram and Telegram groups", "Friends' referrals"],
+      "decisionCriteria": [
+        "Monthly rent and deposit",
+        "Walking time to MRT",
+        "Landlord and housemates' fit",
+        "Lease flexibility"
+      ],
+      "needsFromPropertyGuru": [
+        "Verified listings and landlords",
+        "Rental filters for room type, occupants and 'Everyone Welcome'",
+        "Transparent deposit and agreement guidance"
+      ],
+      "designImplications": [
+        "Surface room rentals as a first-class search type, not a footnote to whole-flat rentals",
+        "Show the 'Everyone Welcome' tag and why it matters",
+        "Add rule hints (HDB occupancy caps, non-citizen quota) at the point of enquiry"
+      ],
+      "successMetrics": [
+        "Enquiry-to-viewing rate for room listings",
+        "Share of rental enquiries that get a reply inside a day",
+        "Reports of fake listings per 1,000 views"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Room rentals are partly informal and may not appear on portals",
+        "Income band is wide; behaviour may differ at each end"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “I just want to know if the room is real and if I'm allowed to rent it.”",
+      "evidence": [
+        {"claim": "Younger renters aged 25-29 are the largest group of rent-intenders (42%), mostly earning S$2,500-S$9,000 a month, and many see renting as a stepping stone.", "source": {"title": "PropertyGuru Study Finds Singapore Homebuyers Turning More Pragmatic as Housing Priorities Shift", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-study-finds-singapore-homebuyers-turning-more-pragmatic-as-housing-priorities-shift/", "date": "2026-04-20"}},
+        {"claim": "Among Singapore residents, 73.4% of women aged 25-29 and 47.6% of men aged 30-34 were single in 2025, up from 69.0% and 41.9% in 2020.", "source": {"title": "Report on the General Household Survey 2025 (press release)", "publisher": "Singapore Department of Statistics", "url": "https://www.singstat.gov.sg/files/f3a96353-4932-462c-bd5e-bad2ca7377bd.pdf", "date": "2026-06-30"}},
+        {"claim": "PropertyGuru's 'Everyone Welcome' tag lets landlords say they accept tenants of all races, genders, religions and sexual orientations; about 10,000 of 40,000 Singapore rental listings carried it by May 2025.", "source": {"title": "1 in 4 rental listings on PropertyGuru welcomes all regardless of race and gender", "publisher": "The Straits Times", "url": "https://www.straitstimes.com/life/1-in-4-rental-listings-on-propertyguru-welcome-to-all-regardless-of-race-and-gender", "date": "2025-05-23"}},
+        {"claim": "Room rentals made up about 8.9% of salesperson transaction records from 2017 to Oct 2026 (HDB 5.4%, condominium 3.2%, landed 0.3%), and tenants were the represented party in 12.8% of records (author's aggregation of CEA open data).", "source": {"title": "CEA Salespersons’ Property Transaction Records (residential) (open dataset)", "publisher": "Council for Estate Agencies via data.gov.sg", "url": "https://data.gov.sg/datasets/d_ee7e46d3c57f7865790704632b0aef71/view", "date": "2026-10-16"}}
+      ],
+      "confidence": "medium",
+      "avatarPrompt": "Illustrated young woman in her mid-twenties with a backpack and lanyard, standing in a shared-flat corridor looking at her phone, hopeful but alert mood, flat vector style, no real people"
+    },
+    {
+      "id": "sg-expat-renter",
+      "name": "Elena and Marc",
+      "group": "home-seeker",
+      "archetype": "Expat renter on an employment pass",
+      "countries": ["SG"],
+      "tagline": "We have six weeks to find a home before the relocation money runs out.",
+      "snapshot": {
+        "age": "32-45",
+        "occupation": "Illustrative: mid-senior professional on an Employment Pass, partner on a Dependant Pass",
+        "household": "Couple, possibly with one child",
+        "income": "Illustrative: above the Employment Pass qualifying salary; rental budget often set by an employer allowance",
+        "location": "Arriving from overseas; searches Orchard, River Valley, Tanglin, East Coast and Holland (Illustrative)",
+        "languages": ["English", "French or other home language"],
+        "devices": ["iPhone", "Laptop", "Video calls with a relocation consultant"]
+      },
+      "marketSizeNote": "204,300 Employment Pass holders and 177,300 S Pass holders were working in Singapore in June 2026 (MOM). How many rent through portals: Not disclosed.",
+      "goals": [
+        "Find a safe, well-located home quickly and avoid costly mistakes in a new country",
+        "Understand lease terms, diplomatic clause and deposits",
+        "Settle the family close to school and work"
+      ],
+      "jobsToBeDone": [
+        "When I land with a short time window, I want a shortlist I can view in two days, so I can sign before temporary housing ends.",
+        "When I get a lease, I want to understand the clauses, stamp duty and who pays, so I can sign confidently.",
+        "When my employer pays, I want a clear paper trail of the agreement and invoices, so that reimbursement is smooth."
+      ],
+      "frustrations": [
+        "Local jargon (LOI, diplomatic clause, good-faith deposit)",
+        "Fast-moving market where listings disappear",
+        "Not knowing whether HDB rentals are allowed for them (non-citizen quota applies to whole flats)"
+      ],
+      "behaviours": [
+        "Often works with an agent and a relocation consultant",
+        "Searches by neighbourhood and school proximity",
+        "Replies by email or WhatsApp depending on the agent"
+      ],
+      "channels": ["PropertyGuru app and site", "Agent WhatsApp and email", "Relocation consultants", "Expat forums and groups"],
+      "decisionCriteria": [
+        "Price and furnishing",
+        "Commute and school",
+        "Lease flexibility and break clauses",
+        "Landlord and agent reliability"
+      ],
+      "needsFromPropertyGuru": [
+        "Plain-English rental process in English and other major languages",
+        "Verified listings and agents",
+        "Tools to book viewings in batches"
+      ],
+      "designImplications": [
+        "Offer a 'relocation mode' with a two-day viewing planner",
+        "Explain tenancy basics inline: lease stamp duty is 0.4% of total rent for leases up to four years",
+        "Support multi-language help content with Singapore-specific terms explained"
+      ],
+      "successMetrics": [
+        "Time from first search to signed lease",
+        "Share of enquiries answered inside one hour",
+        "Completion of lease-basics content"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Many expats are served by relocation firms, so the portal may be one of several touchpoints",
+        "Rental discrimination concerns can affect the experience"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “Every listing looked fine. I had no idea what a diplomatic clause was until the agent mentioned it.”",
+      "evidence": [
+        {"claim": "Employment Pass holders numbered 204,300 and S Pass holders 177,300 in June 2026.", "source": {"title": "Foreign workforce numbers", "publisher": "Ministry of Manpower (MOM), Singapore", "url": "https://www.mom.gov.sg/foreign-workforce-numbers", "date": "2026-06"}},
+        {"claim": "Stamp duty on a lease of four years or less is 0.4% of the total rent for the lease.", "source": {"title": "Renting a Property (stamp duty on leases)", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/renting-a-property", "date": "2026-11-03 (accessed)"}},
+        {"claim": "CEA recommends exclusive or non-exclusive prescribed agreements for rentals and requires agents to carry out customer due diligence for money-laundering prevention.", "source": {"title": "Renting or renting out", "publisher": "Council for Estate Agencies (CEA)", "url": "https://www.cea.gov.sg/consumers/engaging-a-property-agent/renting-or-renting-out/", "date": "2025-11-04"}},
+        {"claim": "Whole-flat HDB rentals to non-citizens are limited by a quota of 8% per neighbourhood and 11% per block; Malaysians are excluded from the quota.", "source": {"title": "Eligibility for Renting Out a Flat", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/managing-my-home/home-ownership/renting-out-a-flat-or-bedrooms/renting-out-a-flat/eligibility", "date": "2026-11-03 (accessed)"}}
+      ],
+      "confidence": "medium",
+      "avatarPrompt": "Illustrated couple in their late thirties with two suitcases in a bright condominium lobby, one holding a phone with a map, tired but optimistic mood, flat vector style, no real people"
+    },
+    {
+      "id": "sg-foreign-overseas-buyer",
+      "name": "Mei and family (overseas)",
+      "group": "home-seeker",
+      "archetype": "Foreign or overseas buyer of Singapore property",
+      "countries": ["SG"],
+      "tagline": "We like Singapore for safety and schools, but the stamp duty changes the maths.",
+      "snapshot": {
+        "age": "40-60",
+        "occupation": "Illustrative: business owner or senior executive based outside Singapore",
+        "household": "Family considering a base in Singapore for children's education or diversification",
+        "income": "Illustrative: high net worth; not sourced",
+        "location": "Overseas, searching remotely; interest in prime and city-fringe condos (Illustrative)",
+        "languages": ["English", "Mandarin or Bahasa Indonesia (Illustrative)"],
+        "devices": ["Mobile", "Laptop", "WeChat or WhatsApp (Illustrative)"]
+      },
+      "marketSizeNote": "Small and shrinking: a Savills-based summary puts foreigners at 1.2% of Singapore residential deals in 2025 (297 deals), versus 6.4% in Q1 2023 before the ABSD rise; a practitioner source puts it near 1.4%. Official figure not retrieved (Check).",
+      "goals": [
+        "Own a home or investment in a stable jurisdiction",
+        "Understand total acquisition cost including the 60% ABSD",
+        "Buy remotely with minimal travel and clear legal steps"
+      ],
+      "jobsToBeDone": [
+        "When I consider Singapore, I want the all-in cost for a foreigner on a given price, so I can decide if the purchase still makes sense.",
+        "When I cannot visit, I want virtual tours and a verified agent who can act as my eyes, so I can shortlist units safely.",
+        "When I move to buy, I want to know about financing, legal steps and approvals, so I do not commit to something I cannot complete."
+      ],
+      "frustrations": [
+        "A 60% ABSD that makes many purchases uneconomic",
+        "Unclear rules on which property types foreigners can buy (Check with SLA before relying on any listing)",
+        "Time zones and the need for local advisors"
+      ],
+      "behaviours": [
+        "Shortlists few, higher-priced units",
+        "Relies heavily on one trusted agent",
+        "Compares Singapore with other markets before committing (Inference)"
+      ],
+      "channels": ["PropertyGuru international-facing content (Inference)", "Agent WhatsApp or WeChat", "Developer roadshows overseas", "Private bankers"],
+      "decisionCriteria": [
+        "Total acquisition cost",
+        "Legal certainty and title",
+        "Rental yield and exit liquidity",
+        "Education or lifestyle fit"
+      ],
+      "needsFromPropertyGuru": [
+        "Clear foreigner cost calculators",
+        "Rules explainer with 'verify with an official source' links",
+        "Verified agents who work with overseas buyers"
+      ],
+      "designImplications": [
+        "Show foreigner-specific total cost beside each listing for users who self-identify as foreign",
+        "Provide virtual-tour and remote-viewing options with verified agents",
+        "Do not use the same default funnel as citizens; the legal path is different"
+      ],
+      "successMetrics": [
+        "Share of foreign-buyer sessions that reach the cost explainer",
+        "Verified-agent enquiries from outside Singapore",
+        "Drop-off at the cost step (a sign the segment is not viable)"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Segment is small, volatile and policy-driven",
+        "Third-party share figures may differ from official data"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “Sixty percent changes everything. Show me what is left of the return before I fly in.”",
+      "evidence": [
+        {"claim": "ABSD for foreigners buying any residential property rose from 30% to 60% on 27 Apr 2023.", "source": {"title": "Additional Buyer's Stamp Duty (ABSD)", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer%27s-stamp-duty-%28absd%29", "date": "2026-11-03 (accessed)"}},
+        {"claim": "Foreigners completed 297 residential deals in 2025 (1.2% of the market), versus 6.4% in Q1 2023; a third-party summary of Savills data.", "source": {"title": "Singapore Foreign Buyer Share 2025: Savills Data Recap", "publisher": "Invest Singapore (third-party summary)", "url": "https://invest-singapore.com/news/singapore-foreign-buyer-share-2025/", "date": "2026-06-17"}},
+        {"claim": "Private residential sales volume was 26,492 units in 2025, so even a small share represents a few hundred deals.", "source": {"title": "Comments on URA Real Estate Statistics for Q4 2025", "publisher": "Cushman & Wakefield Singapore", "url": "https://www.cushmanwakefield.com/en/singapore/insights/comments-on-ura-real-estate-statistics-for-q4-2025", "date": "2026-01-23"}}
+      ],
+      "confidence": "low",
+      "avatarPrompt": "Illustrated middle-aged couple in business-casual clothes on a video call with a laptop showing a Singapore skyline floor plan, composed and careful mood, flat vector style, no real people"
+    },
+    {
+      "id": "sg-hdb-owner-seller-landlord",
+      "name": "Mr Ong",
+      "group": "owner",
+      "archetype": "HDB owner who sells or rents out the flat",
+      "countries": ["SG"],
+      "tagline": "I want a fair price and no surprises from the paperwork.",
+      "snapshot": {
+        "age": "40-60",
+        "occupation": "Illustrative: mid-career employee or small-business owner",
+        "household": "Family owning a 4-room HDB flat, deciding to sell and upgrade, or to rent it out after moving",
+        "income": "Illustrative: middle income; the flat is the main asset",
+        "location": "Singapore",
+        "languages": ["English", "Mandarin"],
+        "devices": ["Android or iPhone", "WhatsApp-heavy"]
+      },
+      "marketSizeNote": "HDB resale volume was 26,169 in 2025 (down 9.7%); HDB approved 39,408 rent-out applications in 2025 and 58,775 flats were rented out at end-2025 (HDB).",
+      "goals": [
+        "Sell at a price that matches recent deals, without a long wait",
+        "Understand fees, timing and what the buyer must do",
+        "If renting out, stay within HDB eligibility rules"
+      ],
+      "jobsToBeDone": [
+        "When I decide to sell, I want to know my likely price and time to sell, so I can plan my next home.",
+        "When I choose an agent, I want to compare track records and commissions, so I can avoid paying for a poor service.",
+        "When I rent out the flat, I want to know who is allowed to rent, for how long and by when I need HDB approval, so I stay compliant."
+      ],
+      "frustrations": [
+        "Commission is not fixed; negotiating feels awkward",
+        "Not sure which agent actually closes HDB deals",
+        "Rules: only citizens can rent out a whole flat after the 5-year MOP, and Plus and Prime flats cannot be rented whole"
+      ],
+      "behaviours": [
+        "Often asks neighbours and family for agent referrals",
+        "May sign an exclusive agreement for up to three months",
+        "Checks recent comparable HDB deals before agreeing a price (Inference)"
+      ],
+      "channels": ["Agents (WhatsApp)", "PropertyGuru listing and valuation pages", "HDB portal", "Neighbours"],
+      "decisionCriteria": [
+        "Agent's HDB track record and responsiveness",
+        "Commission and exclusivity terms",
+        "Expected price versus recent deals",
+        "Timeline to completion"
+      ],
+      "needsFromPropertyGuru": [
+        "Agent comparison with CEA-verified transaction history",
+        "Seller dashboards showing enquiries and viewings",
+        "Plain explanations of option, exercise and completion"
+      ],
+      "designImplications": [
+        "Show agent track records using public CEA data, clearly labelled and dated",
+        "Provide a seller timeline with the 21-day option and HDB steps",
+        "Offer a landlord-eligibility check before the user pays for a listing"
+      ],
+      "successMetrics": [
+        "Share of sellers who compare at least three agents",
+        "Days from listing to option granted",
+        "Reduction in enquiries from ineligible landlords"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Owners may bypass portals and use agents by referral",
+        "Price expectations can be anchored on past peaks"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “Everyone tells me a different commission. I just want to know who has really sold in my block.”",
+      "evidence": [
+        {"claim": "HDB resale volume fell 9.7% to 26,169 cases in 2025; HDB approved 39,408 rent-out applications in 2025 and 58,775 flats were rented out at end-2025.", "source": {"title": "4th Quarter 2025 Public Housing Data and Upcoming Flat Supply", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/hdb-pulse/news/2026/20260123-4th-Quarter-2025-Public-Housing-Data-and-Upcoming-Flat-Supply", "date": "2026-01-22"}},
+        {"claim": "Only Singapore Citizen owners can rent out a whole HDB flat, after the 5-year minimum occupation period; Prime and Plus flats cannot be rented out whole.", "source": {"title": "Eligibility for Renting Out a Flat", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/managing-my-home/home-ownership/renting-out-a-flat-or-bedrooms/renting-out-a-flat/eligibility", "date": "2026-11-03 (accessed)"}},
+        {"claim": "Commissions are not fixed and can be negotiated; an exclusive agreement runs for up to three months.", "source": {"title": "What to take note of when engaging a property agent", "publisher": "Council for Estate Agencies (CEA)", "url": "https://www.cea.gov.sg/consumers/engaging-a-property-agent/what-to-take-note-of-when-engaging-a-property-agent/", "date": "2026-05-13"}},
+        {"claim": "HDB resales were 26.0% of salesperson transaction records (2017 to Oct 2026) and sellers were the represented party in 22.5% of 2025 records (author's aggregation of CEA open data).", "source": {"title": "CEA Salespersons’ Property Transaction Records (residential) (open dataset)", "publisher": "Council for Estate Agencies via data.gov.sg", "url": "https://data.gov.sg/datasets/d_ee7e46d3c57f7865790704632b0aef71/view", "date": "2026-10-16"}}
+      ],
+      "confidence": "medium",
+      "avatarPrompt": "Illustrated middle-aged man in a polo shirt standing in an HDB living room holding a folder of documents, a sold sign visible outside the window, thoughtful mood, flat vector style, no real people"
+    },
+    {
+      "id": "sg-multi-unit-landlord",
+      "name": "Madam Chua",
+      "group": "owner",
+      "archetype": "Private landlord with several units",
+      "countries": ["SG"],
+      "tagline": "Empty months cost me more than a small discount on rent.",
+      "snapshot": {
+        "age": "50-65",
+        "occupation": "Illustrative: semi-retired professional or small business owner",
+        "household": "Owns two to four private units, some mortgaged",
+        "income": "Illustrative: rental income as a main supplement; not sourced",
+        "location": "Singapore",
+        "languages": ["English", "Mandarin"],
+        "devices": ["Android", "Desktop for spreadsheets"]
+      },
+      "marketSizeNote": "Not disclosed. Landlords were the represented party in 48.7% of 2025 agent transaction records, which shows how much agent work is on the landlord side (author's aggregation of CEA open data).",
+      "goals": [
+        "Keep units rented with reliable tenants at fair rent",
+        "Reduce admin: viewings, screening, lease paperwork, stamp duty",
+        "Avoid legal and reputational issues such as discrimination complaints"
+      ],
+      "jobsToBeDone": [
+        "When a tenant gives notice, I want to relist with up-to-date rent benchmarks, so I can fill the unit before the next payment date.",
+        "When I get enquiries, I want to screen tenants quickly and fairly, so I can pick a reliable tenant without discriminating.",
+        "When I sign a lease, I want to know who pays stamp duty and the deadlines, so I stay compliant."
+      ],
+      "frustrations": [
+        "No-shows and time-wasting viewings",
+        "Not sure how to screen tenants fairly",
+        "Tracking lease dates and stamp duty across several units"
+      ],
+      "behaviours": [
+        "Uses an agent for some units and DIY for others (Inference)",
+        "Lists on multiple portals",
+        "Keeps basic spreadsheets for rent and expiry dates (Inference)"
+      ],
+      "channels": ["PropertyGuru landlord listings", "Agents", "WhatsApp", "Landlord groups (Inference)"],
+      "decisionCriteria": [
+        "Net rent after costs",
+        "Time to let",
+        "Tenant quality and lease length",
+        "Fees and effort"
+      ],
+      "needsFromPropertyGuru": [
+        "Landlord dashboard for several units",
+        "Tenant enquiry quality filters and a fair-screening guide",
+        "Lease timelines, stamp duty reminders and templates linked to CEA's resources"
+      ],
+      "designImplications": [
+        "Offer a portfolio view with lease-expiry reminders",
+        "Embed fair-screening guidance and the 'Everyone Welcome' option",
+        "Link to official tenancy templates and stamp duty rules rather than inventing new forms"
+      ],
+      "successMetrics": [
+        "Days vacant per unit per year (landlord-reported)",
+        "Share of enquiries that convert to viewings",
+        "Renewal of the landlord's listing plan"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Segment size is unknown",
+        "Landlords' appetite to pay for tools is untested"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “I don't mind paying for help, but I do mind spending weekends on people who never show up.”",
+      "evidence": [
+        {"claim": "Rentals made up 62.0% of 2025 salesperson transaction records and landlords were the represented party in 48.7% (author's aggregation of CEA open data).", "source": {"title": "CEA Salespersons’ Property Transaction Records (residential) (open dataset)", "publisher": "Council for Estate Agencies via data.gov.sg", "url": "https://data.gov.sg/datasets/d_ee7e46d3c57f7865790704632b0aef71/view", "date": "2026-10-16"}},
+        {"claim": "Stamp duty on a lease of four years or less is 0.4% of total rent; CEA publishes tenancy agreement templates and rental checklists.", "source": {"title": "Renting a Property (stamp duty on leases)", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/renting-a-property", "date": "2026-11-03 (accessed)"}},
+        {"claim": "PropertyGuru launched an 'Everyone Welcome' tag in December 2024 and bans race or ethnic preferences in listings.", "source": {"title": "1 in 4 rental listings on PropertyGuru welcomes all regardless of race and gender", "publisher": "The Straits Times", "url": "https://www.straitstimes.com/life/1-in-4-rental-listings-on-propertyguru-welcome-to-all-regardless-of-race-and-gender", "date": "2025-05-23"}}
+      ],
+      "confidence": "low",
+      "avatarPrompt": "Illustrated woman in her late fifties at a desk with a laptop, a calendar and a few small key rings, composed and practical mood, flat vector style, no real people"
+    },
+    {
+      "id": "my-first-time-buyer-klang-valley",
+      "name": "Farah and Hakim",
+      "group": "home-seeker",
+      "archetype": "First-time buyer in the Klang Valley",
+      "countries": ["MY"],
+      "tagline": "We can afford the instalment on paper. The bank is the question.",
+      "snapshot": {
+        "age": "28-38",
+        "occupation": "Illustrative: dual-income private-sector employees; one may be self-employed",
+        "household": "Married couple, possibly with a young child; parents nearby",
+        "income": "Illustrative: about RM8,000-RM12,000 combined. For reference, the national median household income was RM7,017 in 2024 and Selangor's RM10,726",
+        "location": "Klang Valley (Kuala Lumpur, Selangor)",
+        "languages": ["Bahasa Malaysia", "English"],
+        "devices": ["Android phone", "WhatsApp-heavy"]
+      },
+      "marketSizeNote": "Malaysia recorded 416,413 property transactions in 2025 (NAPIC; all property types). PropertyGuru Group, which runs both PropertyGuru.com.my and iProperty.com.my, reports that 56% of surveyed Malaysians plan to buy within two years (H1 2026 study). Number of first-time buyers: Not disclosed.",
+      "goals": [
+        "Buy a home they can live in within 30-45 minutes of work",
+        "Get loan approval and use first-home stamp duty exemptions",
+        "Choose a safe neighbourhood with good amenities and low flood risk"
+      ],
+      "jobsToBeDone": [
+        "When we start looking, I want to know how much a bank will lend us, so I can shortlist homes that will not be rejected at loan stage.",
+        "When we compare homes, I want to see safety, flood risk and amenities, so I can choose where to live for the next 10 years.",
+        "When we find a unit, I want to know which government help applies (stamp duty exemption, guarantees), so I can save money."
+      ],
+      "frustrations": [
+        "Loan rejections: developers report 31%-45% rejection in the RM500,001-RM700,000 band",
+        "Documentation burden for self-employed and gig income",
+        "Price versus income in the Klang Valley"
+      ],
+      "behaviours": [
+        "Considers climate risk: 78% of surveyed Malaysians factor it into purchase decisions",
+        "Many live in multi-generation households (38% with parents)",
+        "Contacts agents and developers on WhatsApp"
+      ],
+      "channels": ["PropertyGuru.com.my and iProperty.com.my (both PropertyGuru Group marketplaces in Malaysia)", "WhatsApp", "Facebook and TikTok", "Developer show units", "Banks and brokers"],
+      "decisionCriteria": [
+        "Loan eligibility and monthly instalment",
+        "Location and commute",
+        "Safety, security and flood risk",
+        "Developer reliability"
+      ],
+      "needsFromPropertyGuru": [
+        "Pre-qualification before heavy searching",
+        "Neighbourhood risk data (flood, landslide) on listings",
+        "Verified developer and project status"
+      ],
+      "designImplications": [
+        "Add a 'will the bank say yes' check using income type and existing debt",
+        "Show climate and safety layers beside price and size",
+        "Support WhatsApp handoff with a summary of the shortlisted unit and the buyer's budget"
+      ],
+      "successMetrics": [
+        "Share of searchers who complete pre-qualification",
+        "Enquiry-to-viewing conversion",
+        "Loan-approval feedback from developers and agents (if shared)"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Surveys by portals may over-represent online, urban users",
+        "Policy changes (stamp duty rules) can shift timing"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “The agent loves the unit. The bank doesn't know my freelance income. That's the worry.”",
+      "evidence": [
+        {"claim": "86% of Malaysians consider sustainable features important; 78% consider climate risk; 36% prioritise safety; 64% live with a spouse and 38% with parents; 19% of intending buyers want more space for children or parents.", "source": {"title": "PropertyGuru: Sustainability, Climate Risk, and Liveability Now Shape How Malaysians Think About Home", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-sustainability-climate-risk-and-liveability-now-shape-how-malaysians-think-about-home/", "date": "2026-09-08"}},
+        {"claim": "The H1 2026 PropertyGuru and iProperty Consumer Sentiment Study found 56% of respondents intend to buy a home within two years.", "source": {"title": "56% of Malaysians Plan to Buy Homes Within Two Years, Property Survey Shows", "publisher": "Met Property", "url": "https://www.metproperty.com/news/malaysians-plan-buy-homes-propertyguru-consumer-sentiment-2026", "date": "2026-04-06"}},
+        {"claim": "Developers reported loan rejection rates of 31%-45% for homes priced RM500,001-RM700,000; 72% faced financing issues in 2H 2025; buyers aged 29-44 were the largest group.", "source": {"title": "Financing hurdles bite hard as Malaysians face rising loan rejections, slowing property sales, Rehda warns", "publisher": "Malay Mail", "url": "https://www.malaymail.com/news/malaysia/2026/03/13/financing-hurdles-bite-hard-as-malaysians-face-rising-loan-rejections-slowing-property-sales-rehda-warns/212485", "date": "2026-03-13"}},
+        {"claim": "Median household income was RM7,017 in 2024 (urban RM8,139); Kuala Lumpur RM10,805, Selangor RM10,726.", "source": {"title": "Household Income Survey Report 2024 (Statistics Release #218)", "publisher": "Department of Statistics Malaysia (DOSM)", "url": "https://www.dosm.gov.my/uploads/release-content/file_20260312153156.pdf", "date": "2025-10-08"}},
+        {"claim": "Budget 2027 proposes a full stamp duty exemption for first-time buyers of homes up to RM500,000 and RM20 billion in housing-loan guarantees via SJKP; the Prime Minister said the guarantees are expected to benefit 80,000 first-time buyers, particularly the self-employed.", "source": {"title": "2027 Budget: Housing funds, stamp duty exemptions announced", "publisher": "New Straits Times", "url": "https://www.nst.com.my/news/nation/2026/10/1551555/2027-budget-housing-funds-stamp-duty-exemptions-announced", "date": "2026-10-09"}}
+      ],
+      "confidence": "medium",
+      "avatarPrompt": "Illustrated young Malaysian couple in casual office clothes at a developer show unit, the wife holding a phone, the husband carrying a folder, hopeful but careful mood, flat vector style, no real people"
+    },
+    {
+      "id": "my-foreign-second-home-buyer",
+      "name": "Siew Lan and Dennis",
+      "group": "home-seeker",
+      "archetype": "Foreign or second-home buyer in Malaysia (Penang, Kuala Lumpur, Johor)",
+      "countries": ["MY", "SG"],
+      "tagline": "A second home across the border has to be easy to reach and easy to own.",
+      "snapshot": {
+        "age": "40-60",
+        "occupation": "Illustrative: Singapore-based professionals or overseas Malaysians; some retirees",
+        "household": "Couple, adult children, planning weekend or retirement use",
+        "income": "Illustrative: higher income; not sourced",
+        "location": "Based in Singapore or overseas; buying in Johor Bahru, Penang or Kuala Lumpur",
+        "languages": ["English", "Mandarin", "Bahasa Malaysia"],
+        "devices": ["iPhone", "WhatsApp", "Laptop"]
+      },
+      "marketSizeNote": "Not disclosed. In Rehda's 2H 2025 survey, 74% of developers said their buyers were predominantly Malaysian, which suggests foreign buyers are a minority; official foreign-purchase counts were not retrieved.",
+      "goals": [
+        "Buy in a place with good value, easy access and lifestyle",
+        "Be sure they can own and resell legally",
+        "Avoid hidden fees and consent delays"
+      ],
+      "jobsToBeDone": [
+        "When I consider a unit, I want to know the minimum price, consent and fees for foreign buyers in that state, so I do not waste time on ineligible units.",
+        "When a transport link opens, I want to see how it changes commute and prices, so I can time the purchase.",
+        "When I commit, I want a local lawyer and agent I can trust, so the transfer completes cleanly."
+      ],
+      "frustrations": [
+        "State-by-state minimum prices and consent rules (for example RM1 million in Johor; RM2 million in parts of Selangor)",
+        "Foreign buyers pay 8% stamp duty on residential transfers from 1 Jan 2026",
+        "Remote purchases need power of attorney or travel"
+      ],
+      "behaviours": [
+        "Often buys units above the state minimum price and plans to hold long term",
+        "Watches transport and cross-border policy news such as the Johor Bahru-Singapore RTS Link (opening now expected Feb 2027 per LTA)",
+        "Uses an agent and lawyer in the destination state"
+      ],
+      "channels": ["PropertyGuru.com.my and iProperty.com.my (PropertyGuru Group brands)", "Agent WhatsApp", "Developer events in Singapore", "Law firm guides"],
+      "decisionCriteria": [
+        "Price versus the state's foreign minimum",
+        "Title, tenure and consent",
+        "Rental yield or personal use",
+        "Transport and lifestyle"
+      ],
+      "needsFromPropertyGuru": [
+        "Foreign-eligible filter on listings",
+        "Explainer for state consent and stamp duty",
+        "Verified agents and lawyers for foreign buyers"
+      ],
+      "designImplications": [
+        "Add a 'foreign-eligible' badge only where the rule is verified; otherwise link to the official source",
+        "Show total acquisition cost including 8% stamp duty for foreign buyers",
+        "Offer cross-border content in Singapore to reach buyers before they search in Malaysia"
+      ],
+      "successMetrics": [
+        "Share of foreign-buyer sessions that reach an eligibility check",
+        "Enquiries from Singapore IP addresses to Johor listings (aggregate)",
+        "Complaints about ineligible listings"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "State rules change and are hard to verify from official sources",
+        "RTS Link timing has slipped before and may again"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “We can buy, but only above a price the state sets, and only with consent. Tell us that on page one.”",
+      "evidence": [
+        {"claim": "Foreign minimum prices differ by state (for example RM1,000,000 in Johor; RM2,000,000 in Selangor Zones 1 and 2 and RM1,000,000 in Zone 3) and state consent applies; some figures are not verified from official instruments.", "source": {"title": "Foreigners Buying Residential Property in Peninsular Malaysia: State-by-State Minimum Prices, Restrictions and Consent Rules", "publisher": "Legal That Works", "url": "https://www.legalthatworks.com/blog/foreign-residential-property-rules-by-state-peninsular-malaysia", "date": "2026-08-22"}},
+        {"claim": "From 1 Jan 2026, stamp duty on residential transfers to foreign individuals (not Malaysian PRs) rose from 4% to 8%.", "source": {"title": "Foreign Buyer Stamp Duty Doubled to 8% in 2026 — What Changed", "publisher": "C K Lim & Partners", "url": "https://www.cklimpartners.com/foreign-buyer-stamp-duty-doubled-to-8-in-2026-what-changed/", "date": "2025-10-24"}},
+        {"claim": "On 2 Oct 2026 LTA and Malaysia's Ministry of Transport said RTS Link passenger service is now expected in February 2027, subject to safety certification.", "source": {"title": "RTS Link JB-Singapore 2026: Opening Date, Fares, Stations", "publisher": "SmartInvest Malaysia (summarising LTA)", "url": "https://smartinvestmalaysia.com/property/rts-link-johor-bahru-singapore", "date": "2026-10-29"}},
+        {"claim": "74% of developers said their buyers were predominantly Malaysians in the 2H 2025 Rehda survey.", "source": {"title": "Financing hurdles bite hard as Malaysians face rising loan rejections, slowing property sales, Rehda warns", "publisher": "Malay Mail", "url": "https://www.malaymail.com/news/malaysia/2026/03/13/financing-hurdles-bite-hard-as-malaysians-face-rising-loan-rejections-slowing-property-sales-rehda-warns/212485", "date": "2026-03-13"}}
+      ],
+      "confidence": "low",
+      "avatarPrompt": "Illustrated couple in their fifties in smart-casual clothes at a waterfront apartment balcony, a map app on a tablet, relaxed but cautious mood, flat vector style, no real people"
+    },
+    {
+      "id": "th-bangkok-young-professional-condo-buyer",
+      "name": "Nok",
+      "group": "home-seeker",
+      "archetype": "Bangkok young-professional condo buyer",
+      "countries": ["TH"],
+      "tagline": "I can pay the instalment. The bank may still say no.",
+      "snapshot": {
+        "age": "26-35",
+        "occupation": "Illustrative: office worker, marketing or tech professional, sometimes freelance",
+        "household": "Single or couple without children, renting near a BTS or MRT line",
+        "income": "Illustrative: THB35,000-THB70,000 per month; not sourced",
+        "location": "Bangkok, along BTS and MRT lines",
+        "languages": ["Thai", "English (workplace)"],
+        "devices": ["iPhone or Android", "LINE app daily"]
+      },
+      "marketSizeNote": "Homes priced THB1-3 million were 44% of buyer interest on DDproperty in Q1 2026; nationwide buy demand fell 6% and rental demand rose 4% (9% in Bangkok). Number of such buyers: Not disclosed.",
+      "goals": [
+        "Own a condo near transit instead of paying rent for years",
+        "Pass the bank's income and credit checks the first time",
+        "Keep monthly costs below what rent would be"
+      ],
+      "jobsToBeDone": [
+        "When I compare renting and buying, I want to see monthly cost and the chance of loan approval, so I can decide whether to commit now.",
+        "When I find a unit, I want to know if banks tend to approve loans for that building and price band, so I avoid losing my deposit.",
+        "When I choose a developer, I want to know their completion record and transfer process, so I do not get stuck."
+      ],
+      "frustrations": [
+        "Banks reject nearly 40% of loan applications for homes under THB3 million",
+        "Appraised value can come in below the selling price",
+        "Household debt and strict income checks push first-time buyers out"
+      ],
+      "behaviours": [
+        "Delays purchase: Q1 2026 buy demand fell 6% while rental demand rose 4% (9% in Bangkok)",
+        "Shifts from houses to condos (condo demand +4%, houses -17%) and to units under THB3 million",
+        "Uses LINE to talk to agents and developers: LINE has about 56 million monthly users in Thailand"
+      ],
+      "channels": ["DDproperty and thinkofliving (PropertyGuru Group)", "LINE", "Facebook and TikTok", "Developer show rooms", "Banks"],
+      "decisionCriteria": [
+        "Monthly instalment and rejection risk",
+        "Distance to transit",
+        "Developer reputation",
+        "Transfer and mortgage fee relief and LTV rules"
+      ],
+      "needsFromPropertyGuru": [
+        "Loan pre-check with plain-language reasons for typical rejection",
+        "Rent-versus-buy comparison by area",
+        "LINE-ready agent chat with listing context"
+      ],
+      "designImplications": [
+        "Treat 'will the bank approve' as a first-class filter and journey step",
+        "Show monthly cost under current LTV and fee rules, with the date those rules end",
+        "Let users continue a conversation on LINE without retyping their needs"
+      ],
+      "successMetrics": [
+        "Share of buyers who run a pre-check before enquiring",
+        "Enquiry-to-viewing conversion for units under THB3 million",
+        "Rent-to-buy switch rate on the platform (if observable)"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Loan rules and fee relief are temporary and renewed yearly",
+        "Rental growth may mean this segment stays renters for longer"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “I've seen three condos I love. Two banks already told my friend no.”",
+      "evidence": [
+        {"claim": "In Q1 2026 nationwide demand to buy fell 6% and rental demand rose 4% (9% in Bangkok); condo demand rose 4% while detached houses fell 17%; THB1-3 million homes were 44% of interest.", "source": {"title": "Thai homebuyers pull back as ‘Generation Rent’ gains ground", "publisher": "The Nation Thailand (citing DDproperty data)", "url": "https://www.nationthailand.com/business/property/40065297", "date": "2026-04-20"}},
+        {"claim": "Banks rejected nearly 40% of loan applications for homes under THB3 million, citing income, household debt and low appraisals.", "source": {"title": "Homes and condos under THB3 million slump as banks reject nearly 40% of loans", "publisher": "The Nation Thailand", "url": "https://www.nationthailand.com/blogs/business/property/40060924", "date": "2026-01-08"}},
+        {"claim": "Average mortgage rejection was 40% in Q4 2024 and 45% in Q1 2025 according to a developers' association survey.", "source": {"title": "Mortgage rejection rates expected to remain high", "publisher": "Bangkok Post", "url": "https://www.bangkokpost.com/property/2999699/mortgage-rejection-rates-expected-to-remain-high", "date": "2025-04-10"}},
+        {"claim": "The Bank of Thailand proposed extending relaxed LTV rules (up to 100% loans) to 30 June 2027; the public hearing ran 7 May to 5 June 2026.", "source": {"title": "Summary of the Latest LTV Measures for 2026: BOT Poised to Extend 100% Home Loans Until 2027", "publisher": "Thairath Money", "url": "https://en.thairath.co.th/money/personal_finance/financial_planning/2932189", "date": "2026-05-12"}},
+        {"claim": "LINE had 56 million monthly active users in Thailand in late 2025 (78.2% of the population; 82.6% of internet users).", "source": {"title": "Digital 2026: Thailand", "publisher": "DataReportal (Kepios)", "url": "https://datareportal.com/reports/digital-2026-thailand", "date": "2025-11"}}
+      ],
+      "confidence": "medium",
+      "avatarPrompt": "Illustrated young Thai professional in a smart-casual outfit on a BTS platform looking at a phone showing a condo listing, thoughtful and a little anxious mood, flat vector style, no real people"
+    },
+    {
+      "id": "th-foreign-retiree-buyer",
+      "name": "Graham and Susan",
+      "group": "home-seeker",
+      "archetype": "Foreign or retiree buyer in Pattaya, Phuket or Chiang Mai",
+      "countries": ["TH"],
+      "tagline": "We want a place in the sun, and we want to own it properly.",
+      "snapshot": {
+        "age": "55-70",
+        "occupation": "Illustrative: retired or semi-retired professionals",
+        "household": "Couple, adult children overseas",
+        "income": "Illustrative: pension and savings; not sourced",
+        "location": "Living overseas or in Thailand on a long-stay visa; buying in Pattaya, Phuket or Chiang Mai",
+        "languages": ["English"],
+        "devices": ["Laptop", "Tablet", "WhatsApp or Facebook"]
+      },
+      "marketSizeNote": "Not disclosed. Foreigners may together own at most 49% of the floor area of a condominium building; the share of buyers who are foreign is not given in the sources opened.",
+      "goals": [
+        "Own a condominium freehold, legally registered in their name",
+        "Avoid scams and nominee structures",
+        "Understand taxes, transfer steps and visas before paying a deposit"
+      ],
+      "jobsToBeDone": [
+        "When I consider a building, I want to know if foreign quota is still available, so I do not pay a deposit on a unit I cannot register.",
+        "When I plan the payment, I want to know how money must enter Thailand and which bank form I need, so the Land Office accepts the transfer.",
+        "When I want land or a house, I want to know the leasehold and company options and their risks, so I choose a lawful route."
+      ],
+      "frustrations": [
+        "The 49% quota and 30-year lease cap, which proposals to relax have not changed",
+        "Foreign-currency proof (FET form) requirements at the Land Office",
+        "Mixed advice from agents, developers and online forums"
+      ],
+      "behaviours": [
+        "Prefers condominiums because land is generally not open to foreign ownership",
+        "Relies on an English-speaking agent and a Thai lawyer",
+        "Checks developer reputation and building quota letters before paying"
+      ],
+      "channels": ["DDproperty and thinkofliving (PropertyGuru Group)", "English-language agencies", "Facebook groups", "Law firm guides"],
+      "decisionCriteria": [
+        "Quota availability in the building",
+        "Clean title and legal route",
+        "Total cost including fees and taxes",
+        "Climate, healthcare and lifestyle"
+      ],
+      "needsFromPropertyGuru": [
+        "'Foreign quota available' labels where verifiable, and links to official checks",
+        "Plain English guides to the FET form and transfer day",
+        "Vetted agents and lawyers"
+      ],
+      "designImplications": [
+        "Do not imply a unit is open to foreign buyers unless the building confirms quota in writing",
+        "Add an English-language 'how to buy as a foreigner' path that ends at the official or legal-advice step",
+        "Signal listings that offer leasehold structures differently from freehold, to prevent confusion"
+      ],
+      "successMetrics": [
+        "Share of foreign-buyer sessions that read the legal explainer",
+        "Number of enquiries lost due to quota exhaustion",
+        "Complaints about misleading ownership claims"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Legal guidance changes; always cite and date it",
+        "Nominee-structure enforcement could change demand"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “Everyone says it's easy. The lawyer says check the quota in writing first.”",
+      "evidence": [
+        {"claim": "Under section 19 bis of the Condominium Act, foreigners may together own no more than 49% of a condominium's floor area; proposals to raise it to 75% and allow 99-year leases have not been enacted; the 30-year lease ceiling remains.", "source": {"title": "Thailand Condo Foreign Ownership Quota: 49% Rule 2026", "publisher": "ThaiLawOnline", "url": "https://www.thailawonline.com/thailand-condo-foreign-ownership-quota/", "date": "2026-09-27"}},
+        {"claim": "Most individual foreign buyers qualify by bringing the purchase money in from abroad in foreign currency and presenting the bank's Foreign Exchange Transaction form at the Land Office.", "source": {"title": "Buying a condo in Thailand: the 49% foreign-quota rule explained", "publisher": "Khonsu Legal", "url": "https://khonsulegal.com/insights/thai-condo-foreign-quota/", "date": "2026-10-20"}},
+        {"claim": "Thailand has no mandatory licensing law for real estate agents; typical sale commission is about 3% of price (practitioner source).", "source": {"title": "Real Estate Agent Law in Thailand: 2026 Guide", "publisher": "TPN - The Property Network Thailand", "url": "https://thaipropertiesnetwork.com/en/law/agents", "date": "2026-11-01"}}
+      ],
+      "confidence": "medium",
+      "avatarPrompt": "Illustrated older couple in light summer clothes at a seaside condo pool terrace reviewing papers with a Thai lawyer in a smart shirt, careful and relaxed mood, flat vector style, no real people"
+    },
+    {
+      "id": "vn-young-family-buyer",
+      "name": "Minh and Lan",
+      "group": "home-seeker",
+      "archetype": "Young-family buyer in Ho Chi Minh City or Hanoi",
+      "countries": ["VN"],
+      "tagline": "We want our own apartment, but prices outrun our salaries.",
+      "snapshot": {
+        "age": "28-38",
+        "occupation": "Illustrative: two employed professionals; skilled-worker pay is about VND9.7-9.8 million per month in the two cities (Talentnet 2025)",
+        "household": "Couple with a young child; parents may help with the deposit (Inference)",
+        "income": "Illustrative: above the skilled-worker average; not sourced",
+        "location": "Ho Chi Minh City or Hanoi; open to outer districts and satellite areas",
+        "languages": ["Vietnamese"],
+        "devices": ["Android or iPhone", "Zalo and Facebook daily"]
+      },
+      "marketSizeNote": "Owner-occupier buyers outnumber investors in Batdongsan.com.vn's Q2 2026 survey of more than 1,000 consumers, and 65% of owner-occupier buyers were buying their first home. Number of households: Not disclosed.",
+      "goals": [
+        "Buy a first apartment with clear legal status and a manageable loan",
+        "Keep repayments within 20-40% of income",
+        "Live in a place with schools, transport and community"
+      ],
+      "jobsToBeDone": [
+        "When we shortlist projects, I want to verify legal status and the developer's guarantee, so I do not lose money on an unfinished or unclear project.",
+        "When we plan the loan, I want to compare bank rates and monthly payments, so I can stay inside our budget.",
+        "When we choose location, I want to weigh price, commute and future infrastructure, so we can accept an outer-area home with confidence."
+      ],
+      "frustrations": [
+        "Primary apartment prices of about VND100 million per square metre in Hanoi and VND91 million in Ho Chi Minh City (Q1 2026)",
+        "Mortgage rates of 8-12% against a comfort range of 5-7%",
+        "Legal and infrastructure uncertainty"
+      ],
+      "behaviours": [
+        "84% of owner-occupier buyers need a loan",
+        "69% pick peripheral or developing areas for a 3-5 year view",
+        "Use Zalo (about 78 million monthly users) and Facebook to talk to brokers and sellers"
+      ],
+      "channels": ["Batdongsan.com.vn (PropertyGuru Group)", "Zalo", "Facebook groups", "Developer events", "Brokers"],
+      "decisionCriteria": [
+        "Clear legal status and planning",
+        "Infrastructure and commute",
+        "Savings and loan burden",
+        "Price per square metre"
+      ],
+      "needsFromPropertyGuru": [
+        "Legal-status checklist and project verification",
+        "Loan calculators that use current bank rates",
+        "Suburban and satellite-area guides"
+      ],
+      "designImplications": [
+        "Make 'legal status verified' a prominent badge with a link to what was checked",
+        "Show monthly payment bands at 5%, 7% and 9% interest, since sentiment shifts at those levels",
+        "Provide Zalo handoff with the listing context included"
+      ],
+      "successMetrics": [
+        "Share of buyers who open the legal checklist",
+        "Enquiry-to-site-visit conversion for suburban projects",
+        "Use of loan calculators"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Survey is from PropertyGuru's own Vietnam portal and may over-represent online users",
+        "Prices and interest rates move quickly"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “Above nine percent interest, we stop. Below seven, we can sleep.”",
+      "evidence": [
+        {"claim": "In Batdongsan.com.vn's Q2/2026 survey (1,000+ consumers), 84% of owner-occupier buyers need a loan, most budget 20-40% of income for instalments, 69% favour peripheral areas, and 65% of owner-occupier buyers are buying a first home.", "source": {"title": "Người mua bất động sản chuyển từ kỳ vọng tăng giá sang ưu tiên giá trị thực", "publisher": "Nhân Dân (reporting Batdongsan.com.vn Q2/2026 survey)", "url": "https://nhandan.vn/nguoi-mua-bat-dong-san-chuyen-tu-ky-vong-tang-gia-sang-uu-tien-gia-tri-thuc-post983119.html", "date": "2026-08-20"}},
+        {"claim": "Home-loan rates were 8-12% a year while consumers considered 5-7% suitable; above 7% sentiment splits and above 9% tolerance drops.", "source": {"title": "Người mua bất động sản chuyển từ kỳ vọng tăng giá sang ưu tiên giá trị thực", "publisher": "Nhân Dân (reporting Batdongsan.com.vn Q2/2026 survey)", "url": "https://nhandan.vn/nguoi-mua-bat-dong-san-chuyen-tu-ky-vong-tang-gia-sang-uu-tien-gia-tri-thuc-post983119.html", "date": "2026-08-20"}},
+        {"claim": "Q1 2026 primary apartment prices were VND100 million per square metre in Hanoi and VND91 million in Ho Chi Minh City (Savills), while a skilled worker earned about VND9.7-9.8 million a month (Talentnet 2025).", "source": {"title": "In Hanoi And Ho Chi Minh City, One Square Meter Costs Nearly A Year’s Salary", "publisher": "Vietcetera (citing Savills Vietnam and Talentnet)", "url": "https://vietcetera.com/en/in-hanoi-and-ho-chi-minh-city-one-square-meter-costs-nearly-a-years-salary", "date": "2026-05-12"}},
+        {"claim": "Zalo had 78.3 million monthly active users in Vietnam (77.0% of the population; 91.4% of internet users).", "source": {"title": "Digital 2026: Vietnam", "publisher": "DataReportal (Kepios)", "url": "https://datareportal.com/reports/digital-2026-vietnam", "date": "2025-11"}}
+      ],
+      "confidence": "medium",
+      "avatarPrompt": "Illustrated young Vietnamese couple with a toddler standing at a model apartment in a sales gallery, the wife checking a phone, the husband reading a brochure, hopeful and careful mood, flat vector style, no real people"
+    },
+    {
+      "id": "vn-offplan-investor",
+      "name": "Anh Tuấn",
+      "group": "home-seeker",
+      "archetype": "Off-plan investor in Vietnam",
+      "countries": ["VN"],
+      "tagline": "I buy the story of the infrastructure, but I pay on a schedule I must trust.",
+      "snapshot": {
+        "age": "35-50",
+        "occupation": "Illustrative: business owner or senior manager with savings to invest",
+        "household": "Family with an existing home; buys one or two investment units",
+        "income": "Illustrative: not sourced",
+        "location": "Hanoi or Ho Chi Minh City; targets satellite areas and metro or ring-road corridors",
+        "languages": ["Vietnamese"],
+        "devices": ["Smartphone", "Zalo and Facebook"]
+      },
+      "marketSizeNote": "Not disclosed. In the Q2 2026 Batdongsan.com.vn survey, owner-occupiers outnumbered investors, so investors are a minority of consumers.",
+      "goals": [
+        "Buy early in a project and capture price growth when infrastructure opens",
+        "Pay through a schedule that is lawful and protected by a bank guarantee",
+        "Exit or rent out profitably, depending on city and horizon"
+      ],
+      "jobsToBeDone": [
+        "When I consider an off-plan project, I want to verify that sales conditions and the bank guarantee are in place, so I do not pay for a project that cannot be sold.",
+        "When I plan payments, I want to know the caps on deposits and instalments before handover, so I can detect illegal collections.",
+        "When infrastructure is delayed, I want to model a longer hold, so I do not run out of cash."
+      ],
+      "frustrations": [
+        "'Reservation' fees collected before a project is eligible for sale",
+        "Hype about infrastructure that may arrive late",
+        "Credit tightening, which hit Vietnam's market in late 2022 and 2023"
+      ],
+      "behaviours": [
+        "Hanoi investors lean short and medium term; Ho Chi Minh City has more long-term holders",
+        "HCMC investors focus on metro and merged-area benefits; Hanoi investors on ring roads and regional links",
+        "Uses brokers heavily, often via Zalo"
+      ],
+      "channels": ["Batdongsan.com.vn (PropertyGuru Group)", "Zalo", "Facebook groups", "Developer launch events", "Brokers"],
+      "decisionCriteria": [
+        "Legal eligibility and bank guarantee",
+        "Infrastructure timeline",
+        "Payment schedule and developer reputation",
+        "Expected yield or capital gain"
+      ],
+      "needsFromPropertyGuru": [
+        "Project verification (sale eligibility, guarantee, permits)",
+        "Independent price and supply data",
+        "Warnings about illegal pre-sale collections"
+      ],
+      "designImplications": [
+        "Show a 'sale conditions checked' panel for off-plan projects with source links",
+        "Add payment-cap hints from the Real Estate Business Law next to project payment plans",
+        "Separate investor tools (yield, hold period) from owner-occupier tools"
+      ],
+      "successMetrics": [
+        "Share of off-plan views that open the verification panel",
+        "Reports of non-compliant collections",
+        "Investor retention across market cycles"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Legal commentary comes from law firms, not the statute text; verify before publishing as advice",
+        "Investor demand is sensitive to credit policy"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “The brochure says metro in 2028. I want to see the guarantee letter first.”",
+      "evidence": [
+        {"claim": "Under the 2023 Real Estate Business Law (effective 1 Aug 2024), off-plan sales need land-use rights, permits, authority confirmation and a bank guarantee; deposits are capped at 5% and only after the units qualify for sale.", "source": {"title": "Buying off-plan housing: sale conditions and bank guarantees", "publisher": "FLAT Law Firm (Vietnam)", "url": "https://flaw.vn/en/buying-off-plan-housing-sale-conditions-bank-guarantee/", "date": "2026-10-15"}},
+        {"claim": "In the Q2 2026 survey, Hanoi investors lean to short and medium holding periods while Ho Chi Minh City has a higher share of long-term holders; HCMC investors follow metro and merger-area stories.", "source": {"title": "Người mua bất động sản chuyển từ kỳ vọng tăng giá sang ưu tiên giá trị thực", "publisher": "Nhân Dân (reporting Batdongsan.com.vn Q2/2026 survey)", "url": "https://nhandan.vn/nguoi-mua-bat-dong-san-chuyen-tu-ky-vong-tang-gia-sang-uu-tien-gia-tri-thuc-post983119.html", "date": "2026-08-20"}},
+        {"claim": "Vietnam agents cut discretionary spending in Q4 2022 and through 2023 after State Bank of Vietnam credit controls, which hurt listings and revenue.", "source": {"title": "Annual Report on Form 20-F for the fiscal year ended 31 December 2023", "publisher": "PropertyGuru Group Ltd (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}}
+      ],
+      "confidence": "low",
+      "avatarPrompt": "Illustrated Vietnamese man in his forties in a business-casual shirt at a launch event holding a brochure and a phone, a model of apartment towers behind him, cautious and attentive mood, flat vector style, no real people"
+    },
+    {
+      "id": "sg-top-producer-team-leader",
+      "name": "Jason",
+      "group": "agent",
+      "archetype": "Top-producer team leader",
+      "countries": ["SG"],
+      "tagline": "My team lives or dies by how fast we answer the right lead.",
+      "snapshot": {
+        "age": "38-50",
+        "occupation": "Illustrative: senior property agent leading a team of five to fifteen agents",
+        "household": "Family; works evenings and weekends",
+        "income": "Not disclosed. CEA does not publish earnings; sale records are concentrated at the top (see market size note)",
+        "location": "Singapore; mostly with one of the large agencies",
+        "languages": ["English", "Mandarin"],
+        "devices": ["Two phones", "iPad", "Laptop with CRM and spreadsheets"]
+      },
+      "marketSizeNote": "Of 16,248 agents with at least one sale record in 2025, the top 10% held 41.1% of sale records; only 2,172 agents (5.6% of today's register) had 10 or more sale records (author's aggregation of CEA open data). CEA reports 36,816 agents at 1 Jan 2026.",
+      "goals": [
+        "Capture every high-intent lead and reply in minutes",
+        "Keep the team productive and compliant",
+        "Spend portal money where it produces closed deals"
+      ],
+      "jobsToBeDone": [
+        "When enquiries arrive from the portal, WhatsApp and phone, I want one inbox that ranks leads by intent, so I can call the hottest first.",
+        "When I assign leads to team members, I want to see who replied and how fast, so I can coach and reallocate before the lead goes cold.",
+        "When I renew my portal subscription, I want proof of leads and closed deals per dollar, so I can decide how much to spend."
+      ],
+      "frustrations": [
+        "Duplicate and low-quality leads",
+        "Subscription and depth-product price increases without clear return on spend",
+        "Agents leaving with their clients, or being poached by other agencies"
+      ],
+      "behaviours": [
+        "Replies on WhatsApp first; PropertyGuru's own Lead Management inbox collects email, WhatsApp, Zalo, phone and SMS enquiries",
+        "Signs 12-month portal subscriptions and adds depth products for branding and listing promotion",
+        "Builds a personal brand on social media and referrals (Inference)"
+      ],
+      "channels": ["PropertyGuru agent tools", "WhatsApp", "Instagram, TikTok, YouTube", "Referrals", "Agency CRM"],
+      "decisionCriteria": [
+        "Cost per qualified lead",
+        "Lead response speed and visibility",
+        "Brand exposure for the team",
+        "Compliance and listing accuracy tools"
+      ],
+      "needsFromPropertyGuru": [
+        "Team-level lead assignment and SLA dashboards",
+        "Attribution from lead to closed deal",
+        "Fast fixes for duplicate or stale listings"
+      ],
+      "designImplications": [
+        "Design lead tools for teams: shared inbox, reassignment, response-time alerts",
+        "Show ROI reports that link spend to enquiries and, where agents share it, to closings",
+        "Keep WhatsApp as a first-class channel rather than forcing agents into portal chat"
+      ],
+      "successMetrics": [
+        "Median first-response time per lead",
+        "Lead-to-viewing rate by agent and team",
+        "Renewal and depth-product attach rate"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "CEA data shows records, not income or portal spend",
+        "Top producers are few; their needs may conflict with those of the many low-volume agents"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “If a lead waits an hour, it's gone. I don't care who the portal says is hot. I care who answers.”",
+      "evidence": [
+        {"claim": "Lead Management, launched in 2023 in Singapore, Malaysia and Vietnam, gives agents an inbox for enquiries across email, WhatsApp, Zalo, phone and SMS with behavioural insights to prioritise leads.", "source": {"title": "Annual Report on Form 20-F for the fiscal year ended 31 December 2023", "publisher": "PropertyGuru Group Ltd (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}},
+        {"claim": "Agent subscription agreements generally last 12 months, and PropertyGuru plans to lift revenue per agent through headline price rises and discretionary depth products.", "source": {"title": "Annual Report on Form 20-F for the fiscal year ended 31 December 2023", "publisher": "PropertyGuru Group Ltd (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}},
+        {"claim": "In 2025, 16,248 agents recorded at least one sale; the top 10% of them held 41.1% of sale records; PropNex agents averaged 6.5 records per registered agent versus 4.6-5.0 at the next four largest agencies (author's aggregation of CEA open data).", "source": {"title": "CEA Salespersons’ Property Transaction Records (residential) (open dataset)", "publisher": "Council for Estate Agencies via data.gov.sg", "url": "https://data.gov.sg/datasets/d_ee7e46d3c57f7865790704632b0aef71/view", "date": "2026-10-16"}},
+        {"claim": "As at 1 Jan 2026 Singapore had 36,816 property agents; PropNex had 13,945, ERA 8,427, Huttons 5,760, OrangeTee 2,518 and SRI 1,621.", "source": {"title": "Industry statistics", "publisher": "Council for Estate Agencies (CEA)", "url": "https://www.cea.gov.sg/about-cea/newsroom-publications/industry-statistics/", "date": "2026-01-16"}}
+      ],
+      "confidence": "medium",
+      "avatarPrompt": "Illustrated confident man in a business shirt with a lanyard standing in an open-plan agency office, two phones in hand and a team whiteboard behind him, busy and focused mood, flat vector style, no real people"
+    },
+    {
+      "id": "sg-new-junior-agent",
+      "name": "Nadia",
+      "group": "agent",
+      "archetype": "New or junior agent",
+      "countries": ["SG"],
+      "tagline": "I need my first closed deal before my savings run out.",
+      "snapshot": {
+        "age": "24-35",
+        "occupation": "Illustrative: recently registered agent, possibly a career switcher",
+        "household": "Single or newly married",
+        "income": "Not disclosed; many new agents record few or no deals in their first years (see market size note)",
+        "location": "Singapore",
+        "languages": ["English", "Malay or Mandarin"],
+        "devices": ["Smartphone", "Social apps"]
+      },
+      "marketSizeNote": "25.4% of the 38,639 agents on the CEA register on 3 Nov 2026 had a registration start date within the previous 24 months (13.7% within 12 months). Of agents whose registration started in 2024 and who are still registered, 36.8% recorded no deals in 2025 (author's aggregation of CEA open data).",
+      "goals": [
+        "Close the first deal and build a client list",
+        "Learn the process and avoid compliance mistakes",
+        "Decide where to spend limited marketing money"
+      ],
+      "jobsToBeDone": [
+        "When I start, I want clear guidance on which leads to follow and how to talk to buyers and sellers, so I can win trust fast.",
+        "When I list a property, I want help making the listing accurate and attractive, so I attract serious enquiries.",
+        "When I run out of leads, I want low-cost ways to reach people, so I can keep going until my first closing."
+      ],
+      "frustrations": [
+        "Hard to get listings from owners when more established agents compete",
+        "Subscription costs before any commission arrives",
+        "Fear of making a compliance mistake"
+      ],
+      "behaviours": [
+        "Prospects on social media and WhatsApp",
+        "Joins an agency with training and mentoring (the five largest agencies hold 88.2% of registered agents)",
+        "Many leave within a few years (Inference from high churn indicators: about 14% of the register joined in the past year)"
+      ],
+      "channels": ["Agency training", "WhatsApp", "Instagram and TikTok", "PropertyGuru agent tools and training", "Telegram groups"],
+      "decisionCriteria": [
+        "Cost of tools versus expected leads",
+        "Training and mentoring quality",
+        "Speed to first deal",
+        "Reputation and compliance safety"
+      ],
+      "needsFromPropertyGuru": [
+        "Onboarding and activation help (PropertyGuru's sales team recruits mass-market agents through outreach, onboarding and training)",
+        "Starter plans and clear ROI data",
+        "Compliance reminders built into listing tools"
+      ],
+      "designImplications": [
+        "Offer a guided first-30-days path with checklists and example scripts",
+        "Make cost and expected lead volume transparent for starter plans",
+        "Embed CEA rule prompts (for example, using prescribed agreements) in workflows"
+      ],
+      "successMetrics": [
+        "Activation: share of new agents who post a first listing within a week",
+        "Retention at 12 and 24 months",
+        "Time to first lead and first closed deal (agent-reported)"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Registration start date may reset after a gap, so tenure figures are approximate",
+        "Churn means the segment is large but unstable"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “I post every day and nobody answers. I just need one client to believe in me.”",
+      "evidence": [
+        {"claim": "25.4% of registered agents had a registration start date in the last 24 months and 13.7% in the last 12 months (author's aggregation of the CEA register as of 3 Nov 2026).", "source": {"title": "CEA Salesperson Information (open dataset)", "publisher": "Council for Estate Agencies via data.gov.sg", "url": "https://data.gov.sg/datasets/d_07c63be0f37e6e59c07a4ddc2fd87fcb/view", "date": "2026-11-03"}},
+        {"claim": "Of agents whose registration started in 2024 and who remain registered, 36.8% recorded no deals in 2025, with a median of 2 (author's aggregation of CEA open data).", "source": {"title": "CEA Salespersons’ Property Transaction Records (residential) (open dataset)", "publisher": "Council for Estate Agencies via data.gov.sg", "url": "https://data.gov.sg/datasets/d_ee7e46d3c57f7865790704632b0aef71/view", "date": "2026-10-16"}},
+        {"claim": "PropertyGuru's Singapore Relationship Manager role targets mass-market agent clients through cold calling, onboarding and account activation.", "source": {"title": "Relationship Manager (job posting)", "publisher": "PropertyGuru (Workday careers site)", "url": "https://propertyguru.wd105.myworkdayjobs.com/PropertyGuru/job/Singapore/Relationship-Manager_JR100818", "date": "2026-09-30"}},
+        {"claim": "CEA reports 35,251 agents (1 Jan 2024), 36,058 (2025) and 36,816 (2026).", "source": {"title": "Industry statistics", "publisher": "Council for Estate Agencies (CEA)", "url": "https://www.cea.gov.sg/about-cea/newsroom-publications/industry-statistics/", "date": "2026-01-16"}}
+      ],
+      "confidence": "medium",
+      "avatarPrompt": "Illustrated young woman in a smart blouse with a new agency lanyard sitting at a hot desk, phone and notebook in front of her, determined and slightly nervous mood, flat vector style, no real people"
+    },
+    {
+      "id": "sg-part-time-agent",
+      "name": "Raj",
+      "group": "agent",
+      "archetype": "Part-time or low-volume agent",
+      "countries": ["SG"],
+      "tagline": "I keep my licence for friends and family deals, and for one good year.",
+      "snapshot": {
+        "age": "30-55",
+        "occupation": "Illustrative: full-time employee who is also a registered agent",
+        "household": "Family",
+        "income": "Not disclosed; CEA does not report hours or part-time status, so 'part-time' here is an inference from low activity",
+        "location": "Singapore",
+        "languages": ["English", "Tamil or Mandarin"],
+        "devices": ["Smartphone", "Laptop at home"]
+      },
+      "marketSizeNote": "At least 37% of agents recorded no residential transaction in 2025: 22,598 agents had a record in 2025 against 36,058 agents at 1 Jan 2025 (author's arithmetic from CEA data; transactions exclude commercial and industrial deals). Whether those agents are part-time: Not disclosed.",
+      "goals": [
+        "Earn extra income without leaving a day job",
+        "Serve friends and family deals professionally",
+        "Keep costs low while the licence stays valid"
+      ],
+      "jobsToBeDone": [
+        "When I get a referral, I want to list or respond fast from my phone, so I can serve the client without taking leave.",
+        "When I pay for tools, I want them priced for low volume, so I do not lose money in slow months.",
+        "When rules change, I want short, clear summaries, so I can stay compliant without a lot of time."
+      ],
+      "frustrations": [
+        "Portal subscriptions designed for full-time agents",
+        "Limited time to reply quickly (speed matters for leads)",
+        "Difficulty competing with full-time agents for listings"
+      ],
+      "behaviours": [
+        "Relies on referrals more than portal leads (Inference)",
+        "Focuses on rentals: 28.1% of agents with 2025 records did rentals only",
+        "May drop out after a year or two (Inference)"
+      ],
+      "channels": ["WhatsApp", "Friends and family", "PropertyGuru pay-as-you-go or low-tier options (Check availability)", "Agency chat groups"],
+      "decisionCriteria": [
+        "Cost versus expected deals",
+        "Time needed per lead",
+        "Agency support and brand",
+        "Compliance risk"
+      ],
+      "needsFromPropertyGuru": [
+        "Low-commitment plans and tools that work from mobile",
+        "Automated first replies and scheduling for off-hours leads",
+        "Clear compliance guidance"
+      ],
+      "designImplications": [
+        "Segment agent products by activity level, with a low-cost route for occasional agents",
+        "Provide auto-replies and calendar links so part-time agents can still look responsive",
+        "Do not assume every agent wants more leads; some want fewer, better ones"
+      ],
+      "successMetrics": [
+        "Retention of low-volume agents at renewal",
+        "Share of off-hours enquiries answered within a day",
+        "Cost per closed deal reported by the agent"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "'Part-time' is an inference; the evidence shows low recorded activity only",
+        "Some inactive licences may serve non-residential work not captured by CEA's residential dataset"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “I only do a few deals a year. I don't need an enterprise dashboard. I need to not lose a lead while I'm in a meeting.”",
+      "evidence": [
+        {"claim": "22,598 agents recorded at least one residential transaction in 2025, versus 36,058 agents at 1 Jan 2025, so at least 37% recorded none (author's arithmetic).", "source": {"title": "CEA Salespersons’ Property Transaction Records (residential) (open dataset)", "publisher": "Council for Estate Agencies via data.gov.sg", "url": "https://data.gov.sg/datasets/d_ee7e46d3c57f7865790704632b0aef71/view", "date": "2026-10-16"}},
+        {"claim": "Among active agents in 2025, 28.1% recorded rentals only, 16.6% sales only and 55.3% both; the median agent with a sale recorded 3 sales (author's aggregation of CEA open data).", "source": {"title": "CEA Salespersons’ Property Transaction Records (residential) (open dataset)", "publisher": "Council for Estate Agencies via data.gov.sg", "url": "https://data.gov.sg/datasets/d_ee7e46d3c57f7865790704632b0aef71/view", "date": "2026-10-16"}},
+        {"claim": "CEA reported 36,058 property agents as at 1 Jan 2025.", "source": {"title": "Industry statistics", "publisher": "Council for Estate Agencies (CEA)", "url": "https://www.cea.gov.sg/about-cea/newsroom-publications/industry-statistics/", "date": "2026-01-16"}}
+      ],
+      "confidence": "low",
+      "avatarPrompt": "Illustrated man in office wear stepping out of a meeting room while reading a property enquiry on his phone, a laptop bag on his shoulder, hurried but friendly mood, flat vector style, no real people"
+    },
+    {
+      "id": "sg-agency-owner-director",
+      "name": "Mr Teo",
+      "group": "agent",
+      "archetype": "Agency owner or director",
+      "countries": ["SG"],
+      "tagline": "Small agencies survive on service and a few good people.",
+      "snapshot": {
+        "age": "45-60",
+        "occupation": "Illustrative: director of a small or mid-sized estate agency",
+        "household": "Family",
+        "income": "Not disclosed",
+        "location": "Singapore",
+        "languages": ["English", "Mandarin"],
+        "devices": ["Laptop", "Phone", "Agency CRM"]
+      },
+      "marketSizeNote": "CEA counted 997 agencies at 1 Jan 2026 (down from 1,090 in 2024); 924 had 10 or fewer agents and five had more than 500. The top five agencies held 88.2% of registered agents on 3 Nov 2026 (author's aggregation of CEA open data).",
+      "goals": [
+        "Recruit and keep productive agents",
+        "Stay compliant with CEA rules and avoid disciplinary issues",
+        "Compete against agencies with much larger brands and tools"
+      ],
+      "jobsToBeDone": [
+        "When I recruit, I want to show agents a clear way to get leads and training, so I can keep them from joining a larger agency.",
+        "When I review performance, I want agency-level views of listings, enquiries and closings, so I can coach and allocate support.",
+        "When I deal with compliance, I want to ensure listings and advertising follow CEA guidance, so I avoid penalties."
+      ],
+      "frustrations": [
+        "Consolidation: the number of agencies fell by 93 in two years while the top agencies grew",
+        "Costs of tools and portals relative to small scale",
+        "Agents moving to larger brands"
+      ],
+      "behaviours": [
+        "Small agencies hold 5.3% of agents and 5.3% of 2025 transaction records, so they are visible but small",
+        "Join groups or co-broke networks to expand reach (Inference)",
+        "Use portals mostly through individual agent subscriptions (Check who pays)"
+      ],
+      "channels": ["Agency CRM", "PropertyGuru agency tools", "Industry associations (Inference)", "WhatsApp groups"],
+      "decisionCriteria": [
+        "Cost per agent and per lead",
+        "Brand credibility",
+        "Compliance support",
+        "Recruiting power"
+      ],
+      "needsFromPropertyGuru": [
+        "Agency dashboards with consolidated team performance and billing",
+        "Brand-building options for smaller agencies",
+        "Support for compliance (checks on listing data and advertising)"
+      ],
+      "designImplications": [
+        "Offer agency-level accounts for small firms, not only enterprise tiers",
+        "Show agency profiles that help smaller brands build trust",
+        "Surface CEA compliance reminders in agency admin"
+      ],
+      "successMetrics": [
+        "Agency retention and expansion in the 11-50 agent segment",
+        "Share of agencies using admin tools",
+        "Support tickets per agency"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Segment economics are unknown",
+        "The market is concentrated; small agencies may leave over time"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “I can't outspend the big brands. I can answer the phone faster and know every agent by name.”",
+      "evidence": [
+        {"claim": "CEA counted 997 agencies at 1 Jan 2026 (1,046 in 2025; 1,090 in 2024); 924 had 1-10 agents, 43 had 11-30, 12 had 31-50, 13 had 51-500 and 5 had more than 500.", "source": {"title": "Industry statistics", "publisher": "Council for Estate Agencies (CEA)", "url": "https://www.cea.gov.sg/about-cea/newsroom-publications/industry-statistics/", "date": "2026-01-16"}},
+        {"claim": "On 3 Nov 2026 the five largest agencies held 88.2% of registered agents (PropNex 38.4%, ERA 23.0%, Huttons 15.4%, OrangeTee 6.9%, SRI 4.5%); agencies with 10 or fewer agents held 5.3% (author's aggregation).", "source": {"title": "CEA Salesperson Information (open dataset)", "publisher": "Council for Estate Agencies via data.gov.sg", "url": "https://data.gov.sg/datasets/d_07c63be0f37e6e59c07a4ddc2fd87fcb/view", "date": "2026-11-03"}},
+        {"claim": "PropNex agents accounted for 45.6% of 2025 transaction records versus 38.4% of registered agents; small agencies' share of records equalled their share of agents (author's aggregation).", "source": {"title": "CEA Salespersons’ Property Transaction Records (residential) (open dataset)", "publisher": "Council for Estate Agencies via data.gov.sg", "url": "https://data.gov.sg/datasets/d_ee7e46d3c57f7865790704632b0aef71/view", "date": "2026-10-16"}}
+      ],
+      "confidence": "medium",
+      "avatarPrompt": "Illustrated middle-aged man in a collared shirt standing in a small agency office with a few desks and a whiteboard of agent names, pragmatic and thoughtful mood, flat vector style, no real people"
+    },
+    {
+      "id": "my-real-estate-negotiator",
+      "name": "Zul",
+      "group": "agent",
+      "archetype": "Malaysian real estate negotiator (REN)",
+      "countries": ["MY"],
+      "tagline": "I work under a registered firm, and my REN tag is my licence to deal.",
+      "snapshot": {
+        "age": "28-50",
+        "occupation": "Illustrative: real estate negotiator working under a registered estate agency firm",
+        "household": "Family",
+        "income": "Not disclosed",
+        "location": "Klang Valley, Penang or Johor",
+        "languages": ["Bahasa Malaysia", "English", "Mandarin or Tamil"],
+        "devices": ["Smartphone", "WhatsApp Business"]
+      },
+      "marketSizeNote": "Not disclosed. The LPPEH (BOVAEP) public register lists negotiators, registered estate agents and firms, but no headcount page was found; the LPPEH site returned HTTP 503 when checked on 2026-11-03.",
+      "goals": [
+        "Close sales and rentals under the firm's registration",
+        "Keep REN registration and tag valid and visible",
+        "Help buyers pass bank checks so deals complete"
+      ],
+      "jobsToBeDone": [
+        "When I get a lead, I want to reply on WhatsApp with the right listing, so I can book a viewing quickly.",
+        "When a buyer's loan is at risk, I want to guide them to the right documents and banks, so the deal does not fall through.",
+        "When I advertise, I want to follow Board rules on titles and tags, so I avoid sanctions."
+      ],
+      "frustrations": [
+        "Loan rejections of 31-45% in the RM500,001-RM700,000 band reported by developers",
+        "Unregistered 'agents' undercut registered ones (Check)",
+        "Confusion about who may call themselves 'manager' or 'director'"
+      ],
+      "behaviours": [
+        "Wears a REN tag with a QR code that links to the Board's register",
+        "Works across PropertyGuru and iProperty listings (both PropertyGuru Group marketplaces in Malaysia)",
+        "Uses WhatsApp as the default channel"
+      ],
+      "channels": ["PropertyGuru.com.my and iProperty.com.my", "WhatsApp", "Facebook and TikTok", "Firm training"],
+      "decisionCriteria": [
+        "Firm support and brand",
+        "Cost of portal subscriptions",
+        "Lead quality and loan readiness of buyers",
+        "Compliance clarity"
+      ],
+      "needsFromPropertyGuru": [
+        "Verified-agent badges tied to the Board's register",
+        "Lead tools with buyer pre-qualification signals",
+        "Compliance reminders in agent tools"
+      ],
+      "designImplications": [
+        "Display registration category (REN, PEA, registered estate agent) clearly and link to the public register",
+        "Avoid showing banned titles in agent profile templates",
+        "Add buyer-readiness signals (budget, loan status) to lead cards"
+      ],
+      "successMetrics": [
+        "Share of Malaysian agent profiles with verified registration",
+        "Lead-to-viewing conversion",
+        "Reports of impersonation or unregistered agents"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Headcount and income data are missing",
+        "Rules (for example titles) change by circular; verify against the Board"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “The buyer is keen, the unit is fine, and then the bank says no. That's the deal gone.”",
+      "evidence": [
+        {"claim": "A REN works under a registered estate agency firm, must wear a REN tag with a QR code, and Pekeliling 04/2026 (3 June 2026) limits titles such as Manager and Director to registered professionals.", "source": {"title": "How to Check a REN Number or REN Tag (LPPEH)", "publisher": "PEPS", "url": "https://peps.org.my/articles/how-to-verify-registered-estate-agent-valuer-malaysia/", "date": "2026-06-24"}},
+        {"claim": "PropertyGuru Group operates both PropertyGuru.com.my and iProperty.com.my and says its Malaysian platforms help agents and developers reach high-intent consumers.", "source": {"title": "PropertyGuru: Sustainability, Climate Risk, and Liveability Now Shape How Malaysians Think About Home", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-sustainability-climate-risk-and-liveability-now-shape-how-malaysians-think-about-home/", "date": "2026-09-08"}},
+        {"claim": "Developers reported loan rejection rates of 31%-45% for homes priced RM500,001-RM700,000.", "source": {"title": "Financing hurdles bite hard as Malaysians face rising loan rejections, slowing property sales, Rehda warns", "publisher": "Malay Mail", "url": "https://www.malaymail.com/news/malaysia/2026/03/13/financing-hurdles-bite-hard-as-malaysians-face-rising-loan-rejections-slowing-property-sales-rehda-warns/212485", "date": "2026-03-13"}},
+        {"claim": "Lead Management supports enquiries across WhatsApp and other channels for agents in Malaysia.", "source": {"title": "Annual Report on Form 20-F for the fiscal year ended 31 December 2023", "publisher": "PropertyGuru Group Ltd (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}}
+      ],
+      "confidence": "low",
+      "avatarPrompt": "Illustrated Malaysian man in a short-sleeved collared shirt with a REN tag on a lanyard, standing outside a residential tower with a phone in hand, friendly and alert mood, flat vector style, no real people"
+    },
+    {
+      "id": "th-broker",
+      "name": "Khun Pim",
+      "group": "agent",
+      "archetype": "Thai property broker",
+      "countries": ["TH"],
+      "tagline": "No licence is needed to be a broker, so trust has to be earned in every chat.",
+      "snapshot": {
+        "age": "28-50",
+        "occupation": "Illustrative: independent broker or agent at a small firm, often focused on condos",
+        "household": "Family",
+        "income": "Not disclosed; typical sale commission is about 3% and typical rental commission about one month's rent (practitioner source)",
+        "location": "Bangkok, Phuket, Pattaya or Chiang Mai",
+        "languages": ["Thai", "English"],
+        "devices": ["Smartphone", "LINE Official Account"]
+      },
+      "marketSizeNote": "Not disclosed. Thailand has no mandatory licensing law and no official register of agents, so there is no regulator headcount.",
+      "goals": [
+        "Win and keep buyer and seller trust without a state licence to point to",
+        "Respond quickly on LINE",
+        "Differentiate on expertise in a niche (condos, foreign buyers, luxury)"
+      ],
+      "jobsToBeDone": [
+        "When a buyer asks, I want to show proof that I am real and experienced, so I can win the instruction over informal brokers.",
+        "When rental demand grows, I want to list and respond to many small rental leads quickly, so I can earn steady commission.",
+        "When foreign clients ask about ownership, I want to explain the 49% quota and legal routes correctly, so I do not mislead them."
+      ],
+      "frustrations": [
+        "No licensing or official verification, so anyone can call themselves a broker",
+        "Low-priced rental leads under THB10,000 a month, which are the fastest-growing segment",
+        "Mortgage rejections that stall sales"
+      ],
+      "behaviours": [
+        "Runs conversations on LINE (about 78% of Thais use it monthly)",
+        "Uses voluntary credentials (for example association membership) as trust signals",
+        "Adapts to a shifting market: buy demand -6% and rental demand +4% in Q1 2026"
+      ],
+      "channels": ["DDproperty and thinkofliving (PropertyGuru Group)", "LINE", "Facebook", "TikTok", "Developer sales teams"],
+      "decisionCriteria": [
+        "Lead quality",
+        "Verification and trust badges",
+        "Cost per lead",
+        "Speed of replying"
+      ],
+      "needsFromPropertyGuru": [
+        "Agent verification tiers that mean something to consumers",
+        "LINE-integrated lead tools",
+        "Education on legal basics for foreign clients"
+      ],
+      "designImplications": [
+        "Build a layered trust model: identity verified, company registered, experience shown",
+        "Offer LINE-native lead handling with reply-time visibility",
+        "Provide legal-basics content that agents can share with clients"
+      ],
+      "successMetrics": [
+        "Share of Thai agents verified by tier",
+        "Median reply time",
+        "Lead-to-viewing conversion for rentals and sales"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Commission figures come from practitioner sources",
+        "Regulation may change; verify with Thai authorities"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “Anyone can print a business card. The client wants to know I'll answer on LINE tonight.”",
+      "evidence": [
+        {"claim": "Thailand has no mandatory agent licensing law; REBA, TAF and FIABCI credentials are voluntary; typical sale commission is about 3% and rental commission about one month's rent per 12-month lease.", "source": {"title": "Real Estate Agent Law in Thailand: 2026 Guide", "publisher": "TPN - The Property Network Thailand", "url": "https://thaipropertiesnetwork.com/en/law/agents", "date": "2026-11-01"}},
+        {"claim": "LINE had 56 million monthly active users in Thailand in late 2025 (78.2% of the population).", "source": {"title": "Digital 2026: Thailand", "publisher": "DataReportal (Kepios)", "url": "https://datareportal.com/reports/digital-2026-thailand", "date": "2025-11"}},
+        {"claim": "In Q1 2026 Thai buy demand fell 6% while rental demand rose 4%; rentals under THB10,000 a month rose 11%.", "source": {"title": "Thai homebuyers pull back as ‘Generation Rent’ gains ground", "publisher": "The Nation Thailand (citing DDproperty data)", "url": "https://www.nationthailand.com/business/property/40065297", "date": "2026-04-20"}}
+      ],
+      "confidence": "low",
+      "avatarPrompt": "Illustrated Thai woman in smart casual clothes at a condo lobby sales desk, a phone showing a chat app in one hand and a leaflet in the other, friendly and professional mood, flat vector style, no real people"
+    },
+    {
+      "id": "vn-broker",
+      "name": "Chị Hà",
+      "group": "agent",
+      "archetype": "Vietnamese broker (môi giới)",
+      "countries": ["VN"],
+      "tagline": "Everyone calls themselves a broker. Few have the certificate, and fewer have clients who trust them.",
+      "snapshot": {
+        "age": "27-45",
+        "occupation": "Illustrative: broker at a brokerage firm or developer's distribution agency",
+        "household": "Family",
+        "income": "Not disclosed",
+        "location": "Hanoi, Ho Chi Minh City or a satellite province",
+        "languages": ["Vietnamese"],
+        "devices": ["Smartphone", "Zalo and Facebook"]
+      },
+      "marketSizeNote": "About 300,000 people act as brokers in various forms; only a little over 40,000 hold a practising certificate (over 10%); about 2,000 brokerage firms or exchanges operate (VARS and Ministry of Construction figures reported March 2026).",
+      "goals": [
+        "Get certified and work inside a brokerage enterprise as the 2023 law requires",
+        "Keep a steady flow of listings and buyers in a slow market",
+        "Build client trust in a field known for exaggerated claims"
+      ],
+      "jobsToBeDone": [
+        "When the law requires a certificate and an enterprise, I want a way to show my status to clients, so I can stand apart from informal brokers.",
+        "When listings are slow, I want to pay for exposure only when it produces enquiries, so I control my cash.",
+        "When a buyer asks about legal status or off-plan guarantees, I want accurate information, so I protect both of us."
+      ],
+      "frustrations": [
+        "Only about one in ten brokers is certified, so many competitors are informal",
+        "Seller and buyer price gaps; low-balling and slow liquidity in Hanoi",
+        "Credit controls that suppress sales and agent spend"
+      ],
+      "behaviours": [
+        "Pays per listing in Vietnam's pay-as-you-go model (agents are counted when they credit money to their account)",
+        "Talks to clients on Zalo (about 78 million monthly users)",
+        "Cut discretionary spending in late 2022 and 2023 when credit tightened"
+      ],
+      "channels": ["Batdongsan.com.vn (PropertyGuru Group)", "Zalo", "Facebook", "TikTok", "Developer launch events"],
+      "decisionCriteria": [
+        "Cost per listing and per lead",
+        "Credibility signals and certification",
+        "Project and developer support",
+        "Legal-risk clarity"
+      ],
+      "needsFromPropertyGuru": [
+        "Certificate and enterprise verification badges",
+        "Flexible, listing-based pricing and promotions",
+        "Legal-status checks for projects and listings"
+      ],
+      "designImplications": [
+        "Show certification status as a verified field",
+        "Provide listing-level analytics so brokers can see what produced leads",
+        "Integrate Zalo workflows with listing context"
+      ],
+      "successMetrics": [
+        "Share of listings by certified brokers",
+        "Credit top-up frequency and listings per broker",
+        "Lead response times on Zalo"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Counts come from association estimates and Vietnamese press reports",
+        "Law firm commentary on the 2023 law needs verification against the statute text"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “The certificate is on my wall. The client only asks if the pink book is clean.”",
+      "evidence": [
+        {"claim": "About 300,000 people engage in brokerage in various forms; only just over 40,000 hold practising certificates (over 10%); about 2,000 brokerage firms or exchanges operated in 2025.", "source": {"title": "Chỉ 10% môi giới bất động sản có chứng chỉ hành nghề", "publisher": "CafeF", "url": "https://cafef.vn/chi-10-moi-gioi-bat-dong-san-co-chung-chi-hanh-nghe-188260329091606181.chn", "date": "2026-03-29"}},
+        {"claim": "Under Article 61 of the 2023 Law on Real Estate Business, an individual broker must hold a practising certificate and practise within an enterprise.", "source": {"title": "What Are the Conditions to Legally Work as a Real Estate Broker?", "publisher": "HTIC Law Firm (Vietnam)", "url": "https://hticlaw.vn/en/tintuc/dieu-kien-hanh-nghe-moi-gioi-bat-dong-san-chung-chi-luat-kdbds-2023-en/", "date": "2026-07-02"}},
+        {"claim": "In Vietnam PropertyGuru uses a pay-as-you-go model, counts agents who credit money to their accounts, and saw agent spend fall after State Bank credit controls in Q4 2022-2023.", "source": {"title": "Annual Report on Form 20-F for the fiscal year ended 31 December 2023", "publisher": "PropertyGuru Group Ltd (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}},
+        {"claim": "Zalo had 78.3 million monthly active users in Vietnam.", "source": {"title": "Digital 2026: Vietnam", "publisher": "DataReportal (Kepios)", "url": "https://datareportal.com/reports/digital-2026-vietnam", "date": "2025-11"}}
+      ],
+      "confidence": "medium",
+      "avatarPrompt": "Illustrated Vietnamese woman in a neat blouse with a brokerage-company badge, standing in front of a model apartment complex holding a phone, composed and persuasive mood, flat vector style, no real people"
+    },
+    {
+      "id": "dev-mass-market-marketing-head",
+      "name": "Head of Marketing at a large developer",
+      "group": "developer",
+      "archetype": "Mass-market developer marketing head",
+      "countries": ["SG", "MY", "TH", "VN"],
+      "tagline": "I have a launch calendar, a budget and a board that wants sales, not impressions.",
+      "snapshot": {
+        "age": "35-50",
+        "occupation": "Illustrative: head of marketing or sales and marketing at a listed or large private developer",
+        "household": "Not applicable",
+        "income": "Not disclosed",
+        "location": "Regional or country headquarters; manages several launches a year",
+        "languages": ["English", "local language"],
+        "devices": ["Laptop with dashboards", "Phone with team chat"]
+      },
+      "marketSizeNote": "PropertyGuru reported paying developers across sixteen markets (including awards and events) in its FY2023 20-F; the count of developer customers per country: Not disclosed.",
+      "goals": [
+        "Fill launch events and show units with qualified buyers",
+        "Prove which channels (portals, agents, events, social) produce sales",
+        "Build brand trust that lifts every future launch"
+      ],
+      "jobsToBeDone": [
+        "When a project is about to launch, I want a plan that reaches the right buyers and agents across channels, so I can hit sell-through targets.",
+        "When leads come in, I want to see their quality and follow-up status, so I can tell whether the spend works.",
+        "When the market slows, I want to move spend to the channels that still convert, so I protect margin."
+      ],
+      "frustrations": [
+        "Much of the budget still sits in offline media and direct marketing where results are hard to measure",
+        "Leads handled by external agents are hard to track",
+        "Pressure to discount or offer incentives when sales slow"
+      ],
+      "behaviours": [
+        "Splits budget across print, outdoor, events, portals, social and agent networks",
+        "Uses awards and brand programmes to build credibility (PropertyGuru acquired Asia Property Awards in 2016 to deepen developer relationships)",
+        "Works with sales enablement tools and agent partners (PropertyGuru's FastKey was described as a developer sales enablement platform in 2021)"
+      ],
+      "channels": ["Portals (PropertyGuru Group brands)", "Agents and co-broke networks", "Events and show units", "Social media", "Awards and PR"],
+      "decisionCriteria": [
+        "Cost per qualified lead and per sale",
+        "Quality and speed of lead handling",
+        "Brand and trust effects",
+        "Data on buyer behaviour"
+      ],
+      "needsFromPropertyGuru": [
+        "Project-level lead analytics that follow a lead into the agent network",
+        "Audience insights by segment (HDB upgraders, investors, foreign buyers)",
+        "Brand programmes tied to consumer trust, such as people's choice awards"
+      ],
+      "designImplications": [
+        "Give developers a campaign view that shows source, lead quality and agent follow-up in one place",
+        "Make portal advertising labels clear to consumers so trust is preserved",
+        "Offer audience-segment targeting that respects privacy law"
+      ],
+      "successMetrics": [
+        "Cost per qualified lead",
+        "Launch-day and launch-month sell-through",
+        "Renewal and expansion of developer contracts"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Developer budget data is private",
+        "Developer needs conflict with agents who want exclusivity on leads"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “Give me one report that says which channel filled the show flat, and which of those people actually bought.”",
+      "evidence": [
+        {"claim": "PropertyGuru says developers still allocate significant advertising spend to offline media and direct marketing and that it has paying developers in sixteen markets including its awards and events business.", "source": {"title": "Annual Report on Form 20-F for the fiscal year ended 31 December 2023", "publisher": "PropertyGuru Group Ltd (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}},
+        {"claim": "PropertyGuru acquired Asia Property Awards in January 2016 to strengthen relationships with developers' senior management.", "source": {"title": "Annual Report on Form 20-F for the fiscal year ended 31 December 2023", "publisher": "PropertyGuru Group Ltd (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}},
+        {"claim": "The 21st PropertyGuru Thailand Property Awards covered about 60 categories and included People's Choice voting by consumers from 3 to 16 Aug 2026.", "source": {"title": "The kingdom’s finest developers excel at the 21st PropertyGuru Thailand Property Awards", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/the-kingdoms-finest-developers-excel-at-the-21st-propertyguru-thailand-property-awards/", "date": "2026"}},
+        {"claim": "PropertyGuru's 2021 release described FastKey as a developer sales enablement platform.", "source": {"title": "PropertyGuru Completes Acquisition of iProperty Malaysia and thinkofliving Thailand", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-completes-acquisition-of-iproperty-malaysia-and-thinkofliving-thailand/", "date": "2021-08-04"}}
+      ],
+      "confidence": "medium",
+      "avatarPrompt": "Illustrated woman in a blazer standing before a wall of project renderings and a launch calendar, tablet in hand, focused and strategic mood, flat vector style, no real people"
+    },
+    {
+      "id": "dev-boutique-developer",
+      "name": "Founder of a boutique developer",
+      "group": "developer",
+      "archetype": "Boutique developer",
+      "countries": ["SG", "MY", "TH", "VN"],
+      "tagline": "I do two projects at a time. Every buyer and every agent needs to trust me.",
+      "snapshot": {
+        "age": "40-60",
+        "occupation": "Illustrative: founder-director of a small developer with one to three live projects",
+        "household": "Not applicable",
+        "income": "Not disclosed",
+        "location": "Home market with a few projects",
+        "languages": ["English", "local language"],
+        "devices": ["Phone", "Laptop"]
+      },
+      "marketSizeNote": "Not disclosed. In Malaysia, Rehda's survey covered 166 developers in Peninsular Malaysia; the number of boutique developers in any country: Not disclosed.",
+      "goals": [
+        "Sell the project with minimal marketing budget",
+        "Maintain financing and cash flow through the sales period",
+        "Build a name that unlocks the next project"
+      ],
+      "jobsToBeDone": [
+        "When I launch with a small budget, I want to reach credible buyers and agents, so I avoid paying for impressions that never convert.",
+        "When banks scrutinise my buyers, I want to attract buyers who can pass loan checks, so I do not carry unsold stock.",
+        "When a project completes, I want proof of delivery and quality to show future buyers, so my reputation grows."
+      ],
+      "frustrations": [
+        "Financing: 72% of surveyed Malaysian developers faced financing issues in 2H 2025, and the survey also cites end-financing difficulties at 83% (the report does not make the base clear)",
+        "Licensing and compliance duties, for example under Singapore's Housing Developers (Control and Licensing) Act",
+        "Large developers outspend them on marketing"
+      ],
+      "behaviours": [
+        "Leans on a few agents and a few portals",
+        "Uses show units and word of mouth",
+        "Cautious about discounts and incentives"
+      ],
+      "channels": ["Portals", "Agents", "Show units", "Social media", "Industry awards (Inference)"],
+      "decisionCriteria": [
+        "Marketing cost per sale",
+        "Buyer loan-readiness",
+        "Agent quality and commission terms",
+        "Trust signals"
+      ],
+      "needsFromPropertyGuru": [
+        "Affordable project pages with credibility features (permits, progress photos)",
+        "Buyer-readiness signals",
+        "Project data on comparable launches"
+      ],
+      "designImplications": [
+        "Offer small-developer packages with transparent pricing",
+        "Provide a 'project credibility' section with permits, construction stage and escrow or guarantee information where law requires",
+        "Show comparable launches to help pricing"
+      ],
+      "successMetrics": [
+        "Qualified leads per project",
+        "Share of leads that pass loan pre-checks",
+        "Developer retention across projects"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Little public data on boutique developers",
+        "Financing environment can change quickly"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “I can't buy a stadium of billboards. I can show buyers every permit and every progress photo.”",
+      "evidence": [
+        {"claim": "In Rehda's survey of 166 developers, 72% faced financing issues in 2H 2025 and 83% reported end-financing difficulties (the report does not make the base clear); bridging finance is also harder.", "source": {"title": "Financing hurdles bite hard as Malaysians face rising loan rejections, slowing property sales, Rehda warns", "publisher": "Malay Mail", "url": "https://www.malaymail.com/news/malaysia/2026/03/13/financing-hurdles-bite-hard-as-malaysians-face-rising-loan-rejections-slowing-property-sales-rehda-warns/212485", "date": "2026-03-13"}},
+        {"claim": "In Singapore, housing development must be carried out only by a licensed housing developer under the Housing Developers (Control and Licensing) Act 1965.", "source": {"title": "Housing Developers (Control and Licensing) Act 1965", "publisher": "Singapore Statutes Online (Attorney-General's Chambers)", "url": "https://sso.agc.gov.sg/Act/HDCLA1965", "date": "2026-11-03 (accessed)"}},
+        {"claim": "In Vietnam, off-plan sales require land-use rights, permits, authority confirmation and a bank guarantee, and deposits are capped at 5%.", "source": {"title": "Buying off-plan housing: sale conditions and bank guarantees", "publisher": "FLAT Law Firm (Vietnam)", "url": "https://flaw.vn/en/buying-off-plan-housing-sale-conditions-bank-guarantee/", "date": "2026-10-15"}}
+      ],
+      "confidence": "low",
+      "avatarPrompt": "Illustrated man in an open-collar shirt and hard hat standing on a small construction site with a signboard of a low-rise residential project, pragmatic and proud mood, flat vector style, no real people"
+    },
+    {
+      "id": "dev-sales-director-new-launch",
+      "name": "Sales Director for a new launch",
+      "group": "developer",
+      "archetype": "Developer sales director running a new launch",
+      "countries": ["SG", "MY", "TH", "VN"],
+      "tagline": "Launch weekend decides the project. I need the right agents and the right buyers in the room.",
+      "snapshot": {
+        "age": "38-55",
+        "occupation": "Illustrative: sales director or head of sales for a residential launch",
+        "household": "Not applicable",
+        "income": "Not disclosed",
+        "location": "Developer head office and show unit",
+        "languages": ["English", "local language"],
+        "devices": ["Phone", "Laptop", "Sales-system dashboards"]
+      },
+      "marketSizeNote": "In Singapore, new private sales were 10,815 units in 2025 and 62.5% of major launches sold over half their units in the launch month (Cushman & Wakefield). In 2025, 5,932 agents (26.3% of active agents) had at least one new-sale record (author's aggregation of CEA open data).",
+      "goals": [
+        "Reach target take-up in the launch window",
+        "Keep agents motivated and informed",
+        "Avoid mis-selling and regulatory problems"
+      ],
+      "jobsToBeDone": [
+        "When we open bookings, I want a pipeline of pre-qualified buyers and trained agents, so I can sell quickly and cleanly.",
+        "When agents bring buyers, I want to see which agent brought whom, so commissions and follow-up are accurate.",
+        "When sales slow, I want rapid insight into which buyer segments hesitate and why, so I can adjust messaging or pricing."
+      ],
+      "frustrations": [
+        "Agent networks are large but many agents rarely close new-sale deals",
+        "Buyers are sensitive to loan limits and cooling measures",
+        "Hard to see lead quality before the launch day"
+      ],
+      "behaviours": [
+        "Briefs agents at previews and uses digital channels for registration of interest (Inference)",
+        "Monitors take-up daily in the first weeks",
+        "Pays agents commission under negotiated terms (rates: Not disclosed in sources opened)"
+      ],
+      "channels": ["Portals", "Agent networks", "Developer sales gallery", "Social media", "Email and WhatsApp"],
+      "decisionCriteria": [
+        "Qualified registrations before launch",
+        "Agent quality and coverage",
+        "Conversion from viewing to booking",
+        "Compliance and reputation"
+      ],
+      "needsFromPropertyGuru": [
+        "Project pages with real-time availability, payment schedules and clear disclosures",
+        "Agent verification and track-record data for new launches",
+        "Pre-launch buyer registration tools"
+      ],
+      "designImplications": [
+        "Give new-launch pages a clear 'advertisement from developer' label and a standard disclosure block",
+        "Support registration and appointment booking with consent",
+        "Show agents who have closed new-launch deals, using public data, to help developers pick partners"
+      ],
+      "successMetrics": [
+        "Registrations to bookings",
+        "Launch-month take-up",
+        "Agent response time during launch"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Launch economics vary by country and by project",
+        "Commission and incentive terms are not public"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “By Sunday evening I know if we are over fifty percent. Until then I'm checking the numbers every hour.”",
+      "evidence": [
+        {"claim": "Singapore's private new sales rose 67.2% to 10,815 units in 2025 and 62.5% of major launches sold more than half their units in the launch month.", "source": {"title": "Comments on URA Real Estate Statistics for Q4 2025", "publisher": "Cushman & Wakefield Singapore", "url": "https://www.cushmanwakefield.com/en/singapore/insights/comments-on-ura-real-estate-statistics-for-q4-2025", "date": "2026-01-23"}},
+        {"claim": "New sales were 6.3% of 2025 salesperson transaction records, and 5,932 agents (26.3% of those active) recorded at least one (author's aggregation of CEA open data).", "source": {"title": "CEA Salespersons’ Property Transaction Records (residential) (open dataset)", "publisher": "Council for Estate Agencies via data.gov.sg", "url": "https://data.gov.sg/datasets/d_ee7e46d3c57f7865790704632b0aef71/view", "date": "2026-10-16"}},
+        {"claim": "DINK households (S$10,000+) targeting private condos often prefer new launches where progressive payment makes large commitments easier to stage.", "source": {"title": "PropertyGuru Study Finds Singapore Homebuyers Turning More Pragmatic as Housing Priorities Shift", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-study-finds-singapore-homebuyers-turning-more-pragmatic-as-housing-priorities-shift/", "date": "2026-04-20"}}
+      ],
+      "confidence": "medium",
+      "avatarPrompt": "Illustrated man in a tailored shirt in a bright sales gallery watching a live take-up board on a wall screen, a team of agents behind him, intense but composed mood, flat vector style, no real people"
+    },
+    {
+      "id": "sg-mortgage-broker-banker",
+      "name": "Samantha",
+      "group": "finance",
+      "archetype": "Mortgage broker or banker",
+      "countries": ["SG"],
+      "tagline": "I turn a buyer's dream into a loan the bank will sign.",
+      "snapshot": {
+        "age": "30-50",
+        "occupation": "Illustrative: independent mortgage broker or bank mortgage specialist",
+        "household": "Family",
+        "income": "Not disclosed; brokers are commonly paid a referral commission by the lender (low-confidence practitioner source)",
+        "location": "Singapore",
+        "languages": ["English", "Mandarin"],
+        "devices": ["Phone", "Laptop", "WhatsApp"]
+      },
+      "marketSizeNote": "Not disclosed. No public count of mortgage brokers or the share of loans placed through brokers was found in the sources opened.",
+      "goals": [
+        "Match each client to the best-fit loan within TDSR, MSR and LTV limits",
+        "Process applications without document delays",
+        "Keep client trust while earning a lender commission"
+      ],
+      "jobsToBeDone": [
+        "When a client asks how much they can borrow, I want to compute TDSR, MSR and LTV quickly, so I can set expectations before they commit.",
+        "When a client chooses between a bank loan and an HDB loan, I want to compare costs and constraints, so they pick the right one.",
+        "When a client buys, I want to coordinate with the agent and lawyer on dates, so funds are ready on time."
+      ],
+      "frustrations": [
+        "Rules that differ by property type and by number of loans (LTV 75%, 45%, 35%)",
+        "Clients who start property viewing before knowing their borrowing limit",
+        "Perception that broker advice is biased by commission"
+      ],
+      "behaviours": [
+        "Uses the 55% TDSR and 30% MSR (for HDB and EC loans from financial institutions) as hard limits",
+        "Advises clients on the HDB concessionary rate (2.6% in Q3 and Q4 2026) versus bank rates",
+        "Receives leads from agents and portals; most contact by WhatsApp (Inference)"
+      ],
+      "channels": ["Agent referrals", "PropertyGuru mortgage tools (Check current scope)", "WhatsApp", "Bank portals"],
+      "decisionCriteria": [
+        "Approval probability",
+        "Interest rate and fees",
+        "Speed of disbursement",
+        "Client suitability"
+      ],
+      "needsFromPropertyGuru": [
+        "Qualified loan leads with income and property details captured with consent",
+        "Embedded affordability tools that use current rules",
+        "Transparent broker disclosure"
+      ],
+      "designImplications": [
+        "Embed an affordability check that uses MAS limits and shows the result next to listings",
+        "Disclose how brokers and banks pay when a user is referred to a loan partner",
+        "Let users share their affordability result with an agent or broker"
+      ],
+      "successMetrics": [
+        "Share of searchers who run an affordability check",
+        "Loan application starts per 1,000 sessions",
+        "Complaints about misleading loan information"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Broker fee and market-share information comes from weak sources",
+        "Regulation of broker conduct is outside the sources opened"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “Please check what you can borrow before you fall in love with a unit.”",
+      "evidence": [
+        {"claim": "MAS sets TDSR at 55%, MSR at 30% for HDB and EC loans from financial institutions, and LTV limits of 75%, 45% and 35% by loan count; maximum tenure is 35 years for private property and 30 years for public housing.", "source": {"title": "Macroprudential Policies in Singapore", "publisher": "Monetary Authority of Singapore (MAS)", "url": "https://www.mas.gov.sg/publications/macroprudential-policies-in-singapore", "date": "2025-02-26"}},
+        {"claim": "The HDB concessionary interest rate is pegged at 0.1 percentage points above the CPF Ordinary Account rate and was 2.60% for 1 Jul-31 Dec 2026.", "source": {"title": "Interest Rate for HDB Housing Loan", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/managing-my-home/finances/loan-matters/interest-rate", "date": "2026-07-01"}},
+        {"claim": "Most Singapore mortgage brokers are paid a referral commission by the bank when the loan is disbursed (practitioner guide).", "source": {"title": "Choosing a Mortgage Broker in Singapore: A Practical Guide", "publisher": "Skymedia", "url": "https://skymedia.com.sg/choosing-a-mortgage-broker-singapore/", "date": "2026-08-24"}},
+        {"claim": "In 2021 PropertyGuru described 'PropertyGuru Finance' as its mortgage marketplace.", "source": {"title": "PropertyGuru Completes Acquisition of iProperty Malaysia and thinkofliving Thailand", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-completes-acquisition-of-iproperty-malaysia-and-thinkofliving-thailand/", "date": "2021-08-04"}},
+        {"claim": "The group discontinued PropertyGuru Finance, with Sendhelper and Data & Software Solutions, on 13 February 2025, so a broker today meets PropertyGuru as an advertiser and partner, not as a lender's marketplace.", "source": {"title": "Refining our path forward: a message from Trevor Mather, Executive Chairman of the Board", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/refining-our-path-forward-a-message-from-trevor-mather-executive-chairman-of-the-board/", "date": "2025-02-13"}}
+      ],
+      "confidence": "low",
+      "avatarPrompt": "Illustrated woman in business attire at a coffee-shop table with a laptop showing a loan calculator and a client's folder, friendly and efficient mood, flat vector style, no real people"
+    },
+    {
+      "id": "sg-regulator-cea-officer",
+      "name": "CEA enforcement and policy officer",
+      "group": "stakeholder",
+      "archetype": "Regulator (Council for Estate Agencies)",
+      "countries": ["SG"],
+      "tagline": "We keep the industry professional and consumers informed.",
+      "snapshot": {
+        "age": "30-55",
+        "occupation": "Illustrative: officer at a statutory board that regulates estate agents",
+        "household": "Not applicable",
+        "income": "Not applicable",
+        "location": "Singapore",
+        "languages": ["English"],
+        "devices": ["Desktop", "Case-management systems"]
+      },
+      "marketSizeNote": "CEA is one statutory board; it regulated 36,816 property agents and 997 agencies at 1 Jan 2026.",
+      "goals": [
+        "Maintain a professional and trusted real estate agency industry",
+        "Detect and act on misconduct, including misleading advertising",
+        "Educate consumers so they can make informed decisions"
+      ],
+      "jobsToBeDone": [
+        "When consumers or agents report an issue, I want complete evidence about the listing and the parties, so I can investigate fast.",
+        "When rules change, I want agents and portals to apply them quickly, so consumers are protected.",
+        "When I publish data, I want it to be accurate and reused responsibly, so public trust grows."
+      ],
+      "frustrations": [
+        "Listings and advertisements that mislead",
+        "Agents who do not follow the code of ethics or the prescribed agreements",
+        "Low consumer awareness of how to verify an agent"
+      ],
+      "behaviours": [
+        "Publishes a public register and open datasets on salespersons and their residential transactions",
+        "Promotes prescribed estate agency agreements and checklists, including for money-laundering checks",
+        "Works with industry bodies and platforms (Inference)"
+      ],
+      "channels": ["CEA website", "Public register and open data", "Industry circulars", "Consumer education campaigns"],
+      "decisionCriteria": [
+        "Consumer harm risk",
+        "Evidence quality",
+        "Proportionate action",
+        "Industry professionalism"
+      ],
+      "needsFromPropertyGuru": [
+        "Accurate agent identity and registration data on every listing",
+        "Cooperation on takedowns and complaint handling",
+        "Support for consumer education prompts"
+      ],
+      "designImplications": [
+        "Show each agent's CEA registration and link to the public register in listings",
+        "Add reporting flows for suspected misleading ads with clear evidence capture",
+        "Build compliance prompts (e.g., prescribed agreements) into agent tools"
+      ],
+      "successMetrics": [
+        "Share of listings with verified agent registration",
+        "Time to remove non-compliant listings",
+        "Consumer use of the verification link"
+      ],
+      "risks": [
+        "Proto-persona assembled from public evidence, not from interviews",
+        "Regulator priorities are inferred from public pages, not from engagement",
+        "Platform duties for agents' listings are set in regulation (see the regulations pages)"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “If a consumer can check an agent in ten seconds, a lot of problems never start.”",
+      "evidence": [
+        {"claim": "CEA is a statutory board under the Ministry of National Development, established on 22 Oct 2010 under the Estate Agents Act to regulate and develop the real estate agency industry.", "source": {"title": "About CEA", "publisher": "Council for Estate Agencies (CEA)", "url": "https://www.cea.gov.sg/about-cea/", "date": "2025-08-15"}},
+        {"claim": "CEA's responsibilities include licensing estate agents, regulating practice, promoting a code of ethics, educating consumers and running investigations and disciplinary proceedings.", "source": {"title": "Vision and mission", "publisher": "Council for Estate Agencies (CEA)", "url": "https://www.cea.gov.sg/about-cea/who-we-are/vision-and-mission/", "date": "2025-08-14"}},
+        {"claim": "CEA recommends prescribed estate agency agreements and requires customer due diligence for money-laundering prevention in property transactions.", "source": {"title": "Renting or renting out", "publisher": "Council for Estate Agencies (CEA)", "url": "https://www.cea.gov.sg/consumers/engaging-a-property-agent/renting-or-renting-out/", "date": "2025-11-04"}},
+        {"claim": "CEA publishes open datasets of registered salespersons and their residential transaction records.", "source": {"title": "CEA Salesperson Information (open dataset)", "publisher": "Council for Estate Agencies via data.gov.sg", "url": "https://data.gov.sg/datasets/d_07c63be0f37e6e59c07a4ddc2fd87fcb/view", "date": "2026-11-03"}}
+      ],
+      "confidence": "medium",
+      "avatarPrompt": "Illustrated officer in a government-style office with a monitor showing a registry search and a stack of checklists, serious but approachable mood, flat vector style, no real people"
+    },
+    {
+      "id": "pg-agent-account-manager",
+      "name": "Agent-facing relationship manager (inferred)",
+      "group": "internal",
+      "archetype": "PropertyGuru agent account manager (inferred from public job postings)",
+      "countries": ["SG", "MY", "TH", "VN"],
+      "tagline": "I sell subscriptions to agents and help them get value so they renew.",
+      "snapshot": {
+        "age": "25-38",
+        "occupation": "Inferred: sales and account role covering agent customers, including mass-market agents",
+        "household": "Not applicable",
+        "income": "Not disclosed",
+        "location": "Singapore, Kuala Lumpur, Bangkok, Hanoi or Ho Chi Minh City (Inference)",
+        "languages": ["English", "local language"],
+        "devices": ["Phone", "CRM", "Laptop"]
+      },
+      "marketSizeNote": "Not disclosed. PropertyGuru said it connected over 31 million property seekers with more than 50,000 agents each month (Dec 2024); team size is not public.",
+      "goals": [
+        "Hit monthly sales and activity targets",
+        "Help new agents activate and use the platform",
+        "Feed back market and competitor insights to product and sales"
+      ],
+      "jobsToBeDone": [
+        "When I call a new agent, I want to see their market, activity and likely needs, so I can pitch the right package.",
+        "When an agent is about to renew, I want to see their leads, responses and results, so I can show value or fix problems.",
+        "When agents ask for features, I want a channel to product teams, so complaints become improvements."
+      ],
+      "frustrations": [
+        "High-volume cold calling to mass-market agents with mixed intent",
+        "Agents who sign up but do not activate",
+        "Pricing pressure and competing offers"
+      ],
+      "behaviours": [
+        "Pitches, demonstrates and onboards agents face to face and by phone",
+        "Tracks activity and sales targets",
+        "Collects competitor insights"
+      ],
+      "channels": ["Phone and WhatsApp", "CRM", "Training events", "Team meetings"],
+      "decisionCriteria": [
+        "Which agents will convert and renew",
+        "Package fit",
+        "Time per account",
+        "Quality of product tools"
+      ],
+      "needsFromPropertyGuru": [
+        "Agent health scores and usage dashboards",
+        "Simple product collateral and ROI stories",
+        "A feedback loop with product and support"
+      ],
+      "designImplications": [
+        "Design agent tools with a shared 'account view' that sales and support can read",
+        "Add onboarding milestones that sales can track",
+        "Make ROI reports exportable for renewal conversations"
+      ],
+      "successMetrics": [
+        "Activation and renewal rates",
+        "Time to first lead for new agents",
+        "Sales targets achieved"
+      ],
+      "risks": [
+        "Proto-persona inferred from a public job posting; not from internal interviews",
+        "Role scope and tools may differ from the posting",
+        "Targets and compensation are not public"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “If the agent doesn't see a lead in the first week, they don't renew.”",
+      "evidence": [
+        {"claim": "The Relationship Manager role in Singapore involves high-volume cold calling to mass-market agent clients, pitching and demonstrating solutions, supporting account onboarding and activation, hitting monthly sales and activity targets, and gathering competitor insights.", "source": {"title": "Relationship Manager (job posting)", "publisher": "PropertyGuru (Workday careers site)", "url": "https://propertyguru.wd105.myworkdayjobs.com/PropertyGuru/job/Singapore/Relationship-Manager_JR100818", "date": "2026-09-30"}},
+        {"claim": "Account Manager roles cultivate key client relationships, build account plans, cross-sell and upsell, negotiate contracts and manage renewals.", "source": {"title": "Account Manager - Developer (job posting)", "publisher": "PropertyGuru (Workday careers site)", "url": "https://propertyguru.wd105.myworkdayjobs.com/PropertyGuru/job/Penang/Account-Manager---Developer_JR100986", "date": "2026-11-02"}},
+        {"claim": "Agent subscription agreements generally last 12 months, making renewal a key moment.", "source": {"title": "Annual Report on Form 20-F for the fiscal year ended 31 December 2023", "publisher": "PropertyGuru Group Ltd (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}}
+      ],
+      "confidence": "low",
+      "avatarPrompt": "Illustrated young professional at a headset desk with a CRM screen and a sales target board, energetic and slightly stretched mood, flat vector style, no real people"
+    },
+    {
+      "id": "pg-developer-solutions-manager",
+      "name": "Developer account manager (inferred)",
+      "group": "internal",
+      "archetype": "PropertyGuru developer-solutions account manager (inferred from public job postings)",
+      "countries": ["SG", "MY", "TH", "VN"],
+      "tagline": "I plan campaigns with developers and renew them project after project.",
+      "snapshot": {
+        "age": "28-45",
+        "occupation": "Inferred: account manager for developer clients",
+        "household": "Not applicable",
+        "income": "Not disclosed",
+        "location": "Penang, Kuala Lumpur or other country offices (Inference)",
+        "languages": ["English", "local language"],
+        "devices": ["Laptop", "Phone", "CRM and reporting dashboards"]
+      },
+      "marketSizeNote": "Not disclosed. PropertyGuru reported paying developers across sixteen markets including awards and events (FY2023 20-F); account load per manager is not public.",
+      "goals": [
+        "Grow spend from key developer accounts",
+        "Prove campaign performance",
+        "Manage contract renewals on time"
+      ],
+      "jobsToBeDone": [
+        "When a developer plans a launch, I want to design a package of portal, content and events, so the developer sees one plan.",
+        "When a campaign runs, I want performance data by project, so I can report results and propose improvements.",
+        "When contracts end, I want early signals of risk, so I can renew or adjust."
+      ],
+      "frustrations": [
+        "Developers shifting budgets back to offline and direct marketing",
+        "Proving lead quality to marketing heads",
+        "Competing with agency networks that also sell project leads"
+      ],
+      "behaviours": [
+        "Conducts needs assessments and builds account plans",
+        "Negotiates contracts and manages renewals",
+        "Reports account performance to clients and to internal stakeholders"
+      ],
+      "channels": ["Client meetings", "Events and awards", "Email and WhatsApp", "CRM"],
+      "decisionCriteria": [
+        "Account potential",
+        "Campaign performance",
+        "Developer relationship depth",
+        "Cross-sell fit with data and awards products"
+      ],
+      "needsFromPropertyGuru": [
+        "Standard campaign performance reports",
+        "Clear packages across portal, data and awards",
+        "Support from marketing and data teams"
+      ],
+      "designImplications": [
+        "Build developer dashboards that managers can share live with clients",
+        "Package data and awards offers with ads so the story is coherent",
+        "Add pre-launch planning tools"
+      ],
+      "successMetrics": [
+        "Developer renewal rate",
+        "Revenue per developer account",
+        "Campaign ROI as reported by clients"
+      ],
+      "risks": [
+        "Proto-persona inferred from a public job posting; not from internal interviews",
+        "Developer revenue data is not public at country level",
+        "Account practices may differ across countries"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “The marketing head wants proof by Monday. I need the dashboard to say it for me.”",
+      "evidence": [
+        {"claim": "The Account Manager - Developer posting (Penang, posted 2 Nov 2026) lists account plans, needs assessments, cross-sell and upsell, contract negotiation and renewals, and regular performance reports.", "source": {"title": "Account Manager - Developer (job posting)", "publisher": "PropertyGuru (Workday careers site)", "url": "https://propertyguru.wd105.myworkdayjobs.com/PropertyGuru/job/Penang/Account-Manager---Developer_JR100986", "date": "2026-11-02"}},
+        {"claim": "PropertyGuru has paying developers across sixteen markets (including awards and events) and says developers still put much of their advertising offline.", "source": {"title": "Annual Report on Form 20-F for the fiscal year ended 31 December 2023", "publisher": "PropertyGuru Group Ltd (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}}
+      ],
+      "confidence": "low",
+      "avatarPrompt": "Illustrated person in business casual presenting a campaign dashboard on a laptop to a client across a table, composed and organised mood, flat vector style, no real people"
+    },
+    {
+      "id": "pg-customer-support-specialist",
+      "name": "Customer training and support specialist (inferred)",
+      "group": "internal",
+      "archetype": "PropertyGuru customer training and support specialist (inferred from public job postings)",
+      "countries": ["MY", "SG", "TH", "VN"],
+      "tagline": "I help agents and developers use what they paid for.",
+      "snapshot": {
+        "age": "25-40",
+        "occupation": "Inferred: customer training and support role; the public posting asks for English and Mandarin",
+        "household": "Not applicable",
+        "income": "Not disclosed",
+        "location": "Kuala Lumpur (posting) and other country offices (Inference)",
+        "languages": ["English", "Mandarin", "Bahasa Malaysia (Inference)"],
+        "devices": ["Laptop", "Headset", "Support ticketing and training tools"]
+      },
+      "marketSizeNote": "Not disclosed. Support team size and ticket volumes are not public.",
+      "goals": [
+        "Help customers understand and use PropertyGuru products",
+        "Reduce repeat questions through good training content",
+        "Share customer feedback with Product, Support and Marketing"
+      ],
+      "jobsToBeDone": [
+        "When a product changes, I want updated training materials, so customers are not confused.",
+        "When agents struggle, I want to find out why from surveys and usage data, so I can improve training.",
+        "When customers speak Mandarin, I want to run sessions in their language, so they get full value."
+      ],
+      "frustrations": [
+        "Product updates that ship without training notes",
+        "Customers with very different digital skills",
+        "Limited data on which training actually changes behaviour"
+      ],
+      "behaviours": [
+        "Builds presentations, manuals, videos and tutorials",
+        "Runs webinars and workshops",
+        "Measures effectiveness through feedback, assessments and performance metrics"
+      ],
+      "channels": ["Webinars", "Workshops", "Help centre", "Email and chat", "Internal product and support teams"],
+      "decisionCriteria": [
+        "Customer need",
+        "Product readiness",
+        "Language fit",
+        "Measurable behaviour change"
+      ],
+      "needsFromPropertyGuru": [
+        "Release notes and design rationale",
+        "Usage data tied to training topics",
+        "A shared glossary across languages"
+      ],
+      "designImplications": [
+        "Design in-product help and tours from the start, not after launch",
+        "Expose usage data to support teams so they target training",
+        "Use consistent terms across languages (see the glossary)"
+      ],
+      "successMetrics": [
+        "Training completion and satisfaction",
+        "Reduction in repeat tickets",
+        "Feature adoption after training"
+      ],
+      "risks": [
+        "Proto-persona inferred from a public posting; support operations may be organised differently",
+        "Language needs vary by country",
+        "No public service-level data"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “Agents don't read manuals. They watch a two-minute video, then they call me.”",
+      "evidence": [
+        {"claim": "The Customer Training Specialist posting (Kuala Lumpur) covers building training programmes and materials, running live sessions and webinars, assessing training needs, and working with Product, Customer Support and Marketing; it asks for English and Mandarin.", "source": {"title": "Customer Training Specialist (job posting)", "publisher": "PropertyGuru (Workday careers site)", "url": "https://propertyguru.wd105.myworkdayjobs.com/PropertyGuru/job/Kuala-Lumpur/Customer-Training-Specialist_JR100866", "date": "2026-08-19"}},
+        {"claim": "The Product Design Manager posting says design partners with Data and Customer Service to ground decisions in evidence.", "source": {"title": "Product Design Manager (job posting)", "publisher": "PropertyGuru (Workday careers site)", "url": "https://propertyguru.wd105.myworkdayjobs.com/PropertyGuru/job/HCM/Product-Design-Manager_JR100905-1", "date": "2026-10-22"}}
+      ],
+      "confidence": "low",
+      "avatarPrompt": "Illustrated person with a headset presenting a slide on a screen to a small group of agents on a video call, patient and encouraging mood, flat vector style, no real people"
+    },
+    {
+      "id": "pg-listing-quality-moderator",
+      "name": "Listing quality and trust reviewer (inferred)",
+      "group": "internal",
+      "archetype": "PropertyGuru listing-quality and content-moderation role (inferred; no public job posting found)",
+      "countries": ["SG", "MY", "TH", "VN"],
+      "tagline": "I decide whether a listing is real, accurate and fair before buyers see it.",
+      "snapshot": {
+        "age": "23-40",
+        "occupation": "Inferred: reviewer or analyst working with automated moderation tools",
+        "household": "Not applicable",
+        "income": "Not disclosed",
+        "location": "Regional or country team (Inference)",
+        "languages": ["English", "local language"],
+        "devices": ["Dual monitors", "Moderation queue", "Reporting tools"]
+      },
+      "marketSizeNote": "Not disclosed. PropertyGuru reported more than 2.8 million listings in its FY2023 20-F; the size of the moderation team is not public.",
+      "goals": [
+        "Remove fake, duplicate or discriminatory listings quickly",
+        "Keep listing data accurate",
+        "Help agents fix problems rather than only blocking them"
+      ],
+      "jobsToBeDone": [
+        "When a listing is flagged, I want evidence and context, so I can decide quickly and fairly.",
+        "When a rule changes, I want updated policy examples, so I apply it consistently.",
+        "When a repeat offender appears, I want a pattern view across listings and accounts, so I can escalate."
+      ],
+      "frustrations": [
+        "High volumes with many borderline cases",
+        "Agents who re-upload rejected content",
+        "Unclear rules for new formats"
+      ],
+      "behaviours": [
+        "Uses automated tools: PropertyGuru upgraded its AI image moderation engine in 2023 to improve listing quality",
+        "Reviews flagged listings, including reports from users about unfair practices",
+        "Enforces content guidelines that prohibit race or ethnic preferences in listings"
+      ],
+      "channels": ["Moderation queue", "Agent support", "Policy documents", "Escalations to legal or regulators"],
+      "decisionCriteria": [
+        "Policy and legal compliance",
+        "Consumer harm risk",
+        "Evidence strength",
+        "Speed"
+      ],
+      "needsFromPropertyGuru": [
+        "Better detection tools and context views",
+        "Clear policies with examples in each language",
+        "Feedback loops to agents"
+      ],
+      "designImplications": [
+        "Design report flows that capture the evidence moderators need",
+        "Give agents clear, actionable rejection reasons",
+        "Show consumers which listings are verified and why"
+      ],
+      "successMetrics": [
+        "Time to resolve flagged listings",
+        "Share of fake or discriminatory listings caught before publication",
+        "Repeat-offence rate"
+      ],
+      "risks": [
+        "Proto-persona inferred from public statements about moderation tools; no job posting or interview supports the role details",
+        "Moderation workload and tooling are not public",
+        "Overblocking could harm legitimate agents"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “The tool flags it. I decide if it is a mistake or a pattern.”",
+      "evidence": [
+        {"claim": "In 2023 PropertyGuru upgraded its AI image moderation engine to enhance listing quality and launched Lead Management; it reported more than 2.8 million listings.", "source": {"title": "Annual Report on Form 20-F for the fiscal year ended 31 December 2023", "publisher": "PropertyGuru Group Ltd (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}},
+        {"claim": "PropertyGuru's content guidelines prohibit agents from indicating race or ethnic preferences in listings; a tool detects and removes listings with discriminatory language before posting, and users can report unfair listings.", "source": {"title": "1 in 4 rental listings on PropertyGuru welcomes all regardless of race and gender", "publisher": "The Straits Times", "url": "https://www.straitstimes.com/life/1-in-4-rental-listings-on-propertyguru-welcome-to-all-regardless-of-race-and-gender", "date": "2025-05-23"}}
+      ],
+      "confidence": "low",
+      "avatarPrompt": "Illustrated person at a desk with two monitors showing a queue of listing photos with flag icons, focused and fair-minded mood, flat vector style, no real people"
+    },
+    {
+      "id": "pg-product-designer-pm",
+      "name": "Product designer and product manager (inferred)",
+      "group": "internal",
+      "archetype": "PropertyGuru product designer and product manager (inferred from public job postings)",
+      "countries": ["VN", "SG", "MY", "TH"],
+      "tagline": "We turn what agents and seekers struggle with into roadmap items we can measure.",
+      "snapshot": {
+        "age": "28-45",
+        "occupation": "Inferred: product design manager and principal product manager roles in Vietnam",
+        "household": "Not applicable",
+        "income": "Not disclosed",
+        "location": "Ho Chi Minh City or Hanoi (postings), with regional teams (Inference)",
+        "languages": ["English", "Vietnamese"],
+        "devices": ["Laptop", "Figma", "Analytics dashboards"]
+      },
+      "marketSizeNote": "Not disclosed. Team size and structure are not public.",
+      "goals": [
+        "Raise design quality and consistency across consumer and agent journeys",
+        "Improve acquisition, search, engagement and retention through experiments",
+        "Keep the design system consistent with code and accessible"
+      ],
+      "jobsToBeDone": [
+        "When we plan a feature, I want evidence from research, data and customer service, so we build what matters.",
+        "When we run an experiment, I want clean metrics and a quick read, so we decide fast.",
+        "When markets differ, I want a design system I can localise, so we stay consistent without ignoring local needs."
+      ],
+      "frustrations": [
+        "Different markets with different channels (Zalo, LINE, WhatsApp) and rules",
+        "Fragmented tools and legacy surfaces",
+        "Balancing consumer experience with revenue goals from agents and developers"
+      ],
+      "behaviours": [
+        "Own end-to-end design quality and the design system, including Figma libraries and accessibility standards",
+        "Drive consumer product areas: acquisition, search and discovery, engagement and retention, including AI conversational search and personalisation",
+        "Run A/B tests and use UX metrics"
+      ],
+      "channels": ["Figma", "Analytics tools", "Research sessions", "Cross-functional meetings"],
+      "decisionCriteria": [
+        "User and business impact",
+        "Evidence quality",
+        "Consistency with the design system",
+        "Effort and risk"
+      ],
+      "needsFromPropertyGuru": [
+        "Reliable segment evidence and personas",
+        "Shared metrics for consumer and agent journeys",
+        "Clear policy constraints from legal and trust teams"
+      ],
+      "designImplications": [
+        "Use evidence-labelled personas (like these proto-personas) and replace them with validated personas",
+        "Design for both sides of the marketplace: consumers, agents and developers",
+        "Make accessibility and localisation part of the design system"
+      ],
+      "successMetrics": [
+        "Experiment velocity and win rate",
+        "Task success for key journeys",
+        "Design-system adoption"
+      ],
+      "risks": [
+        "Proto-persona inferred from public job postings; not from internal interviews",
+        "Roles in other countries may differ",
+        "Internal priorities are not public"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “Show me where people drop off, then show me why.”",
+      "evidence": [
+        {"claim": "The Product Design Manager posting (Vietnam) covers leading designers, owning the design system and Figma libraries, defining accessibility and inclusion standards, guiding user research and partnering with Data and Customer Service.", "source": {"title": "Product Design Manager (job posting)", "publisher": "PropertyGuru (Workday careers site)", "url": "https://propertyguru.wd105.myworkdayjobs.com/PropertyGuru/job/HCM/Product-Design-Manager_JR100905-1", "date": "2026-10-22"}},
+        {"claim": "The Principal Product Manager posting owns Batdongsan's consumer experience across acquisition, search and discovery, engagement and retention, including AI conversational search, recommendations and experimentation.", "source": {"title": "Principal Product Manager (job posting)", "publisher": "PropertyGuru (Workday careers site)", "url": "https://propertyguru.wd105.myworkdayjobs.com/PropertyGuru/job/HCM/Principal-Product-Manager_JR100817", "date": "2026-07-10"}}
+      ],
+      "confidence": "low",
+      "avatarPrompt": "Illustrated person at a standing desk with a Figma board of app screens and a funnel chart on a second monitor, curious and collaborative mood, flat vector style, no real people"
+    },
+    {
+      "id": "pg-data-analyst",
+      "name": "Lead data analyst (inferred)",
+      "group": "internal",
+      "archetype": "PropertyGuru lead data analyst (inferred from a public job posting)",
+      "countries": ["VN", "SG", "MY", "TH"],
+      "tagline": "I find out why a number moved and whether an experiment really worked.",
+      "snapshot": {
+        "age": "27-40",
+        "occupation": "Inferred: lead or senior data analyst working with business stakeholders",
+        "household": "Not applicable",
+        "income": "Not disclosed",
+        "location": "Hanoi (posting) with regional teams (Inference)",
+        "languages": ["English", "Vietnamese"],
+        "devices": ["Laptop", "SQL clients", "Tableau"]
+      },
+      "marketSizeNote": "Not disclosed.",
+      "goals": [
+        "Define the right metrics with business teams",
+        "Explain results of user experiments",
+        "Create dashboards stakeholders can trust and reuse"
+      ],
+      "jobsToBeDone": [
+        "When a metric changes, I want to trace it to a cause, so stakeholders can act.",
+        "When we run an A/B test, I want a repeatable analysis, so decisions are consistent.",
+        "When stakeholders ask for data, I want self-serve dashboards, so I can focus on harder questions."
+      ],
+      "frustrations": [
+        "Data spread across systems (the posting names BigQuery, Redshift and MySQL)",
+        "Metric definitions that differ by market (for example, how agents are counted in Vietnam)",
+        "Pressure for fast answers"
+      ],
+      "behaviours": [
+        "Writes SQL and builds Tableau dashboards",
+        "Uses experimentation tools such as Statsig and Mixpanel, and Google Analytics",
+        "Translates findings into narratives for the business"
+      ],
+      "channels": ["Data warehouse", "Dashboards", "Stakeholder meetings", "Analytics tools"],
+      "decisionCriteria": [
+        "Data quality",
+        "Statistical validity",
+        "Business relevance",
+        "Reproducibility"
+      ],
+      "needsFromPropertyGuru": [
+        "Clean event tracking",
+        "A shared metric dictionary",
+        "Clear experiment frameworks"
+      ],
+      "designImplications": [
+        "Design features with measurement plans from the start",
+        "Align metric definitions across countries (for example agents counted differently in Vietnam)",
+        "Share a data glossary with product and design"
+      ],
+      "successMetrics": [
+        "Dashboard adoption",
+        "Experiment decisions made with trusted analyses",
+        "Time to answer stakeholder questions"
+      ],
+      "risks": [
+        "Proto-persona inferred from a public job posting; not from internal interviews",
+        "Tool stack may have changed",
+        "Data governance details are not public"
+      ],
+      "quote": "Illustrative composite — not from a real interview: “Before we argue about the result, can we agree what the metric means?”",
+      "evidence": [
+        {"claim": "The Lead Data Analyst posting (Hanoi, posted 29 Oct 2026) covers defining metrics with stakeholders, investigating user experiments, building Tableau dashboards, using BigQuery, Redshift and MySQL with SQL, and A/B testing with tools such as Statsig and Mixpanel.", "source": {"title": "Lead Data Analyst (job posting)", "publisher": "PropertyGuru (Workday careers site)", "url": "https://propertyguru.wd105.myworkdayjobs.com/PropertyGuru/job/Ha-Noi/Lead-Data-Analyst_JR100861", "date": "2026-10-29"}},
+        {"claim": "In PropertyGuru's reporting, the number of agents is counted differently in Vietnam (agents who credit money to their account) than in other priority markets (agents with a valid 12-month subscription).", "source": {"title": "Annual Report on Form 20-F for the fiscal year ended 31 December 2023", "publisher": "PropertyGuru Group Ltd (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}}
+      ],
+      "confidence": "low",
+      "avatarPrompt": "Illustrated person at a desk with a dashboard of charts and a SQL window, a coffee mug beside the laptop, curious and analytical mood, flat vector style, no real people"
+    }
+  ]
+}

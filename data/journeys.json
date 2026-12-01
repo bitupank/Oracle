@@ -1,0 +1,933 @@
+{
+  "asOf": "2026-11",
+  "journeys": [
+    {
+      "id": "sg-first-home-buyer",
+      "title": "Singapore first-time HDB buyer: BTO or resale, grants, loan, option and completion",
+      "personaId": "sg-first-time-hdb-couple",
+      "scenario": "Wei Ling and Daniel (illustrative composite) are engaged, live with parents and want their first HDB flat. They weigh waiting for a BTO flat against buying a resale flat now, then handle grants, a loan, the option to purchase and completion. Emotion scores are the author's illustrative judgement, not measured data.",
+      "stages": [
+        {
+          "name": "Dream",
+          "goal": "Picture a first home and agree a rough budget",
+          "actions": ["Talk with each other and with parents", "Browse listings for layouts and neighbourhoods", "Save screenshots of homes they like"],
+          "touchpoints": ["PropertyGuru app", "Instagram and TikTok", "Family conversations"],
+          "thoughts": ["Can we really afford this?", "Maybe near my parents would be best"],
+          "emotion": 4,
+          "painPoints": ["No clear idea of what they can afford before they fall for a flat"],
+          "opportunities": ["Offer an affordability prompt at the start of search and carry it into every listing card"],
+          "propertyguruRole": "Inspiration and early search. For many couples this is the first place they see real prices and layouts."
+        },
+        {
+          "name": "Check eligibility and budget",
+          "goal": "Know the income ceiling, grants and loan options that apply",
+          "actions": ["Apply for an HDB Flat Eligibility (HFE) letter", "Check the Enhanced CPF Housing Grant (up to S$120,000 if household income is S$9,000 or less)", "Ask a bank or HDB about loan options"],
+          "touchpoints": ["HDB Flat Portal", "CPF Board guidance", "Bank or HDB hotline"],
+          "thoughts": ["Are we under the new S$16,000 income ceiling?", "What will the HFE letter tell us?"],
+          "emotion": 3,
+          "painPoints": ["Rules are spread over several official sites and change (the ceiling rose from S$14,000 to S$16,000 for HFE applications from 24 Aug 2026)"],
+          "opportunities": ["One checklist that links to each official page with its date, and that never claims to replace the HFE letter"],
+          "propertyguruRole": "Explainers and calculators that point to HDB and CPF. HDB remains the authority on eligibility."
+        },
+        {
+          "name": "Decide: BTO or resale",
+          "goal": "Choose the route that fits money and timing",
+          "actions": ["Compare BTO waiting time with resale prices", "Apply in BTO launches while browsing resale", "Talk with parents and friends"],
+          "touchpoints": ["HDB BTO exercises", "PropertyGuru resale search", "Parents"],
+          "thoughts": ["BTO may take years, but resale prices feel high", "Maybe a shorter-wait BTO is worth trying"],
+          "emotion": 2,
+          "painPoints": ["Ballot uncertainty", "Resale volume fell 9.7% to 26,169 in 2025 and price growth slowed to 2.9%, which makes timing hard to read"],
+          "opportunities": ["Show BTO and resale routes side by side with cost, timing and risk"],
+          "propertyguruRole": "Resale search and data. BTO details come from HDB."
+        },
+        {
+          "name": "Search and shortlist",
+          "goal": "Find flats that match budget, location and lease",
+          "actions": ["Filter by town, price, lease and size", "Check recent deals nearby", "Message agents on WhatsApp"],
+          "touchpoints": ["PropertyGuru app and site", "Agent WhatsApp"],
+          "thoughts": ["Is this price fair?", "Is this agent real and quick to reply?"],
+          "emotion": 3,
+          "painPoints": ["Stale or duplicate listings", "Slow agent replies"],
+          "opportunities": ["Show recent comparable deals and a verified agent badge on each listing"],
+          "propertyguruRole": "Core: listings, recent deals and the first agent contact."
+        },
+        {
+          "name": "View and decide",
+          "goal": "Pick one flat and agree a price",
+          "actions": ["View with parents", "Check remaining lease and surroundings", "Negotiate price through the agent"],
+          "touchpoints": ["Viewings", "Agent", "Family chat"],
+          "thoughts": ["This one feels right", "Parents like it, but is it too expensive?"],
+          "emotion": 4,
+          "painPoints": ["Weekend time pressure", "Family opinions that conflict"],
+          "opportunities": ["Share-a-shortlist link for parents and a batch-viewing planner"],
+          "propertyguruRole": "Scheduling and sharing tools."
+        },
+        {
+          "name": "Option to purchase and loan",
+          "goal": "Lock the flat and secure financing",
+          "actions": ["Sellers grant an option to purchase; option fee is between S$1 and S$1,000 and the option is valid for 21 calendar days", "Compare the HDB loan (2.6% a year in H2 2026) with bank loans (75% loan-to-value, 55% TDSR, 30% MSR for HDB loans)", "Exercise the option within the 21 days"],
+          "touchpoints": ["HDB option form", "Bank", "Agent"],
+          "thoughts": ["We have three weeks to be sure", "Will the loan be enough?"],
+          "emotion": 2,
+          "painPoints": ["Clock pressure", "Loan limits lower than hoped"],
+          "opportunities": ["Countdown timeline and a loan check before the option is exercised"],
+          "propertyguruRole": "Timeline guidance and calculators."
+        },
+        {
+          "name": "Resale application and HDB approval",
+          "goal": "Complete the paperwork with HDB",
+          "actions": ["Buyers and sellers each submit their part of the resale application within the agreed days and within 7 days of each other", "Upload supporting documents", "Wait for HDB approval"],
+          "touchpoints": ["HDB online portal", "Agent"],
+          "thoughts": ["Did we upload everything?", "When will HDB reply?"],
+          "emotion": 3,
+          "painPoints": ["Document mistakes cause delay"],
+          "opportunities": ["A document checklist and a plain-language status explainer"],
+          "propertyguruRole": "Guidance only. The transaction runs on HDB systems."
+        },
+        {
+          "name": "Completion and move-in",
+          "goal": "Collect the keys and settle in",
+          "actions": ["Attend the completion appointment", "Collect keys", "Renovate and move in"],
+          "touchpoints": ["HDB", "Contractors", "Family"],
+          "thoughts": ["It is really ours", "How do we pay for renovation?"],
+          "emotion": 5,
+          "painPoints": ["Renovation costs and overlapping rent"],
+          "opportunities": ["Post-purchase renovation and moving content (home-services scope not verified)"],
+          "propertyguruRole": "Optional post-purchase content. PropertyGuru also reported buying a home-services business in 2022; its current offer is not verified."
+        }
+      ],
+      "evidence": [
+        {"claim": "HDB raised the income ceiling for subsidised flats from S$14,000 to S$16,000 for families applying for an HFE letter from 24 Aug 2026.", "source": {"title": "Increase in Income Ceilings and Greater Support for Families with Children", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/hdb-pulse/news/2026/increase-in-income-ceilings-and-greater-support-for-families-with-children", "date": "2026-08-22"}},
+        {"claim": "First-timer families can receive up to S$120,000 in Enhanced CPF Housing Grant with household income of S$9,000 or less.", "source": {"title": "A guide to the Enhanced CPF Housing Grant and Proximity Grant", "publisher": "CPF Board", "url": "https://www.cpf.gov.sg/member/infohub/educational-resources/a-guide-to-enhanced-cpf-housing-and-proximity-grant", "date": "2025-05-09"}},
+        {"claim": "A resale option to purchase is valid for 21 calendar days with an option fee of S$1 to S$1,000; the buyer and sellers submit their resale application portions within the agreed days and within 7 days of each other.", "source": {"title": "Option to Purchase When Buying a Resale Flat", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/buying-a-flat/resale-flats/process-for-buying-a-resale-flat/option-to-purchase", "date": "2026-11-03 (accessed)"}},
+        {"claim": "HDB resale volume fell 9.7% to 26,169 cases in 2025, and resale price growth slowed to 2.9%.", "source": {"title": "4th Quarter 2025 Public Housing Data and Upcoming Flat Supply", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/hdb-pulse/news/2026/20260123-4th-Quarter-2025-Public-Housing-Data-and-Upcoming-Flat-Supply", "date": "2026-01-22"}},
+        {"claim": "About 19,600 BTO flats launch in 2026, including more than 4,000 with waiting times under three years.", "source": {"title": "HDB to launch 19,600 BTO flats in 2026, including more than 4,000 shorter waiting time units", "publisher": "CNA", "url": "https://www.channelnewsasia.com/singapore/hdb-bto-19600-launch-2026-including-more-4000-shorter-waiting-time-flats-5836161", "date": "2026-01-08"}},
+        {"claim": "MAS sets TDSR at 55% and MSR at 30% for HDB loans from financial institutions; loan-to-value is 75% for a first housing loan.", "source": {"title": "Macroprudential Policies in Singapore", "publisher": "Monetary Authority of Singapore (MAS)", "url": "https://www.mas.gov.sg/publications/macroprudential-policies-in-singapore", "date": "2025-02-26"}},
+        {"claim": "The HDB concessionary interest rate was 2.60% a year for 1 Jul to 31 Dec 2026.", "source": {"title": "Interest Rate for HDB Housing Loan", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/managing-my-home/finances/loan-matters/interest-rate", "date": "2026-07-01"}}
+      ]
+    },
+    {
+      "id": "sg-condo-buyer-with-agent",
+      "title": "Singapore private-condo upgrader buying with an agent",
+      "personaId": "sg-condo-upgrader-family",
+      "scenario": "Aisha and Jun Hao (illustrative composite) own a 5-room HDB flat and want a private condo. They engage an agent, compare a new launch with a resale unit, and time the sale of their flat. Emotion scores are the author's illustrative judgement.",
+      "stages": [
+        {
+          "name": "Trigger",
+          "goal": "Decide whether this is the year to upgrade",
+          "actions": ["Notice recent prices of nearby flats", "Talk about space and schools", "Ask friends who upgraded"],
+          "touchpoints": ["Friends and colleagues", "PropertyGuru valuation and news", "Bank offers"],
+          "thoughts": ["Our flat might sell well now", "Is the condo market too hot?"],
+          "emotion": 4,
+          "painPoints": ["No simple view of what the HDB flat could fetch and what a condo would cost"],
+          "opportunities": ["Sell-and-buy planner that estimates both sides"],
+          "propertyguruRole": "Early research and valuation content."
+        },
+        {
+          "name": "Learn the money rules",
+          "goal": "Understand loan limits and stamp duties",
+          "actions": ["Check TDSR and loan-to-value limits", "Check ABSD for a second property (20% for citizens)", "Speak to a bank or broker"],
+          "touchpoints": ["MAS and IRAS pages", "Bank", "Mortgage broker"],
+          "thoughts": ["How much can we really borrow?", "Do we own two properties for a while?"],
+          "emotion": 2,
+          "painPoints": ["Rules interact: a second loan has 45% loan-to-value, ABSD depends on the number of properties"],
+          "opportunities": ["Interactive timeline showing when each rule applies"],
+          "propertyguruRole": "Calculators and explainers that cite official sources."
+        },
+        {
+          "name": "Explore projects",
+          "goal": "Build a shortlist of condos",
+          "actions": ["Search by district, price and facilities", "Compare projects", "Check transaction history"],
+          "touchpoints": ["PropertyGuru search", "Project websites", "Social media"],
+          "thoughts": ["Which projects hold value?", "What is the completion date?"],
+          "emotion": 3,
+          "painPoints": ["Hype around new launches", "Marketing mixed with analysis"],
+          "opportunities": ["Label developer advertising clearly and show independent price data"],
+          "propertyguruRole": "Core: project pages, comparisons and data."
+        },
+        {
+          "name": "Choose and brief an agent",
+          "goal": "Pick an agent and agree terms",
+          "actions": ["Check the agent on the CEA register", "Compare commission and scope", "Sign a prescribed estate agency agreement"],
+          "touchpoints": ["CEA register", "Agent WhatsApp", "PropertyGuru agent profiles"],
+          "thoughts": ["Will this agent push the launch they earn from?", "Should we sign exclusive?"],
+          "emotion": 3,
+          "painPoints": ["Commission is negotiable but awkward to raise", "Exclusive agreements run up to three months"],
+          "opportunities": ["Agent profiles that link to the public register and past deals"],
+          "propertyguruRole": "Agent discovery and verification."
+        },
+        {
+          "name": "Viewings and show flats",
+          "goal": "See and feel the options",
+          "actions": ["Attend show flats and resale viewings", "Compare layouts and facilities", "Bring children and parents"],
+          "touchpoints": ["Show flats", "Agent", "Family"],
+          "thoughts": ["The show flat looks great, but what is the unit like?", "Do we like the neighbourhood?"],
+          "emotion": 4,
+          "painPoints": ["Weekend time pressure", "Show flats differ from final units"],
+          "opportunities": ["Virtual tours and unit-level information"],
+          "propertyguruRole": "Scheduling and content."
+        },
+        {
+          "name": "Launch decision",
+          "goal": "Decide quickly without regret",
+          "actions": ["Review pricing and payment schedule", "Check cash and CPF needed", "Decide before bookings close"],
+          "touchpoints": ["Developer sales gallery", "Agent", "Calculator"],
+          "thoughts": ["Most big launches sold half their units in the first month in 2025", "Will we lose the unit if we wait?"],
+          "emotion": 2,
+          "painPoints": ["Urgency messages", "Total cost hidden in several line items"],
+          "opportunities": ["Total-cost view with stamp duties and progressive payments"],
+          "propertyguruRole": "Calculators and disclosures."
+        },
+        {
+          "name": "Book, finance and sell the flat",
+          "goal": "Secure the condo and sell the HDB flat on time",
+          "actions": ["Pay booking and sign sale and purchase documents", "Arrange loan", "List and sell the HDB flat"],
+          "touchpoints": ["Developer", "Bank", "Agent", "Lawyer"],
+          "thoughts": ["Will our flat sell before payments come due?"],
+          "emotion": 3,
+          "painPoints": ["Timing risk between sale and purchase"],
+          "opportunities": ["Cash-flow timeline with the dates that matter"],
+          "propertyguruRole": "Listing and planning tools."
+        },
+        {
+          "name": "Handover and move in",
+          "goal": "Move into the condo",
+          "actions": ["Inspect the unit", "Fix defects", "Move in"],
+          "touchpoints": ["Developer", "Contractors"],
+          "thoughts": ["We made it"],
+          "emotion": 5,
+          "painPoints": ["Defects and delays"],
+          "opportunities": ["Post-handover checklists and service links"],
+          "propertyguruRole": "Optional post-purchase content."
+        }
+      ],
+      "evidence": [
+        {"claim": "Among DINK households, 34% plan to buy in 12-18 months and 44% target private condos; many prefer new launches where progressive payments ease large commitments.", "source": {"title": "PropertyGuru Study Finds Singapore Homebuyers Turning More Pragmatic as Housing Priorities Shift", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-study-finds-singapore-homebuyers-turning-more-pragmatic-as-housing-priorities-shift/", "date": "2026-04-20"}},
+        {"claim": "Private sales were 26,492 units in 2025 and 62.5% of major launches sold more than half their units in the launch month.", "source": {"title": "Comments on URA Real Estate Statistics for Q4 2025", "publisher": "Cushman & Wakefield Singapore", "url": "https://www.cushmanwakefield.com/en/singapore/insights/comments-on-ura-real-estate-statistics-for-q4-2025", "date": "2026-01-23"}},
+        {"claim": "Loan-to-value is 75%, 45% and 35% for the first, second and third housing loan; TDSR is 55%.", "source": {"title": "Macroprudential Policies in Singapore", "publisher": "Monetary Authority of Singapore (MAS)", "url": "https://www.mas.gov.sg/publications/macroprudential-policies-in-singapore", "date": "2025-02-26"}},
+        {"claim": "ABSD for a citizen buying a second residential property is 20%.", "source": {"title": "Additional Buyer's Stamp Duty (ABSD)", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer%27s-stamp-duty-%28absd%29", "date": "2026-11-03 (accessed)"}},
+        {"claim": "Commissions are not fixed; CEA's prescribed agreements cover duties and commission; an exclusive agreement is valid for up to three months.", "source": {"title": "What to take note of when engaging a property agent", "publisher": "Council for Estate Agencies (CEA)", "url": "https://www.cea.gov.sg/consumers/engaging-a-property-agent/what-to-take-note-of-when-engaging-a-property-agent/", "date": "2026-05-13"}}
+      ]
+    },
+    {
+      "id": "sg-expat-rental-search",
+      "title": "Singapore expat rental search on an Employment Pass",
+      "personaId": "sg-expat-renter",
+      "scenario": "Elena and Marc (illustrative composite) are relocating to Singapore for work and need a rental home within weeks. They use an agent, view several units in a short trip, then sign a lease. Emotion scores are the author's illustrative judgement.",
+      "stages": [
+        {
+          "name": "Relocation notice",
+          "goal": "Understand the housing budget and timeline",
+          "actions": ["Read the relocation package", "Set an allowance", "Book temporary housing"],
+          "touchpoints": ["Employer HR", "Relocation consultant"],
+          "thoughts": ["Where do people like us live?", "How long do we have?"],
+          "emotion": 3,
+          "painPoints": ["Unfamiliar market and short deadline"],
+          "opportunities": ["Neighbourhood explainer for newcomers"],
+          "propertyguruRole": "Early research and neighbourhood content."
+        },
+        {
+          "name": "Shortlist areas and budget",
+          "goal": "Choose neighbourhoods near work and school",
+          "actions": ["Search by district and school", "Compare rents", "Read expat guides"],
+          "touchpoints": ["PropertyGuru search", "Expat forums", "Relocation consultant"],
+          "thoughts": ["Do we need a condo with facilities?"],
+          "emotion": 3,
+          "painPoints": ["Prices vary a lot by district"],
+          "opportunities": ["Rent benchmarks by building and district"],
+          "propertyguruRole": "Core search and rent data."
+        },
+        {
+          "name": "Engage and verify an agent",
+          "goal": "Work with a registered agent",
+          "actions": ["Check the agent on the CEA register", "Sign a prescribed agreement if exclusive", "Share requirements"],
+          "touchpoints": ["CEA register", "Agent WhatsApp and email"],
+          "thoughts": ["Is this agent legitimate?", "What will the agent ask for?"],
+          "emotion": 3,
+          "painPoints": ["Agents must collect customer particulars for money-laundering checks, which surprises newcomers"],
+          "opportunities": ["Explain the identity checks before the first meeting"],
+          "propertyguruRole": "Agent discovery and verification."
+        },
+        {
+          "name": "Viewing sprint",
+          "goal": "See many units in two days",
+          "actions": ["Batch viewings by area", "Take photos and notes", "Compare units"],
+          "touchpoints": ["Agent", "PropertyGuru saved list", "Maps"],
+          "thoughts": ["Too many options, too little time"],
+          "emotion": 4,
+          "painPoints": ["Listings that are already taken", "Travel time between viewings"],
+          "opportunities": ["Viewing planner with live availability"],
+          "propertyguruRole": "Shortlist and scheduling."
+        },
+        {
+          "name": "Letter of intent and deposit",
+          "goal": "Reserve the home",
+          "actions": ["Submit a letter of intent with the offer", "Pay a good-faith deposit (commonly one month's rent)", "Agree the diplomatic clause"],
+          "touchpoints": ["Agent", "Landlord", "Bank transfer"],
+          "thoughts": ["Is this binding?", "What is a diplomatic clause?"],
+          "emotion": 2,
+          "painPoints": ["Terms in local jargon", "Competing offers within days"],
+          "opportunities": ["Plain-English explainer of the letter of intent, deposit and clauses"],
+          "propertyguruRole": "Content and templates that point to CEA's official resources."
+        },
+        {
+          "name": "Tenancy agreement and stamp duty",
+          "goal": "Sign a clear lease",
+          "actions": ["Review the tenancy agreement", "Check who pays stamp duty (0.4% of total rent for leases up to four years)", "Sign and stamp"],
+          "touchpoints": ["Agent", "IRAS e-stamping", "Landlord"],
+          "thoughts": ["Who pays the stamp duty?", "What happens if we leave early?"],
+          "emotion": 3,
+          "painPoints": ["Deadline and who pays are easy to miss"],
+          "opportunities": ["Stamp-duty calculator and reminder"],
+          "propertyguruRole": "Calculators linked to IRAS."
+        },
+        {
+          "name": "Move in and inventory",
+          "goal": "Start living in the home",
+          "actions": ["Do an inventory check", "Set up utilities", "Meet the building manager"],
+          "touchpoints": ["Agent", "Landlord", "Utilities"],
+          "thoughts": ["Finally settled"],
+          "emotion": 4,
+          "painPoints": ["Defects not recorded at handover"],
+          "opportunities": ["Handover checklist"],
+          "propertyguruRole": "Optional content and services."
+        },
+        {
+          "name": "Settle and renew",
+          "goal": "Decide whether to renew or move",
+          "actions": ["Review rent and lease terms", "Negotiate renewal", "Consider buying later (foreign buyers pay 60% ABSD)"],
+          "touchpoints": ["Landlord", "Agent"],
+          "thoughts": ["Should we stay another two years?"],
+          "emotion": 4,
+          "painPoints": ["Rent changes at renewal"],
+          "opportunities": ["Renewal rent benchmark"],
+          "propertyguruRole": "Rent data and long-term relationship."
+        }
+      ],
+      "evidence": [
+        {"claim": "Employment Pass holders numbered 204,300 and S Pass holders 177,300 in June 2026.", "source": {"title": "Foreign workforce numbers", "publisher": "Ministry of Manpower (MOM), Singapore", "url": "https://www.mom.gov.sg/foreign-workforce-numbers", "date": "2026-06"}},
+        {"claim": "CEA recommends prescribed agreements for rentals and notes agents must carry out customer due diligence for money-laundering prevention.", "source": {"title": "Renting or renting out", "publisher": "Council for Estate Agencies (CEA)", "url": "https://www.cea.gov.sg/consumers/engaging-a-property-agent/renting-or-renting-out/", "date": "2025-11-04"}},
+        {"claim": "Stamp duty on a lease of four years or less is 0.4% of the total rent for the lease.", "source": {"title": "Renting a Property (stamp duty on leases)", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/renting-a-property", "date": "2026-11-03 (accessed)"}},
+        {"claim": "A practitioner guide describes a typical search-to-move-in timeline of two to six weeks and a letter of intent usually accompanied by a deposit of one month's rent.", "source": {"title": "The Renting Process in Singapore: Step-by-Step Guide", "publisher": "PJ.sg", "url": "https://pj.sg/guides/renting-process-overview", "date": "2026-06"}},
+        {"claim": "ABSD for foreigners buying residential property is 60%.", "source": {"title": "Additional Buyer's Stamp Duty (ABSD)", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer%27s-stamp-duty-%28absd%29", "date": "2026-11-03 (accessed)"}}
+      ]
+    },
+    {
+      "id": "sg-agent-lead-handling",
+      "title": "Singapore agent workflow: listing to lead to viewing to close",
+      "personaId": "sg-top-producer-team-leader",
+      "scenario": "Jason (illustrative composite) wins a listing, publishes it, handles enquiries from several channels, and closes a deal, then reviews whether his portal spend paid off. Emotion scores are the author's illustrative judgement.",
+      "stages": [
+        {
+          "name": "Win the listing",
+          "goal": "Get the owner to sign",
+          "actions": ["Pitch the owner with recent deals", "Offer a prescribed estate agency agreement", "Agree commission and exclusivity"],
+          "touchpoints": ["Owner meeting", "CEA agreement templates", "Transaction data"],
+          "thoughts": ["Exclusive or non-exclusive?", "Will the owner accept my commission?"],
+          "emotion": 4,
+          "painPoints": ["Owners compare agents on commission", "Commission is negotiable, not fixed"],
+          "opportunities": ["Seller-facing agent profiles with verified track records"],
+          "propertyguruRole": "Agent profile and market data."
+        },
+        {
+          "name": "Prepare the listing",
+          "goal": "Create an accurate, attractive listing",
+          "actions": ["Photograph the unit", "Write the description", "Check accuracy and rules"],
+          "touchpoints": ["PropertyGuru listing tools", "Camera"],
+          "thoughts": ["Will this pass moderation?"],
+          "emotion": 3,
+          "painPoints": ["Rejected images", "Prohibited wording (for example race preferences)"],
+          "opportunities": ["Pre-checks that explain why a listing fails"],
+          "propertyguruRole": "Listing tools and moderation. PropertyGuru upgraded its AI image moderation in 2023."
+        },
+        {
+          "name": "Publish and promote",
+          "goal": "Get seen by serious seekers",
+          "actions": ["Publish the listing", "Buy depth products for visibility", "Share on social media"],
+          "touchpoints": ["PropertyGuru", "Social platforms"],
+          "thoughts": ["Is the boost worth it?"],
+          "emotion": 3,
+          "painPoints": ["Paying for visibility without clear returns"],
+          "opportunities": ["Show expected impressions and enquiries before purchase"],
+          "propertyguruRole": "Subscription and depth products."
+        },
+        {
+          "name": "Receive enquiries",
+          "goal": "Reply fast on every channel",
+          "actions": ["Check the Lead Management inbox", "Answer WhatsApp messages", "Return missed calls"],
+          "touchpoints": ["Lead Management inbox (email, WhatsApp, Zalo, phone, SMS)", "WhatsApp"],
+          "thoughts": ["Which of these is real?"],
+          "emotion": 4,
+          "painPoints": ["Many channels, duplicates and time-wasters"],
+          "opportunities": ["One inbox ranking leads by intent and showing who replied"],
+          "propertyguruRole": "Lead Management with behavioural insights."
+        },
+        {
+          "name": "Qualify and prioritise",
+          "goal": "Find the serious buyers or tenants",
+          "actions": ["Ask budget and timeline questions", "Check engagement signals", "Assign leads to team members"],
+          "touchpoints": ["Lead insights", "Team chat"],
+          "thoughts": ["Who should call first?"],
+          "emotion": 2,
+          "painPoints": ["Low-quality leads waste time", "Team response times vary"],
+          "opportunities": ["Team response dashboards and reassignment"],
+          "propertyguruRole": "Insights and prioritisation."
+        },
+        {
+          "name": "Viewing",
+          "goal": "Show the home and build trust",
+          "actions": ["Schedule viewings", "Guide the buyer or tenant", "Collect feedback"],
+          "touchpoints": ["Agent", "Calendar"],
+          "thoughts": ["Are they serious?"],
+          "emotion": 4,
+          "painPoints": ["No-shows", "Owners who restrict viewing times"],
+          "opportunities": ["Scheduling links and reminders"],
+          "propertyguruRole": "Booking tools (where available)."
+        },
+        {
+          "name": "Negotiate and close",
+          "goal": "Reach an agreed price and complete paperwork",
+          "actions": ["Negotiate", "Prepare the option (for HDB resale the option is valid 21 days)", "Support the buyer through completion"],
+          "touchpoints": ["Agent", "HDB or lawyer", "WhatsApp"],
+          "thoughts": ["We are nearly there"],
+          "emotion": 5,
+          "painPoints": ["Deals can fall through at loan or approval stage"],
+          "opportunities": ["Shared timeline for all parties"],
+          "propertyguruRole": "Limited; the transaction occurs outside the portal."
+        },
+        {
+          "name": "Review and renew",
+          "goal": "Decide whether portal spend paid off",
+          "actions": ["Compare leads, viewings and closings", "Check CEA's public record of transactions", "Renew or change the subscription"],
+          "touchpoints": ["PropertyGuru reports", "CEA public record", "Account manager"],
+          "thoughts": ["How many leads became deals?"],
+          "emotion": 3,
+          "painPoints": ["Attribution from lead to deal is not visible"],
+          "opportunities": ["Lead-to-close attribution with agent-reported outcomes"],
+          "propertyguruRole": "Renewal moment: agent subscriptions generally run 12 months."
+        }
+      ],
+      "evidence": [
+        {"claim": "Lead Management gives agents an inbox for enquiries across email, WhatsApp, Zalo, phone and SMS, with behavioural insights to prioritise leads; PropertyGuru also upgraded its AI image moderation engine in 2023.", "source": {"title": "Annual Report on Form 20-F for the fiscal year ended 31 December 2023", "publisher": "PropertyGuru Group Ltd (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}},
+        {"claim": "Agent subscription agreements generally last 12 months.", "source": {"title": "Annual Report on Form 20-F for the fiscal year ended 31 December 2023", "publisher": "PropertyGuru Group Ltd (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}},
+        {"claim": "Commissions are not fixed; exclusive agreements run for up to three months.", "source": {"title": "What to take note of when engaging a property agent", "publisher": "Council for Estate Agencies (CEA)", "url": "https://www.cea.gov.sg/consumers/engaging-a-property-agent/what-to-take-note-of-when-engaging-a-property-agent/", "date": "2026-05-13"}},
+        {"claim": "In 2025 the top 10% of agents with a sale held 41.1% of sale records, and rentals were 62.0% of all salesperson transaction records (author's aggregation of CEA open data).", "source": {"title": "CEA Salespersons’ Property Transaction Records (residential) (open dataset)", "publisher": "Council for Estate Agencies via data.gov.sg", "url": "https://data.gov.sg/datasets/d_ee7e46d3c57f7865790704632b0aef71/view", "date": "2026-10-16"}},
+        {"claim": "A resale option to purchase is valid for 21 calendar days.", "source": {"title": "Option to Purchase When Buying a Resale Flat", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/buying-a-flat/resale-flats/process-for-buying-a-resale-flat/option-to-purchase", "date": "2026-11-03 (accessed)"}}
+      ]
+    },
+    {
+      "id": "dev-new-launch-campaign",
+      "title": "Developer new-launch campaign (Singapore example, applicable to other markets with local rules)",
+      "personaId": "dev-sales-director-new-launch",
+      "scenario": "A sales director (illustrative composite) plans and runs a residential launch, from licensing and pricing to launch weekend, agent coordination and the first-month review. The stage list is an inference from public data on launches, not a documented developer process. Emotion scores are the author's illustrative judgement.",
+      "stages": [
+        {
+          "name": "Plan the launch",
+          "goal": "Set price, targets and compliance",
+          "actions": ["Confirm licensing and approvals", "Set price list and payment schedule", "Set take-up targets"],
+          "touchpoints": ["Internal teams", "Regulators", "Marketing agencies"],
+          "thoughts": ["What take-up do we need in month one?"],
+          "emotion": 3,
+          "painPoints": ["Policy changes and uncertain demand"],
+          "opportunities": ["Demand signals by segment from portal data"],
+          "propertyguruRole": "Market data and audience insight."
+        },
+        {
+          "name": "Build awareness",
+          "goal": "Reach buyers and agents",
+          "actions": ["Buy portal advertising", "Run social and outdoor campaigns", "Brief agent networks"],
+          "touchpoints": ["Portals", "Social media", "Print and outdoor", "Agent briefings"],
+          "thoughts": ["Which channel really fills the sales gallery?"],
+          "emotion": 3,
+          "painPoints": ["Much developer advertising still sits offline, so results are hard to measure"],
+          "opportunities": ["Cross-channel attribution"],
+          "propertyguruRole": "Project advertising and audience reach."
+        },
+        {
+          "name": "Register interest and preview",
+          "goal": "Capture qualified buyers before launch",
+          "actions": ["Collect registrations with consent", "Hold previews", "Share price and unit information"],
+          "touchpoints": ["Landing pages", "Agents", "Previews"],
+          "thoughts": ["Are these buyers loan-ready?"],
+          "emotion": 4,
+          "painPoints": ["Registrations that never convert"],
+          "opportunities": ["Pre-qualification signals before launch day"],
+          "propertyguruRole": "Lead capture and routing."
+        },
+        {
+          "name": "Launch weekend",
+          "goal": "Convert interest into bookings",
+          "actions": ["Open the sales gallery", "Handle queues and unit selection", "Record bookings"],
+          "touchpoints": ["Sales gallery", "Agents", "Developer systems"],
+          "thoughts": ["Are we over 50%?"],
+          "emotion": 4,
+          "painPoints": ["Operational pressure", "Buyer regret risk"],
+          "opportunities": ["Real-time availability pages"],
+          "propertyguruRole": "Project pages and updates."
+        },
+        {
+          "name": "Coordinate agents",
+          "goal": "Keep the agent network productive and compliant",
+          "actions": ["Track which agent brings which buyer", "Pay commission under agreed terms", "Correct misleading claims quickly"],
+          "touchpoints": ["Agent network", "CEA code and guidelines"],
+          "thoughts": ["Are agents describing the project accurately?"],
+          "emotion": 3,
+          "painPoints": ["Commission terms and lead ownership disputes"],
+          "opportunities": ["Shared lead log and agent compliance prompts"],
+          "propertyguruRole": "Lead routing and agent verification."
+        },
+        {
+          "name": "First-month review",
+          "goal": "Measure take-up and adjust",
+          "actions": ["Review take-up", "Analyse buyer segments", "Adjust marketing mix"],
+          "touchpoints": ["Dashboards", "Weekly meetings"],
+          "thoughts": ["Which segment is hesitating?"],
+          "emotion": 3,
+          "painPoints": ["Data in many systems"],
+          "opportunities": ["Single launch dashboard"],
+          "propertyguruRole": "Campaign analytics."
+        },
+        {
+          "name": "Sustain sales",
+          "goal": "Sell the remaining units",
+          "actions": ["Re-position unsold units", "Offer incentives within rules", "Target resale and investor segments"],
+          "touchpoints": ["Portals", "Agents", "Events"],
+          "thoughts": ["Is it time for a promotion?"],
+          "emotion": 2,
+          "painPoints": ["Slowing sales after the first weekend"],
+          "opportunities": ["Retargeting of viewers"],
+          "propertyguruRole": "Retargeting and content."
+        },
+        {
+          "name": "Completion and reputation",
+          "goal": "Deliver and build brand credibility",
+          "actions": ["Hand over units", "Collect buyer feedback", "Enter awards and publish results"],
+          "touchpoints": ["Buyers", "Awards", "PR"],
+          "thoughts": ["Our next launch depends on this one"],
+          "emotion": 4,
+          "painPoints": ["Defect complaints damage the next launch"],
+          "opportunities": ["Verified buyer reviews and awards"],
+          "propertyguruRole": "Awards and brand programmes, such as the PropertyGuru Property Awards."
+        }
+      ],
+      "evidence": [
+        {"claim": "Singapore private new sales were 10,815 units in 2025 and 62.5% of major launches sold more than half their units in the launch month.", "source": {"title": "Comments on URA Real Estate Statistics for Q4 2025", "publisher": "Cushman & Wakefield Singapore", "url": "https://www.cushmanwakefield.com/en/singapore/insights/comments-on-ura-real-estate-statistics-for-q4-2025", "date": "2026-01-23"}},
+        {"claim": "PropertyGuru says developers still allocate significant advertising spend to offline media and direct marketing.", "source": {"title": "Annual Report on Form 20-F for the fiscal year ended 31 December 2023", "publisher": "PropertyGuru Group Ltd (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}},
+        {"claim": "Housing development in Singapore must be carried out only by a licensed housing developer.", "source": {"title": "Housing Developers (Control and Licensing) Act 1965", "publisher": "Singapore Statutes Online (Attorney-General's Chambers)", "url": "https://sso.agc.gov.sg/Act/HDCLA1965", "date": "2026-11-03 (accessed)"}},
+        {"claim": "New sales were 6.3% of 2025 salesperson transaction records, and 5,932 agents recorded at least one new sale (author's aggregation of CEA open data).", "source": {"title": "CEA Salespersons’ Property Transaction Records (residential) (open dataset)", "publisher": "Council for Estate Agencies via data.gov.sg", "url": "https://data.gov.sg/datasets/d_ee7e46d3c57f7865790704632b0aef71/view", "date": "2026-10-16"}},
+        {"claim": "The 21st PropertyGuru Thailand Property Awards included People's Choice consumer voting for developers.", "source": {"title": "The kingdom’s finest developers excel at the 21st PropertyGuru Thailand Property Awards", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/the-kingdoms-finest-developers-excel-at-the-21st-propertyguru-thailand-property-awards/", "date": "2026"}}
+      ]
+    },
+    {
+      "id": "my-first-time-buyer-financing",
+      "title": "Malaysia first-time buyer financing journey (Klang Valley)",
+      "personaId": "my-first-time-buyer-klang-valley",
+      "scenario": "Farah and Hakim (illustrative composite) want their first home in the Klang Valley. Hakim has some freelance income. They search, book a unit, then face the loan decision, where rejection is the biggest risk. Emotion scores are the author's illustrative judgement.",
+      "stages": [
+        {
+          "name": "Decide to buy",
+          "goal": "Move from renting or family housing to ownership",
+          "actions": ["Discuss life stage and space needs", "Talk with parents", "Read news on housing aid"],
+          "touchpoints": ["Family", "Social media", "News"],
+          "thoughts": ["More than half of Malaysians say they plan to buy within two years. Are we ready?"],
+          "emotion": 4,
+          "painPoints": ["Unsure of the real budget"],
+          "opportunities": ["Early budget tool that includes income type"],
+          "propertyguruRole": "Inspiration, data and early research on PropertyGuru and iProperty (both PropertyGuru Group marketplaces)."
+        },
+        {
+          "name": "Check the budget",
+          "goal": "Know what price range is realistic",
+          "actions": ["Estimate affordable instalment", "Compare with local incomes (national median household income RM7,017 in 2024)", "Look at price bands"],
+          "touchpoints": ["Calculators", "Bank websites", "Friends"],
+          "thoughts": ["Can we afford a RM500,000 unit?"],
+          "emotion": 3,
+          "painPoints": ["Calculators ignore irregular income"],
+          "opportunities": ["Calculator that handles freelance and variable income"],
+          "propertyguruRole": "Calculators and guides."
+        },
+        {
+          "name": "Pre-qualify with a bank",
+          "goal": "Learn the likely loan before searching",
+          "actions": ["Gather payslips and statements", "Ask for in-principle advice", "Check credit record"],
+          "touchpoints": ["Banks", "Brokers"],
+          "thoughts": ["Will they accept my freelance income?"],
+          "emotion": 2,
+          "painPoints": ["Documentation burden for self-employed buyers"],
+          "opportunities": ["Document checklist by income type"],
+          "propertyguruRole": "Guidance and referral to loan partners with clear disclosure."
+        },
+        {
+          "name": "Search and shortlist",
+          "goal": "Find homes within the pre-qualified range",
+          "actions": ["Filter by price and location", "Check safety and flood risk", "Message agents on WhatsApp"],
+          "touchpoints": ["PropertyGuru.com.my and iProperty.com.my (PropertyGuru Group)", "WhatsApp", "Facebook groups"],
+          "thoughts": ["Which areas are safe and well connected?"],
+          "emotion": 4,
+          "painPoints": ["Hard to compare risk factors such as flooding"],
+          "opportunities": ["Climate and safety layers on listings (78% of surveyed Malaysians consider climate risk)"],
+          "propertyguruRole": "Core search, content and agent contact."
+        },
+        {
+          "name": "View and book",
+          "goal": "Choose a unit and reserve it",
+          "actions": ["View the unit or show unit", "Pay a booking fee", "Agree the sale price"],
+          "touchpoints": ["Developer or agent", "Show unit"],
+          "thoughts": ["Will the bank still say yes?"],
+          "emotion": 4,
+          "painPoints": ["Booking before the loan is approved"],
+          "opportunities": ["Warn buyers to confirm loan readiness before paying a booking fee"],
+          "propertyguruRole": "Content and agent tools."
+        },
+        {
+          "name": "Apply for the loan",
+          "goal": "Submit complete documents",
+          "actions": ["Submit forms and documents", "Wait for valuation", "Respond to bank questions"],
+          "touchpoints": ["Bank", "Developer panel lawyers"],
+          "thoughts": ["It is taking a long time"],
+          "emotion": 2,
+          "painPoints": ["Missing paperwork delays approval", "Valuation can come in below price"],
+          "opportunities": ["Status tracker that explains each step"],
+          "propertyguruRole": "Guidance only."
+        },
+        {
+          "name": "Approval or rejection",
+          "goal": "Get the loan approved",
+          "actions": ["Receive the decision", "Appeal or look for guarantor support if rejected", "Consider government guarantees"],
+          "touchpoints": ["Bank", "Developer", "Government schemes"],
+          "thoughts": ["Developers report 31-45% rejection in the RM500,001-RM700,000 band. Will we be one of them?"],
+          "emotion": 1,
+          "painPoints": ["Rejection rates are high in the middle-price bands", "Self-employed buyers are most at risk"],
+          "opportunities": ["Explain typical reasons and next steps, and point to guarantee schemes such as SJKP"],
+          "propertyguruRole": "Education and referral."
+        },
+        {
+          "name": "Sign, stamp and complete",
+          "goal": "Complete the purchase legally",
+          "actions": ["Sign the sale and purchase agreement", "Use first-home stamp duty exemptions where eligible", "Pay legal fees"],
+          "touchpoints": ["Lawyer", "Developer", "Inland Revenue Board"],
+          "thoughts": ["Are we eligible for the exemption?"],
+          "emotion": 3,
+          "painPoints": ["Eligibility rules change by budget"],
+          "opportunities": ["Eligibility checker with dated sources"],
+          "propertyguruRole": "Explainers."
+        },
+        {
+          "name": "Vacant possession and move in",
+          "goal": "Receive the keys and settle in",
+          "actions": ["Inspect the unit", "Report defects", "Move in"],
+          "touchpoints": ["Developer", "Contractors"],
+          "thoughts": ["Our own home at last"],
+          "emotion": 5,
+          "painPoints": ["Defects and delays"],
+          "opportunities": ["Handover checklist"],
+          "propertyguruRole": "Optional content."
+        }
+      ],
+      "evidence": [
+        {"claim": "The H1 2026 PropertyGuru and iProperty Consumer Sentiment Study found 56% of respondents intend to buy a home within two years.", "source": {"title": "56% of Malaysians Plan to Buy Homes Within Two Years, Property Survey Shows", "publisher": "Met Property", "url": "https://www.metproperty.com/news/malaysians-plan-buy-homes-propertyguru-consumer-sentiment-2026", "date": "2026-04-06"}},
+        {"claim": "86% of Malaysians consider sustainable features important, 78% consider climate risk and 36% prioritise safety when choosing a home.", "source": {"title": "PropertyGuru: Sustainability, Climate Risk, and Liveability Now Shape How Malaysians Think About Home", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-sustainability-climate-risk-and-liveability-now-shape-how-malaysians-think-about-home/", "date": "2026-09-08"}},
+        {"claim": "Developers reported 31%-45% loan rejection for homes priced RM500,001-RM700,000; 72% of developers faced financing issues in 2H 2025.", "source": {"title": "Financing hurdles bite hard as Malaysians face rising loan rejections, slowing property sales, Rehda warns", "publisher": "Malay Mail", "url": "https://www.malaymail.com/news/malaysia/2026/03/13/financing-hurdles-bite-hard-as-malaysians-face-rising-loan-rejections-slowing-property-sales-rehda-warns/212485", "date": "2026-03-13"}},
+        {"claim": "Malaysia's median household income was RM7,017 in 2024.", "source": {"title": "Household Income Survey Report 2024 (Statistics Release #218)", "publisher": "Department of Statistics Malaysia (DOSM)", "url": "https://www.dosm.gov.my/uploads/release-content/file_20260312153156.pdf", "date": "2025-10-08"}},
+        {"claim": "Budget 2027 proposes first-time-buyer stamp duty exemptions for homes up to RM500,000 and RM20 billion in housing-loan guarantees through SJKP.", "source": {"title": "2027 Budget: Housing funds, stamp duty exemptions announced", "publisher": "New Straits Times", "url": "https://www.nst.com.my/news/nation/2026/10/1551555/2027-budget-housing-funds-stamp-duty-exemptions-announced", "date": "2026-10-09"}}
+      ]
+    },
+    {
+      "id": "th-foreign-buyer",
+      "title": "Thailand foreign buyer of a condominium",
+      "personaId": "th-foreign-retiree-buyer",
+      "scenario": "Graham and Susan (illustrative composite) want to buy a freehold condo in Thailand. They learn the rules, check the building's foreign quota, move money in from abroad, and register the transfer at the Land Office. Emotion scores are the author's illustrative judgement. This is general information, not legal advice.",
+      "stages": [
+        {
+          "name": "Inspiration and research",
+          "goal": "Find places and price ranges",
+          "actions": ["Browse DDproperty and agency sites", "Read expat forums", "Visit on holiday"],
+          "touchpoints": ["DDproperty and thinkofliving (PropertyGuru Group)", "Facebook groups", "Travel"],
+          "thoughts": ["Phuket or Chiang Mai?"],
+          "emotion": 4,
+          "painPoints": ["Conflicting advice online"],
+          "opportunities": ["Country page for foreign buyers that cites law firm and official sources"],
+          "propertyguruRole": "Listings and area content."
+        },
+        {
+          "name": "Learn the rules",
+          "goal": "Know what foreigners can own",
+          "actions": ["Read about the 49% condominium quota", "Learn that land is generally not open to foreign ownership", "Understand the 30-year lease limit"],
+          "touchpoints": ["Law firm guides", "Lawyer"],
+          "thoughts": ["Proposals to relax the rules have not become law"],
+          "emotion": 3,
+          "painPoints": ["News about proposed changes confuses buyers"],
+          "opportunities": ["Rules explainer with 'in force' versus 'proposed' labels and dates"],
+          "propertyguruRole": "Education and links."
+        },
+        {
+          "name": "Shortlist buildings and check quota",
+          "goal": "Choose a building where foreign quota remains",
+          "actions": ["Ask for a written quota confirmation", "Check developer reputation", "Compare units"],
+          "touchpoints": ["Agent", "Developer or juristic person", "Lawyer"],
+          "thoughts": ["Is the quota still open?"],
+          "emotion": 3,
+          "painPoints": ["Quota status is rarely shown on listings"],
+          "opportunities": ["Quota-status field that links to the building's written confirmation"],
+          "propertyguruRole": "Listings and agent contact."
+        },
+        {
+          "name": "Reserve and contract",
+          "goal": "Agree terms and secure the unit",
+          "actions": ["Pay a reservation deposit", "Review the sale contract with a Thai lawyer", "Agree the transfer date"],
+          "touchpoints": ["Developer or seller", "Lawyer"],
+          "thoughts": ["What if the quota is full?"],
+          "emotion": 3,
+          "painPoints": ["Deposits at risk if the quota fails"],
+          "opportunities": ["Warn buyers to verify quota before paying"],
+          "propertyguruRole": "Guidance."
+        },
+        {
+          "name": "Bring the money in",
+          "goal": "Meet the foreign-currency proof requirement",
+          "actions": ["Transfer funds from abroad in foreign currency", "Get the bank's Foreign Exchange Transaction form", "Keep the original for the Land Office"],
+          "touchpoints": ["Home bank", "Thai bank"],
+          "thoughts": ["A wrong transfer reference could delay everything"],
+          "emotion": 2,
+          "painPoints": ["Mistakes in the transfer reference cause delays"],
+          "opportunities": ["Step-by-step guide to the transfer"],
+          "propertyguruRole": "Education."
+        },
+        {
+          "name": "Transfer day at the Land Office",
+          "goal": "Register the unit in the buyer's name",
+          "actions": ["Present passport, the quota confirmation and the bank form", "Pay transfer fees and taxes", "Sign registration"],
+          "touchpoints": ["Land Office", "Lawyer"],
+          "thoughts": ["Almost there"],
+          "emotion": 3,
+          "painPoints": ["Paperwork and translation"],
+          "opportunities": ["Document checklist"],
+          "propertyguruRole": "Content only."
+        },
+        {
+          "name": "Live, rent or hold",
+          "goal": "Enjoy or monetise the unit",
+          "actions": ["Furnish and manage the unit", "Rent it out", "Plan visas separately (Check official immigration sources)"],
+          "touchpoints": ["Property manager", "Tenants", "Agent"],
+          "thoughts": ["Who will manage the unit when we are away?"],
+          "emotion": 4,
+          "painPoints": ["Rules on foreign ownership and visas are separate"],
+          "opportunities": ["Property management and rental listings"],
+          "propertyguruRole": "Rental listings and content."
+        }
+      ],
+      "evidence": [
+        {"claim": "Foreigners may together own no more than 49% of a condominium's floor area; proposals to raise it to 75% and allow 99-year leases have not been enacted; the 30-year lease ceiling remains.", "source": {"title": "Thailand Condo Foreign Ownership Quota: 49% Rule 2026", "publisher": "ThaiLawOnline", "url": "https://www.thailawonline.com/thailand-condo-foreign-ownership-quota/", "date": "2026-09-27"}},
+        {"claim": "Most individual foreign buyers qualify by bringing the purchase price in from abroad in foreign currency and presenting the bank's Foreign Exchange Transaction form; without it the Land Office will not register under the foreign quota.", "source": {"title": "Thailand Condo Foreign Ownership Quota: 49% Rule 2026", "publisher": "ThaiLawOnline", "url": "https://www.thailawonline.com/thailand-condo-foreign-ownership-quota/", "date": "2026-09-27"}},
+        {"claim": "Condominiums are the one type of Thai property open to direct foreign ownership; land generally is not.", "source": {"title": "Buying a condo in Thailand: the 49% foreign-quota rule explained", "publisher": "Khonsu Legal", "url": "https://khonsulegal.com/insights/thai-condo-foreign-quota/", "date": "2026-10-20"}},
+        {"claim": "Thailand has no mandatory licensing law for real estate agents.", "source": {"title": "Real Estate Agent Law in Thailand: 2026 Guide", "publisher": "TPN - The Property Network Thailand", "url": "https://thaipropertiesnetwork.com/en/law/agents", "date": "2026-11-01"}}
+      ]
+    },
+    {
+      "id": "vn-offplan-buyer",
+      "title": "Vietnam off-plan buyer and investor",
+      "personaId": "vn-offplan-investor",
+      "scenario": "Anh Tuấn (illustrative composite) hears about a new apartment project on Zalo, checks its legal eligibility, pays a deposit and instalments, and waits for handover while hoping infrastructure arrives on time. Emotion scores are the author's illustrative judgement. Legal rules are summarised from law-firm commentary on the 2023 Law on Real Estate Business, not from the statute text.",
+      "stages": [
+        {
+          "name": "Hear about a project",
+          "goal": "Find promising projects",
+          "actions": ["Follow broker posts on Zalo and Facebook", "Attend a launch event", "Browse Batdongsan.com.vn listings"],
+          "touchpoints": ["Zalo", "Facebook", "Batdongsan.com.vn (PropertyGuru Group)", "Brokers"],
+          "thoughts": ["Metro is coming. Is it priced in?"],
+          "emotion": 4,
+          "painPoints": ["Hype and unverified claims"],
+          "opportunities": ["Verified project profiles"],
+          "propertyguruRole": "Listings and project pages."
+        },
+        {
+          "name": "Check eligibility",
+          "goal": "Confirm the project may lawfully be sold",
+          "actions": ["Ask for land-use rights and construction permit proof", "Ask for the authority's written confirmation", "Ask for the bank guarantee letter"],
+          "touchpoints": ["Developer", "Broker", "Lawyer"],
+          "thoughts": ["Will they show me the guarantee letter?"],
+          "emotion": 2,
+          "painPoints": ["Many buyers do not know what to ask for"],
+          "opportunities": ["Checklist panel with the four items off-plan sales need"],
+          "propertyguruRole": "Education and verification signals."
+        },
+        {
+          "name": "Reserve with a deposit",
+          "goal": "Secure a unit without breaking rules",
+          "actions": ["Pay a deposit only if the project qualifies (capped at 5%)", "Avoid informal 'reservation' payments", "Keep receipts"],
+          "touchpoints": ["Developer sales gallery", "Bank"],
+          "thoughts": ["Is this payment lawful?"],
+          "emotion": 3,
+          "painPoints": ["Pre-qualification payments are common"],
+          "opportunities": ["Warn users about payments before eligibility"],
+          "propertyguruRole": "Education."
+        },
+        {
+          "name": "Sign the contract and schedule",
+          "goal": "Agree payments and handover terms",
+          "actions": ["Read the contract with a lawyer", "Check that pre-handover payments stay within the 70% cap", "Confirm handover date and penalties"],
+          "touchpoints": ["Developer", "Lawyer"],
+          "thoughts": ["What if handover is late?"],
+          "emotion": 3,
+          "painPoints": ["Long contracts in legal language"],
+          "opportunities": ["Contract red-flag guide"],
+          "propertyguruRole": "Education."
+        },
+        {
+          "name": "Pay instalments and arrange a loan",
+          "goal": "Fund the purchase",
+          "actions": ["Pay progress instalments", "Arrange a loan (rates of 8-12% against a 5-7% comfort range)", "Watch cash flow"],
+          "touchpoints": ["Bank", "Developer"],
+          "thoughts": ["Above 9% interest I stop"],
+          "emotion": 2,
+          "painPoints": ["High rates and uncertain policy"],
+          "opportunities": ["Interest-rate scenario calculator"],
+          "propertyguruRole": "Calculators."
+        },
+        {
+          "name": "Wait through construction",
+          "goal": "Monitor progress and market",
+          "actions": ["Visit the site", "Follow infrastructure news", "Track resale prices"],
+          "touchpoints": ["Site visits", "News", "Zalo groups"],
+          "thoughts": ["Is the metro on schedule?"],
+          "emotion": 2,
+          "painPoints": ["Infrastructure delays and credit tightening, as in 2022-2023"],
+          "opportunities": ["Progress trackers and independent updates"],
+          "propertyguruRole": "Data and news."
+        },
+        {
+          "name": "Handover and ownership certificate",
+          "goal": "Take possession and receive title",
+          "actions": ["Inspect the unit", "Complete payments", "Obtain the ownership certificate"],
+          "touchpoints": ["Developer", "Authorities"],
+          "thoughts": ["No more than 95% is collected until I receive the certificate"],
+          "emotion": 3,
+          "painPoints": ["Delays in certificates"],
+          "opportunities": ["Handover checklist"],
+          "propertyguruRole": "Content."
+        },
+        {
+          "name": "Rent or resell",
+          "goal": "Realise the investment",
+          "actions": ["List for rent or sale", "Compare yields", "Decide on hold period (Hanoi investors lean shorter; HCMC longer)"],
+          "touchpoints": ["Batdongsan.com.vn", "Brokers", "Zalo"],
+          "thoughts": ["Sell now or hold for the metro?"],
+          "emotion": 3,
+          "painPoints": ["Sellers get low-ball offers; liquidity differs by city"],
+          "opportunities": ["Price and liquidity data by area"],
+          "propertyguruRole": "Listings and market data."
+        }
+      ],
+      "evidence": [
+        {"claim": "Under the 2023 Real Estate Business Law (effective 1 Aug 2024), off-plan housing may be marketed only with land-use rights, a construction permit where required, written authority confirmation and bank approval to guarantee obligations; deposits are capped at 5% and pre-handover payments at 70%.", "source": {"title": "Buying off-plan housing: sale conditions and bank guarantees", "publisher": "FLAT Law Firm (Vietnam)", "url": "https://flaw.vn/en/buying-off-plan-housing-sale-conditions-bank-guarantee/", "date": "2026-10-15"}},
+        {"claim": "Home-loan rates were 8-12% a year while consumers viewed 5-7% as suitable; Hanoi investors lean to short and medium holds, Ho Chi Minh City to longer holds.", "source": {"title": "Người mua bất động sản chuyển từ kỳ vọng tăng giá sang ưu tiên giá trị thực", "publisher": "Nhân Dân (reporting Batdongsan.com.vn Q2/2026 survey)", "url": "https://nhandan.vn/nguoi-mua-bat-dong-san-chuyen-tu-ky-vong-tang-gia-sang-uu-tien-gia-tri-thuc-post983119.html", "date": "2026-08-20"}},
+        {"claim": "Q1 2026 primary apartment prices were VND100 million per square metre in Hanoi and VND91 million in Ho Chi Minh City.", "source": {"title": "In Hanoi And Ho Chi Minh City, One Square Meter Costs Nearly A Year’s Salary", "publisher": "Vietcetera (citing Savills Vietnam and Talentnet)", "url": "https://vietcetera.com/en/in-hanoi-and-ho-chi-minh-city-one-square-meter-costs-nearly-a-years-salary", "date": "2026-05-12"}},
+        {"claim": "Article 25 of the 2023 Law on Real Estate Business caps the first off-plan payment at 30% of contract value (deposit included), total pre-handover payments at 70%, and collections at 95% until the buyer receives the ownership certificate (as summarised by a law firm).", "source": {"title": "Payments for Off-Plan Housing: Schedule and Buyer Protection", "publisher": "FLAT Law Firm (Vietnam)", "url": "https://flaw.vn/en/payments-off-plan-housing-schedule-buyer-protection/", "date": "2026-10-21"}},
+        {"claim": "Vietnamese agent spending fell in Q4 2022 and 2023 after State Bank of Vietnam credit controls.", "source": {"title": "Annual Report on Form 20-F for the fiscal year ended 31 December 2023", "publisher": "PropertyGuru Group Ltd (SEC EDGAR)", "url": "https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}}
+      ]
+    },
+    {
+      "id": "sg-landlord-listing-tenant-screening",
+      "title": "Singapore landlord: listing and tenant screening",
+      "personaId": "sg-multi-unit-landlord",
+      "scenario": "Madam Chua (illustrative composite) has a unit becoming vacant. She lists it, handles enquiries, screens tenants fairly, signs the tenancy and manages renewals. For HDB flats extra eligibility rules apply. Emotion scores are the author's illustrative judgement.",
+      "stages": [
+        {
+          "name": "Decide and check eligibility",
+          "goal": "Confirm she may rent out the unit",
+          "actions": ["For an HDB flat: confirm Singapore Citizen ownership, the 5-year minimum occupation period and flat type", "For private property: confirm mortgage and condominium rules", "Decide on an agent"],
+          "touchpoints": ["HDB", "Management corporation", "Bank"],
+          "thoughts": ["Am I allowed to rent this whole flat?"],
+          "emotion": 3,
+          "painPoints": ["Rules differ for HDB and private property"],
+          "opportunities": ["Eligibility check before listing"],
+          "propertyguruRole": "Landlord guidance that links to HDB and CEA."
+        },
+        {
+          "name": "Prepare and price",
+          "goal": "Make the unit ready and set rent",
+          "actions": ["Clean, repair and photograph", "Check rent benchmarks", "Decide furnishing"],
+          "touchpoints": ["Contractors", "PropertyGuru rent data"],
+          "thoughts": ["How much will the market bear?"],
+          "emotion": 3,
+          "painPoints": ["Stale rent estimates"],
+          "opportunities": ["Rent benchmark by building"],
+          "propertyguruRole": "Rent data."
+        },
+        {
+          "name": "List the unit",
+          "goal": "Reach good tenants",
+          "actions": ["Choose DIY or an agent", "Use CEA's prescribed agreement if using an agent", "Publish the listing"],
+          "touchpoints": ["PropertyGuru", "Agent"],
+          "thoughts": ["Do I tag the listing 'Everyone Welcome'?"],
+          "emotion": 3,
+          "painPoints": ["Commission and exclusivity choices"],
+          "opportunities": ["Landlord dashboard and fair-listing guidance"],
+          "propertyguruRole": "Listing platform and the Everyone Welcome tag."
+        },
+        {
+          "name": "Handle enquiries",
+          "goal": "Respond quickly and politely",
+          "actions": ["Reply to messages", "Offer viewing slots", "Ignore spam"],
+          "touchpoints": ["PropertyGuru enquiries", "WhatsApp"],
+          "thoughts": ["Too many time-wasters"],
+          "emotion": 2,
+          "painPoints": ["No-shows and low-quality enquiries"],
+          "opportunities": ["Enquiry quality filters"],
+          "propertyguruRole": "Enquiry tools."
+        },
+        {
+          "name": "Screen tenants fairly",
+          "goal": "Choose a reliable tenant without discrimination",
+          "actions": ["Ask about employment and tenancy length", "Check passes and eligibility (HDB rentals have a non-citizen quota)", "Keep decisions based on reliability, not race or gender"],
+          "touchpoints": ["Viewings", "Agent", "HDB quota checker"],
+          "thoughts": ["How do I check without being unfair?"],
+          "emotion": 2,
+          "painPoints": ["Rental discrimination is a documented concern", "Agents must also do customer due diligence"],
+          "opportunities": ["Fair-screening guide and a checklist aligned with CEA and HDB"],
+          "propertyguruRole": "Guidance and policy enforcement against discriminatory wording."
+        },
+        {
+          "name": "Viewing and offer",
+          "goal": "Agree rent and terms",
+          "actions": ["Show the unit", "Receive offers", "Agree rent and lease length"],
+          "touchpoints": ["Viewing", "Agent", "WhatsApp"],
+          "thoughts": ["Do I take the first good offer?"],
+          "emotion": 3,
+          "painPoints": ["Competing offers"],
+          "opportunities": ["Offer comparison sheet"],
+          "propertyguruRole": "Limited."
+        },
+        {
+          "name": "Sign the tenancy and stamp it",
+          "goal": "Create a clear, stamped lease",
+          "actions": ["Use a tenancy agreement template", "Agree who pays stamp duty (0.4% of total rent for leases up to four years)", "For HDB flats, get HDB approval"],
+          "touchpoints": ["CEA templates", "IRAS e-stamping", "HDB"],
+          "thoughts": ["Who pays the stamp duty?"],
+          "emotion": 3,
+          "painPoints": ["Deadlines and approvals"],
+          "opportunities": ["Reminder and links to templates"],
+          "propertyguruRole": "Guidance."
+        },
+        {
+          "name": "Manage and renew",
+          "goal": "Keep the tenancy smooth and decide on renewal",
+          "actions": ["Handle repairs", "Review rent at renewal", "Relist if needed"],
+          "touchpoints": ["Tenant", "Contractors", "PropertyGuru"],
+          "thoughts": ["Renew at the same rent or raise it?"],
+          "emotion": 3,
+          "painPoints": ["Repair costs and vacancy"],
+          "opportunities": ["Portfolio view with lease-expiry reminders"],
+          "propertyguruRole": "Relisting and data."
+        }
+      ],
+      "evidence": [
+        {"claim": "Only Singapore Citizen owners can rent out a whole HDB flat after the 5-year minimum occupation period; Prime and Plus flats cannot be rented out whole; non-citizen tenants count toward an 8% neighbourhood and 11% block quota (Malaysians excluded).", "source": {"title": "Eligibility for Renting Out a Flat", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/managing-my-home/home-ownership/renting-out-a-flat-or-bedrooms/renting-out-a-flat/eligibility", "date": "2026-11-03 (accessed)"}},
+        {"claim": "HDB approved 39,408 rent-out applications in 2025 and 58,775 flats were rented out at end-2025.", "source": {"title": "4th Quarter 2025 Public Housing Data and Upcoming Flat Supply", "publisher": "Housing & Development Board (HDB)", "url": "https://www.hdb.gov.sg/hdb-pulse/news/2026/20260123-4th-Quarter-2025-Public-Housing-Data-and-Upcoming-Flat-Supply", "date": "2026-01-22"}},
+        {"claim": "Stamp duty on a lease of four years or less is 0.4% of total rent.", "source": {"title": "Renting a Property (stamp duty on leases)", "publisher": "Inland Revenue Authority of Singapore (IRAS)", "url": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/renting-a-property", "date": "2026-11-03 (accessed)"}},
+        {"claim": "CEA publishes prescribed estate agency agreements and rental checklists; agents must carry out customer due diligence.", "source": {"title": "Renting or renting out", "publisher": "Council for Estate Agencies (CEA)", "url": "https://www.cea.gov.sg/consumers/engaging-a-property-agent/renting-or-renting-out/", "date": "2025-11-04"}},
+        {"claim": "PropertyGuru launched an 'Everyone Welcome' tag in December 2024; about 10,000 of 40,000 Singapore rental listings carried it by May 2025; a 2019 YouGov survey found one in four Singaporeans had faced racial discrimination when looking to rent (as cited by PropertyGuru).", "source": {"title": "1 in 4 rental listings on PropertyGuru welcomes all regardless of race and gender", "publisher": "The Straits Times", "url": "https://www.straitstimes.com/life/1-in-4-rental-listings-on-propertyguru-welcome-to-all-regardless-of-race-and-gender", "date": "2025-05-23"}}
+      ]
+    }
+  ]
+}

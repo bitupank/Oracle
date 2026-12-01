@@ -1,0 +1,1302 @@
+{
+  "asOf": "2026-11",
+  "competitors": [
+    {
+      "id": "pg-th",
+      "name": "PropertyGuru Thailand (DDproperty, thinkofliving, Prakard) - reference entry",
+      "type": "portal",
+      "countries": ["TH"],
+      "owner": "PropertyGuru Group (EQT Private Capital Asia since 2024-12-13). Per the FY2023 20-F a Thai individual partner held about 51.22% of the Thai holding company DDProperty Media (preference shares) and PropertyGuru about 48.73%",
+      "founded": null,
+      "hq": "Thailand",
+      "model": "Agent subscriptions and depth products plus developer advertising. In 2023 the Other Asia segment (Thailand and Indonesia) earned S$9.0m of S$13.2m from developers and S$4.2m from agents",
+      "audience": "Thai-speaking property seekers plus expatriates (English option since mid-2012)",
+      "trafficEstimate": {
+        "value": 878810,
+        "unit": "visits per month",
+        "period": "2026-10",
+        "method": "Semrush Traffic Analytics public ranking page for ddproperty.com (third-party estimate; shown down 38.0% on a year earlier and down 16.9% on September). The September figure of 534,350 quoted on 3 Nov 2026 is not comparable, because Semrush appears to have re-based its estimates",
+        "source": {"title": "Most Visited Real Estate Websites in Thailand, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/th/real-estate", "date": "2026-11-24"}
+      },
+      "strengths": [
+        "PropertyGuru's own SimilarWeb-based metric: 54% engagement market share, 1.9 times the closest peer, Jul-Dec 2023",
+        "Organic traffic was 78% of Thai traffic in Jul-Dec 2023",
+        "Group tools: data, mortgage marketplace and developer marketing"
+      ],
+      "weaknesses": [
+        "Thailand revenue was only S$10.7m in 2023, 7.1% of group revenue",
+        "Lead over Thai rivals looks narrower on raw visits (about 1.1 to 1.3 times on Semrush, Sep 2026)",
+        "Control of the Thai holding company rests on a Thai partner holding most shares (PropertyGuru's own risk factor)"
+      ],
+      "keyFeatures": [
+        "Thai and English site",
+        "thinkofliving.com condo review site (acquired Aug 2021)",
+        "AgentNet (Thailand) agent product"
+      ],
+      "recentMoves": [
+        {"date": "2021-08", "event": "Took over REA Group's Thai entities thinkofliving.com and Prakard.com (and iProperty Malaysia) in exchange for about 18% of PropertyGuru", "source": {"title": "PropertyGuru completes acquisition of iProperty Malaysia and thinkofliving Thailand", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-completes-acquisition-of-iproperty-malaysia-and-thinkofliving-thailand/", "date": "2021-08-04"}},
+        {"date": "2024-12", "event": "PropertyGuru taken private by EQT Private Capital Asia at US$6.70 a share (about US$1.1bn equity value)", "source": {"title": "EQT Completes Acquisition of PropertyGuru", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/eqt-completes-acquisition-of-propertyguru/", "date": "2024-12-13"}},
+        {"date": "2026-09", "event": "DDproperty Agent Summit 2026; DDproperty calls itself Thailand's number one property marketplace", "source": {"title": "DDproperty Agent Summit 2026", "publisher": "PropertyGuru (DDproperty Agent News)", "url": "https://www.agentofferings.ddproperty.com/agentnews/ddproperty-agent-summit-2026-%E0%B8%81%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B8%A7%E0%B9%88%E0%B8%B2-%E0%B8%AA%E0%B8%B9%E0%B9%88/", "date": "2026-09-28"}}
+      ],
+      "threatToPropertyGuru": "n/a",
+      "threatReason": "Reference entry: PropertyGuru's own Thai business.",
+      "evidenceQuality": "high",
+      "metrics": {
+        "revenue": {"value": 10.7, "unit": "S$ million", "period": "FY2023", "source": {"title": "Form 20-F for fiscal year 2023", "publisher": "PropertyGuru Group Ltd (SEC; Wayback copy)", "url": "https://web.archive.org/web/20240328151338/https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Form 20-F for fiscal year 2023", "publisher": "PropertyGuru Group Ltd (SEC; Wayback copy)", "url": "https://web.archive.org/web/20240328151338/https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"},
+        {"title": "PropertyGuru Reports Fourth Quarter and Full Year 2023 Results", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-reports-fourth-quarter-and-full-year-2023-results/", "date": "2024-03-01"},
+        {"title": "Most Visited Real Estate Websites in Thailand, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/th/real-estate", "date": "2026-11-24"}
+      ]
+    },
+    {
+      "id": "pg-vn",
+      "name": "PropertyGuru Vietnam (Batdongsan.com.vn) - reference entry",
+      "type": "portal",
+      "countries": ["VN"],
+      "owner": "PropertyGuru Group (EQT Private Capital Asia since 2024-12-13). PropertyGuru held 99.9989% of PG Vietnam JSC in March 2024; two local holders owned 0.00055% each to meet Vietnam's advertising-licence rule. 20% stake bought October 2016; full ownership 2018",
+      "founded": "2010",
+      "hq": "Vietnam",
+      "model": "Pay-as-you-go listings plus depth products paid mainly by agents (S$16.4m of S$17.1m revenue in 2023); developers only S$0.8m",
+      "audience": "Vietnamese home buyers, renters, casual and professional agents and developers",
+      "trafficEstimate": {
+        "value": 5540000,
+        "unit": "visits per month",
+        "period": "2026-10",
+        "method": "Semrush Traffic Analytics public ranking page for batdongsan.com.vn (third-party estimate; shown down 4.2% on a year earlier and down 12.3% on September). The September figure of 1,370,000 quoted on 3 Nov 2026 is not comparable, because Semrush appears to have re-based its estimates",
+        "source": {"title": "Most Visited Real Estate Websites in Vietnam, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/vn/real-estate", "date": "2026-11-24"}
+      },
+      "strengths": [
+        "PropertyGuru's own SimilarWeb-based metric: 80% engagement market share, 4.1 times the closest peer, Jul-Dec 2023",
+        "Organic traffic was 87% of Vietnam traffic in Jul-Dec 2023",
+        "Number one on Similarweb's Vietnam real estate ranking, October 2026",
+        "Verified listings (Tin xac thuc) launched in late 2025"
+      ],
+      "weaknesses": [
+        "Revenue fell 28.7% to S$17.1m in 2023 and segment Adjusted EBITDA margin fell from 22.8% to 4.5%",
+        "Pay-as-you-go model follows market activity with no subscription cushion",
+        "Raw-visit lead over Alonhadat is about 2.0 times on Semrush (Sep 2026), below the 4.1 times claim"
+      ],
+      "keyFeatures": [
+        "Tin xac thuc verified listings: land-title or contract photo, geotagged media and price-range check",
+        "Price data from its own listing history"
+      ],
+      "recentMoves": [
+        {"date": "2018-10", "event": "PropertyGuru fully consolidated Batdongsan.com.vn alongside KKR's about S$200m funding round", "source": {"title": "Batdongsan.com.vn gia nhap tap doan cong nghe BDS Property Guru", "publisher": "Tuoi Tre", "url": "https://tuoitre.vn/batdongsancomvn-gia-nhap-tap-doan-cong-nghe-bds-property-guru-20181031171511258.htm", "date": "2018-10-31"}},
+        {"date": "2024-09", "event": "Q2 2024: Vietnam revenue S$5m (+4%), listings 1.5m (+17%), revenue per listing S$3.46 (-10%)", "source": {"title": "PropertyGuru Reports Second Quarter 2024 Results", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-reports-second-quarter-2024-results/", "date": "2024-09-04"}},
+        {"date": "2025-11", "event": "Batdongsan.com.vn rolled out verified listings (Tin xac thuc)", "source": {"title": "Xac thuc tin dang giup tim kiem bat dong san nhanh chong, an tam hon", "publisher": "Tuoi Tre", "url": "https://tuoitre.vn/xac-thuc-tin-dang-giup-tim-kiem-bat-dong-san-nhanh-chong-an-tam-hon-20251110102855737.htm", "date": "2025-11-10"}}
+      ],
+      "threatToPropertyGuru": "n/a",
+      "threatReason": "Reference entry: PropertyGuru's own Vietnam business.",
+      "evidenceQuality": "high",
+      "metrics": {
+        "revenue": {"value": 17.1, "unit": "S$ million", "period": "FY2023", "source": {"title": "Form 20-F for fiscal year 2023", "publisher": "PropertyGuru Group Ltd (SEC; Wayback copy)", "url": "https://web.archive.org/web/20240328151338/https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}},
+        "arpa": {"value": 3.38, "unit": "S$ per listing (average revenue per listing; Vietnam is pay-as-you-go, so there is no per-agent ARPA)", "period": "FY2023", "source": {"title": "Form 20-F for fiscal year 2023", "publisher": "PropertyGuru Group Ltd (SEC; Wayback copy)", "url": "https://web.archive.org/web/20240328151338/https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}}
+      },
+      "sources": [
+        {"title": "Form 20-F for fiscal year 2023", "publisher": "PropertyGuru Group Ltd (SEC; Wayback copy)", "url": "https://web.archive.org/web/20240328151338/https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"},
+        {"title": "PropertyGuru Reports Fourth Quarter and Full Year 2023 Results", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-reports-fourth-quarter-and-full-year-2023-results/", "date": "2024-03-01"},
+        {"title": "Top Real Estate Websites Ranking in Vietnam, October 2026", "publisher": "Similarweb", "url": "https://www.similarweb.com/top-websites/vietnam/business-and-consumer-services/real-estate/", "date": "2026-11-01"},
+        {"title": "Nha sang lap 8X cua Batdongsan.com.vn va he sinh thai Dai Viet Group", "publisher": "Bao Phap Luat Viet Nam (Doanh nhan)", "url": "https://doanhnhan.baophapluat.vn/nha-sang-lap-8x-cua-batdongsancomvn-va-he-sinh-thai-dai-viet-group-35782.html", "date": "2020-12-09"}
+      ]
+    },
+    {
+      "id": "pg-iproperty-my",
+      "name": "iProperty.com.my and Brickz.my (PropertyGuru group brands) - reference entry",
+      "type": "portal",
+      "countries": ["MY"],
+      "owner": "PropertyGuru Group since 2021-08-04. Bought from REA Group's Malaysian entities; REA received about 18% of PropertyGuru in exchange. Not a rival: do not confuse with iProperty.com.sg, which 99 Group runs",
+      "founded": null,
+      "hq": "Malaysia",
+      "model": "Agent and developer advertising; Brickz.my is a property transaction data platform. Reported inside PropertyGuru's Malaysia marketplace segment",
+      "audience": "Malaysian property seekers and agents",
+      "trafficEstimate": {"value": null, "unit": "visits per month", "period": "", "method": "", "source": null},
+      "strengths": [
+        "PropertyGuru says iProperty.com.my was Malaysia's second-leading portal by engagement share when acquired (three-month average to 31 Dec 2020)",
+        "Combined with PropertyGuru Malaysia: 92% engagement share, 12.0 times the closest peer (Jul-Dec 2023, PropertyGuru metric)"
+      ],
+      "weaknesses": [
+        "Malaysia revenue is reported only as a combined segment (S$27.7m in 2023), so iProperty's own revenue is not disclosed"
+      ],
+      "keyFeatures": ["Brickz.my transaction data", "iProperty Pro agent product (listed on PropertyGuru's own site)"],
+      "recentMoves": [
+        {"date": "2021-08", "event": "Acquired by PropertyGuru together with Brickz.my, thinkofliving.com and Prakard.com", "source": {"title": "PropertyGuru completes acquisition of iProperty Malaysia and thinkofliving Thailand", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-completes-acquisition-of-iproperty-malaysia-and-thinkofliving-thailand/", "date": "2021-08-04"}}
+      ],
+      "threatToPropertyGuru": "n/a",
+      "threatReason": "PropertyGuru group brand, not a competitor (corrects an earlier assumption that REA still owned iProperty Malaysia).",
+      "evidenceQuality": "high",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "PropertyGuru completes acquisition of iProperty Malaysia and thinkofliving Thailand", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-completes-acquisition-of-iproperty-malaysia-and-thinkofliving-thailand/", "date": "2021-08-04"},
+        {"title": "Form 20-F for fiscal year 2023", "publisher": "PropertyGuru Group Ltd (SEC; Wayback copy)", "url": "https://web.archive.org/web/20240328151338/https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}
+      ]
+    },
+    {
+      "id": "pg-thinkofliving-th",
+      "name": "thinkofliving.com and Prakard.com (PropertyGuru group brands) - reference entry",
+      "type": "portal",
+      "countries": ["TH"],
+      "owner": "PropertyGuru Group since 2021-08-04 (bought from REA Group's Thai entities for equity)",
+      "founded": null,
+      "hq": "Thailand",
+      "model": "thinkofliving.com is a Thai property review site (per PropertyGuru's 20-F). Prakard.com is listed with it as a Thai brand and Prakard IPP Co., Ltd. is a Thai group entity; the 20-F does not describe Prakard's business",
+      "audience": "Thai condo and home shoppers researching projects",
+      "trafficEstimate": {
+        "value": 99600,
+        "unit": "visits per month",
+        "period": "2026-09",
+        "method": "Semrush Traffic Analytics public ranking page for thinkofliving.com (third-party estimate for September 2026, read 3 Nov 2026). The site is not in Semrush's October 2026 top 20 (under about 174,000 visits), and the September figure is not comparable with October figures because Semrush appears to have re-based its estimates",
+        "source": {"title": "Most Visited Real Estate Websites in Thailand, September 2026 (read 2026-11-03)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/th/real-estate", "date": "2026-11-03"}
+      },
+      "strengths": ["Adds project review content to DDproperty's listings", "Same country manager as DDproperty (2026)"],
+      "weaknesses": ["Small audience compared with DDproperty (about one fifth of its Semrush visits)"],
+      "keyFeatures": ["Condo and project reviews"],
+      "recentMoves": [
+        {"date": "2021-08", "event": "Acquired by PropertyGuru from REA Group", "source": {"title": "PropertyGuru completes acquisition of iProperty Malaysia and thinkofliving Thailand", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-completes-acquisition-of-iproperty-malaysia-and-thinkofliving-thailand/", "date": "2021-08-04"}}
+      ],
+      "threatToPropertyGuru": "n/a",
+      "threatReason": "PropertyGuru group brand, not a competitor.",
+      "evidenceQuality": "high",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "PropertyGuru completes acquisition of iProperty Malaysia and thinkofliving Thailand", "publisher": "PropertyGuru Group", "url": "https://www.propertygurugroup.com/newsroom/propertyguru-completes-acquisition-of-iproperty-malaysia-and-thinkofliving-thailand/", "date": "2021-08-04"},
+        {"title": "Form 20-F for fiscal year 2023", "publisher": "PropertyGuru Group Ltd (SEC; Wayback copy)", "url": "https://web.archive.org/web/20240328151338/https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}
+      ]
+    },
+    {
+      "id": "livinginsider-th",
+      "name": "Livinginsider",
+      "type": "portal",
+      "countries": ["TH"],
+      "owner": "Living Insider Co., Ltd. (Thai founders and investor groups; company stated 42%, 39%, 19% and 3% holdings in 2023, which add to 103%)",
+      "founded": "2015",
+      "hq": "Bangkok, Thailand",
+      "model": "Free sign-up and free posting for sellers and agents, paid advertising and agent tools; describes itself as a 'Real Estate Commerce' platform covering sales, rentals, insurance and payments",
+      "audience": "Thai-language buyers, renters and agents",
+      "trafficEstimate": {
+        "value": 464360,
+        "unit": "visits per month",
+        "period": "2026-10",
+        "method": "Semrush Traffic Analytics public ranking page (third-party estimate; shown up 9.1% on a year earlier and down 16.0% on September)",
+        "source": {"title": "Most Visited Real Estate Websites in Thailand, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/th/real-estate", "date": "2026-11-24"}
+      },
+      "strengths": [
+        "Claims to be Thailand's largest property platform with 4 million users a month (company statement, March 2023)",
+        "Reported net profit of THB 50.2m in 2022 (company statement)",
+        "Free posting builds listing volume; Similarweb ranks it third in Thailand (October 2026)"
+      ],
+      "weaknesses": [
+        "Figures are self-reported and unaudited in public sources",
+        "Thai-language focus limits reach among foreign buyers",
+        "A registry-mirror excerpt suggests net margin fell to 4.8% in 2025; unverified"
+      ],
+      "keyFeatures": ["Free posting", "Agent Finder", "AgentClub"],
+      "recentMoves": [
+        {"date": "2023-03", "event": "Company press release: 4 million monthly users; net profit THB 2.8m (2020), THB 7m (2021), THB 50.2m (2022)", "source": {"title": "'Living Insider' company profile press release", "publisher": "ThaiPR.NET", "url": "https://www.thaipr.net/business/3309490", "date": "2023-03-02"}}
+      ],
+      "threatToPropertyGuru": "high",
+      "threatReason": "Closest Thai-language rival by audience; free listings undercut paid portals; claims profitability and the top spot.",
+      "evidenceQuality": "medium",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "'Living Insider' company profile press release", "publisher": "ThaiPR.NET", "url": "https://www.thaipr.net/business/3309490", "date": "2023-03-02"},
+        {"title": "Living Insider Company Limited (registry profile)", "publisher": "ConnectBizs (DBD data)", "url": "https://connectbizs.com/company/biz/0105558184786", "date": "2026-08-03"},
+        {"title": "Livinginsider homepage (read 2026-11-03)", "publisher": "Livinginsider", "url": "https://www.livinginsider.com/", "date": "2026-11-03"},
+        {"title": "Top Real Estate Websites Ranking in Thailand, October 2026", "publisher": "Similarweb", "url": "https://www.similarweb.com/top-websites/thailand/business-and-consumer-services/real-estate/", "date": "2026-11-01"}
+      ]
+    },
+    {
+      "id": "propertyhub-th",
+      "name": "PropertyHub",
+      "type": "portal",
+      "countries": ["TH"],
+      "owner": "Zimple Internet Co., Ltd.",
+      "founded": null,
+      "hq": "Bangkok (Bang Khen), Thailand",
+      "model": "Free posting for sales and rentals of condos, houses and land; mobile app relaunched February 2025",
+      "audience": "Thai buyers, renters and agents",
+      "trafficEstimate": {
+        "value": 657250,
+        "unit": "visits per month",
+        "period": "2026-10",
+        "method": "Semrush Traffic Analytics public ranking page (third-party estimate; shown up 22.4% on a year earlier and down 23.3% on September)",
+        "source": {"title": "Most Visited Real Estate Websites in Thailand, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/th/real-estate", "date": "2026-11-24"}
+      },
+      "strengths": [
+        "Company-stated 2024 figures: more than 5.5 million users, 59.5 million page views, over 230,000 listings",
+        "Poster identity checks and LINE alerts",
+        "Visits up about 22% on a year earlier on Semrush's October 2026 page"
+      ],
+      "weaknesses": ["Figures are company-stated", "No public revenue or ownership detail beyond the operating company"],
+      "keyFeatures": ["Mobile app (Feb 2025)", "Listing poster ID verification", "LINE notifications for saved areas"],
+      "recentMoves": [
+        {"date": "2025-02", "event": "Launched a new PropertyHub app for iOS and Android", "source": {"title": "Propertyhub launches new app", "publisher": "TheReporterAsia", "url": "https://thereporter.asia/2025/02/propertyhub/", "date": "2025-02-06"}}
+      ],
+      "threatToPropertyGuru": "medium",
+      "threatReason": "Third by visits on Semrush and closest to DDproperty's own audience; free listings and an app push; the managing director shares a name with a DDproperty co-founder (unconfirmed).",
+      "evidenceQuality": "medium",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "PropertyHub.in.th website footer (read 2026-11-03)", "publisher": "Zimple Internet Co., Ltd.", "url": "https://propertyhub.in.th/", "date": "2026-11-03"},
+        {"title": "Propertyhub launches new app", "publisher": "TheReporterAsia", "url": "https://thereporter.asia/2025/02/propertyhub/", "date": "2025-02-06"},
+        {"title": "Most Visited Real Estate Websites in Thailand, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/th/real-estate", "date": "2026-11-24"}
+      ]
+    },
+    {
+      "id": "renthub-th",
+      "name": "Renthub",
+      "type": "portal",
+      "countries": ["TH"],
+      "owner": "Zimple Media Co., Ltd. (same Bangkok address as PropertyHub's operator)",
+      "founded": "2012",
+      "hq": "Bangkok (Bang Khen), Thailand",
+      "model": "Apartment, dormitory and room rental listings; LINE contact (@renthub)",
+      "audience": "Thai renters of apartments and rooms",
+      "trafficEstimate": {
+        "value": 660340,
+        "unit": "visits per month",
+        "period": "2026-10",
+        "method": "Semrush Traffic Analytics public ranking page (third-party estimate; shown up 8.5% on a year earlier and down 39.7% on September). Similarweb ranks it second in Thailand real estate",
+        "source": {"title": "Most Visited Real Estate Websites in Thailand, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/th/real-estate", "date": "2026-11-24"}
+      },
+      "strengths": ["Large rental audience: second on Similarweb, fourth on Semrush", "Over a decade of operation (copyright 2012 to 2026)"],
+      "weaknesses": ["Rental niche; DDproperty is condo and sale led"],
+      "keyFeatures": ["Rental search", "LINE support channel"],
+      "recentMoves": [
+        {"date": "2026-09", "event": "Moved up to second place on Similarweb's Thailand real estate ranking (rank change +1)", "source": {"title": "Top Real Estate Websites Ranking in Thailand, September 2026", "publisher": "Similarweb", "url": "https://www.similarweb.com/top-websites/thailand/business-and-consumer-services/real-estate/", "date": "2026-10-01"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Different segment (affordable rentals), though its audience overlaps rental seekers on DDproperty.",
+      "evidenceQuality": "medium",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Renthub.in.th website footer (read 2026-11-03)", "publisher": "Zimple Media Co., Ltd.", "url": "https://www.renthub.in.th/", "date": "2026-11-03"},
+        {"title": "Top Real Estate Websites Ranking in Thailand, October 2026", "publisher": "Similarweb", "url": "https://www.similarweb.com/top-websites/thailand/business-and-consumer-services/real-estate/", "date": "2026-11-01"}
+      ]
+    },
+    {
+      "id": "fazwaz-th",
+      "name": "FazWaz",
+      "type": "agency-portal",
+      "countries": ["TH"],
+      "owner": "Lifull Connect group: Dot Property bought FazWaz Thailand Co. in February 2023; control of Lifull Connect passed to Connect Next (led by a FazWaz co-founder) in January 2025, with Lifull keeping 55% as non-voting preferred shares",
+      "founded": "2015",
+      "hq": "Singapore (FazWaz Pte. Ltd.); Bangkok (FazWaz Thailand Co., set up March 2018)",
+      "model": "English-language property portal plus brokerage aimed at foreign buyers",
+      "audience": "Foreign buyers and expatriates in Thailand",
+      "trafficEstimate": {
+        "value": 269630,
+        "unit": "visits per month",
+        "period": "2026-10",
+        "method": "Semrush Traffic Analytics public ranking page (third-party estimate; shown up 52.7% on a year earlier and down 17.5% on September)",
+        "source": {"title": "Most Visited Real Estate Websites in Thailand, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/th/real-estate", "date": "2026-11-24"}
+      },
+      "strengths": ["Visits up about 53% on a year earlier on Semrush's October 2026 page, the largest rise among the Thai portals listed", "Brokerage revenue on top of portal income", "Serves a segment where foreigners took 16.7% of condo units and 28.6% of value in Q1 2024"],
+      "weaknesses": ["Narrow English-language audience", "Shared ownership with Hipflat and Dot Property means overlapping brands"],
+      "keyFeatures": ["English listings", "In-house brokerage"],
+      "recentMoves": [
+        {"date": "2023-02", "event": "Dot Property agreed to buy FazWaz Thailand Co. Ltd.", "source": {"title": "Notice of the Acquisition of Shares from a Consolidated Subsidiary (Sub-Subsidiary) in Thailand", "publisher": "LIFULL Co., Ltd.", "url": "https://lifull.com/doc/2023/02/en_release_20230213_FazWaz.pdf", "date": "2023-02-13"}},
+        {"date": "2025-01", "event": "Lifull moved Lifull Connect into Connect Next, led by a FazWaz co-founder", "source": {"title": "(Update) Notice Regarding the Transfer of a Specified Subsidiary", "publisher": "LIFULL Co., Ltd.", "url": "https://lifull.com/doc/2025/01/kaigai_keikaEN.pdf", "date": "2025-01-17"}}
+      ],
+      "threatToPropertyGuru": "medium",
+      "threatReason": "Fastest-growing portal rival and the leader for foreign buyers, a segment that matters for Thai condos.",
+      "evidenceQuality": "high",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Notice of the Acquisition of Shares from a Consolidated Subsidiary (Sub-Subsidiary) in Thailand", "publisher": "LIFULL Co., Ltd.", "url": "https://lifull.com/doc/2023/02/en_release_20230213_FazWaz.pdf", "date": "2023-02-13"},
+        {"title": "(Update) Notice Regarding the Transfer of a Specified Subsidiary", "publisher": "LIFULL Co., Ltd.", "url": "https://lifull.com/doc/2025/01/kaigai_keikaEN.pdf", "date": "2025-01-17"},
+        {"title": "Foreign buyers drive Q1 condo sales", "publisher": "Bangkok Post", "url": "https://www.bangkokpost.com/property/2800488/foreign-buyers-drive-q1-condo-sales", "date": "2024-05-28"}
+      ]
+    },
+    {
+      "id": "hipflat-th",
+      "name": "Hipflat",
+      "type": "portal",
+      "countries": ["TH"],
+      "owner": "Lifull Connect group (bought by Dot Property in October 2020)",
+      "founded": "2013",
+      "hq": "Thailand",
+      "model": "Search-first property portal in several languages for sales and rentals",
+      "audience": "Foreign and Thai buyers and renters",
+      "trafficEstimate": {
+        "value": null,
+        "unit": "visits per month",
+        "period": "2026-10",
+        "method": "Not in the visible Semrush Thailand top 20 for October 2026 (the 20th site had about 174,000 visits). The September figure quoted earlier (121,660) is not comparable, because Semrush appears to have re-based its estimates",
+        "source": {"title": "Most Visited Real Estate Websites in Thailand, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/th/real-estate", "date": "2026-11-24"}
+      },
+      "strengths": ["Established English-language listing base (200,000 listings claimed in 2020)"],
+      "weaknesses": ["Not in Semrush's October 2026 top 20", "Founding team left after the 2020 sale"],
+      "keyFeatures": ["Multi-language site (English, Thai, Japanese, Russian per 2020 report)"],
+      "recentMoves": [
+        {"date": "2020-10", "event": "Dot Property fully acquired Hipflat; its founding team left to join Lifull Connect", "source": {"title": "Dot Property acquires Hipflat to further penetrate into Thai proptech market", "publisher": "e27", "url": "https://e27.co/dot-property-acquires-hipflat-to-further-penetrate-into-thai-proptech-market-20201026/", "date": "2020-10-27"}},
+        {"date": "2025-06", "event": "Grouped with Lamudi Indonesia and Philippines and Realestate.com.kh under SEA Connect Ventures", "source": {"title": "Lifull Connect Acquires Former DCG Assets To Form Regional Vehicle 'SEA Connect Ventures'", "publisher": "Online Marketplaces", "url": "https://www.onlinemarketplaces.com/articles/lifull-connect-acquires-former-dcg-assets-to-form-regional-vehicle-sea-connect-ventures/", "date": "2025-06-10"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Small and shrinking audience; now one of several brands under one owner.",
+      "evidenceQuality": "medium",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Dot Property acquires Hipflat to further penetrate into Thai proptech market (page blocks scripts; read from a search excerpt)", "publisher": "e27", "url": "https://e27.co/dot-property-acquires-hipflat-to-further-penetrate-into-thai-proptech-market-20201026/", "date": "2020-10-27"},
+        {"title": "Notice of the Acquisition of Shares from a Consolidated Subsidiary (Sub-Subsidiary) in Thailand", "publisher": "LIFULL Co., Ltd.", "url": "https://lifull.com/doc/2023/02/en_release_20230213_FazWaz.pdf", "date": "2023-02-13"},
+        {"title": "Lifull Connect Acquires Former DCG Assets To Form Regional Vehicle 'SEA Connect Ventures'", "publisher": "Online Marketplaces", "url": "https://www.onlinemarketplaces.com/articles/lifull-connect-acquires-former-dcg-assets-to-form-regional-vehicle-sea-connect-ventures/", "date": "2025-06-10"}
+      ]
+    },
+    {
+      "id": "dotproperty-th",
+      "name": "Dot Property / Thailand-Property.com",
+      "type": "portal",
+      "countries": ["TH", "VN", "MY", "ID", "PH"],
+      "owner": "Lifull Connect group (Dot Property Co., Ltd. is a wholly owned subsidiary of Lifull Connect, per Lifull's February 2023 notice)",
+      "founded": "2013",
+      "hq": "Thailand",
+      "model": "Agent and developer property portals in Southeast Asia plus the Dot Property Awards brand; also runs Thailand-Property.com and dotproperty.co.th",
+      "audience": "Expatriates, foreign investors and developers",
+      "trafficEstimate": {"value": null, "unit": "visits per month", "period": "", "method": "Not shown in the visible Semrush Thai top 18", "source": null},
+      "strengths": ["Regional network of portals", "Developer relationships through awards and events"],
+      "weaknesses": ["Not in Semrush's October 2026 top 20", "Merged into a wider group whose brands overlap"],
+      "keyFeatures": ["Regional portals", "Dot Property Awards"],
+      "recentMoves": [
+        {"date": "2023-02", "event": "Dot Property agreed to buy FazWaz Thailand Co. Ltd.", "source": {"title": "Notice of the Acquisition of Shares from a Consolidated Subsidiary (Sub-Subsidiary) in Thailand", "publisher": "LIFULL Co., Ltd.", "url": "https://lifull.com/doc/2023/02/en_release_20230213_FazWaz.pdf", "date": "2023-02-13"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Small audience in Thailand; relevant mainly through shared ownership with FazWaz and Hipflat.",
+      "evidenceQuality": "medium",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Notice of the Acquisition of Shares from a Consolidated Subsidiary (Sub-Subsidiary) in Thailand", "publisher": "LIFULL Co., Ltd.", "url": "https://lifull.com/doc/2023/02/en_release_20230213_FazWaz.pdf", "date": "2023-02-13"},
+        {"title": "Lifull Connect Acquires Former DCG Assets To Form Regional Vehicle 'SEA Connect Ventures'", "publisher": "Online Marketplaces", "url": "https://www.onlinemarketplaces.com/articles/lifull-connect-acquires-former-dcg-assets-to-form-regional-vehicle-sea-connect-ventures/", "date": "2025-06-10"}
+      ]
+    },
+    {
+      "id": "baania-th",
+      "name": "Baania",
+      "type": "portal",
+      "countries": ["TH"],
+      "owner": "Privately held, venture backed (PitchBook profile excerpt)",
+      "founded": "2012",
+      "hq": "Chiang Mai, Thailand",
+      "model": "Real estate data platform: project information, historical prices and mortgage calculators",
+      "audience": "Thai home buyers and data users",
+      "trafficEstimate": {
+        "value": 651500,
+        "unit": "visits per month",
+        "period": "2026-10",
+        "method": "Semrush Traffic Analytics public ranking page (third-party estimate; shown down 13.8% on a year earlier and up 177.1% on September, a jump that suggests a tool effect)",
+        "source": {"title": "Most Visited Real Estate Websites in Thailand, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/th/real-estate", "date": "2026-11-24"}
+      },
+      "strengths": ["Project and price-history data"],
+      "weaknesses": ["Small audience", "Last disclosed funding was a Series B of US$3.28m in October 2019 (PitchBook excerpt)"],
+      "keyFeatures": ["Historical prices", "Project comparison"],
+      "recentMoves": [],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Small audience; relevant as a data-led alternative for research.",
+      "evidenceQuality": "low",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Baania company profile (search excerpt; page not opened)", "publisher": "PitchBook", "url": "https://pitchbook.com/profiles/company/226363-60", "date": "2026-09-26"},
+        {"title": "Most Visited Real Estate Websites in Thailand, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/th/real-estate", "date": "2026-11-24"}
+      ]
+    },
+    {
+      "id": "thaihometown-th",
+      "name": "Thaihometown",
+      "type": "classifieds",
+      "countries": ["TH"],
+      "owner": null,
+      "founded": null,
+      "hq": "Thailand",
+      "model": "Classified listings for houses, condos, land and commercial property; free posting offered",
+      "audience": "Thai-language buyers and renters",
+      "trafficEstimate": {
+        "value": null,
+        "unit": "visits per month",
+        "period": "2026-10",
+        "method": "Not in the visible Semrush Thailand top 20 for October 2026 (the 20th site had about 174,000 visits). The September figure quoted earlier (116,100) is not comparable, because Semrush appears to have re-based its estimates",
+        "source": {"title": "Most Visited Real Estate Websites in Thailand, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/th/real-estate", "date": "2026-11-24"}
+      },
+      "strengths": ["Long-running domain with search-driven traffic"],
+      "weaknesses": ["Owner and finances not disclosed", "Not in Semrush's October 2026 top 20"],
+      "keyFeatures": ["Free classified posting"],
+      "recentMoves": [],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Small and declining audience.",
+      "evidenceQuality": "low",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Most Visited Real Estate Websites in Thailand, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/th/real-estate", "date": "2026-11-24"}
+      ]
+    },
+    {
+      "id": "home-co-th",
+      "name": "Home.co.th",
+      "type": "portal",
+      "countries": ["TH"],
+      "owner": "Home Buyers Guide Co., Ltd.",
+      "founded": null,
+      "hq": "Bangkok, Thailand",
+      "model": "Project guides and listings; the site describes a scoring system for the popularity of projects",
+      "audience": "Thai home buyers researching developments",
+      "trafficEstimate": {"value": null, "unit": "visits per month", "period": "", "method": "Not shown in the visible Semrush Thai top 18", "source": null},
+      "strengths": ["Project popularity data"],
+      "weaknesses": ["Small audience", "Site footer still shows a 2020 copyright"],
+      "keyFeatures": ["Project popularity scoring"],
+      "recentMoves": [],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Small research-led site.",
+      "evidenceQuality": "low",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Home.co.th website footer (read 2026-11-03)", "publisher": "Home Buyers Guide Co., Ltd.", "url": "https://www.home.co.th/", "date": "2026-11-03"}
+      ]
+    },
+    {
+      "id": "zmyhome-th",
+      "name": "ZmyHome",
+      "type": "classifieds",
+      "countries": ["TH"],
+      "owner": "Z Home Co., Ltd.",
+      "founded": "2015",
+      "hq": "Thailand",
+      "model": "Owner-direct (for-sale-by-owner) condo and house listings; refund and cancellation policies on the site suggest paid services",
+      "audience": "Thai owners and buyers avoiding agents",
+      "trafficEstimate": {"value": 178640, "unit": "visits per month", "period": "2026-10", "method": "Semrush Traffic Analytics public ranking page for zmyhome.com (third-party estimate; shown down 10.3% on a year earlier and down 20.8% on September)", "source": {"title": "Most Visited Real Estate Websites in Thailand, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/th/real-estate", "date": "2026-11-24"}},
+      "strengths": ["Owner-direct positioning"],
+      "weaknesses": ["Small audience", "Narrow model"],
+      "keyFeatures": ["Owner-direct listings"],
+      "recentMoves": [],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Niche model that bypasses agents, who are PropertyGuru's main customers.",
+      "evidenceQuality": "low",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "ZmyHome website footer (read 2026-11-03)", "publisher": "Z Home Co., Ltd.", "url": "https://zmyhome.com/", "date": "2026-11-03"}
+      ]
+    },
+    {
+      "id": "kaidee-th",
+      "name": "Kaidee",
+      "type": "classifieds",
+      "countries": ["TH"],
+      "owner": "EMPG (now Dubizzle Group) bought Kaidee in February 2020 (announced April 2020); current owner not checked",
+      "founded": "2011",
+      "hq": "Bangkok, Thailand",
+      "model": "General classifieds with more than 30 categories, including property",
+      "audience": "Thai general marketplace users",
+      "trafficEstimate": {"value": null, "unit": "visits per month", "period": "", "method": "Not shown in the visible Semrush Thai top 18", "source": null},
+      "strengths": ["Broad consumer brand"],
+      "weaknesses": ["Property is one category among many"],
+      "keyFeatures": ["Multi-category marketplace"],
+      "recentMoves": [
+        {"date": "2020-04", "event": "EMPG announced its acquisition of Kaidee (deal closed February 2020; price undisclosed)", "source": {"title": "Zameen's parent firm EMPG takes over Thailand's Kaidee", "publisher": "Zameen News", "url": "https://www.zameen.com/news/zameens-parent-firm-empg-takes-over-thailands-kaidee.html", "date": "2020-04-23"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "General classifieds with a property category; limited property focus.",
+      "evidenceQuality": "low",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Zameen's parent firm EMPG takes over Thailand's Kaidee", "publisher": "Zameen News", "url": "https://www.zameen.com/news/zameens-parent-firm-empg-takes-over-thailands-kaidee.html", "date": "2020-04-23"}
+      ]
+    },
+    {
+      "id": "th-developer-sites",
+      "name": "Thai developer websites (AP Thai, Supalai, Sansiri, SC Asset)",
+      "type": "developer-direct",
+      "countries": ["TH"],
+      "owner": "Each developer",
+      "founded": null,
+      "hq": "Thailand",
+      "model": "Direct marketing and sales of the developer's own projects; no listing fees to third parties",
+      "audience": "Buyers of new homes and condos",
+      "trafficEstimate": {
+        "value": 2684740,
+        "unit": "visits per month",
+        "period": "2026-10",
+        "method": "Sum of four Semrush Traffic Analytics estimates for October 2026: apthai.com 1,220,000; supalai.com 291,170; sansiri.com 817,790; scasset.com 355,780",
+        "source": {"title": "Most Visited Real Estate Websites in Thailand, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/th/real-estate", "date": "2026-11-24"}
+      },
+      "strengths": ["Own inventory and brand", "Combined visits are about 1.9 times DDproperty's on Semrush"],
+      "weaknesses": ["Each site shows only one developer's projects"],
+      "keyFeatures": ["Project pages", "Direct enquiry and booking"],
+      "recentMoves": [],
+      "threatToPropertyGuru": "medium",
+      "threatReason": "Developer advertising is the largest part of PropertyGuru's Thai (Other Asia) revenue, and developers can reach buyers directly.",
+      "evidenceQuality": "medium",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Most Visited Real Estate Websites in Thailand, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/th/real-estate", "date": "2026-11-24"},
+        {"title": "Form 20-F for fiscal year 2023", "publisher": "PropertyGuru Group Ltd (SEC; Wayback copy)", "url": "https://web.archive.org/web/20240328151338/https://www.sec.gov/Archives/edgar/data/1873331/000095017024035071/pgru-20231231.htm", "date": "2024-03-22"}
+      ]
+    },
+    {
+      "id": "th-line-facebook",
+      "name": "LINE and Facebook groups (Thailand)",
+      "type": "social",
+      "countries": ["TH"],
+      "owner": "Platform operators (LINE; Meta); no single owner of property groups",
+      "founded": null,
+      "hq": null,
+      "model": "Free peer-to-peer and agent-to-buyer messaging and group posting",
+      "audience": "Nearly all Thai internet users: LINE had 56 million monthly active users and Facebook 51.5 million users in late 2025",
+      "trafficEstimate": {"value": null, "unit": "visits per month", "period": "", "method": "No reliable public count of property groups found", "source": null},
+      "strengths": ["Default communication channel (LINE reaches 78.2% of the population)", "Zero listing cost"],
+      "weaknesses": ["Unstructured, no verification or data"],
+      "keyFeatures": ["LINE chat and OpenChat", "Facebook groups"],
+      "recentMoves": [],
+      "threatToPropertyGuru": "medium",
+      "threatReason": "Disintermediation risk: leads and conversations move to chat, and portals compete mainly on LINE hand-off.",
+      "evidenceQuality": "medium",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Digital 2026: Thailand", "publisher": "DataReportal", "url": "https://datareportal.com/reports/digital-2026-thailand", "date": "2025-11-08"}
+      ]
+    },
+    {
+      "id": "nhatot-vn",
+      "name": "Nhatot / Chotot (Nha Tot)",
+      "type": "classifieds",
+      "countries": ["VN"],
+      "owner": "Carousell Group (Telenor merged its 701Search classifieds business, including Chotot, into Carousell on 2019-11-21 and took a 32% stake in the combined company)",
+      "founded": null,
+      "hq": "Vietnam",
+      "model": "Free and paid classifieds across many categories; Nha Tot is the property brand",
+      "audience": "Vietnamese consumers; Chotot claims over 50 million visits a month across all categories",
+      "trafficEstimate": {
+        "value": 1740000,
+        "unit": "visits per month",
+        "period": "2026-10",
+        "method": "Semrush Traffic Analytics public ranking page for nhatot.com (third-party estimate; shown down 10.2% on a year earlier and down 4.0% on September). Similarweb ranks it third",
+        "source": {"title": "Most Visited Real Estate Websites in Vietnam, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/vn/real-estate", "date": "2026-11-24"}
+      },
+      "strengths": ["Large general audience", "Carousell Group backing", "Developer partnerships (for example Nam Long's exchange, July 2023)"],
+      "weaknesses": ["Property is one category among several"],
+      "keyFeatures": ["Multi-category marketplace with a property vertical"],
+      "recentMoves": [
+        {"date": "2019-11", "event": "701Search (Mudah, Chotot, OneKyat) merged into Carousell; Telenor took 32%", "source": {"title": "Telenor Group merges online classifieds assets with Carousell", "publisher": "Telenor Group", "url": "https://www.telenor.com/media/newsroom/archive/telenor-group-merges-online-classifieds-assets-with-carousell/", "date": "2019-11-20"}}
+      ],
+      "threatToPropertyGuru": "medium",
+      "threatReason": "Largest named rival with deep pockets, but property is not its core and Semrush shows Batdongsan about 3.1 times ahead.",
+      "evidenceQuality": "medium",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Ve Cho Tot", "publisher": "Cho Tot (press site)", "url": "https://press.chotot.com/about/", "date": "2026-11-03"},
+        {"title": "Telenor Group merges online classifieds assets with Carousell", "publisher": "Telenor Group", "url": "https://www.telenor.com/media/newsroom/archive/telenor-group-merges-online-classifieds-assets-with-carousell/", "date": "2019-11-20"},
+        {"title": "Cho Tot press centre (Nha Tot news)", "publisher": "Cho Tot", "url": "https://press.chotot.com/", "date": "2026-11-03"},
+        {"title": "Most Visited Real Estate Websites in Vietnam, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/vn/real-estate", "date": "2026-11-24"}
+      ]
+    },
+    {
+      "id": "alonhadat-vn",
+      "name": "Alonhadat",
+      "type": "classifieds",
+      "countries": ["VN"],
+      "owner": null,
+      "founded": null,
+      "hq": "Vietnam",
+      "model": "Free and paid property classifieds",
+      "audience": "Vietnamese buyers, renters and brokers",
+      "trafficEstimate": {
+        "value": 1370000,
+        "unit": "visits per month",
+        "period": "2026-10",
+        "method": "Semrush Traffic Analytics public ranking page (third-party estimate; shown down 17.7% on a year earlier and up 2.0% on September). Similarweb ranks it fourth",
+        "source": {"title": "Most Visited Real Estate Websites in Vietnam, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/vn/real-estate", "date": "2026-11-24"}
+      },
+      "strengths": ["Second on Semrush visits in Vietnam, 0.5 times Batdongsan's"],
+      "weaknesses": ["Owner and finances not verified", "Traffic down about 18% on a year earlier on Semrush"],
+      "keyFeatures": ["Free and paid listing classifieds"],
+      "recentMoves": [],
+      "threatToPropertyGuru": "medium",
+      "threatReason": "Closest portal to Batdongsan on raw Semrush visits (about 2.0 times gap).",
+      "evidenceQuality": "low",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Most Visited Real Estate Websites in Vietnam, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/vn/real-estate", "date": "2026-11-24"},
+        {"title": "Top Real Estate Websites Ranking in Vietnam, October 2026", "publisher": "Similarweb", "url": "https://www.similarweb.com/top-websites/vietnam/business-and-consumer-services/real-estate/", "date": "2026-11-01"}
+      ]
+    },
+    {
+      "id": "cafeland-vn",
+      "name": "CafeLand",
+      "type": "portal",
+      "countries": ["VN"],
+      "owner": null,
+      "founded": null,
+      "hq": "Vietnam",
+      "model": "News-led network with project pages, price lists and featured-developer placements",
+      "audience": "Vietnamese buyers and investors following projects and market news",
+      "trafficEstimate": {
+        "value": 1480000,
+        "unit": "visits per month",
+        "period": "2026-10",
+        "method": "Semrush Traffic Analytics public ranking page (third-party estimate; shown up 119.1% on a year earlier and down 14.9% on September). Similarweb ranks it fifth",
+        "source": {"title": "Most Visited Real Estate Websites in Vietnam, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/vn/real-estate", "date": "2026-11-24"}
+      },
+      "strengths": ["Editorial audience and developer advertisers", "Visits more than doubled on a year earlier on Semrush's October 2026 page (possibly a tool effect)"],
+      "weaknesses": ["Owner not verified", "News-first rather than listing-first"],
+      "keyFeatures": ["Project price tables", "Featured developers"],
+      "recentMoves": [],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Competes for developer advertising more than for agent listings.",
+      "evidenceQuality": "low",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "CafeLand homepage (read 2026-11-03)", "publisher": "CafeLand", "url": "https://cafeland.vn/", "date": "2026-11-03"},
+        {"title": "Most Visited Real Estate Websites in Vietnam, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/vn/real-estate", "date": "2026-11-24"}
+      ]
+    },
+    {
+      "id": "guland-vn",
+      "name": "Guland",
+      "type": "portal",
+      "countries": ["VN"],
+      "owner": null,
+      "founded": null,
+      "hq": "Vietnam",
+      "model": "Free zoning and land-use maps; says it runs a brokerage and, in some areas, only its own brokers post for sale publicly",
+      "audience": "Land buyers, investors and brokers checking planning data",
+      "trafficEstimate": {"value": null, "unit": "visits per month", "period": "", "method": "Similarweb ranks guland.vn second in Vietnam real estate for October 2026; visit counts not shown on the free page", "source": {"title": "Top Real Estate Websites Ranking in Vietnam, October 2026", "publisher": "Similarweb", "url": "https://www.similarweb.com/top-websites/vietnam/business-and-consumer-services/real-estate/", "date": "2026-11-01"}},
+      "strengths": ["Planning-map data that buyers want before purchase"],
+      "weaknesses": ["Owner and finances not found", "Site blocks scripts, so product details were read from a search excerpt"],
+      "keyFeatures": ["Zoning maps", "Land-parcel saving and price comparison", "Brokerage"],
+      "recentMoves": [],
+      "threatToPropertyGuru": "medium",
+      "threatReason": "A data-first wedge that ranks second on Similarweb and sits at the start of the buyer's research.",
+      "evidenceQuality": "low",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Top Real Estate Websites Ranking in Vietnam, October 2026", "publisher": "Similarweb", "url": "https://www.similarweb.com/top-websites/vietnam/business-and-consumer-services/real-estate/", "date": "2026-11-01"},
+        {"title": "Ban do quy hoach Ba Ria (search excerpt; site blocks scripts)", "publisher": "Guland", "url": "https://guland.vn/soi-quy-hoach/ba-ri", "date": "2026-06-25"}
+      ]
+    },
+    {
+      "id": "homedy-vn",
+      "name": "Homedy",
+      "type": "portal",
+      "countries": ["VN"],
+      "owner": "Homedy Viet Nam Co., Ltd. (Cong ty TNHH Homedy Viet Nam)",
+      "founded": "2015",
+      "hq": "Hanoi, Vietnam",
+      "model": "Property listings and project pages; describes itself as the number one property channel in Vietnam",
+      "audience": "Vietnamese buyers, renters and agents",
+      "trafficEstimate": {"value": 182840, "unit": "visits per month", "period": "2026-10", "method": "Semrush Traffic Analytics public ranking page for homedy.com (third-party estimate; shown down 21.2% on a year earlier and up 22.6% on September)", "source": {"title": "Most Visited Real Estate Websites in Vietnam, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/vn/real-estate", "date": "2026-11-24"}},
+      "strengths": ["Funded by Korean and Japanese investors per its own press section"],
+      "weaknesses": ["Small audience: about 183,000 visits in October 2026 on Semrush, well behind the top five Vietnamese sites"],
+      "keyFeatures": ["Listings", "Project pages", "Mobile apps"],
+      "recentMoves": [],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Small traffic in October 2026 ranking data.",
+      "evidenceQuality": "low",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Homedy.com website footer (read 2026-11-03)", "publisher": "Homedy Viet Nam Co., Ltd.", "url": "https://homedy.com/", "date": "2026-11-03"}
+      ]
+    },
+    {
+      "id": "mogi-vn",
+      "name": "Mogi.vn",
+      "type": "classifieds",
+      "countries": ["VN"],
+      "owner": "Dinh Anh JSC (Cong ty Co phan Dinh Anh), the same company that operates Muaban.net",
+      "founded": null,
+      "hq": "Ho Chi Minh City, Vietnam",
+      "model": "Property classifieds with a service price list and links to its sister site Muaban.net",
+      "audience": "Vietnamese buyers, renters and brokers",
+      "trafficEstimate": {
+        "value": 197810,
+        "unit": "visits per month",
+        "period": "2026-10",
+        "method": "Semrush Traffic Analytics public ranking page (third-party estimate; shown down 46.3% on a year earlier and up 72.3% on September)",
+        "source": {"title": "Most Visited Real Estate Websites in Vietnam, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/vn/real-estate", "date": "2026-11-24"}
+      },
+      "strengths": ["Shares an operator and brand network with Muaban.net"],
+      "weaknesses": ["Traffic down about 46% on a year earlier on Semrush"],
+      "keyFeatures": ["Property classifieds", "Cross-links to Muaban.net"],
+      "recentMoves": [],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Small and falling audience.",
+      "evidenceQuality": "medium",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Mogi.vn website footer (read 2026-11-03)", "publisher": "Cong ty Co phan Dinh Anh", "url": "https://mogi.vn/", "date": "2026-11-03"},
+        {"title": "Most Visited Real Estate Websites in Vietnam, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/vn/real-estate", "date": "2026-11-24"}
+      ]
+    },
+    {
+      "id": "muaban-vn",
+      "name": "Muaban.net",
+      "type": "classifieds",
+      "countries": ["VN"],
+      "owner": "Dinh Anh JSC (Cong ty Co phan Dinh Anh), the same company that operates Mogi.vn",
+      "founded": null,
+      "hq": "Ho Chi Minh City, Vietnam",
+      "model": "General free classifieds (jobs, goods, property)",
+      "audience": "Vietnamese general classifieds users",
+      "trafficEstimate": {
+        "value": 1030000,
+        "unit": "visits per month",
+        "period": "2026-10",
+        "method": "Semrush Traffic Analytics public ranking page (third-party estimate; shown down 27.6% on a year earlier and up 40.4% on September)",
+        "source": {"title": "Most Visited Real Estate Websites in Vietnam, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/vn/real-estate", "date": "2026-11-24"}
+      },
+      "strengths": ["General classifieds reach"],
+      "weaknesses": ["Property is a minor category", "Traffic down about 28% on a year earlier on Semrush"],
+      "keyFeatures": ["Free classifieds"],
+      "recentMoves": [],
+      "threatToPropertyGuru": "low",
+      "threatReason": "General classifieds with a minor property category.",
+      "evidenceQuality": "medium",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Muaban.net website footer (read 2026-11-03)", "publisher": "Cong ty Co phan Dinh Anh", "url": "https://muaban.net/", "date": "2026-11-03"},
+        {"title": "Most Visited Real Estate Websites in Vietnam, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/vn/real-estate", "date": "2026-11-24"}
+      ]
+    },
+    {
+      "id": "meey-vn",
+      "name": "Meey Group (Meeyland)",
+      "type": "portal",
+      "countries": ["VN"],
+      "owner": "Meey Land Group JSC (Chairman Hoang Mai Chung); GEM signed to invest up to US$80m on 2025-05-13, tied to conditions",
+      "founded": null,
+      "hq": "Vietnam",
+      "model": "Proptech ecosystem of more than 20 apps with AI, blockchain modules and 3D visualisation",
+      "audience": "Vietnamese property seekers and professionals",
+      "trafficEstimate": {"value": null, "unit": "visits per month", "period": "", "method": "Not shown in the visible Semrush Vietnam top 20", "source": null},
+      "strengths": ["Largest recent outside funding pledge among Vietnamese portals"],
+      "weaknesses": ["Funding conditional; blockchain and IPO plans unproven", "Traffic not visible in ranking data"],
+      "keyFeatures": ["App ecosystem", "Property data validation modules"],
+      "recentMoves": [
+        {"date": "2025-05", "event": "Signed with Global Emerging Markets for up to US$80m, linked to a possible US listing", "source": {"title": "US-based GEM commits $80 million investment to proptech firm Meey Group", "publisher": "Vietstock", "url": "https://en.vietstock.vn/2025/05/us-based-gem-commits-80-million-investment-to-proptech-firm-meey-group-38-612013.htm", "date": "2025-05-17"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Well funded on paper but small in traffic; watch for execution.",
+      "evidenceQuality": "medium",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "US-based GEM commits $80 million investment to proptech firm Meey Group", "publisher": "Vietstock", "url": "https://en.vietstock.vn/2025/05/us-based-gem-commits-80-million-investment-to-proptech-firm-meey-group-38-612013.htm", "date": "2025-05-17"}
+      ]
+    },
+    {
+      "id": "rever-vn",
+      "name": "Rever",
+      "type": "agency-portal",
+      "countries": ["VN"],
+      "owner": "Rever Technology JSC (Cong ty Co phan Cong nghe Rever)",
+      "founded": "2016",
+      "hq": "Thu Duc, Ho Chi Minh City, Vietnam",
+      "model": "Brokerage-led platform: consignment of properties, buying and renting with Rever agents",
+      "audience": "Ho Chi Minh City buyers, renters and owners",
+      "trafficEstimate": {
+        "value": 110690,
+        "unit": "visits per month",
+        "period": "2026-10",
+        "method": "Semrush Traffic Analytics public ranking page (third-party estimate; shown down 4.8% on a year earlier and down 26.1% on September)",
+        "source": {"title": "Most Visited Real Estate Websites in Vietnam, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/vn/real-estate", "date": "2026-11-24"}
+      },
+      "strengths": ["Owns the transaction relationship through its agents"],
+      "weaknesses": ["Small audience", "Brokerage model is capital and staff heavy"],
+      "keyFeatures": ["Property consignment", "Rever Agents and Academy"],
+      "recentMoves": [],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Competes for agent and transaction revenue rather than listing traffic; small audience.",
+      "evidenceQuality": "medium",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Rever.vn website footer (read 2026-11-03)", "publisher": "Cong ty Co phan Cong nghe Rever", "url": "https://rever.vn/", "date": "2026-11-03"},
+        {"title": "Most Visited Real Estate Websites in Vietnam, October 2026 (read 2026-11-24)", "publisher": "Semrush", "url": "https://www.semrush.com/trending-websites/vn/real-estate", "date": "2026-11-24"}
+      ]
+    },
+    {
+      "id": "propzy-vn",
+      "name": "Propzy (closed)",
+      "type": "agency-portal",
+      "countries": ["VN"],
+      "owner": "Closed in September 2022; backers included Gaw Capital and SoftBank Ventures Asia (US$25m Series A in 2020)",
+      "founded": null,
+      "hq": "Ho Chi Minh City, Vietnam",
+      "model": "Online-to-offline platform combining listings with transaction and logistics services",
+      "audience": "Vietnamese buyers and sellers",
+      "trafficEstimate": {"value": null, "unit": "visits per month", "period": "", "method": "Defunct", "source": null},
+      "strengths": ["Raised more than US$37m, the most in Vietnam's proptech sector at the time"],
+      "weaknesses": ["Capital-heavy model; shut down in September 2022 with nearly 700 staff"],
+      "keyFeatures": ["Transaction services"],
+      "recentMoves": [
+        {"date": "2022-09", "event": "Began shutting down operations", "source": {"title": "Startup Shutdown: Vietnamese Proptech Startup Propzy Ceases Operations", "publisher": "Vietcetera", "url": "https://vietcetera.com/en/startup-shutdown-vietnamese-proptech-startup-propzy-ceases-operations", "date": "2022-09-14"}}
+      ],
+      "threatToPropertyGuru": "n/a",
+      "threatReason": "Closed.",
+      "evidenceQuality": "high",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Startup Shutdown: Vietnamese Proptech Startup Propzy Ceases Operations", "publisher": "Vietcetera", "url": "https://vietcetera.com/en/startup-shutdown-vietnamese-proptech-startup-propzy-ceases-operations", "date": "2022-09-14"}
+      ]
+    },
+    {
+      "id": "vn-brokers-developers",
+      "name": "Vietnamese brokerage networks and developers (for example Dat Xanh Services)",
+      "type": "developer-direct",
+      "countries": ["VN"],
+      "owner": "Various; Dat Xanh Services is a brokerage and property services group",
+      "founded": null,
+      "hq": "Vietnam",
+      "model": "Sell new projects and resale through licensed brokers; commissions rather than listing fees",
+      "audience": "Buyers of new projects and resale homes",
+      "trafficEstimate": {"value": null, "unit": "visits per month", "period": "", "method": "Not a web-traffic competitor", "source": null},
+      "strengths": ["Own the transaction; Dat Xanh Services earned 73% of Q3 2025 revenue (VND 864bn total) from brokerage"],
+      "weaknesses": ["Do not provide a neutral listing marketplace"],
+      "keyFeatures": ["Licensed brokers", "Developer relationships"],
+      "recentMoves": [
+        {"date": "2024-08", "event": "Law on Real Estate Business 2023 took effect; individual brokers must work inside licensed firms (freelance practice ended 2025-01-01)", "source": {"title": "Luat Kinh doanh bat dong san 2023, so 29/2023/QH15", "publisher": "LuatVietnam", "url": "https://luatvietnam.vn/dat-dai/luat-kinh-doanh-bat-dong-san-cua-quoc-hoi-so-29-2023-qh15-284798-d1.html", "date": "2026-11-03"}}
+      ],
+      "threatToPropertyGuru": "low",
+      "threatReason": "Indirect: they compete for the sale, not for portal traffic, but can reduce developers' reliance on portals.",
+      "evidenceQuality": "medium",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Dat Xanh Services Q3 2025 update", "publisher": "Dat Xanh Services (via Vietstock)", "url": "https://static1.vietstock.vn/edocs/18307/Baocaocapnhat_DXS_2025Q3_VN.pdf", "date": "2025-12-03"},
+        {"title": "Luat Kinh doanh bat dong san 2023, so 29/2023/QH15", "publisher": "LuatVietnam", "url": "https://luatvietnam.vn/dat-dai/luat-kinh-doanh-bat-dong-san-cua-quoc-hoi-so-29-2023-qh15-284798-d1.html", "date": "2026-11-03"}
+      ]
+    },
+    {
+      "id": "vn-zalo-facebook",
+      "name": "Zalo and Facebook groups (Vietnam)",
+      "type": "social",
+      "countries": ["VN"],
+      "owner": "Platform operators (Zalo by VNG; Facebook by Meta); no single owner of property groups",
+      "founded": null,
+      "hq": null,
+      "model": "Free peer-to-peer and broker group posting and chat",
+      "audience": "Zalo had 79.6 million monthly active users in 2025",
+      "trafficEstimate": {"value": null, "unit": "visits per month", "period": "", "method": "No reliable public count of property groups found", "source": null},
+      "strengths": ["Default chat app for brokers and buyers", "Zero listing cost"],
+      "weaknesses": ["No verification, duplicates and fraud risk"],
+      "keyFeatures": ["Zalo groups and Official Accounts"],
+      "recentMoves": [],
+      "threatToPropertyGuru": "medium",
+      "threatReason": "Disintermediation risk: broker leads and deals can move to chat groups.",
+      "evidenceQuality": "medium",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Zalo & AI, Annual Report 2025 (search excerpt of the investor page)", "publisher": "VNG Group", "url": "https://ir.vng.com.vn/en/business-report/zalo-ai/", "date": "2026-10-03"}
+      ]
+    },
+    {
+      "id": "rea-group",
+      "name": "REA Group (realestate.com.au)",
+      "type": "global-benchmark",
+      "countries": ["AU"],
+      "owner": "REA Group Ltd (ASX: REA)",
+      "founded": null,
+      "hq": "Melbourne, Australia",
+      "model": "Property advertising with tiered depth products, plus financial services (Mortgage Choice) and data (PropTrack)",
+      "audience": "Australian property seekers: 11.5 million people a month and 137.4 million monthly visits (Ipsos iris, Jul to Sep 2026)",
+      "trafficEstimate": {"value": null, "unit": "visits per month", "period": "", "method": "", "source": null},
+      "strengths": ["Australia EBITDA margin about 65.8% in FY26", "Buy yield up 13% with national listings flat", "Financial Services revenue A$114m"],
+      "weaknesses": ["Exited India: PropTiger sold, and the REA India (Housing.com) sale completed on 29 Sep 2026", "Four proposals for Rightmove failed in 2024"],
+      "keyFeatures": ["Premiere+ tier", "PropTrack data", "Mortgage Choice broking"],
+      "recentMoves": [
+        {"date": "2024-08", "event": "Agreed to sell its 17.2% PropertyGuru stake for about A$286m after EQT's offer", "source": {"title": "ASX Announcement: REA Group to divest its stake in PropertyGuru Group Limited", "publisher": "REA Group", "url": "https://company-announcements.afr.com/asx/rea/2bc0857f-5b9c-11ef-8892-9aba608fad0d.pdf", "date": "2024-08-16"}},
+        {"date": "2024-09", "event": "Withdrew a possible offer for Rightmove after four rejected proposals (last valued 780p a share)", "source": {"title": "REA withdraws possible offer for Rightmove", "publisher": "REA Group (RNS via FT.com)", "url": "https://markets.ft.com/data/announce/detail?dockey=1323-16690858-75R0AE2D2FJ5R7PLIM2J63I76I", "date": "2024-09-30"}},
+        {"date": "2026-08", "event": "FY26 results: India sale announced (Housing.com to Aurum PropTech, REA India keeps 24.9% of Aurum) and iGUIDE consolidated from October 2025", "source": {"title": "FY26 results, ASX announcement", "publisher": "REA Group", "url": "https://company-announcements.afr.com/asx/rea/c6a84678-9119-11f1-8a30-c2e5194c6404.pdf", "date": "2026-08-06"}},
+        {"date": "2026-02", "event": "Launched a realestate.com.au app inside ChatGPT for searching homes for sale in Australia (11 Feb 2026)", "source": {"title": "realestate.com.au launches its first real estate app for ChatGPT", "publisher": "REA Group", "url": "https://www.rea-group.com/about-us/news-and-insights/media-releases/realestate-com-au-launches-its-first-real-estate-app-for-chatgpt/", "date": "2026-02-11"}},
+        {"date": "2026-09", "event": "Completed the sale of REA India (Housing.com) to Aurum PropTech on 29 Sep 2026; REA India now holds 24.9% of Aurum", "source": {"title": "ASX announcement: Q1 FY27 trading update", "publisher": "REA Group", "url": "https://company-announcements.afr.com/asx/rea/eba258b8-d895-11f1-b16c-626fcb49b21e.pdf", "date": "2026-11-05"}},
+        {"date": "2026-11", "event": "Q1 FY27 (three months to 30 Sep 2026): revenue A$450m (+11%), EBITDA excluding associates A$294m (+12%); buyer enquiries on its site down 33%; FY27 outlook unchanged", "source": {"title": "ASX announcement: Q1 FY27 trading update", "publisher": "REA Group", "url": "https://company-announcements.afr.com/asx/rea/eba258b8-d895-11f1-b16c-626fcb49b21e.pdf", "date": "2026-11-05"}}
+      ],
+      "threatToPropertyGuru": "n/a",
+      "threatReason": "Benchmark. Former PropertyGuru shareholder (sold in 2024); REA also holds an interest in 99 Group's Singapore and Indonesia portals (current stake not confirmed).",
+      "evidenceQuality": "high",
+      "metrics": {
+        "revenue": {"value": 1793, "unit": "A$ million", "period": "FY26 (to 30 June 2026)", "source": {"title": "FY26 results, ASX announcement", "publisher": "REA Group", "url": "https://company-announcements.afr.com/asx/rea/c6a84678-9119-11f1-8a30-c2e5194c6404.pdf", "date": "2026-08-06"}},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "FY26 results, ASX announcement", "publisher": "REA Group", "url": "https://company-announcements.afr.com/asx/rea/c6a84678-9119-11f1-8a30-c2e5194c6404.pdf", "date": "2026-08-06"},
+        {"title": "REA withdraws possible offer for Rightmove", "publisher": "REA Group (RNS via FT.com)", "url": "https://markets.ft.com/data/announce/detail?dockey=1323-16690858-75R0AE2D2FJ5R7PLIM2J63I76I", "date": "2024-09-30"}
+      ]
+    },
+    {
+      "id": "rightmove",
+      "name": "Rightmove",
+      "type": "global-benchmark",
+      "countries": ["GB"],
+      "owner": "Rightmove plc (LSE: RMV)",
+      "founded": null,
+      "hq": "United Kingdom",
+      "model": "Monthly membership fees from agency branches and new-homes developers, plus optional products; consumers search free",
+      "audience": "90% of UK property portal time per Comscore and 76% per SimilarWeb and Sensor Tower (September 2026)",
+      "trafficEstimate": {"value": null, "unit": "visits per month", "period": "", "method": "Company reports 16.8 billion minutes on the platform in 2025 rather than visits", "source": null},
+      "strengths": ["70.0% underlying operating margin", "Publishes ARPA and membership", "Over 85% of traffic direct or organic"],
+      "weaknesses": ["Rejected REA's offer but shares are exposed to growth guidance changes"],
+      "keyFeatures": ["Online Agent Valuation (AI-enabled)", "ARPA reporting"],
+      "recentMoves": [
+        {"date": "2024-09", "event": "Rejected REA's fourth proposal (346p cash plus 0.0417 REA shares, valued at 780p) as undervaluing the company", "source": {"title": "Statement re Rejection of possible offer following engagement with REA", "publisher": "Rightmove plc", "url": "https://www.investegate.co.uk/announcement/prn/rightmove--rmv/statement-re-rejection-of-possible-offer-foll-/8448973", "date": "2024-09-30"}},
+        {"date": "2026-03", "event": "Launched an app inside ChatGPT, the first UK property portal to do so (page last updated 13 Mar 2026)", "source": {"title": "Rightmove becomes first UK property portal to launch in ChatGPT", "publisher": "Rightmove", "url": "https://www.rightmove.co.uk/press-centre/rightmove-becomes-first-uk-property-portal-to-launch-in-chatgpt/", "date": "2026-03-13"}},
+        {"date": "2026-11", "event": "Trading update (6 Nov 2026): 2026 revenue growth guided at 6% to 7%; ARPA growth guidance cut to GBP 100 to 110 a month from GBP 110 to 120; 2027 margin guided at 67% or more; under 1% of consumer traffic from large language models", "source": {"title": "Trading update, four months to 31 October 2026", "publisher": "Rightmove plc", "url": "https://plc.rightmove.co.uk/content/uploads/2026/11/261106-Trading-update.pdf", "date": "2026-11-06"}}
+      ],
+      "threatToPropertyGuru": "n/a",
+      "threatReason": "Benchmark for ARPA, margin and share of time.",
+      "evidenceQuality": "high",
+      "metrics": {
+        "revenue": {"value": 425.1, "unit": "GBP million", "period": "FY2025", "source": {"title": "Full year results for 2025 (RNS)", "publisher": "Rightmove plc", "url": "https://plc.rightmove.co.uk/content/uploads/2026/02/Rightmove-RNS-27.02.26.pdf", "date": "2026-02-27"}},
+        "arpa": {"value": 1621, "unit": "GBP per advertiser per month (total; agency 1,530, new homes 2,135)", "period": "FY2025", "source": {"title": "Full year results for 2025 (RNS)", "publisher": "Rightmove plc", "url": "https://plc.rightmove.co.uk/content/uploads/2026/02/Rightmove-RNS-27.02.26.pdf", "date": "2026-02-27"}}
+      },
+      "sources": [
+        {"title": "Full year results for 2025 (RNS)", "publisher": "Rightmove plc", "url": "https://plc.rightmove.co.uk/content/uploads/2026/02/Rightmove-RNS-27.02.26.pdf", "date": "2026-02-27"},
+        {"title": "Statement re Rejection of possible offer following engagement with REA", "publisher": "Rightmove plc", "url": "https://www.investegate.co.uk/announcement/prn/rightmove--rmv/statement-re-rejection-of-possible-offer-foll-/8448973", "date": "2024-09-30"}
+      ]
+    },
+    {
+      "id": "zillow",
+      "name": "Zillow Group",
+      "type": "global-benchmark",
+      "countries": ["US"],
+      "owner": "Zillow Group, Inc. (NASDAQ: Z, ZG)",
+      "founded": null,
+      "hq": "United States",
+      "model": "Revenue from For Sale (residential advertising and mortgages), Rentals and other lines",
+      "audience": "215 million average monthly unique users in Q3 2026 (down 3%); 221 million in Q4 2025",
+      "trafficEstimate": {"value": 221000000, "unit": "average monthly unique users", "period": "2025-Q4", "method": "Company-reported", "source": {"title": "Fourth-Quarter and Full-Year 2025 Financial Results", "publisher": "Zillow Group", "url": "https://zillowgroup.mediaroom.com/2026-02-10-Zillow-Group-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results", "date": "2026-02-10"}},
+      "strengths": ["Rentals revenue US$630m, up 39%", "Mortgages US$199m, up 37%"],
+      "weaknesses": ["Adjusted EBITDA margin only 24.1%", "GAAP net income just US$23m in 2025", "Q3 2026 net loss of US$158m after a US$165m class-action settlement that adjusted measures exclude; residential (agent) revenue down 4%"],
+      "keyFeatures": ["Rentals marketplace", "Mortgage origination"],
+      "recentMoves": [
+        {"date": "2026-07", "event": "Zillow Rentals became a connected app inside Google Gemini (9 Jul 2026)", "source": {"title": "Google Gemini now connects renters to Zillow tour booking", "publisher": "Zillow", "url": "https://www.zillow.com/news/google-gemini-now-connects-renters-to-zillow-tour-booking/", "date": "2026-07-09"}},
+        {"date": "2026-10", "event": "Zillow says it is connected to ChatGPT (app), Google Gemini (Rentals) and Anthropic's Claude (connector) (21 Oct 2026)", "source": {"title": "When people ask AI about housing, ChatGPT, Gemini and Claude all connect to Zillow", "publisher": "Zillow", "url": "https://www.zillow.com/news/when-people-ask-ai-about-housing-chatgpt-gemini-and-claude-all-connect-to-zillow/", "date": "2026-10-21"}},
+        {"date": "2026-11", "event": "Q3 2026: revenue US$724m (+7%), Rentals US$220m (+26%), Mortgages US$70m (+32%), Adjusted EBITDA US$182m (25%)", "source": {"title": "Zillow Group Reports Third-Quarter 2026 Financial Results", "publisher": "Zillow Group", "url": "https://zillowgroup.mediaroom.com/2026-11-04-Zillow-Group-Reports-Third-Quarter-2026-Financial-Results", "date": "2026-11-04"}}
+      ],
+      "threatToPropertyGuru": "n/a",
+      "threatReason": "Benchmark for rentals and mortgages as growth engines.",
+      "evidenceQuality": "high",
+      "metrics": {
+        "revenue": {"value": 2583, "unit": "US$ million", "period": "FY2025", "source": {"title": "Fourth-Quarter and Full-Year 2025 Financial Results", "publisher": "Zillow Group", "url": "https://zillowgroup.mediaroom.com/2026-02-10-Zillow-Group-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results", "date": "2026-02-10"}},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Fourth-Quarter and Full-Year 2025 Financial Results", "publisher": "Zillow Group", "url": "https://zillowgroup.mediaroom.com/2026-02-10-Zillow-Group-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results", "date": "2026-02-10"}
+      ]
+    },
+    {
+      "id": "domain-costar",
+      "name": "Domain (now CoStar Group)",
+      "type": "global-benchmark",
+      "countries": ["AU"],
+      "owner": "CoStar Group (NASDAQ: CSGP) since the scheme was implemented on 2025-08-27; delisted from the ASX on 2025-08-28",
+      "founded": null,
+      "hq": "Sydney, Australia",
+      "model": "Agency listing depth and subscription revenue, plus media, developer and commercial advertising",
+      "audience": "Not compared here",
+      "trafficEstimate": {"value": null, "unit": "visits per month", "period": "", "method": "", "source": null},
+      "strengths": ["FY2024 EBITDA margin 35.1%", "Revenue per listing up 18% in FY2024"],
+      "weaknesses": ["Smaller than REA in Australia"],
+      "keyFeatures": ["Depth products", "Residential unique audience growth of 10% in FY24 (Ipsos)"],
+      "recentMoves": [
+        {"date": "2025-05", "event": "CoStar signed a binding deal at A$4.43 a share (implied enterprise value A$3.0bn) after buying about 17% at A$4.20 in February", "source": {"title": "CoStar Group Enters Binding Agreement to Acquire Domain Holdings (page blocks scripts; read from a search excerpt)", "publisher": "CoStar Group", "url": "https://investors.costargroup.com/news-releases/news-release-details/costar-group-enters-binding-agreement-acquire-leading-australian", "date": "2025-05-09"}},
+        {"date": "2025-08", "event": "Scheme implemented 2025-08-27 (A$4.342 cash plus an 8.8 cent special dividend); delisting from 2025-08-28", "source": {"title": "Implementation of scheme of arrangement", "publisher": "Domain Holdings Australia (ASX)", "url": "https://announcements.asx.com.au/asxpdf/20250827/pdf/06ndqqyt4sk7q9.pdf", "date": "2025-08-27"}},
+        {"date": "2026-10", "event": "CoStar reported Domain revenue of US$70m for Q3 2026, down 5% pro forma, with core residential revenue flat at US$48m; plans a combined Domain and Homes.com platform in 2027", "source": {"title": "CoStar (CSGP) Q3 2026 earnings call transcript", "publisher": "The Motley Fool", "url": "https://www.fool.com/earnings/call-transcripts/2026/10/28/costar-csgp-q3-2026-earnings-call-transcript/", "date": "2026-10-28"}}
+      ],
+      "threatToPropertyGuru": "n/a",
+      "threatReason": "Benchmark for a premium strategic exit by a challenger portal.",
+      "evidenceQuality": "high",
+      "metrics": {
+        "revenue": {"value": 391.1, "unit": "A$ million", "period": "FY2024 (last public year, to 30 June 2024)", "source": {"title": "2024 Full-Year Results Announcement", "publisher": "Domain Holdings Australia", "url": "https://shareholders.domain.com.au/DownloadFile.axd?file=/Report/ComNews/20240816/02839306.pdf", "date": "2024-08-16"}},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "2024 Full-Year Results Announcement", "publisher": "Domain Holdings Australia", "url": "https://shareholders.domain.com.au/DownloadFile.axd?file=/Report/ComNews/20240816/02839306.pdf", "date": "2024-08-16"},
+        {"title": "Implementation of scheme of arrangement", "publisher": "Domain Holdings Australia (ASX)", "url": "https://announcements.asx.com.au/asxpdf/20250827/pdf/06ndqqyt4sk7q9.pdf", "date": "2025-08-27"}
+      ]
+    },
+    {
+      "id": "scout24",
+      "name": "Scout24 (ImmoScout24)",
+      "type": "global-benchmark",
+      "countries": ["DE", "AT", "ES"],
+      "owner": "Scout24 SE (XETRA: G24)",
+      "founded": null,
+      "hq": "Germany",
+      "model": "Professional customers pay monthly subscriptions and transaction services; private customers (renters, sellers) pay memberships and per-ad fees",
+      "audience": "19.1 million monthly ImmoScout24 users (2025)",
+      "trafficEstimate": {"value": 19100000, "unit": "monthly users", "period": "2025", "method": "Company-reported average", "source": {"title": "Annual Report 2025", "publisher": "Scout24 SE", "url": "https://www.scout24.com/media/scout24/Investor_Relations/Berichte_und_Praesentationen/2025/Scout24_Annual_Report_2025_EN.pdf", "date": "2026-03-26"}},
+      "strengths": ["62.5% ordinary operating EBITDA margin", "506,937 paying private customers", "Rental membership bundling verified documents and a credit report"],
+      "weaknesses": ["Spain acquisition adds debt and integration work"],
+      "keyFeatures": ["Suchen+ (formerly MieterPlus)", "Verified badge for private sellers", "Sprengnetter valuation data"],
+      "recentMoves": [
+        {"date": "2025-09", "event": "Agreed to buy Fotocasa and Habitaclia (Spain) at an enterprise value of about EUR 153m", "source": {"title": "Scout24 acquires Spanish online real estate platforms Fotocasa and Habitaclia (IR news)", "publisher": "Scout24 SE", "url": "https://www.scout24.com/media/scout24/Investor_Relations/Berichte_und_Praesentationen/2025/Scout24_IR_News_Fotocasa_Habitaclia_EN.pdf", "date": "2025-09-18"}},
+        {"date": "2026-11", "event": "Q3 and nine months 2026: revenue EUR 570.5m for nine months (+17.9%, +10.4% without Spain), ordinary operating EBITDA EUR 344.7m (60.4% margin); 2026 revenue growth guided at about 18%", "source": {"title": "IR News: Financial Results Q3/9M 2026", "publisher": "Scout24 SE", "url": "https://www.scout24.com/media/scout24/Investor_Relations/Berichte_und_Praesentationen/2026/261104_Scout24_IR_News_Q39M_2026_EN.pdf", "date": "2026-11-04"}}
+      ],
+      "threatToPropertyGuru": "n/a",
+      "threatReason": "Benchmark for consumer-paid memberships and professional ARPU.",
+      "evidenceQuality": "high",
+      "metrics": {
+        "revenue": {"value": 649.6, "unit": "EUR million", "period": "FY2025", "source": {"title": "Annual Report 2025", "publisher": "Scout24 SE", "url": "https://www.scout24.com/media/scout24/Investor_Relations/Berichte_und_Praesentationen/2025/Scout24_Annual_Report_2025_EN.pdf", "date": "2026-03-26"}},
+        "arpa": {"value": 1096, "unit": "EUR per professional customer per month (subscription ARPU)", "period": "FY2025", "source": {"title": "Annual Report 2025", "publisher": "Scout24 SE", "url": "https://www.scout24.com/media/scout24/Investor_Relations/Berichte_und_Praesentationen/2025/Scout24_Annual_Report_2025_EN.pdf", "date": "2026-03-26"}}
+      },
+      "sources": [
+        {"title": "Annual Report 2025", "publisher": "Scout24 SE", "url": "https://www.scout24.com/media/scout24/Investor_Relations/Berichte_und_Praesentationen/2025/Scout24_Annual_Report_2025_EN.pdf", "date": "2026-03-26"},
+        {"title": "Scout24 acquires Spanish online real estate platforms Fotocasa and Habitaclia (IR news)", "publisher": "Scout24 SE", "url": "https://www.scout24.com/media/scout24/Investor_Relations/Berichte_und_Praesentationen/2025/Scout24_IR_News_Fotocasa_Habitaclia_EN.pdf", "date": "2025-09-18"}
+      ]
+    },
+    {
+      "id": "idealista",
+      "name": "idealista",
+      "type": "global-benchmark",
+      "countries": ["ES", "PT", "IT"],
+      "owner": "Cinven (70%), EQT (18%) and founder and management, after the 2024 sale announced on 2024-06-28",
+      "founded": null,
+      "hq": "Madrid, Spain",
+      "model": "Property portal for Spain, Portugal and Italy with adjacent data and software services",
+      "audience": "Not quantified here",
+      "trafficEstimate": {"value": null, "unit": "visits per month", "period": "", "method": "", "source": null},
+      "strengths": ["Over EUR 300m revenue in 2024, up 16%", "Publishes a Digital Services Act transparency report"],
+      "weaknesses": ["EBITDA fell 10% to EUR 84m and the net loss was EUR 52m in 2024, mostly acquisition-related"],
+      "keyFeatures": ["DSA transparency reporting", "Data and CRM adjacencies"],
+      "recentMoves": [
+        {"date": "2024-06", "event": "EQT agreed to sell 70% to Cinven at an enterprise value of EUR 2.9bn (EQT bought in 2020 at a EUR 1.3bn valuation)", "source": {"title": "EQT to sell majority stake in real estate platform idealista in EUR 2.9 billion transaction", "publisher": "EQT", "url": "https://eqtgroup.com/news/eqt-to-sell-majority-stake-in-real-estate-platform-idealista-in-eur-29-billion-transaction-2024-06-28", "date": "2024-06-28"}}
+      ],
+      "threatToPropertyGuru": "n/a",
+      "threatReason": "Benchmark for valuation and transparency practice.",
+      "evidenceQuality": "medium",
+      "metrics": {
+        "revenue": {"value": 300, "unit": "EUR million (stated as 'over EUR 300 million', so a floor)", "period": "2024", "source": {"title": "Idealista Sees 16% Revenue Growth In 2024 As Employee Bonus Eats Into Profit", "publisher": "Online Marketplaces", "url": "https://www.onlinemarketplaces.com/articles/idealista-sees-16-revenue-growth-in-2024-as-employee-bonus-eats-into-profit/", "date": "2025-09-10"}},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "EQT to sell majority stake in real estate platform idealista in EUR 2.9 billion transaction", "publisher": "EQT", "url": "https://eqtgroup.com/news/eqt-to-sell-majority-stake-in-real-estate-platform-idealista-in-eur-29-billion-transaction-2024-06-28", "date": "2024-06-28"},
+        {"title": "Idealista Sees 16% Revenue Growth In 2024 As Employee Bonus Eats Into Profit", "publisher": "Online Marketplaces", "url": "https://www.onlinemarketplaces.com/articles/idealista-sees-16-revenue-growth-in-2024-as-employee-bonus-eats-into-profit/", "date": "2025-09-10"},
+        {"title": "Informe de transparencia DSA", "publisher": "idealista", "url": "https://st1.idealista.com/ayuda/wp-content/uploads/2026/02/2026_02_27-Informe_Transparencia_DSA-ESP.pdf", "date": "2026-02-27"}
+      ]
+    },
+    {
+      "id": "info-edge-99acres",
+      "name": "Info Edge (99acres)",
+      "type": "global-benchmark",
+      "countries": ["IN"],
+      "owner": "Info Edge (India) Ltd (NSE: NAUKRI)",
+      "founded": null,
+      "hq": "India",
+      "model": "99acres is the real estate segment of a diversified internet group; revenue reported as billing and revenue",
+      "audience": "49% web traffic share in Q4 FY26; market share of traffic time 51% (March 2026) and 52% (April 2026), per management",
+      "trafficEstimate": {"value": null, "unit": "visits per month", "period": "", "method": "Company reports traffic share, not visits", "source": null},
+      "strengths": ["Traffic leadership claimed by management", "Parent's other businesses fund long-term investment"],
+      "weaknesses": ["Loss before tax of INR 59.15 crore in FY26 despite a roughly 50% traffic share"],
+      "keyFeatures": ["Traffic share leadership on web and app"],
+      "recentMoves": [
+        {"date": "2026-05", "event": "FY26: billing INR 497 crore (+10%), revenue INR 488.05 crore (+18.8%), loss before tax INR 59.15 crore", "source": {"title": "99acres reports significant loss before tax in FY26 despite revenue growth", "publisher": "ETRealty", "url": "https://realty.economictimes.indiatimes.com/news/allied-industries/99acres-reports-significant-loss-before-tax-in-fy26-despite-revenue-growth/131261996", "date": "2026-05-22"}},
+        {"date": "2026-10", "event": "Q2 FY27 (Jul to Sep 2026): billings +21.2% to about INR 148 crore, revenue INR 134.3 crore (+16.7%), operating loss narrowed 93% to INR 1.6 crore; INR 22.1 crore of operating cash", "source": {"title": "InfoEdge: Q2FY27 Billings up 12.8% YoY; 99acres Billings Growth Accelerates to 21.2%", "publisher": "Info Edge (India)", "url": "https://www.infoedge.in/pdfs/financial_pdfs/f_standalone/pr-Q2-28Oct26.pdf", "date": "2026-10-28"}}
+      ],
+      "threatToPropertyGuru": "n/a",
+      "threatReason": "Benchmark: a leader with about 50% share that still loses money.",
+      "evidenceQuality": "high",
+      "metrics": {
+        "revenue": {"value": 488.05, "unit": "INR crore (99acres segment)", "period": "FY26 (to 31 March 2026)", "source": {"title": "99acres reports significant loss before tax in FY26 despite revenue growth", "publisher": "ETRealty", "url": "https://realty.economictimes.indiatimes.com/news/allied-industries/99acres-reports-significant-loss-before-tax-in-fy26-despite-revenue-growth/131261996", "date": "2026-05-22"}},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "99acres reports significant loss before tax in FY26 despite revenue growth", "publisher": "ETRealty", "url": "https://realty.economictimes.indiatimes.com/news/allied-industries/99acres-reports-significant-loss-before-tax-in-fy26-despite-revenue-growth/131261996", "date": "2026-05-22"},
+        {"title": "Investor conference call transcript", "publisher": "Info Edge (India)", "url": "https://www.infoedgeindia.com/pdfs/financial_pdfs/f_Earnings/investor-concall-transcript-28May2026.pdf", "date": "2026-05-28"}
+      ]
+    },
+    {
+      "id": "property-finder",
+      "name": "Property Finder",
+      "type": "global-benchmark",
+      "countries": ["AE"],
+      "owner": "Independent; Permira-led US$525m minority investment (Blackstone Growth taking part) announced 2025-09-09; General Atlantic partly sold down",
+      "founded": null,
+      "hq": "Dubai, United Arab Emirates",
+      "model": "Property portal for the Middle East and North Africa",
+      "audience": "Not quantified here",
+      "trafficEstimate": {"value": null, "unit": "visits per month", "period": "", "method": "", "source": null},
+      "strengths": ["UAE core real estate revenue grew from US$30m (2021) to US$117m (2024)", "UAE EBITDA margin above 60% in 1H 2025", "Regulator-linked verification at publication"],
+      "weaknesses": ["Revenue and margin figures are company-stated"],
+      "keyFeatures": ["Dubai permit and QR integration", "Nightly AI sweeps removing duplicate or misleading listings"],
+      "recentMoves": [
+        {"date": "2025-09", "event": "Permira-led US$525m minority investment announced", "source": {"title": "Property Finder Announces $525 Million Strategic Investment Led by Permira", "publisher": "Permira", "url": "https://www.permira.com/news-and-insights/announcements/property-finder-announces-525-million-strategic-investment-led-by-permira-reinforcing-the-company-s-position-as-a-leading-classified-property-platform-in-the-mena-region", "date": "2025-09-09"}},
+        {"date": "2025-10", "event": "US$250m debt financing from Ares Management", "source": {"title": "Dubai's Property Finder Raises US$250 Million from Ares", "publisher": "Entrepreneur Middle East", "url": "https://mena.entrepreneur.com/finance/dubais-property-finder-raises-250-million-from-ares/498574", "date": "2025-10-22"}}
+      ],
+      "threatToPropertyGuru": "n/a",
+      "threatReason": "Benchmark for regulator-linked verification and margin.",
+      "evidenceQuality": "medium",
+      "metrics": {
+        "revenue": {"value": 117, "unit": "US$ million (UAE core real estate revenue)", "period": "2024", "source": {"title": "Dubai's Property Finder Raises US$250 Million from Ares", "publisher": "Entrepreneur Middle East", "url": "https://mena.entrepreneur.com/finance/dubais-property-finder-raises-250-million-from-ares/498574", "date": "2025-10-22"}},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Property Finder Announces $525 Million Strategic Investment Led by Permira", "publisher": "Permira", "url": "https://www.permira.com/news-and-insights/announcements/property-finder-announces-525-million-strategic-investment-led-by-permira-reinforcing-the-company-s-position-as-a-leading-classified-property-platform-in-the-mena-region", "date": "2025-09-09"},
+        {"title": "Dubai's Property Finder Raises US$250 Million from Ares", "publisher": "Entrepreneur Middle East", "url": "https://mena.entrepreneur.com/finance/dubais-property-finder-raises-250-million-from-ares/498574", "date": "2025-10-22"},
+        {"title": "Property Finder Achieves 100 Percent DLD Compliance", "publisher": "Property Finder", "url": "https://www.propertyfinder.ae/blog/property-finder-dld-compliance/", "date": "2025-11-20"}
+      ]
+    },
+    {
+      "id": "bayut-dubizzle",
+      "name": "Bayut and Dubizzle Group",
+      "type": "global-benchmark",
+      "countries": ["AE"],
+      "owner": "Dubizzle Group; Prosus (through OLX B.V.) planned to remain the largest shareholder with 37.95% after the IPO filed on 2025-10-13",
+      "founded": null,
+      "hq": "Dubai, United Arab Emirates",
+      "model": "Bayut property portal plus dubizzle classifieds; agents and developers pay for listings and products",
+      "audience": "Not quantified here",
+      "trafficEstimate": {"value": null, "unit": "visits per month", "period": "", "method": "", "source": null},
+      "strengths": ["TruCheck verification badge needing documents, a site visit and fresh photos", "TruEstimate AI valuation", "Group revenue US$133m in 1H 2025 against US$105m a year earlier"],
+      "weaknesses": ["IPO postponed on 22 Oct 2025; no relaunch found as of 24 Nov 2026"],
+      "keyFeatures": ["TruCheck", "TruEstimate"],
+      "recentMoves": [
+        {"date": "2025-10", "event": "Filed for a Dubai Financial Market IPO offering about 30% of shares", "source": {"title": "Dubizzle Group to offer 30% stake in Dubai IPO, eyes listing in November", "publisher": "Gulf News", "url": "https://gulfnews.com/business/markets/dubizzle-group-to-offer-30-stake-in-dubai-ipo-eyes-listing-in-november-1.500304459", "date": "2025-10-13"}},
+        {"date": "2025-10", "event": "Postponed the Dubai IPO on 22 Oct 2025, saying it would assess the timing later; no relaunch found as of 24 Nov 2026", "source": {"title": "Dubizzle Group postpones planned IPO", "publisher": "Dubizzle Group (via Dubai Financial Market)", "url": "https://feeds.dfm.ae/documents//2025/Oct/22/1d44a98c-6185-4cd0-b027-69180f2e1eb9/Dubizzle%20Group%20Postp.pdf", "date": "2025-10-22"}}
+      ],
+      "threatToPropertyGuru": "n/a",
+      "threatReason": "Benchmark for a named verification product family.",
+      "evidenceQuality": "medium",
+      "metrics": {
+        "revenue": {"value": 133, "unit": "US$ million (Dubizzle Group)", "period": "1H 2025", "source": {"title": "Dubizzle Group to offer 30% stake in Dubai IPO, eyes listing in November", "publisher": "Gulf News", "url": "https://gulfnews.com/business/markets/dubizzle-group-to-offer-30-stake-in-dubai-ipo-eyes-listing-in-november-1.500304459", "date": "2025-10-13"}},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Bayut's Features: TruCheck, TruEstimate and More", "publisher": "Bayut", "url": "https://www.bayut.com/mybayut/bayut-features/", "date": "2026-11-03"},
+        {"title": "Dubizzle Group to offer 30% stake in Dubai IPO, eyes listing in November", "publisher": "Gulf News", "url": "https://gulfnews.com/business/markets/dubizzle-group-to-offer-30-stake-in-dubai-ipo-eyes-listing-in-november-1.500304459", "date": "2025-10-13"}
+      ]
+    },
+    {
+      "id": "lamudi-lifull-connect",
+      "name": "Lamudi (Lifull Connect / SEA Connect Ventures)",
+      "type": "global-benchmark",
+      "countries": ["ID", "PH", "KH", "TH"],
+      "owner": "Lifull Connect group. Lamudi Indonesia and Philippines came from Digital Classifieds Group (administration March 2025) and were bought in June 2025; Lifull Connect itself has been controlled by Connect Next since January 2025",
+      "founded": null,
+      "hq": null,
+      "model": "Property portals and brokerage across Southeast Asia, grouped as 'SEA Connect Ventures' with Hipflat, dotProperty, FazWaz and Realestate.com.kh",
+      "audience": "Not quantified here",
+      "trafficEstimate": {"value": null, "unit": "visits per month", "period": "", "method": "", "source": null},
+      "strengths": ["Regional footprint of portals and a brokerage brand"],
+      "weaknesses": ["Trade press says Lifull Connect's revenue stagnated as its aggregation model faded before the January 2025 handover"],
+      "keyFeatures": ["Portal plus brokerage mix"],
+      "recentMoves": [
+        {"date": "2025-06", "event": "Lifull Connect bought Lamudi Indonesia, Lamudi Philippines and Realestate.com.kh and formed SEA Connect Ventures", "source": {"title": "Lifull Connect Acquires Former DCG Assets To Form Regional Vehicle 'SEA Connect Ventures'", "publisher": "Online Marketplaces", "url": "https://www.onlinemarketplaces.com/articles/lifull-connect-acquires-former-dcg-assets-to-form-regional-vehicle-sea-connect-ventures/", "date": "2025-06-10"}}
+      ],
+      "threatToPropertyGuru": "n/a",
+      "threatReason": "Benchmark and regional roll-up; its Thai brands are covered in separate entries.",
+      "evidenceQuality": "medium",
+      "metrics": {
+        "revenue": {"value": null, "unit": "", "period": "", "source": null},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "Lifull Connect Acquires Former DCG Assets To Form Regional Vehicle 'SEA Connect Ventures'", "publisher": "Online Marketplaces", "url": "https://www.onlinemarketplaces.com/articles/lifull-connect-acquires-former-dcg-assets-to-form-regional-vehicle-sea-connect-ventures/", "date": "2025-06-10"},
+        {"title": "(Update) Notice Regarding the Transfer of a Specified Subsidiary", "publisher": "LIFULL Co., Ltd.", "url": "https://lifull.com/doc/2025/01/kaigai_keikaEN.pdf", "date": "2025-01-17"}
+      ]
+    },
+    {
+      "id": "ke-holdings-beike",
+      "name": "KE Holdings (Beike)",
+      "type": "global-benchmark",
+      "countries": ["CN"],
+      "owner": "KE Holdings Inc. (NYSE: BEKE; HKEX: 2423)",
+      "founded": null,
+      "hq": "Beijing, China",
+      "model": "Integrated online and offline platform for housing transactions and services; revenue follows transactions, rentals and renovation rather than advertising",
+      "audience": "Mobile monthly active users averaged 43.8 million in Q4 2025 and 44.5 million in Q3 2026 (49.3 million in Q3 2025)",
+      "trafficEstimate": {"value": 43800000, "unit": "mobile monthly active users", "period": "2025-Q4", "method": "Company-reported average", "source": {"title": "KE Holdings Inc. Announces Fourth Quarter and Fiscal Year 2025 Unaudited Financial Results", "publisher": "KE Holdings (via Nasdaq)", "url": "https://www.nasdaq.com/press-release/ke-holdings-inc-announces-fourth-quarter-and-fiscal-year-2025-unaudited-financial", "date": "2026-03-16"}},
+      "strengths": ["523,009 agents and 58,376 active stores at end-2025", "Revenue grew 1.2% while transaction value fell 5.0%"],
+      "weaknesses": ["Net income fell 26.7% in 2025", "Depends on China's housing cycle"],
+      "keyFeatures": ["Owned and partner brokerage network", "Rental and renovation services"],
+      "recentMoves": [
+        {"date": "2026-11", "event": "Q3 2026: net revenues RMB21.0bn (-8.9%), GTV RMB769.7bn (+4.5%), net income RMB2,195m; 545,816 agents (450,724 active, -4.4%)", "source": {"title": "Third Quarter 2026 Unaudited Financial Results (HKEX announcement)", "publisher": "KE Holdings", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1116/2026111600946.pdf", "date": "2026-11-16"}}
+      ],
+      "threatToPropertyGuru": "n/a",
+      "threatReason": "Benchmark for a transaction-based model; not a competitor in Southeast Asia.",
+      "evidenceQuality": "high",
+      "metrics": {
+        "revenue": {"value": 94600, "unit": "RMB million", "period": "FY2025", "source": {"title": "KE Holdings Inc. Announces Fourth Quarter and Fiscal Year 2025 Unaudited Financial Results", "publisher": "KE Holdings (via Nasdaq)", "url": "https://www.nasdaq.com/press-release/ke-holdings-inc-announces-fourth-quarter-and-fiscal-year-2025-unaudited-financial", "date": "2026-03-16"}},
+        "arpa": {"value": null, "unit": "", "period": "", "source": null}
+      },
+      "sources": [
+        {"title": "KE Holdings Inc. Announces Fourth Quarter and Fiscal Year 2025 Unaudited Financial Results", "publisher": "KE Holdings (via Nasdaq)", "url": "https://www.nasdaq.com/press-release/ke-holdings-inc-announces-fourth-quarter-and-fiscal-year-2025-unaudited-financial", "date": "2026-03-16"}
+      ]
+    }
+  ]
+}

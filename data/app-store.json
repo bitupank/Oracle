@@ -1,0 +1,1991 @@
+{
+ "asOf": "2026-12-01",
+ "apps": [
+  {
+   "id": "pg-ios-sg",
+   "name": "PropertyGuru Singapore",
+   "platform": "ios",
+   "country": "SG",
+   "storeId": "482524585",
+   "url": "https://apps.apple.com/sg/app/propertyguru-singapore/id482524585",
+   "developer": "PropertyGuru Pte Ltd",
+   "version": "2026.11.25",
+   "lastUpdated": "2026-11-26",
+   "rating": 3.78,
+   "ratingCount": 4256,
+   "sizeMb": 161.7,
+   "minOs": "iOS 16.4",
+   "price": "Free",
+   "inAppPurchases": false,
+   "languages": [
+    "English"
+   ],
+   "screenshotUrls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/18/44/40/1844408a-d8a7-ee99-5201-e92116e379b7/AS__U00231_-_Market_Leadership__U0026_Trust1260_x_2736.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/45/50/99455039-c4be-47e1-b205-e2eb4f3b471b/AS__U00232_-_Comprehensive_Listings_Coverage1260_x_2736.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/20/63/57/206357dc-0493-cfcf-c869-fc3f4c1a9b13/AS__U00233_-_Smart_U002c_Helpful_Search1260_x_2736.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/3a/09/903a092d-a9ca-09d7-1713-47673a43ba79/AS__U00234_-_Complete_Property_Details1260_x_2736.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/3f/7e/e93f7eb9-226d-59a5-8ca5-1d871a247c70/AppStoreEnhancementsFrame5_1260x2736px_001.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/63/52/a36352a2-2ae1-1de7-36c2-cb480d72dea2/AS__U00236_-_Rentals_Made_Easy1260_x_2736.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/7d/5b/b67d5bbe-155c-0c7a-69e1-7e89987e3e0c/AS__U00237_-_Emotional_Close__U0026_Social_Proof1260_x_2736.png/320x480bb.jpg"
+   ],
+   "releaseNotesSample": "We've refreshed the app with a new look and a few handy improvements • A new home screen banner with the latest from PropertyGuru • Smoother search results and more accurate search suggestions • New icons, plus bug fixes and performance improvements",
+   "privacy": {
+    "dataLinked": [
+     "Analytics: Location: Coarse Location",
+     "Analytics: Search History: Search History",
+     "Analytics: Identifiers: User ID, Device ID",
+     "Analytics: Usage Data: Product Interaction",
+     "App Functionality: Contact Info: Email Address, Name",
+     "App Functionality: Identifiers: User ID, Device ID"
+    ],
+    "dataNotLinked": [
+     "Analytics: Diagnostics: Crash Data"
+    ],
+    "dataShared": [
+     "Tracking: Contact Info: Email Address, Name",
+     "Tracking: Identifiers: User ID, Device ID"
+    ],
+    "notes": "Label read from the App Store page. Tracking lists contact info and identifiers; that is the broadest tracking declaration of the three PropertyGuru-branded consumer apps. 'dataShared' holds items declared under 'Data Used to Track You' because Apple has no separate 'shared' category."
+   },
+   "sources": [
+    {
+     "title": "Apple iTunes Lookup API — PropertyGuru Singapore (SG storefront)",
+     "publisher": "Apple",
+     "url": "https://itunes.apple.com/lookup?id=482524585&country=sg",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "App Store listing — PropertyGuru Singapore (App Privacy, Information and Version History sections)",
+     "publisher": "Apple",
+     "url": "https://apps.apple.com/sg/app/propertyguru-singapore/id482524585",
+     "date": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "id": "pg-ios-my",
+   "name": "PropertyGuru Malaysia",
+   "platform": "ios",
+   "country": "MY",
+   "storeId": "487538098",
+   "url": "https://apps.apple.com/my/app/propertyguru-malaysia/id487538098",
+   "developer": "PropertyGuru Pte Ltd",
+   "version": "2026.11.25",
+   "lastUpdated": "2026-11-26",
+   "rating": 4.18,
+   "ratingCount": 1251,
+   "sizeMb": 161.7,
+   "minOs": "iOS 16.4",
+   "price": "Free",
+   "inAppPurchases": false,
+   "languages": [
+    "English"
+   ],
+   "screenshotUrls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/0c/a1/310ca11d-7802-0586-2963-d07b828e8ed9/589a7395-b726-4b88-a149-31fbb80c8f47_iPhone_5.5_-_8.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/f8/6d/1cf86d0d-d1c6-9748-9605-27b1b0bf1d26/e0f4b906-2443-4ab5-9e0c-15c908da93a2_iPhone_5.5_-_9.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/09/48/94094819-48a7-91fa-93b5-375ac20c1f53/4fe58248-4af2-4d77-8969-a7010abda126_iPhone_5.5_-_10.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/d6/10/1ed61090-baa3-fe2c-7d0b-021680f845b7/cf0dbc53-bf5d-42d1-949b-eaa7b6a58322_iPhone_5.5_-_11.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/88/ab/e988ab49-ffd1-ba9b-fe6c-e64ae4278dc9/95b6ff15-8a22-427e-b512-f86791986d9f_iPhone_5.5_-_12.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/ef/ad/9eefadc9-7ba1-d45e-9b85-d46cc4f2d534/c86df762-a800-40e4-b22c-91254bf95aa2_iPhone_5.5_-_13.png/392x696bb.png"
+   ],
+   "releaseNotesSample": "We've refreshed the app with a new look and a few handy improvements: • A new home screen banner with the latest from PropertyGuru • Smoother search results and more accurate search suggestions • New icons, plus bug fixes and performance improvements",
+   "privacy": {
+    "dataLinked": [
+     "Analytics: Location: Coarse Location",
+     "Analytics: Contact Info: Email Address",
+     "Analytics: Search History: Search History",
+     "Analytics: Identifiers: User ID, Device ID",
+     "Analytics: Usage Data: Product Interaction, Advertising Data",
+     "App Functionality: Contact Info: Name",
+     "App Functionality: Identifiers: User ID, Device ID"
+    ],
+    "dataNotLinked": [
+     "Analytics: Diagnostics: Crash Data"
+    ],
+    "dataShared": [
+     "Tracking: Contact Info: Email Address, Name"
+    ],
+    "notes": "Tracking lists contact info only; usage data includes 'Advertising Data'. 'dataShared' holds items declared under 'Data Used to Track You'. The Google Play label for the sister Android app declares no data shared."
+   },
+   "sources": [
+    {
+     "title": "Apple iTunes Lookup API — PropertyGuru Malaysia (MY storefront)",
+     "publisher": "Apple",
+     "url": "https://itunes.apple.com/lookup?id=487538098&country=my",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "App Store listing — PropertyGuru Malaysia (App Privacy, Information and Version History sections)",
+     "publisher": "Apple",
+     "url": "https://apps.apple.com/my/app/propertyguru-malaysia/id487538098",
+     "date": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "id": "dd-ios-th",
+   "name": "DDproperty Thailand",
+   "platform": "ios",
+   "country": "TH",
+   "storeId": "487558434",
+   "url": "https://apps.apple.com/th/app/ddproperty-thailand/id487558434",
+   "developer": "PropertyGuru Pte Ltd",
+   "version": "2026.11.25",
+   "lastUpdated": "2026-11-26",
+   "rating": 4.12,
+   "ratingCount": 1455,
+   "sizeMb": 161.7,
+   "minOs": "iOS 16.4",
+   "price": "Free",
+   "inAppPurchases": false,
+   "languages": [
+    "English"
+   ],
+   "screenshotUrls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/96/29/dc96299d-ecbc-bd68-dbcf-e16566e4e1cc/dd5135b3-3ae5-4450-9013-0ad9c66af9f5_iPhone_5.5_-_15.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/75/19/82/751982c7-fa8c-e41b-7e52-b98dc19e5d84/c8fa20ee-90f5-4043-b5cb-9b60af1942e3_iPhone_5.5_-_16.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/21/fe/a021fe6a-5bee-3d64-7b90-a81e28bb94d6/814dbee6-4a8e-442a-bf52-44fa3d5c4df4_iPhone_5.5_-_17.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/8b/c7/cf8bc70b-ff4b-2276-5543-e43a55bde17a/a7f003c6-39c3-4fb5-b827-c8adaa3e4f56_iPhone_5.5_-_18.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/92/2e/80922ee1-d490-443d-c8d6-2671725605f5/587e03b7-ba11-4d2e-9712-6b99b34c6616_iPhone_5.5_-_19.png/392x696bb.png"
+   ],
+   "releaseNotesSample": "We've refreshed the app with a new look and a few handy improvements: • A new home screen banner with the latest from PropertyGuru • Smoother search results and more accurate search suggestions • New icons, plus bug fixes and performance improvements",
+   "privacy": {
+    "dataLinked": [
+     "Analytics: Location: Coarse Location",
+     "Analytics: Contact Info: Email Address, Name",
+     "Analytics: Search History: Search History",
+     "Analytics: Identifiers: User ID, Device ID",
+     "Analytics: Usage Data: Product Interaction, Advertising Data",
+     "App Functionality: Contact Info: Email Address, Name",
+     "App Functionality: Identifiers: User ID, Device ID"
+    ],
+    "dataNotLinked": [
+     "Analytics: Diagnostics: Crash Data"
+    ],
+    "dataShared": [
+     "Tracking: Contact Info: Email Address, Name"
+    ],
+    "notes": "Same pattern as the Malaysia app (tracking: contact info; usage data includes 'Advertising Data'). 'dataShared' holds items declared under 'Data Used to Track You'."
+   },
+   "sources": [
+    {
+     "title": "Apple iTunes Lookup API — DDproperty Thailand (TH storefront)",
+     "publisher": "Apple",
+     "url": "https://itunes.apple.com/lookup?id=487558434&country=th",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "App Store listing — DDproperty Thailand (App Privacy, Information and Version History sections)",
+     "publisher": "Apple",
+     "url": "https://apps.apple.com/th/app/ddproperty-thailand/id487558434",
+     "date": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "id": "bds-ios-vn",
+   "name": "Batdongsan: Mua Bán & Cho Thuê",
+   "platform": "ios",
+   "country": "VN",
+   "storeId": "866492094",
+   "url": "https://apps.apple.com/vn/app/batdongsan-mua-b%C3%A1n-cho-thu%C3%AA/id866492094",
+   "developer": "PROPERTYGURU VIET NAM JOINT STOCK COMPANY",
+   "version": "3.170.0",
+   "lastUpdated": "2026-11-27",
+   "rating": 4.04,
+   "ratingCount": 1567,
+   "sizeMb": 170.4,
+   "minOs": "iOS 16.4",
+   "price": "Free",
+   "inAppPurchases": true,
+   "languages": [
+    "English"
+   ],
+   "screenshotUrls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/bf/27/3abf2787-452b-ff68-f18d-7497d4e0f236/VN-App-Preview-Assets_-iPhone-5.5_621-x-1104-px_2509-R-007_VN-App-Preview-Assets_Iphone-5.5_Screen-1_621-x-1104-px_001.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/c2/5d/b5c25de4-608e-9ce4-a173-11d38a6a78e6/VN-App-Preview-Assets_-iPhone-5.5_621-x-1104-px_2509-R-007_VN-App-Preview-Assets_Iphone-5.5_Screen-2_621-x-1104-px_001.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6e/e0/11/6ee011c5-b3c2-608e-d955-e06292c96a54/VN-App-Preview-Assets_-iPhone-5.5_621-x-1104-px_2509-R-007_VN-App-Preview-Assets_Iphone-5.5_Screen-3_621-x-1104-px_001.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/57/e8/d357e86e-98ee-4194-edd4-2e44de5d4c5e/VN-App-Preview-Assets_-iPhone-5.5_621-x-1104-px_2509-R-007_VN-App-Preview-Assets_Iphone-5.5_Screen-4_621-x-1104-px_001.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/b6/fa/d9b6fa2d-8d7d-5309-898d-77fcc7eef977/VN-App-Preview-Assets_-iPhone-5.5_621-x-1104-px_2509-R-007_VN-App-Preview-Assets_Iphone-5.5_Screen-5_621-x-1104-px_001.png/392x696bb.png"
+   ],
+   "releaseNotesSample": "Phiên bản hoàn toàn mới của Batdongsan.com.vn mang tới cho người dùng: - Toàn bộ tính năng phục vụ bạn trong quá trình tìm mua/ thuê căn nhà mơ ước: Tìm kiếm, Bộ lọc, Lịch sử giá, Tin đăng xác thực, Môi giới chuyên nghiệp, Lưu tin yêu thích",
+   "privacy": {
+    "dataLinked": [
+     "Developer’s Advertising or Marketing: Identifiers: Device ID",
+     "Analytics: Identifiers: Device ID",
+     "Product Personalisation: Identifiers: Device ID"
+    ],
+    "dataNotLinked": [
+     "Developer’s Advertising or Marketing: Usage Data: Advertising Data",
+     "Product Personalisation: Usage Data: Advertising Data"
+    ],
+    "dataShared": [
+     "Tracking: Identifiers: Device ID",
+     "Tracking: Usage Data: Advertising Data"
+    ],
+    "notes": "Label declares only Device ID and Advertising Data (tracking) and no contact info, although the Android Data safety label for the same app declares email and phone number collected, and the app uses phone-number sign-up. Treat the iOS label as possibly incomplete (Check). 'dataShared' holds items under 'Data Used to Track You'."
+   },
+   "sources": [
+    {
+     "title": "Apple iTunes Lookup API — Batdongsan: Mua Bán & Cho Thuê (VN storefront)",
+     "publisher": "Apple",
+     "url": "https://itunes.apple.com/lookup?id=866492094&country=vn",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "App Store listing — Batdongsan: Mua Bán & Cho Thuê (App Privacy, Information and Version History sections)",
+     "publisher": "Apple",
+     "url": "https://apps.apple.com/vn/app/batdongsan-mua-b%C3%A1n-cho-thu%C3%AA/id866492094",
+     "date": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "id": "an-ios-sg",
+   "name": "AgentNet Singapore",
+   "platform": "ios",
+   "country": "SG",
+   "storeId": "406066172",
+   "url": "https://apps.apple.com/sg/app/agentnet-singapore/id406066172",
+   "developer": "PropertyGuru Pte Ltd",
+   "version": "2026.11.11",
+   "lastUpdated": "2026-11-16",
+   "rating": 2.58,
+   "ratingCount": 132,
+   "sizeMb": 151.9,
+   "minOs": "iOS 16.4",
+   "price": "Free",
+   "inAppPurchases": true,
+   "languages": [
+    "English"
+   ],
+   "screenshotUrls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/54/64/2d54647e-99e3-8ad6-455d-79536bb16b41/5414882b-f8e1-4ac1-8a64-d2cde05ab207_Dashboard.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/98/f2/4498f2f8-d6c0-24c5-7577-bdb813ec2a29/3a627843-a4a8-48ac-8349-3d1fda825c71_Listing_management__U0026_creation__U00281_U0029.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/a4/03/4da403a6-c80b-337b-4f95-a4739f668d95/8dbdc732-e59c-47fa-bfc7-968de5a3e2e5_Lead_management__U00281_U0029.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/67/57/a96757a5-2848-35e5-67a9-d83e46ad5410/fef54501-7d4a-482e-95fe-35f33d556335_Feature_agent__U00281_U0029.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/af/e4/25/afe42520-d8de-570d-4a43-90f3a1f46dc5/5c894b42-ce29-49d5-9097-e0d657ae2ffc_Rewards__U00281_U0029.png/392x696bb.png"
+   ],
+   "releaseNotesSample": "We fixed bugs and improved app performance. We are always working hard to improve our apps, so it better serve your business needs. Please send your feedback to custcare@propertyguru.com.sg",
+   "privacy": {
+    "dataLinked": [
+     "Developer’s Advertising or Marketing: Contact Info: Email Address, Name, Phone Number",
+     "Analytics: Location: Coarse Location",
+     "Analytics: Search History: Search History",
+     "Analytics: Identifiers: User ID, Device ID",
+     "Analytics: Usage Data: Product Interaction",
+     "App Functionality: Contact Info: Email Address, Name, Phone Number",
+     "App Functionality: User Content: Photos or Videos, Customer Support",
+     "App Functionality: Search History: Search History",
+     "App Functionality: Identifiers: User ID, Device ID"
+    ],
+    "dataNotLinked": [
+     "Analytics: Diagnostics: Crash Data"
+    ],
+    "dataShared": [
+     "Tracking: Location: Coarse Location",
+     "Tracking: Contact Info: Email Address, Name, Phone Number",
+     "Tracking: Search History: Search History",
+     "Tracking: Identifiers: User ID, Device ID",
+     "Tracking: Usage Data: Product Interaction"
+    ],
+    "notes": "Agent app with the broadest tracking declaration in the family: coarse location, name, email, phone number, search history, user and device IDs, product interaction. 'dataShared' holds items under 'Data Used to Track You'."
+   },
+   "sources": [
+    {
+     "title": "Apple iTunes Lookup API — AgentNet Singapore (SG storefront)",
+     "publisher": "Apple",
+     "url": "https://itunes.apple.com/lookup?id=406066172&country=sg",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "App Store listing — AgentNet Singapore (App Privacy, Information and Version History sections)",
+     "publisher": "Apple",
+     "url": "https://apps.apple.com/sg/app/agentnet-singapore/id406066172",
+     "date": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "id": "an-ios-my",
+   "name": "AgentNet Malaysia",
+   "platform": "ios",
+   "country": "MY",
+   "storeId": "466992110",
+   "url": "https://apps.apple.com/my/app/agentnet-malaysia/id466992110",
+   "developer": "PropertyGuru Pte Ltd",
+   "version": "2026.11.11",
+   "lastUpdated": "2026-11-16",
+   "rating": 2.48,
+   "ratingCount": 31,
+   "sizeMb": 151.9,
+   "minOs": "iOS 16.4",
+   "price": "Free",
+   "inAppPurchases": true,
+   "languages": [
+    "English"
+   ],
+   "screenshotUrls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/47/42/0e474265-77d8-d4e5-ac98-975ca7ac1f85/c40e41f2-257f-491f-8842-055bdfca1016_5.5_inch_-_Dashboard.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/37/60/6a376016-efb6-9dcf-a992-3d834ec1c1bc/3255a760-21f9-423f-b823-e02dac0c138b_Listing_management__U0026_creation.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/6c/c9/a96cc906-a832-de04-6554-7d56622391f5/dab31901-29f9-4a1a-824f-1492277ff77e_Lead_management.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/eb/a8/24eba8e2-f094-089f-d4c4-e14089f60a75/9a57bc73-554c-402a-9aa3-573531a4e1d6_Feature_agent.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/0d/25/d6/0d25d61f-7b55-9f73-5eb7-2256e47c55ba/1a67e4aa-f8f2-4245-8de3-afde28867e28_Rewards.png/392x696bb.png"
+   ],
+   "releaseNotesSample": "We fixed bugs and improved app performance. We are always working hard to improve our apps, so it better serve your business needs. Please send your feedback to enquiries@propertyguru.com.my",
+   "privacy": {
+    "dataLinked": [
+     "Developer’s Advertising or Marketing: Contact Info: Email Address, Name, Phone Number",
+     "Analytics: Location: Coarse Location",
+     "Analytics: Contact Info: Phone Number",
+     "Analytics: User Content: Customer Support",
+     "Analytics: Identifiers: User ID, Device ID",
+     "Analytics: Usage Data: Product Interaction",
+     "App Functionality: Location: Coarse Location",
+     "App Functionality: Contact Info: Email Address, Name",
+     "App Functionality: Identifiers: User ID, Device ID"
+    ],
+    "dataNotLinked": [
+     "Analytics: Diagnostics: Crash Data"
+    ],
+    "dataShared": [
+     "Tracking: Location: Coarse Location",
+     "Tracking: Contact Info: Email Address, Name, Phone Number",
+     "Tracking: Identifiers: User ID, Device ID",
+     "Tracking: Usage Data: Product Interaction"
+    ],
+    "notes": "Tracking: coarse location, name, email, phone, identifiers, product interaction. 'dataShared' holds items under 'Data Used to Track You'."
+   },
+   "sources": [
+    {
+     "title": "Apple iTunes Lookup API — AgentNet Malaysia (MY storefront)",
+     "publisher": "Apple",
+     "url": "https://itunes.apple.com/lookup?id=466992110&country=my",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "App Store listing — AgentNet Malaysia (App Privacy, Information and Version History sections)",
+     "publisher": "Apple",
+     "url": "https://apps.apple.com/my/app/agentnet-malaysia/id466992110",
+     "date": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "id": "an-ios-th",
+   "name": "DDproperty AgentNet",
+   "platform": "ios",
+   "country": "TH",
+   "storeId": "512477567",
+   "url": "https://apps.apple.com/th/app/ddproperty-agentnet/id512477567",
+   "developer": "PropertyGuru Pte Ltd",
+   "version": "2026.11.11",
+   "lastUpdated": "2026-11-16",
+   "rating": 3.18,
+   "ratingCount": 17,
+   "sizeMb": 151.9,
+   "minOs": "iOS 16.4",
+   "price": "Free",
+   "inAppPurchases": true,
+   "languages": [
+    "English"
+   ],
+   "screenshotUrls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource123/v4/03/9f/40/039f408e-6b38-9a33-f4ab-0a3c956ef5a0/c2334631-a4fd-4a8d-a88e-bc46b204a489_Screenshot-0.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource123/v4/73/0d/77/730d77f9-ffa9-0860-81f8-e1d315555862/b3a26398-4352-4462-a197-3f2a1d33bd8e_Screenshot-1.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource123/v4/f7/3a/67/f73a67cb-44cc-920d-9fc7-11d3563d5427/1831f559-25c5-4dfc-8c02-1a61a8be0ebf_Screenshot-2.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource113/v4/1d/f8/46/1df8464a-c9c9-e0af-ac27-8bed6664220b/2abd8198-29a5-4ae3-a292-b8f5d3b0d2e5_Screenshot-3.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource123/v4/bf/7a/69/bf7a697c-f4b8-4f68-fc8f-a7b675292863/d107ddca-f5a1-4418-ae20-b744c08ceedd_Screenshot-4.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource113/v4/50/db/d4/50dbd479-d287-8867-76d8-f8a962e2ecf6/66a290ef-c22b-44ad-b89f-9f4e23f2dea6_Screenshot-5.jpg/392x696bb.jpg"
+   ],
+   "releaseNotesSample": "We fixed bugs and improved app performance. We are always working hard to improve our apps. Please send your feedback to support@ddproperty.com - we appreciate it.",
+   "privacy": {
+    "dataLinked": [
+     "Developer’s Advertising or Marketing: Contact Info: Physical Address, Email Address, Name, Phone Number",
+     "Analytics: Location: Coarse Location",
+     "Analytics: Contact Info: Physical Address, Email Address, Name, Phone Number",
+     "Analytics: Search History: Search History",
+     "Analytics: Identifiers: User ID, Device ID",
+     "Analytics: Usage Data: Product Interaction",
+     "App Functionality: Contact Info: Physical Address, Email Address, Name, Phone Number",
+     "App Functionality: Identifiers: User ID, Device ID"
+    ],
+    "dataNotLinked": [
+     "Analytics: Diagnostics: Crash Data"
+    ],
+    "dataShared": [
+     "Tracking: Contact Info: Physical Address, Email Address, Name, Phone Number"
+    ],
+    "notes": "Tracking: physical address, email, name and phone number. 'dataShared' holds items under 'Data Used to Track You'."
+   },
+   "sources": [
+    {
+     "title": "Apple iTunes Lookup API — DDproperty AgentNet (TH storefront)",
+     "publisher": "Apple",
+     "url": "https://itunes.apple.com/lookup?id=512477567&country=th",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "App Store listing — DDproperty AgentNet (App Privacy, Information and Version History sections)",
+     "publisher": "Apple",
+     "url": "https://apps.apple.com/th/app/ddproperty-agentnet/id512477567",
+     "date": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "id": "ip-ios-my",
+   "name": "iProperty Malaysia",
+   "platform": "ios",
+   "country": "MY",
+   "storeId": "366785142",
+   "url": "https://apps.apple.com/my/app/iproperty-malaysia/id366785142",
+   "developer": "iProperty.com Malaysia Sdn. Bhd.",
+   "version": "2026.11.11",
+   "lastUpdated": "2026-11-12",
+   "rating": 4.49,
+   "ratingCount": 1367,
+   "sizeMb": 153.2,
+   "minOs": "iOS 16.4",
+   "price": "Free",
+   "inAppPurchases": false,
+   "languages": [
+    "English"
+   ],
+   "screenshotUrls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/66/fd/84/66fd8411-4ad8-90cb-155d-ccfb6a943b8c/7efd7803-6c79-4873-bd46-3bd54f6f91d8_iphone-8plus_1242x2208_01.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/7a/c8/697ac815-fee2-22ac-0994-2ad7b16645ff/24a91212-cfb1-400e-88bf-c19e25c1a268_iphone-8plus_1242x2208_05.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/0d/e8/ad0de817-4485-e62e-8895-99a92ce745e7/c951bced-69c0-4b00-9ce6-403e9f046f28_iphone-8plus_1242x2208_08.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/a4/5b/08a45b61-49ef-48b1-e29f-ed6ee9b9c177/dfabd35e-d177-4410-b365-9d741c0f0126_iphone-8plus_1242x2208_03.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/d7/59/bfd7590e-7277-d5a5-3149-d61551bed7a8/a50f4e76-3ab3-4066-9020-405ef0b3afc2_iphone-8plus_1242x2208_04.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/85/a3/5685a31d-9237-4b20-2acb-3470a006f13c/19721d56-5fb1-419f-9995-365af56baf37_iphone-8plus_1242x2208_06.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/a9/2c/7aa92c5e-e458-6ff7-d844-000a291596d9/280fec2c-f479-4c73-91be-b9d99330fe36_iphone-8plus_1242x2208_02.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/8b/c4/198bc48c-011c-7875-b289-c5eb33d092a8/2bfcdc28-cded-46f4-9b28-c5c44f681a3c_iphone-8plus_1242x2208_07.png/392x696bb.png"
+   ],
+   "releaseNotesSample": "We've made a few improvements to make your property search smoother: • Faster, smoother search results and more accurate search suggestions • New icons, plus bug fixes and performance improvements",
+   "privacy": {
+    "dataLinked": [
+     "Developer’s Advertising or Marketing: Contact Info: Email Address",
+     "Developer’s Advertising or Marketing: Identifiers: User ID, Device ID",
+     "Analytics: Contact Info: Email Address",
+     "Analytics: Identifiers: User ID, Device ID",
+     "Product Personalisation: Contact Info: Email Address",
+     "Product Personalisation: Identifiers: User ID, Device ID",
+     "App Functionality: Contact Info: Email Address",
+     "App Functionality: Identifiers: User ID, Device ID"
+    ],
+    "dataNotLinked": [
+     "Developer’s Advertising or Marketing: Search History: Search History",
+     "Developer’s Advertising or Marketing: Usage Data: Product Interaction",
+     "Analytics: Search History: Search History",
+     "Analytics: Usage Data: Product Interaction",
+     "Product Personalisation: Search History: Search History",
+     "Product Personalisation: Usage Data: Product Interaction",
+     "App Functionality: Search History: Search History",
+     "App Functionality: Usage Data: Product Interaction",
+     "App Functionality: Diagnostics: Crash Data, Performance Data"
+    ],
+    "dataShared": [
+     "Tracking: Identifiers: Device ID"
+    ],
+    "notes": "Tracking lists Device ID only. Search history and product interaction are declared as not linked to the user. 'dataShared' holds items under 'Data Used to Track You'."
+   },
+   "sources": [
+    {
+     "title": "Apple iTunes Lookup API — iProperty Malaysia (MY storefront)",
+     "publisher": "Apple",
+     "url": "https://itunes.apple.com/lookup?id=366785142&country=my",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "App Store listing — iProperty Malaysia (App Privacy, Information and Version History sections)",
+     "publisher": "Apple",
+     "url": "https://apps.apple.com/my/app/iproperty-malaysia/id366785142",
+     "date": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "id": "ipro-ios-my",
+   "name": "iProperty PRO",
+   "platform": "ios",
+   "country": "MY",
+   "storeId": "1501664362",
+   "url": "https://apps.apple.com/my/app/iproperty-pro/id1501664362",
+   "developer": "iProperty.com Malaysia Sdn. Bhd.",
+   "version": "2026.11.11",
+   "lastUpdated": "2026-11-16",
+   "rating": 3.79,
+   "ratingCount": 14,
+   "sizeMb": 152.5,
+   "minOs": "iOS 16.4",
+   "price": "Free",
+   "inAppPurchases": true,
+   "languages": [
+    "English"
+   ],
+   "screenshotUrls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/8a/2a/918a2ab9-4227-2495-1dcf-090efda3cac3/324fdec5-af35-4713-999b-71ca9c4f422f_iOS_5.5_-_01.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/fa/61/8efa6177-315e-f7a2-79f6-c5a5f691efa5/iOS_5.5_-_03.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/e0/b8/d6e0b874-a8bc-dc75-eecc-5f12d319c85c/iOS_5.5_-_6.jpg/392x696bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/9c/46/869c4676-4a89-f1c1-f6bc-1d177849056a/dc2f1adf-21b9-4c2a-86f3-ae1ee1bfdb08_iOS_5.5_-_04.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e8/56/b5/e856b559-5f0e-e741-2bcb-5bf34d84746d/d3c7680c-7d30-4af8-8dc1-7800e3853bdc_iOS_5.5_-_05.png/392x696bb.png"
+   ],
+   "releaseNotesSample": "We fixed bugs and improved app performance. We are always working hard to improve our apps, so it better serve your business needs.",
+   "privacy": {
+    "dataLinked": [
+     "Developer’s Advertising or Marketing: Contact Info: Email Address, Name, Phone Number",
+     "Developer’s Advertising or Marketing: Identifiers: User ID",
+     "Developer’s Advertising or Marketing: Usage Data: Product Interaction",
+     "Analytics: Location: Coarse Location",
+     "Analytics: Contact Info: Email Address, Phone Number",
+     "Analytics: User Content: Customer Support",
+     "Analytics: Identifiers: User ID, Device ID",
+     "Analytics: Usage Data: Product Interaction",
+     "Product Personalisation: Contact Info: Email Address",
+     "Product Personalisation: Identifiers: User ID",
+     "Product Personalisation: Usage Data: Product Interaction",
+     "App Functionality: Location: Coarse Location",
+     "App Functionality: Contact Info: Email Address, Name",
+     "App Functionality: Identifiers: User ID, Device ID",
+     "App Functionality: Usage Data: Product Interaction",
+     "App Functionality: Diagnostics: Crash Data"
+    ],
+    "dataNotLinked": [
+     "App Functionality: Diagnostics: Performance Data"
+    ],
+    "dataShared": [
+     "Tracking: Location: Coarse Location",
+     "Tracking: Contact Info: Name, Phone Number",
+     "Tracking: Identifiers: Device ID"
+    ],
+    "notes": "Agent app: tracking lists coarse location, name, phone number and Device ID. 'dataShared' holds items under 'Data Used to Track You'."
+   },
+   "sources": [
+    {
+     "title": "Apple iTunes Lookup API — iProperty PRO (MY storefront)",
+     "publisher": "Apple",
+     "url": "https://itunes.apple.com/lookup?id=1501664362&country=my",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "App Store listing — iProperty PRO (App Privacy, Information and Version History sections)",
+     "publisher": "Apple",
+     "url": "https://apps.apple.com/my/app/iproperty-pro/id1501664362",
+     "date": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "id": "gs-ios-sg",
+   "name": "GuruStars (staff rewards app)",
+   "platform": "ios",
+   "country": "SG",
+   "storeId": "1359012834",
+   "url": "https://apps.apple.com/sg/app/gurustars/id1359012834",
+   "developer": "PropertyGuru Pte Ltd",
+   "version": "3.5",
+   "lastUpdated": "2026-10-27",
+   "rating": 5,
+   "ratingCount": 1,
+   "sizeMb": 121.2,
+   "minOs": "iOS 13.0",
+   "price": "Free",
+   "inAppPurchases": false,
+   "languages": [
+    "AR",
+    "KM",
+    "NL",
+    "English",
+    "FR",
+    "HI",
+    "ID",
+    "JA",
+    "KO",
+    "MS",
+    "RU",
+    "ZH",
+    "ES",
+    "TH",
+    "ZH",
+    "VI"
+   ],
+   "screenshotUrls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/3d/5d/60/3d5d6068-7709-9f83-5518-044ec8b2e1a5/e6d80dfb-b3b6-425d-af71-d460e47dc561_simulator_screenshot_6B076A06-C2C0-4C99-898D-47E673CA45F4.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/2d/18/1c/2d181c81-56a5-9a11-d92e-2b16e59be096/f1ccf153-fea3-4900-b692-7695b023fa11_simulator_screenshot_33AA85F3-B979-45F1-8F6F-E1BAFF7227E0.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/85/9b/2e/859b2e7f-0bf1-f2bd-fa54-1ca02dee0c0f/f5f261cc-e4f6-4353-b1e8-8dea82cd01a6_simulator_screenshot_DCE74C3B-1724-42EA-9CC8-8EB9D9594549.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/8d/6f/ca/8d6fca16-54b1-9486-9ed8-b34c7205a64f/df89fed3-7a6b-4e77-97d9-a66c4484459e_simulator_screenshot_A1870306-BC6F-486C-9DAA-C73DE10BE6FE.png/392x696bb.png"
+   ],
+   "releaseNotesSample": "- This version contain bug fixes and improves app performance.",
+   "privacy": {
+    "dataLinked": [
+     "App Functionality: Health & Fitness: Health",
+     "App Functionality: Location: Coarse Location",
+     "App Functionality: Contact Info: Physical Address, Email Address, Name",
+     "App Functionality: User Content: Photos or Videos",
+     "App Functionality: Diagnostics: Crash Data"
+    ],
+    "dataNotLinked": [],
+    "dataShared": [],
+    "notes": "Appears to be a staff recognition and rewards app (description mentions 'Guru of the month', 'Rec club', 'events in the organization'); no tracking declared; health data collected for step tracking. Inference from the store description."
+   },
+   "sources": [
+    {
+     "title": "Apple iTunes Lookup API — GuruStars (staff rewards app) (SG storefront)",
+     "publisher": "Apple",
+     "url": "https://itunes.apple.com/lookup?id=1359012834&country=sg",
+     "date": "2026-11-03"
+    },
+    {
+     "title": "App Store listing — GuruStars (staff rewards app) (App Privacy, Information and Version History sections)",
+     "publisher": "Apple",
+     "url": "https://apps.apple.com/sg/app/gurustars/id1359012834",
+     "date": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "id": "pg-and-sg",
+   "name": "PropertyGuru Singapore",
+   "platform": "android",
+   "country": "SG",
+   "storeId": "com.allproperty.android.consumer.sg",
+   "url": "https://play.google.com/store/apps/details?id=com.allproperty.android.consumer.sg",
+   "developer": "PropertyGuru",
+   "version": "2026.11.25",
+   "lastUpdated": "2026-11-25",
+   "rating": 2.7,
+   "ratingCount": 6293,
+   "sizeMb": null,
+   "minOs": null,
+   "price": "Free",
+   "inAppPurchases": false,
+   "languages": null,
+   "screenshotUrls": [
+    "https://play-lh.googleusercontent.com/JFO5tqbVtmEW6ihHuzhF08N7Nn___xTAHICNKQ581GisHQBRe24G8Vd0a5JMjP67RmvVtJN4FbVu2PZJN701",
+    "https://play-lh.googleusercontent.com/geuhWj5bwMCZu-dYzy91fhotOuu1x51pY2-Evb3Nc4B_4rQ0rEF3wutCN_-3RnzFRIZ0wbv0F-wKC09r1zRPVg",
+    "https://play-lh.googleusercontent.com/z6wvvOGfblhPCZ2tKLWi79zXp7-0EIhAy_aFIfK5VJnGrikpXtlvQk9gkiaOutDojL5DFRieSlKoErQK_1FRTw",
+    "https://play-lh.googleusercontent.com/Ja6GpX0bdRGBwZUIkqt4Uig5cHIl3kypQeni_a4_qo1MiEFDXrQ4nQ8QDzCKAXrbx7hLNfRe4Pok2ECmOivG"
+   ],
+   "releaseNotesSample": null,
+   "privacy": {
+    "dataLinked": [
+     "App info and performance: Crash logs [Analytics]; Diagnostics [Analytics]",
+     "Device or other IDs: Device or other IDs [App functionality, Analytics]",
+     "App activity: App interactions [App functionality, Analytics, Personalization]; In-app search history [App functionality, Analytics, Personalization]; Other user-generated content [Analytics, Personalization]; Other actions [Analytics, Personalization]",
+     "Personal info: Name [Developer communications, Fraud prevention, security, and compliance, Personalization, Account management]; Email address [App functionality, Developer communications, Fraud prevention, security, and compliance, Personalization, Account management]; User IDs [App functionality, Developer communications, Fraud prevention, security, and compliance, Personalization, Account management]; Phone number [App functionality, Developer communications, Fraud prevention, security, and compliance, Personalization, Account management]; Other info [App functionality, Developer communications, Fraud prevention, security, and compliance, Personalization, Account management]",
+     "Location: Approximate location [App functionality, Personalization]; Precise location [Personalization]"
+    ],
+    "dataNotLinked": [],
+    "dataShared": [
+     "App activity: App interactions [Analytics]; In-app search history [Analytics]; Other user-generated content [Analytics]; Other actions [Analytics]",
+     "Personal info: Other info [Analytics]"
+    ],
+    "notes": "Google Play 'Data collected' is stored in dataLinked because Google has no linked/not-linked split. Shares app activity and 'other info' for analytics; collects precise and approximate location, name, email, phone and IDs. Encrypted in transit; deletion on request. Rating shown depends on the viewer's country: 2.70 with gl=sg on 2026-11-24 (2.75 on 2026-11-03), 3.86 with gl=us (unchanged). Security practices: Data is encrypted in transit; You can request that data be deleted."
+   },
+   "sources": [
+    {
+     "title": "Google Play listing — PropertyGuru Singapore (viewed with hl=en, gl=sg)",
+     "publisher": "Google",
+     "url": "https://play.google.com/store/apps/details?id=com.allproperty.android.consumer.sg&hl=en&gl=sg",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Google Play Data safety — PropertyGuru Singapore",
+     "publisher": "Google",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.allproperty.android.consumer.sg&hl=en",
+     "date": "2026-11-03"
+    },
+    {
+     "title": "Exodus Privacy report 291942 — PropertyGuru v22.08.40 (11 trackers, 13 permissions; report created 2022-09-07, updated 2024-07-16)",
+     "publisher": "Exodus Privacy",
+     "url": "https://reports.exodus-privacy.eu.org/en/reports/291942/",
+     "date": "2022-09-07"
+    },
+    {
+     "title": "Exodus Privacy report 40870 — PropertyGuru Singapore v2.160.1 (7 trackers, 29 permissions; created 2018-11-16)",
+     "publisher": "Exodus Privacy",
+     "url": "https://reports.exodus-privacy.eu.org/en/reports/40870/",
+     "date": "2018-11-16"
+    }
+   ]
+  },
+  {
+   "id": "pg-and-my",
+   "name": "PropertyGuru Malaysia",
+   "platform": "android",
+   "country": "MY",
+   "storeId": "com.allproperty.android.consumer.my",
+   "url": "https://play.google.com/store/apps/details?id=com.allproperty.android.consumer.my",
+   "developer": "PropertyGuru",
+   "version": "2026.11.25",
+   "lastUpdated": "2026-11-25",
+   "rating": 3.63,
+   "ratingCount": 5992,
+   "sizeMb": null,
+   "minOs": null,
+   "price": "Free",
+   "inAppPurchases": false,
+   "languages": null,
+   "screenshotUrls": [
+    "https://play-lh.googleusercontent.com/JPMYrNKikuZEUEAOzlq4ajkCPHWtBVckEHPFnWk9QsuIJ52L2OSom98U3ppGBsohHb6Sb7Zc9R9m2mo5mmSnLFI",
+    "https://play-lh.googleusercontent.com/YxSK872qNkrvRXhB5MswTC4cWsapBk-IZCgd5CiCxPBknAyp18usmNgpgpYM0_-buu5p3KQhh6B7Llu_VwU7Qw",
+    "https://play-lh.googleusercontent.com/4xYUmzOuMEHWHLAfEICiOVv_2WhwS5mgLxZ-ZrBlWi_MSNJqRbr8fwq6SZA-LM6WI2HG7QJLWRpzqeu8Oi_9fA",
+    "https://play-lh.googleusercontent.com/uRQV1wlwA6quPiYOEmRmRT6NjnjJdUnAWBzxl_WcF3lmN__QHpfejAa2L2BiCIG21s5qqhoMc37r2JqUiWAySA"
+   ],
+   "releaseNotesSample": null,
+   "privacy": {
+    "dataLinked": [
+     "App activity: App interactions [App functionality, Analytics, Personalization]; In-app search history [App functionality, Analytics, Personalization]; Other user-generated content [App functionality, Analytics, Personalization]; Other actions [App functionality, Analytics, Personalization]",
+     "Device or other IDs: Device or other IDs [App functionality, Analytics]",
+     "App info and performance: Crash logs [Analytics]; Diagnostics [Analytics]",
+     "Personal info: Name [App functionality, Personalization, Account management]; Email address [App functionality, Developer communications, Personalization, Account management]; User IDs [App functionality, Developer communications, Fraud prevention, security, and compliance, Personalization, Account management]; Phone number [App functionality, Developer communications, Account management]; Other info [App functionality, Personalization, Account management]",
+     "Location: Approximate location [App functionality, Personalization]; Precise location [App functionality, Personalization]"
+    ],
+    "dataNotLinked": [],
+    "dataShared": [],
+    "notes": "Declares NO data shared with third parties, while the iOS label for the sister app declares tracking of contact info. Collects precise and approximate location, name, email, phone, IDs. 'dataLinked' = Google 'Data collected'. Rating shown depends on the viewer's country: 3.66 with gl=my, 4.19 with gl=us. Security practices: Data is encrypted in transit; You can request that data be deleted."
+   },
+   "sources": [
+    {
+     "title": "Google Play listing — PropertyGuru Malaysia (viewed with hl=en, gl=my)",
+     "publisher": "Google",
+     "url": "https://play.google.com/store/apps/details?id=com.allproperty.android.consumer.my&hl=en&gl=my",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Google Play Data safety — PropertyGuru Malaysia",
+     "publisher": "Google",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.allproperty.android.consumer.my&hl=en",
+     "date": "2026-11-03"
+    },
+    {
+     "title": "Exodus Privacy report 422494 — PropertyGuru v2024.3.7 (6 trackers, 16 permissions; created 2024-03-22)",
+     "publisher": "Exodus Privacy",
+     "url": "https://reports.exodus-privacy.eu.org/en/reports/422494/",
+     "date": "2024-03-22"
+    }
+   ]
+  },
+  {
+   "id": "dd-and-th",
+   "name": "DDproperty Thailand",
+   "platform": "android",
+   "country": "TH",
+   "storeId": "com.allproperty.android.consumer.th",
+   "url": "https://play.google.com/store/apps/details?id=com.allproperty.android.consumer.th",
+   "developer": "PropertyGuru",
+   "version": "2026.11.25",
+   "lastUpdated": "2026-11-25",
+   "rating": 4.13,
+   "ratingCount": 7370,
+   "sizeMb": null,
+   "minOs": null,
+   "price": "Free",
+   "inAppPurchases": false,
+   "languages": null,
+   "screenshotUrls": [
+    "https://play-lh.googleusercontent.com/bf8PRwZxP4ku9WM5Q7GbeinLjS2PRGzeUD08WB9oPLJhcU-DiNFfDLJJrP2zynNjNSA1gyaqIuRrVNj2CSYwZyw",
+    "https://play-lh.googleusercontent.com/qRWFKw542yL52K-UkW_LAuUGXCsNmMN9qvvLfGYAlAnuXf8-w_JCNaazUttgLh3XXbH02bUrDJC-A07Ft45VLQ",
+    "https://play-lh.googleusercontent.com/NiSHr2IjEAhITQwNZQ_v7K6vR74Q26SVqRvtuWk2X6aBhQkE0csDnvZ3MvrSGBt-3AuteiuZVJAK8YQ_AkqBSA",
+    "https://play-lh.googleusercontent.com/vuAW67gQ4HxOWvPUNKKdRi8xl5lZSbvrTy7RY626q-AAqRAp98BVUeiEB7Q621zbq0WtCf6X4nuhr1yhjOvk3-0"
+   ],
+   "releaseNotesSample": null,
+   "privacy": {
+    "dataLinked": [
+     "Location: Approximate location [App functionality, Personalization]; Precise location [App functionality, Personalization]",
+     "Device or other IDs: Device or other IDs [App functionality, Analytics]",
+     "App info and performance: Crash logs [Analytics]; Diagnostics [Analytics]",
+     "App activity: App interactions [Analytics, Personalization]; In-app search history [Analytics, Personalization]; Other user-generated content [Analytics, Personalization]; Other actions [Analytics, Personalization]",
+     "Personal info: Name [Developer communications, Personalization, Account management]; Email address [App functionality, Developer communications, Personalization, Account management]; User IDs [App functionality, Developer communications, Personalization, Account management]; Phone number [Developer communications, Personalization]; Other info [Personalization, Account management]"
+    ],
+    "dataNotLinked": [],
+    "dataShared": [],
+    "notes": "Declares NO data shared with third parties, while the iOS label for the sister app declares tracking of contact info. 'dataLinked' = Google 'Data collected'. Rating shown depends on the viewer's country: 4.14 with gl=th, 4.15 with gl=us. Security practices: Data is encrypted in transit; You can request that data be deleted."
+   },
+   "sources": [
+    {
+     "title": "Google Play listing — DDproperty Thailand (viewed with hl=en, gl=th)",
+     "publisher": "Google",
+     "url": "https://play.google.com/store/apps/details?id=com.allproperty.android.consumer.th&hl=en&gl=th",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Google Play Data safety — DDproperty Thailand",
+     "publisher": "Google",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.allproperty.android.consumer.th&hl=en",
+     "date": "2026-11-03"
+    },
+    {
+     "title": "Exodus Privacy report 324582 — DDproperty v22.12.30 (11 trackers, 15 permissions; created 2023-01-14)",
+     "publisher": "Exodus Privacy",
+     "url": "https://reports.exodus-privacy.eu.org/en/reports/324582/",
+     "date": "2023-01-14"
+    }
+   ]
+  },
+  {
+   "id": "bds-and-vn",
+   "name": "Batdongsan: Mua Bán & Cho Thuê",
+   "platform": "android",
+   "country": "VN",
+   "storeId": "vn.com.batdongsan",
+   "url": "https://play.google.com/store/apps/details?id=vn.com.batdongsan",
+   "developer": "PROPERTYGURU VIETNAM JSC",
+   "version": "3.170.0",
+   "lastUpdated": "2026-11-26",
+   "rating": 3.65,
+   "ratingCount": 1155,
+   "sizeMb": null,
+   "minOs": null,
+   "price": "Free",
+   "inAppPurchases": false,
+   "languages": null,
+   "screenshotUrls": [
+    "https://play-lh.googleusercontent.com/wZ385nfoOFUF6EGyZSogDS3-IBOhl7mmNNhMBbpnPvDAltGERcyVNaiNxX4XiSVUHrUZ3u8uTKfEpGeV6VJDFg",
+    "https://play-lh.googleusercontent.com/YMrghIuz4zqp7pim8-K99Ku54cy70KPfpYe6cT33qPpiixeTpAz3uqbC-pSxoQz3mJPLI-5SKSyxP3hQu7B52A",
+    "https://play-lh.googleusercontent.com/Uze2wtUmGIRgCvn-86uYxPcgSf315g8PDfeC3M5N5p57CeucjujxRlo98fBpYc7PycGVXhFoOtfgEflvG1PE_ZQ",
+    "https://play-lh.googleusercontent.com/5HsWSPKNsuSAgLNfsl5ks5xQD2sx3cjcIgYC5JCWjPqa4y68qbltdkbfpcBuFM3BVosSeijy5i6kWfbyyARJeA"
+   ],
+   "releaseNotesSample": null,
+   "privacy": {
+    "dataLinked": [
+     "Device or other IDs: Device or other IDs [Analytics]",
+     "Personal info: Email address [App functionality, Analytics, Account management]; Phone number [App functionality, Analytics, Account management]"
+    ],
+    "dataNotLinked": [],
+    "dataShared": [
+     "Location: Approximate location [App functionality]"
+    ],
+    "notes": "Shares approximate location (app functionality); collects device IDs, email, phone number. Differs from the iOS label, which omits contact data. 'dataLinked' = Google 'Data collected'. Rating shown depends on the viewer's country: 3.59 with gl=vn, 3.13 with gl=us. Security practices: Data is encrypted in transit; You can request that data be deleted."
+   },
+   "sources": [
+    {
+     "title": "Google Play listing — Batdongsan: Mua Bán & Cho Thuê (viewed with hl=en, gl=vn)",
+     "publisher": "Google",
+     "url": "https://play.google.com/store/apps/details?id=vn.com.batdongsan&hl=en&gl=vn",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Google Play Data safety — Batdongsan: Mua Bán & Cho Thuê",
+     "publisher": "Google",
+     "url": "https://play.google.com/store/apps/datasafety?id=vn.com.batdongsan&hl=en",
+     "date": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "id": "an-and-sg",
+   "name": "AgentNet Singapore",
+   "platform": "android",
+   "country": "SG",
+   "storeId": "com.allproperty.android.agentnet",
+   "url": "https://play.google.com/store/apps/details?id=com.allproperty.android.agentnet",
+   "developer": "PropertyGuru",
+   "version": "2026.11.11",
+   "lastUpdated": "2026-11-12",
+   "rating": 2.83,
+   "ratingCount": 244,
+   "sizeMb": null,
+   "minOs": null,
+   "price": "Free",
+   "inAppPurchases": false,
+   "languages": null,
+   "screenshotUrls": [
+    "https://play-lh.googleusercontent.com/iEJTdI8vNWcPGJh-_XJFWzMX-IyeoQ0H8znNrNR-B6yKryQDMHf4O_gK3ww7ftBix_iv3LxlhwIxq5WzdTENXg",
+    "https://play-lh.googleusercontent.com/2BBdy4jKJ83z_WuWhDeHbn-pEMwgVbNiPkvORhgdZnLfSYjjneMfMNvHFqoOHAPjNDx-SfNI_dxL9-JeiwXH",
+    "https://play-lh.googleusercontent.com/pyRYWJEcefSanveQGhzZBhRYns4IB3zWDHhXl2CrbKsJDlTpcYNsU8lOz-ADNTGhLo-Di4FZHbmQSpGJs_Uaug",
+    "https://play-lh.googleusercontent.com/2EuT5raX7FFrNLd-XnIEDZ1UK6I5E2rSKdO_aj15Djvd-LOgFFkwVjbgl6Z1Ev-m4nMMbpU-8bVU4yZy1pcDCQ"
+   ],
+   "releaseNotesSample": null,
+   "privacy": {
+    "dataLinked": [
+     "Photos and videos: Photos [App functionality]; Videos [App functionality]"
+    ],
+    "dataNotLinked": [],
+    "dataShared": [
+     "Device or other IDs: Device or other IDs [Advertising or marketing]",
+     "Personal info: User IDs [App functionality, Analytics]",
+     "App info and performance: Crash logs [Analytics]",
+     "App activity: App interactions [Analytics]"
+    ],
+    "notes": "Shares device IDs for advertising or marketing, user IDs, crash logs, app interactions; collects photos and videos only. Only AgentNet listing without a 'request data deletion' practice. 'dataLinked' = Google 'Data collected'. Security practices: Data is encrypted in transit."
+   },
+   "sources": [
+    {
+     "title": "Google Play listing — AgentNet Singapore (viewed with hl=en, gl=sg)",
+     "publisher": "Google",
+     "url": "https://play.google.com/store/apps/details?id=com.allproperty.android.agentnet&hl=en&gl=sg",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Google Play Data safety — AgentNet Singapore",
+     "publisher": "Google",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.allproperty.android.agentnet&hl=en",
+     "date": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "id": "an-and-my",
+   "name": "AgentNet Malaysia",
+   "platform": "android",
+   "country": "MY",
+   "storeId": "com.allproperty.android.agentnet.my",
+   "url": "https://play.google.com/store/apps/details?id=com.allproperty.android.agentnet.my",
+   "developer": "PropertyGuru",
+   "version": "2026.11.11",
+   "lastUpdated": "2026-11-12",
+   "rating": 3.04,
+   "ratingCount": 283,
+   "sizeMb": null,
+   "minOs": null,
+   "price": "Free",
+   "inAppPurchases": false,
+   "languages": null,
+   "screenshotUrls": [
+    "https://play-lh.googleusercontent.com/v0aZ4VN9cnRxxNehgilwNIus5M1N_jPWlXecqfQXobChWnEVygby8CnvAb2Qx3x-yk8a60XQj8tKFyUAzn8xgQc",
+    "https://play-lh.googleusercontent.com/xwt0oki99KvSUuH-Mee9_nGz4pw80xYwboN6T18CPHTd6Y2x_9bhgEsVqbAu01_QN6YB9xlnc0btTXnTrx44tw",
+    "https://play-lh.googleusercontent.com/_4hZIUNA5Jn0jEWwrlRe250IzZN8UV6KxzJJOWsCCvtCEyEpzzYsMMqg1YEunohTxYlb-jJIdCjER3sUn_XIuA",
+    "https://play-lh.googleusercontent.com/w92Ztt7SVog4rq_rNCaiyUIEBRmivAHZ2VZlXbkU8SzCLILzu2WsDGzrlvDFWIcaK-wcnRwnet9fO6_2hibnRA"
+   ],
+   "releaseNotesSample": null,
+   "privacy": {
+    "dataLinked": [
+     "Photos and videos: Photos [App functionality]; Videos [App functionality]"
+    ],
+    "dataNotLinked": [],
+    "dataShared": [
+     "Personal info: User IDs [App functionality, Analytics]",
+     "Device or other IDs: Device or other IDs [Advertising or marketing]",
+     "App info and performance: Crash logs [Analytics]",
+     "App activity: App interactions [Analytics]"
+    ],
+    "notes": "Shares device IDs for advertising or marketing, user IDs, crash logs, app interactions; collects photos and videos only. 'dataLinked' = Google 'Data collected'. Security practices: Data is encrypted in transit; You can request that data be deleted."
+   },
+   "sources": [
+    {
+     "title": "Google Play listing — AgentNet Malaysia (viewed with hl=en, gl=my)",
+     "publisher": "Google",
+     "url": "https://play.google.com/store/apps/details?id=com.allproperty.android.agentnet.my&hl=en&gl=my",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Google Play Data safety — AgentNet Malaysia",
+     "publisher": "Google",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.allproperty.android.agentnet.my&hl=en",
+     "date": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "id": "an-and-th",
+   "name": "DDproperty AgentNet",
+   "platform": "android",
+   "country": "TH",
+   "storeId": "com.allproperty.android.agentnet.th",
+   "url": "https://play.google.com/store/apps/details?id=com.allproperty.android.agentnet.th",
+   "developer": "PropertyGuru",
+   "version": "2026.11.11",
+   "lastUpdated": "2026-11-12",
+   "rating": 4.36,
+   "ratingCount": 56,
+   "sizeMb": null,
+   "minOs": null,
+   "price": "Free",
+   "inAppPurchases": false,
+   "languages": null,
+   "screenshotUrls": [
+    "https://play-lh.googleusercontent.com/Xq3H8XPnLvkUtMEsaPAW-qNCMiSgO6pw2L4EJZgA7X5GFl3wv9Q3pCDFSOir3OSttbeI09NGsp41LzZR_wyo5w",
+    "https://play-lh.googleusercontent.com/gzMQTg4CbaMK6Hnam3PqLEKV5OqFO6BReAc4e4nvJOTZ9I_cmJ-BLslZPHqwlqlskvpD0c2DjcodftV84Zk6",
+    "https://play-lh.googleusercontent.com/WS6-QmHn8ExE_HyiN_saKEMpFSkTmGAoVlxA_gO9-jVBr3MN3KIvebJmGSH-abxruIdqaRoY9lB-jUYDAsvgDA",
+    "https://play-lh.googleusercontent.com/TK2R-B5axQt6AJ6ufnx5OnYyixfisu9p16_uM2EllTVknZRqKoZTTQl0tq-b6uB9S05D_xxDjhPYT6p-cTESFXo"
+   ],
+   "releaseNotesSample": null,
+   "privacy": {
+    "dataLinked": [
+     "Photos and videos: Photos [App functionality]; Videos [App functionality]"
+    ],
+    "dataNotLinked": [],
+    "dataShared": [
+     "App info and performance: Crash logs [Analytics]",
+     "Personal info: User IDs [Analytics]",
+     "App activity: App interactions [Analytics]",
+     "Device or other IDs: Device or other IDs [Advertising or marketing]"
+    ],
+    "notes": "Shares device IDs for advertising or marketing, user IDs, crash logs, app interactions; collects photos and videos only. 'dataLinked' = Google 'Data collected'. Security practices: Data is encrypted in transit; You can request that data be deleted."
+   },
+   "sources": [
+    {
+     "title": "Google Play listing — DDproperty AgentNet (viewed with hl=en, gl=th)",
+     "publisher": "Google",
+     "url": "https://play.google.com/store/apps/details?id=com.allproperty.android.agentnet.th&hl=en&gl=th",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Google Play Data safety — DDproperty AgentNet",
+     "publisher": "Google",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.allproperty.android.agentnet.th&hl=en",
+     "date": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "id": "ip-and-my",
+   "name": "iProperty Malaysia",
+   "platform": "android",
+   "country": "MY",
+   "storeId": "com.iproperty.android.search",
+   "url": "https://play.google.com/store/apps/details?id=com.iproperty.android.search",
+   "developer": "iProperty Group",
+   "version": "2026.11.11",
+   "lastUpdated": "2026-11-11",
+   "rating": 4.34,
+   "ratingCount": 3599,
+   "sizeMb": null,
+   "minOs": null,
+   "price": "Free",
+   "inAppPurchases": false,
+   "languages": null,
+   "screenshotUrls": [
+    "https://play-lh.googleusercontent.com/RSVfCdb3b9FFfcEt6NbhLo25zaRsLtZxWusCz61vU90pQHob7GIZTQbIwGyOVxahx-H2DMIhZw53I7EhuYN-",
+    "https://play-lh.googleusercontent.com/lh92wcPsBSXe33TKjjpZi7ZmhISr5iXMzMsdT2DDfLew9hr0dXcVAm14rqkyT617_kp5y9rV6IEaqPn380re",
+    "https://play-lh.googleusercontent.com/g3ALN_uoAGABFGzKjU6F2jEjeQbMVnrF58MxN9FumZNEIqvrUOJuDRfJDsRRzgRN85U7thqicyDTzcgweSbl",
+    "https://play-lh.googleusercontent.com/w3qTUDgeLYWd5JKfV9ldU9M2PR9r-kGcZDbH6-vfhcYS0TuU1w9El7BQSUu-ybxw_iDkWVnQwKTwK0kuVLsTAg"
+   ],
+   "releaseNotesSample": null,
+   "privacy": {
+    "dataLinked": [
+     "App activity: App interactions [Analytics, Personalization]; In-app search history [Analytics, Personalization]; Other user-generated content [Personalization]; Other actions [Analytics, Personalization]",
+     "Financial info: Other financial info [Analytics, Personalization, Account management]",
+     "Personal info: Name [Developer communications, Fraud prevention, security, and compliance, Personalization, Account management]; Email address [Developer communications, Personalization, Account management]; User IDs [App functionality, Analytics, Personalization, Account management]; Address [Personalization, Account management]; Phone number [Account management]; Other info [Personalization, Account management]",
+     "Location: Approximate location [Analytics, Personalization]; Precise location [Analytics, Personalization]",
+     "Device or other IDs: Device or other IDs [Analytics, Advertising or marketing, Personalization]",
+     "Photos and videos: Photos [Account management]"
+    ],
+    "dataNotLinked": [],
+    "dataShared": [
+     "App activity: App interactions [Personalization]; In-app search history [Personalization]",
+     "Personal info: Name [App functionality, Developer communications, Personalization]; Email address [App functionality, Developer communications, Personalization]"
+    ],
+    "notes": "Shares app interactions, in-app search history, name and email (personalization); collects many types incl. 'Other financial info', address, precise location, device IDs (advertising or marketing). 'dataLinked' = Google 'Data collected'. Security practices: Data is encrypted in transit; You can request that data be deleted."
+   },
+   "sources": [
+    {
+     "title": "Google Play listing — iProperty Malaysia (viewed with hl=en, gl=my)",
+     "publisher": "Google",
+     "url": "https://play.google.com/store/apps/details?id=com.iproperty.android.search&hl=en&gl=my",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Google Play Data safety — iProperty Malaysia",
+     "publisher": "Google",
+     "url": "https://play.google.com/store/apps/datasafety?id=com.iproperty.android.search&hl=en",
+     "date": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "id": "ipro-and-my",
+   "name": "iProperty PRO",
+   "platform": "android",
+   "country": "MY",
+   "storeId": "asia.rea.android.apps.malaysia.pro",
+   "url": "https://play.google.com/store/apps/details?id=asia.rea.android.apps.malaysia.pro",
+   "developer": "iProperty Group",
+   "version": "2026.11.11",
+   "lastUpdated": "2026-11-12",
+   "rating": 3.76,
+   "ratingCount": 139,
+   "sizeMb": null,
+   "minOs": null,
+   "price": "Free",
+   "inAppPurchases": false,
+   "languages": null,
+   "screenshotUrls": [
+    "https://play-lh.googleusercontent.com/Nm5Ug45ep61DWnoJe26lqilD9IbjuS7eqboaDcQJ9bTdgSG_fVTAVGhLJ2IszUral3HryQ7rff9XlW4kjp3bNXk",
+    "https://play-lh.googleusercontent.com/zas6N1b9r0kWlYoUjrjUhQdYWbIPoDCa1f0UjE06iGKpd_k4PFeqV9OneUXoYsTDmiwj6MIdmDFjLCZ0flHt",
+    "https://play-lh.googleusercontent.com/jI2R-crV1Ma6eg3PGqtz5b-p3ywJzgTc3scezvU6M1m7s33O6djZ3mCs21n76hGpVVq4PDi7RahiqSuPDZ27D6Q",
+    "https://play-lh.googleusercontent.com/mgI8qmswE72idqwvMOyfU6PuEIRFGmMJvu-8-fI-KMGgFcxyOtTbgAu1vHn6bTSItD0yPuzQ8vrty7LdE8PDxQ"
+   ],
+   "releaseNotesSample": null,
+   "privacy": {
+    "dataLinked": [
+     "Photos and videos: Photos [Account management]",
+     "App activity: App interactions [Analytics]; In-app search history [Analytics]; Other user-generated content [Analytics]; Other actions [Analytics]",
+     "Personal info: Email address [App functionality, Developer communications, Fraud prevention, security, and compliance, Account management]; User IDs [App functionality, Analytics, Account management]; Phone number [Account management]"
+    ],
+    "dataNotLinked": [],
+    "dataShared": [],
+    "notes": "No data shared; collects photos, app activity, email, user IDs and phone number. 'dataLinked' = Google 'Data collected'. Security practices: Data is encrypted in transit; You can request that data be deleted."
+   },
+   "sources": [
+    {
+     "title": "Google Play listing — iProperty PRO (viewed with hl=en, gl=my)",
+     "publisher": "Google",
+     "url": "https://play.google.com/store/apps/details?id=asia.rea.android.apps.malaysia.pro&hl=en&gl=my",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Google Play Data safety — iProperty PRO",
+     "publisher": "Google",
+     "url": "https://play.google.com/store/apps/datasafety?id=asia.rea.android.apps.malaysia.pro&hl=en",
+     "date": "2026-11-03"
+    }
+   ]
+  }
+ ],
+ "reviewAnalysis": {
+  "sampleSize": 1148,
+  "byCountry": {
+   "SG": 439,
+   "MY": 115,
+   "TH": 44,
+   "VN": 550
+  },
+  "period": "2023-01-01 to 2026-10-30 (SG 2023-01..2026-10; MY 2023-01..2026-10; TH 2023-01..2026-10 and sparse; VN 2023-04..2026-10 with iOS only from 2025-06)",
+  "method": "Written reviews of the four consumer apps (PropertyGuru Singapore, PropertyGuru Malaysia, DDproperty Thailand, Batdongsan), retrieved 2026-11-03: Apple's public customer-review RSS feed (150 entries for SG, 100 for TH of which 17 fall in the window, 150 for VN; the MY feed returned none; the feed returned empty results to the default curl client but worked with a self-identifying User-Agent) and the newest 400 reviews per listing from Google Play's public review list via the open-source google-play-scraper client (289 SG, 115 MY, 27 TH and 400 VN fall in the window). Usernames were dropped on receipt. Coding: a transparent rule-based, multi-label coder (English, Vietnamese, Thai, a little Malay; 25 themes). Complaint themes are counted among reviews rated 1-3 stars (n=693) and praise among 4-5 stars (n=455); 'share' = count / 1,148 coded reviews. Validation: a manual check of 66 randomly drawn reviews (36 English, 30 Vietnamese) found about 91% of assigned tags correct (81 of 89) before final rule tightening; Thai rules were checked on 35 reviews; the final run was not re-audited in full. About 15% of 1-3 star reviews fit no theme (short remarks such as 'rubbish app'). Two further sets were coded separately and are reported on the page: iProperty Malaysia (a PropertyGuru group brand since Aug 2021; 123 reviews since 2023) and the agent-side apps (276 reviews, 67 since 2022).",
+  "limitations": "Self-selected, unweighted samples: written reviews are far more negative than star ratings (SG iOS: 84% of the feed's reviews are 1-2 stars, versus about 21% of its star ratings). Apple's feed exposes only 100-150 recent entries per storefront and none for Malaysia; Thai reviews are sparse after 2023 (27 on Google Play, 17 on iOS). Vietnam's sample is distorted by waves of identical short 5-star reviews (June-July and September-October 2025) and, since December 2025, by 1-star complaints from sellers; country and store windows differ, so shares are not like-for-like. Google Play shows region-specific rating summaries, so one listing can show different averages depending on the viewer's country. Keyword rules miss slang, typos and sarcasm. Counts describe what reviewers said, not how many users are affected, and do not prove causes.",
+  "themes": [
+   {
+    "theme": "Praise (useful, easy, good coverage)",
+    "sentiment": "positive",
+    "count": 367,
+    "share": 0.32,
+    "paraphrasedExamples": [
+     "Reviewers call the app useful for browsing a large inventory and say it is easy to use.",
+     "Most Vietnamese praise is a one- or two-word review such as 'ok' or 'good'; much of it arrives in short waves.",
+     "A few agents say listings bring genuine leads and good exposure."
+    ],
+    "designImplication": "Praise is generic ('good', 'easy'), so reviews do not reveal which task people succeed at; measure task success rather than relying on star ratings."
+   },
+   {
+    "theme": "Crashes, freezes, lag and load failures",
+    "sentiment": "negative",
+    "count": 259,
+    "share": 0.226,
+    "paraphrasedExamples": [
+     "App freezes or closes after a few searches and reinstalling does not help (SG, 2025).",
+     "White screen after a few minutes of browsing; the user must restart the app (SG, Sep 2026).",
+     "Phone gets hot and the app stalls while viewing photos or floor plans (SG, 2025-2026).",
+     "Posting a listing takes up to an hour because the app exits mid-form and loses the text (VN, Oct 2026)."
+    ],
+    "designImplication": "Stability is the largest complaint family in every country; make crash-free sessions and cold-start time release gates, and autosave long forms."
+   },
+   {
+    "theme": "An update or redesign broke something that worked before",
+    "sentiment": "negative",
+    "count": 111,
+    "share": 0.097,
+    "paraphrasedExamples": [
+     "After an update the street-name search is gone and the user asks for it back (SG, Apr 2026).",
+     "A 2023 release removed the map view that a reviewer used daily (SG, 2023).",
+     "After a redesign, district and project search disappeared (VN, Sep 2025).",
+     "The 'entire unit' rental filter still shows room-only listings (SG, Jul 2026)."
+    ],
+    "designImplication": "About one in six complaint reviews blames a recent change; ship risky changes behind flags, keep an escape hatch for a release or two, and write real release notes."
+   },
+   {
+    "theme": "Interface, navigation and visual design",
+    "sentiment": "mixed",
+    "count": 83,
+    "share": 0.072,
+    "paraphrasedExamples": [
+     "Reviewer says the new look resembles a kids' app and wants a fast, light utility (SG, Aug 2024).",
+     "One listing page fills the whole screen, so there is too much scrolling and too little information (SG, 2026).",
+     "A default text-size change made past transaction history hard to read (SG, Jan 2025).",
+     "A login redesign forces a password although users want phone number plus one-time code (VN, Aug 2026)."
+    ],
+    "designImplication": "For a utility, information density and speed matter more than polish; test layout changes with heavy searchers before release."
+   },
+   {
+    "theme": "Fake or misleading listings (fake or AI photos, bait-and-switch, false details)",
+    "sentiment": "negative",
+    "count": 64,
+    "share": 0.056,
+    "paraphrasedExamples": [
+     "Listings use AI-generated photos, some with no disclaimer; reviewer asks for a filter to exclude them (SG, Jun and Sep 2026).",
+     "The contacted agent says the unit is gone and steers the buyer to pricier ones (SG, Sep 2025; MY).",
+     "Photos or details do not match the unit, and a just-posted rental is 'already gone' (VN, Aug 2026).",
+     "The result card says 4 bedrooms but the detail page says 2 (SG, Apr 2026)."
+    ],
+    "designImplication": "Listing truth is the most-named trust problem after stability; consider an 'illustrative or AI image' flag, bait-price checks and faster takedown after a report."
+   },
+   {
+    "theme": "Map view and location tools",
+    "sentiment": "mixed",
+    "count": 56,
+    "share": 0.049,
+    "paraphrasedExamples": [
+     "A 2023 release removed map view and users asked for it back (SG, 2023).",
+     "Cannot pick more than one MRT station on the map (SG, Jan 2025).",
+     "Units appear in the wrong place on the map (MY, 2023-2026)."
+    ],
+    "designImplication": "Map is a core search mode; regressions here trigger the sharpest one-star clusters."
+   },
+   {
+    "theme": "Agent or seller tools (posting, credits, leads, renewals)",
+    "sentiment": "negative",
+    "count": 50,
+    "share": 0.044,
+    "paraphrasedExamples": [
+     "Posting takes 30-60 minutes and the app drops the user mid-form (VN, Oct 2026).",
+     "Sellers are asked for ownership documents to get a verified badge (VN, 2025-2026).",
+     "Many Vietnamese reviewers use the consumer app mainly to post and manage ads."
+    ],
+    "designImplication": "In Vietnam the consumer app doubles as the seller tool; segment the seller flow and make posting resumable."
+   },
+   {
+    "theme": "Trust, scams and agent conduct",
+    "sentiment": "negative",
+    "count": 44,
+    "share": 0.038,
+    "paraphrasedExamples": [
+     "Reviewer cannot leave a negative rating for an agent who behaved badly (SG, 2024 and 2026).",
+     "'Fake agents just want your number' (MY, 2024-2026).",
+     "A rental looks available until the user states their race on WhatsApp (SG, Feb 2026)."
+    ],
+    "designImplication": "Agent rating and reporting tools are weak points; surface reliability signals and make reporting easy to find."
+   },
+   {
+    "theme": "Search results are wrong, irrelevant or cannot be refined",
+    "sentiment": "negative",
+    "count": 37,
+    "share": 0.032,
+    "paraphrasedExamples": [
+     "Selecting one condo returns about 51,000 listings (SG, Jun 2025).",
+     "Address search returns many wrong results; reviewer wants map-based search like a competitor (VN, Apr 2026).",
+     "Search bar hangs on 'loading' after typing any term (SG, Jan 2025)."
+    ],
+    "designImplication": "Search quality failures look like bugs to users; log zero-result and over-broad queries and fix the top ones."
+   },
+   {
+    "theme": "Login, OTP, verification and account problems",
+    "sentiment": "negative",
+    "count": 37,
+    "share": 0.032,
+    "paraphrasedExamples": [
+     "The one-time code is rejected as invalid even when typed correctly (SG, May-Aug 2025).",
+     "Repeated logouts and a lost shortlist (SG, 2026).",
+     "Email addresses with newer long domain endings are rejected at sign-up (SG, Jan 2025).",
+     "Users flagged as 'suspicious' by the site's bot protection are blocked from the app (SG, Apr 2025)."
+    ],
+    "designImplication": "Login and verification friction lands exactly at the contact step; treat OTP failures and anti-bot false positives as conversion blockers."
+   },
+   {
+    "theme": "Missing features and requests",
+    "sentiment": "mixed",
+    "count": 37,
+    "share": 0.032,
+    "paraphrasedExamples": [
+     "Raise the cap on hidden listings (50) and allow notes on listings (SG, May 2026; TH, Jun 2026).",
+     "Add a filter for ethnic restrictions in rentals (SG, Dec 2024).",
+     "Add a twin-house property type (TH, Apr 2025)."
+    ],
+    "designImplication": "Requests are specific and cheap compared with the goodwill they would buy."
+   },
+   {
+    "theme": "Filters missing, ignored or broken",
+    "sentiment": "negative",
+    "count": 34,
+    "share": 0.03,
+    "paraphrasedExamples": [
+     "The 'entire unit' filter still returns room-only rentals (SG, 2025-2026).",
+     "The HDB filter disappeared (SG, Sep 2025).",
+     "Build-year filter is dropped when switching to map view (SG, Oct 2025)."
+    ],
+    "designImplication": "Filters are the main way users express intent; keep state when switching between list and map and test every filter against its results."
+   },
+   {
+    "theme": "Agents not responding, ghosting, or hard to contact",
+    "sentiment": "negative",
+    "count": 32,
+    "share": 0.028,
+    "paraphrasedExamples": [
+     "Contact now goes through a central inbox or a WhatsApp Business bot rather than to the agent (SG, Aug 2024 and Apr 2025).",
+     "An agent went silent after being shortlisted for a penthouse (SG, Jun 2026).",
+     "A reviewer says only about 1 in 10 agents reply (SG, 2026)."
+    ],
+    "designImplication": "Response time is the product after the click; show typical agent reply time and offer a direct channel."
+   },
+   {
+    "theme": "Fees and pricing complaints (agents and sellers)",
+    "sentiment": "negative",
+    "count": 30,
+    "share": 0.026,
+    "paraphrasedExamples": [
+     "An unused wallet balance expires and is deducted (VN, Aug 2025 and Sep 2026).",
+     "Posting fees rise while enquiries stay low (VN, 2026).",
+     "Fees feel high compared with results (VN, 2025-2026)."
+    ],
+    "designImplication": "Fee complaints come almost only from Vietnamese posters; show expected reach before purchase and avoid balance expiry surprises."
+   },
+   {
+    "theme": "Shared links, deep links and web-to-app redirects misbehave",
+    "sentiment": "negative",
+    "count": 28,
+    "share": 0.024,
+    "paraphrasedExamples": [
+     "Shared listing links open the home page instead of the listing (SG, 2025).",
+     "The website keeps pushing users into the app (SG, Jan and Nov 2025).",
+     "A shared link opens a new web page that asks for login again (VN, May 2026)."
+    ],
+    "designImplication": "Shared links are word-of-mouth; they must land on the listing, in app or browser, without a login wall."
+   },
+   {
+    "theme": "Spam calls, personal-data exposure and consent pressure",
+    "sentiment": "negative",
+    "count": 23,
+    "share": 0.02,
+    "paraphrasedExamples": [
+     "Sales staff keep calling to push paid posting after repeated refusals (VN, Oct 2026).",
+     "A new account is followed within a day by calls and chat messages from strangers (VN, 2026).",
+     "Consent pop-ups keep reappearing; reviewer says preferences are not remembered (SG, Jan 2025)."
+    ],
+    "designImplication": "Unwanted calls after sign-up erode trust fastest; separate marketing consent from account creation and rate-limit outbound sales contact."
+   },
+   {
+    "theme": "Wrong or unreliable prices, valuations and transaction data",
+    "sentiment": "negative",
+    "count": 22,
+    "share": 0.019,
+    "paraphrasedExamples": [
+     "The home valuation looks erratic and does not follow the market (SG, Apr 2025).",
+     "A 2-bedroom sale was recorded under 1-bedroom transactions (SG, Oct 2024).",
+     "Price history shows only 20 transactions, not sorted by date (SG, Oct 2025).",
+     "Reviewers say asking prices on the platform are inflated (VN, Dec 2025-Oct 2026)."
+    ],
+    "designImplication": "Estimates and histories read as facts; label confidence, show data date and allow users to report errors."
+   },
+   {
+    "theme": "Stale or ghost listings (sold, rented or unavailable but still shown)",
+    "sentiment": "negative",
+    "count": 20,
+    "share": 0.017,
+    "paraphrasedExamples": [
+     "Sold units remain listed and refreshed dates make old listings look new (SG, Jun 2025).",
+     "One reviewer estimates 60% of the listings they screened were fake or outdated (SG, Sep 2025)."
+    ],
+    "designImplication": "Freshness is a trust signal; show 'last confirmed available' rather than 'last reposted'."
+   },
+   {
+    "theme": "Shortlists, saved searches or favourites disappear",
+    "sentiment": "negative",
+    "count": 19,
+    "share": 0.017,
+    "paraphrasedExamples": [
+     "Shortlisted homes vanish after the app logs the user out (SG, Jan-Sep 2026).",
+     "Recent searches disappeared after an update (TH, May 2026).",
+     "Saved locations disappear after a few weeks (SG, Mar 2026)."
+    ],
+    "designImplication": "A persistence bug reported in five separate months between January and September 2026, on both platforms; fix server-side persistence and add a recovery path."
+   },
+   {
+    "theme": "Disputes about 'verified' listings, badges and the verification process",
+    "sentiment": "negative",
+    "count": 16,
+    "share": 0.014,
+    "paraphrasedExamples": [
+     "The 'verified' section contains listings that were not verified (VN, May 2026).",
+     "An owner's own listing is not verified, but a broker's repost with the same photos is (VN, Jul 2026).",
+     "Verification staff are described as making sellers' work harder (VN, Oct 2026)."
+    ],
+    "designImplication": "A badge promises a check; if the check is disputed from both sides, explain what was verified and how to appeal."
+   },
+   {
+    "theme": "Mentions a competing platform",
+    "sentiment": "mixed",
+    "count": 14,
+    "share": 0.012,
+    "paraphrasedExamples": [
+     "Reviewer says a rival portal is better and faster (SG, 2025-2026).",
+     "Reviewer says users have moved to another Thai portal (TH, Aug 2023)."
+    ],
+    "designImplication": "Competitors are named mostly after crashes or removed features, not in feature comparisons."
+   },
+   {
+    "theme": "Forced, too-frequent or failing update prompts",
+    "sentiment": "negative",
+    "count": 13,
+    "share": 0.011,
+    "paraphrasedExamples": [
+     "The app asks to update every time it opens (SG).",
+     "Too-frequent updates are a hassle (SG, Oct 2025).",
+     "The update button does nothing and the app is unusable until updated (VN, Jan 2026)."
+    ],
+    "designImplication": "With a median 7-day release gap on SG iOS, forced-update gates are visible to users; prefer soft prompts and fewer, larger releases."
+   },
+   {
+    "theme": "Notifications, alerts and email unsubscribe problems",
+    "sentiment": "negative",
+    "count": 12,
+    "share": 0.01,
+    "paraphrasedExamples": [
+     "Unsubscribing from email and push does not stop daily messages (SG, Nov 2024).",
+     "Price-drop alerts keep arriving for listings that vanished from the saved list (SG, Sep 2026)."
+    ],
+    "designImplication": "Make opt-out work everywhere on the first attempt."
+   },
+   {
+    "theme": "Duplicate listings",
+    "sentiment": "negative",
+    "count": 9,
+    "share": 0.008,
+    "paraphrasedExamples": [
+     "More than 20 results but only 3 real units (SG, Apr 2026).",
+     "Agents keep reposting the same property and users cannot block them (SG, Dec 2025)."
+    ],
+    "designImplication": "Group duplicates and let users hide an agent or listing for good."
+   },
+   {
+    "theme": "Ads, promoted listings, pop-ups and forced app prompts",
+    "sentiment": "negative",
+    "count": 9,
+    "share": 0.008,
+    "paraphrasedExamples": [
+     "Listings from certain agents keep being promoted; reviewer suspects pay-to-rank (SG, Mar 2026).",
+     "Constant advertising complaints (VN, small number)."
+    ],
+    "designImplication": "Label paid placement clearly and keep it out of exact-match results."
+   }
+  ]
+ },
+ "versionHistory": [
+  {
+   "app": "PG Singapore (iOS)",
+   "version": "2026.11.25",
+   "date": "2026-11-26",
+   "notes": "We've refreshed the app with a new look and a few handy improvements • A new home screen banner with the latest from Pro…"
+  },
+  {
+   "app": "PG Singapore (iOS)",
+   "version": "2026.11.19",
+   "date": "2026-11-23",
+   "notes": "We've refreshed the app with a new look and a few handy improvements • A new home screen banner with the latest from Pro…"
+  },
+  {
+   "app": "PG Singapore (iOS)",
+   "version": "2026.11.11",
+   "date": "2026-11-12",
+   "notes": "We've refreshed the app with a new look and a few handy improvements • A new home screen banner with the latest from Pro…"
+  },
+  {
+   "app": "PG Singapore (iOS)",
+   "version": "2026.10.30",
+   "date": "2026-11-02",
+   "notes": "We've updated our app with new features, bug fixes, and improved performance. Please send your feedback to custcare@prop…"
+  },
+  {
+   "app": "PG Singapore (iOS)",
+   "version": "2026.10.23",
+   "date": "2026-10-26",
+   "notes": "We've updated our app with new features, bug fixes, and improved performance. Please send your feedback to custcare@prop…"
+  },
+  {
+   "app": "PG Singapore (iOS)",
+   "version": "2026.10.14",
+   "date": "2026-10-19",
+   "notes": "We've updated our app with new features, bug fixes, and improved performance. Please send your feedback to custcare@prop…"
+  },
+  {
+   "app": "PG Singapore (iOS)",
+   "version": "2026.10.5",
+   "date": "2026-10-06",
+   "notes": "We've updated our app with new features, bug fixes, and improved performance. Please send your feedback to custcare@prop…"
+  },
+  {
+   "app": "PG Singapore (iOS)",
+   "version": "2026.9.23",
+   "date": "2026-09-24",
+   "notes": "We've updated our app with new features, bug fixes, and improved performance. Please send your feedback to custcare@prop…"
+  },
+  {
+   "app": "PG Singapore (iOS)",
+   "version": "2026.9.18",
+   "date": "2026-09-21",
+   "notes": "We've updated our app with new features, bug fixes, and improved performance. Please send your feedback to custcare@prop…"
+  },
+  {
+   "app": "PG Singapore (iOS)",
+   "version": "2026.9.11",
+   "date": "2026-09-14",
+   "notes": "We've updated our app with new features, bug fixes, and improved performance. Please send your feedback to custcare@prop…"
+  },
+  {
+   "app": "PG Singapore (iOS)",
+   "version": "2026.9.4",
+   "date": "2026-09-07",
+   "notes": "We've updated our app with new features, bug fixes, and improved performance. Please send your feedback to custcare@prop…"
+  },
+  {
+   "app": "PG Malaysia (iOS)",
+   "version": "2026.11.25",
+   "date": "2026-11-26",
+   "notes": "We've refreshed the app with a new look and a few handy improvements: • A new home screen banner with the latest from Pr…"
+  },
+  {
+   "app": "PG Malaysia (iOS)",
+   "version": "2026.11.11",
+   "date": "2026-11-12",
+   "notes": "We've refreshed the app with a new look and a few handy improvements: • A new home screen banner with the latest from Pr…"
+  },
+  {
+   "app": "PG Malaysia (iOS)",
+   "version": "2026.10.30",
+   "date": "2026-11-02",
+   "notes": "We've updated our app with new features, bug fixes, and improved performance. Please send your feedback to enquiries@pro…"
+  },
+  {
+   "app": "PG Malaysia (iOS)",
+   "version": "2026.10.23",
+   "date": "2026-10-26",
+   "notes": "We've updated our app with new features, bug fixes, and improved performance. Please send your feedback to enquiries@pro…"
+  },
+  {
+   "app": "PG Malaysia (iOS)",
+   "version": "2026.10.14",
+   "date": "2026-10-19",
+   "notes": "We've updated our app with new features, bug fixes, and improved performance. Please send your feedback to enquiries@pro…"
+  },
+  {
+   "app": "PG Malaysia (iOS)",
+   "version": "2026.10.8",
+   "date": "2026-10-12",
+   "notes": "We've updated our app with new features, bug fixes, and improved performance. Please send your feedback to enquiries@pro…"
+  },
+  {
+   "app": "PG Malaysia (iOS)",
+   "version": "2026.10.5",
+   "date": "2026-10-06",
+   "notes": "We've updated our app with new features, bug fixes, and improved performance. Please send your feedback to enquiries@pro…"
+  },
+  {
+   "app": "PG Malaysia (iOS)",
+   "version": "2026.9.18",
+   "date": "2026-09-21",
+   "notes": "We've updated our app with new features, bug fixes, and improved performance. Please send your feedback to enquiries@pro…"
+  },
+  {
+   "app": "PG Malaysia (iOS)",
+   "version": "2026.9.9",
+   "date": "2026-09-10",
+   "notes": "We've updated our app with new features, bug fixes, and improved performance. Please send your feedback to enquiries@pro…"
+  },
+  {
+   "app": "PG Malaysia (iOS)",
+   "version": "2026.9.4",
+   "date": "2026-09-07",
+   "notes": "We've updated our app with new features, bug fixes, and improved performance. Please send your feedback to enquiries@pro…"
+  },
+  {
+   "app": "DDproperty Thailand (iOS)",
+   "version": "2026.11.25",
+   "date": "2026-11-26",
+   "notes": "We've refreshed the app with a new look and a few handy improvements: • A new home screen banner with the latest from Pr…"
+  },
+  {
+   "app": "DDproperty Thailand (iOS)",
+   "version": "2026.11.11",
+   "date": "2026-11-12",
+   "notes": "We've refreshed the app with a new look and a few handy improvements: • A new home screen banner with the latest from Pr…"
+  },
+  {
+   "app": "DDproperty Thailand (iOS)",
+   "version": "2026.10.30",
+   "date": "2026-11-02",
+   "notes": "We’ve worked on behind-the-scenes improvements for better performance and fixed a few bugs along the way. Please send yo…"
+  },
+  {
+   "app": "DDproperty Thailand (iOS)",
+   "version": "2026.10.23",
+   "date": "2026-10-26",
+   "notes": "We’ve worked on behind-the-scenes improvements for better performance and fixed a few bugs along the way. Please send yo…"
+  },
+  {
+   "app": "DDproperty Thailand (iOS)",
+   "version": "2026.10.14",
+   "date": "2026-10-19",
+   "notes": "We’ve worked on behind-the-scenes improvements for better performance and fixed a few bugs along the way. Please send yo…"
+  },
+  {
+   "app": "DDproperty Thailand (iOS)",
+   "version": "2026.10.5",
+   "date": "2026-10-06",
+   "notes": "We’ve worked on behind-the-scenes improvements for better performance and fixed a few bugs along the way. Please send yo…"
+  },
+  {
+   "app": "DDproperty Thailand (iOS)",
+   "version": "2026.9.4",
+   "date": "2026-09-14",
+   "notes": "We’ve worked on behind-the-scenes improvements for better performance and fixed a few bugs along the way. Please send yo…"
+  },
+  {
+   "app": "DDproperty Thailand (iOS)",
+   "version": "2026.8.20",
+   "date": "2026-08-24",
+   "notes": "We’ve worked on behind-the-scenes improvements for better performance and fixed a few bugs along the way. Please send yo…"
+  },
+  {
+   "app": "DDproperty Thailand (iOS)",
+   "version": "2026.8.13",
+   "date": "2026-08-17",
+   "notes": "We’ve worked on behind-the-scenes improvements for better performance and fixed a few bugs along the way. Please send yo…"
+  },
+  {
+   "app": "DDproperty Thailand (iOS)",
+   "version": "2026.8.7",
+   "date": "2026-08-11",
+   "notes": "We’ve worked on behind-the-scenes improvements for better performance and fixed a few bugs along the way. Please send yo…"
+  },
+  {
+   "app": "Batdongsan (iOS)",
+   "version": "3.170.0",
+   "date": "2026-11-27",
+   "notes": "Phiên bản hoàn toàn mới của Batdongsan.com.vn mang tới cho người dùng: - Toàn bộ tính năng phục vụ bạn trong quá trình t…"
+  },
+  {
+   "app": "Batdongsan (iOS)",
+   "version": "3.169.0",
+   "date": "2026-11-19",
+   "notes": "Phiên bản hoàn toàn mới của Batdongsan.com.vn mang tới cho người dùng: - Toàn bộ tính năng phục vụ bạn trong quá trình t…"
+  },
+  {
+   "app": "Batdongsan (iOS)",
+   "version": "3.168.0",
+   "date": "2026-11-12",
+   "notes": "Phiên bản hoàn toàn mới của Batdongsan.com.vn mang tới cho người dùng: - Toàn bộ tính năng phục vụ bạn trong quá trình t…"
+  },
+  {
+   "app": "Batdongsan (iOS)",
+   "version": "3.167.0",
+   "date": "2026-11-07",
+   "notes": "Phiên bản hoàn toàn mới của Batdongsan.com.vn mang tới cho người dùng: - Toàn bộ tính năng phục vụ bạn trong quá trình t…"
+  },
+  {
+   "app": "Batdongsan (iOS)",
+   "version": "3.166.0",
+   "date": "2026-11-06",
+   "notes": "Phiên bản hoàn toàn mới của Batdongsan.com.vn mang tới cho người dùng: - Toàn bộ tính năng phục vụ bạn trong quá trình t…"
+  },
+  {
+   "app": "Batdongsan (iOS)",
+   "version": "3.165.0",
+   "date": "2026-10-31",
+   "notes": "Phiên bản hoàn toàn mới của Batdongsan.com.vn mang tới cho người dùng: - Toàn bộ tính năng phục vụ bạn trong quá trình t…"
+  },
+  {
+   "app": "Batdongsan (iOS)",
+   "version": "3.160.0",
+   "date": "2026-10-16",
+   "notes": "Phiên bản hoàn toàn mới của Batdongsan.com.vn mang tới cho người dùng: - Toàn bộ tính năng phục vụ bạn trong quá trình t…"
+  },
+  {
+   "app": "Batdongsan (iOS)",
+   "version": "3.159.0",
+   "date": "2026-10-09",
+   "notes": "Phiên bản hoàn toàn mới của Batdongsan.com.vn mang tới cho người dùng: - Toàn bộ tính năng phục vụ bạn trong quá trình t…"
+  },
+  {
+   "app": "Batdongsan (iOS)",
+   "version": "3.158.2",
+   "date": "2026-10-02",
+   "notes": "Phiên bản hoàn toàn mới của Batdongsan.com.vn mang tới cho người dùng: - Toàn bộ tính năng phục vụ bạn trong quá trình t…"
+  },
+  {
+   "app": "Batdongsan (iOS)",
+   "version": "3.158.0",
+   "date": "2026-09-26",
+   "notes": "Phiên bản hoàn toàn mới của Batdongsan.com.vn mang tới cho người dùng: - Toàn bộ tính năng phục vụ bạn trong quá trình t…"
+  },
+  {
+   "app": "Batdongsan (iOS)",
+   "version": "3.157.0",
+   "date": "2026-09-18",
+   "notes": "Phiên bản hoàn toàn mới của Batdongsan.com.vn mang tới cho người dùng: - Toàn bộ tính năng phục vụ bạn trong quá trình t…"
+  },
+  {
+   "app": "Batdongsan (iOS)",
+   "version": "3.156.4",
+   "date": "2026-09-11",
+   "notes": "Phiên bản hoàn toàn mới của Batdongsan.com.vn mang tới cho người dùng: - Toàn bộ tính năng phục vụ bạn trong quá trình t…"
+  },
+  {
+   "app": "Batdongsan (iOS)",
+   "version": "3.156.3",
+   "date": "2026-08-27",
+   "notes": "Phiên bản hoàn toàn mới của Batdongsan.com.vn mang tới cho người dùng: - Toàn bộ tính năng phục vụ bạn trong quá trình t…"
+  },
+  {
+   "app": "AgentNet Singapore (iOS)",
+   "version": "2026.11.11",
+   "date": "2026-11-16",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps, so it better serve your busi…"
+  },
+  {
+   "app": "AgentNet Singapore (iOS)",
+   "version": "2026.10.30",
+   "date": "2026-11-02",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps, so it better serve your busi…"
+  },
+  {
+   "app": "AgentNet Singapore (iOS)",
+   "version": "2026.10.26",
+   "date": "2026-10-28",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps, so it better serve your busi…"
+  },
+  {
+   "app": "AgentNet Singapore (iOS)",
+   "version": "2026.10.15",
+   "date": "2026-10-19",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps, so it better serve your busi…"
+  },
+  {
+   "app": "AgentNet Singapore (iOS)",
+   "version": "2026.9.29",
+   "date": "2026-09-30",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps, so it better serve your busi…"
+  },
+  {
+   "app": "AgentNet Singapore (iOS)",
+   "version": "2026.9.24",
+   "date": "2026-09-25",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps, so it better serve your busi…"
+  },
+  {
+   "app": "AgentNet Singapore (iOS)",
+   "version": "2026.9.21",
+   "date": "2026-09-22",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps, so it better serve your busi…"
+  },
+  {
+   "app": "AgentNet Singapore (iOS)",
+   "version": "2026.9.11",
+   "date": "2026-09-14",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps, so it better serve your busi…"
+  },
+  {
+   "app": "AgentNet Singapore (iOS)",
+   "version": "2026.8.28",
+   "date": "2026-08-31",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps, so it better serve your busi…"
+  },
+  {
+   "app": "AgentNet Malaysia (iOS)",
+   "version": "2026.11.11",
+   "date": "2026-11-16",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps, so it better serve your busi…"
+  },
+  {
+   "app": "AgentNet Malaysia (iOS)",
+   "version": "2026.10.30",
+   "date": "2026-11-02",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps, so it better serve your busi…"
+  },
+  {
+   "app": "AgentNet Malaysia (iOS)",
+   "version": "2026.10.26",
+   "date": "2026-10-28",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps, so it better serve your busi…"
+  },
+  {
+   "app": "AgentNet Malaysia (iOS)",
+   "version": "2026.10.15",
+   "date": "2026-10-19",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps, so it better serve your busi…"
+  },
+  {
+   "app": "AgentNet Malaysia (iOS)",
+   "version": "2026.9.11",
+   "date": "2026-09-14",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps, so it better serve your busi…"
+  },
+  {
+   "app": "AgentNet Malaysia (iOS)",
+   "version": "2026.8.28",
+   "date": "2026-08-31",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps, so it better serve your busi…"
+  },
+  {
+   "app": "AgentNet Malaysia (iOS)",
+   "version": "2026.8.13",
+   "date": "2026-08-17",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps, so it better serve your busi…"
+  },
+  {
+   "app": "AgentNet Malaysia (iOS)",
+   "version": "2026.7.24",
+   "date": "2026-07-27",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps, so it better serve your busi…"
+  },
+  {
+   "app": "AgentNet Malaysia (iOS)",
+   "version": "2026.7.3",
+   "date": "2026-07-06",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps, so it better serve your busi…"
+  },
+  {
+   "app": "DDproperty AgentNet (iOS)",
+   "version": "2026.11.11",
+   "date": "2026-11-16",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps. Please send your feedback to…"
+  },
+  {
+   "app": "DDproperty AgentNet (iOS)",
+   "version": "2026.10.30",
+   "date": "2026-11-02",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps. Please send your feedback to…"
+  },
+  {
+   "app": "DDproperty AgentNet (iOS)",
+   "version": "2026.10.26",
+   "date": "2026-10-28",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps. Please send your feedback to…"
+  },
+  {
+   "app": "DDproperty AgentNet (iOS)",
+   "version": "2026.10.15",
+   "date": "2026-10-19",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps. Please send your feedback to…"
+  },
+  {
+   "app": "DDproperty AgentNet (iOS)",
+   "version": "2026.9.11",
+   "date": "2026-09-14",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps. Please send your feedback to…"
+  },
+  {
+   "app": "DDproperty AgentNet (iOS)",
+   "version": "2026.8.28",
+   "date": "2026-08-31",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps. Please send your feedback to…"
+  },
+  {
+   "app": "DDproperty AgentNet (iOS)",
+   "version": "2026.8.13",
+   "date": "2026-08-17",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps. Please send your feedback to…"
+  },
+  {
+   "app": "DDproperty AgentNet (iOS)",
+   "version": "2026.7.3",
+   "date": "2026-07-06",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps. Please send your feedback to…"
+  },
+  {
+   "app": "DDproperty AgentNet (iOS)",
+   "version": "2026.6.26",
+   "date": "2026-06-29",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps. Please send your feedback to…"
+  },
+  {
+   "app": "iProperty Malaysia (iOS)",
+   "version": "2026.11.11",
+   "date": "2026-11-12",
+   "notes": "We've made a few improvements to make your property search smoother: • Faster, smoother search results and more accurate…"
+  },
+  {
+   "app": "iProperty Malaysia (iOS)",
+   "version": "2026.10.30",
+   "date": "2026-11-02",
+   "notes": "We've worked on behind-the-scenes improvements for better performance and fixed a few bugs along the way. Please send yo…"
+  },
+  {
+   "app": "iProperty Malaysia (iOS)",
+   "version": "2026.10.14",
+   "date": "2026-10-19",
+   "notes": "We've worked on behind-the-scenes improvements for better performance and fixed a few bugs along the way. Please send yo…"
+  },
+  {
+   "app": "iProperty Malaysia (iOS)",
+   "version": "2026.10.8",
+   "date": "2026-10-12",
+   "notes": "We've worked on behind-the-scenes improvements for better performance and fixed a few bugs along the way. Please send yo…"
+  },
+  {
+   "app": "iProperty Malaysia (iOS)",
+   "version": "2026.10.5",
+   "date": "2026-10-06",
+   "notes": "We've worked on behind-the-scenes improvements for better performance and fixed a few bugs along the way. Please send yo…"
+  },
+  {
+   "app": "iProperty Malaysia (iOS)",
+   "version": "2026.9.29",
+   "date": "2026-09-30",
+   "notes": "We've worked on behind-the-scenes improvements for better performance and fixed a few bugs along the way. Please send yo…"
+  },
+  {
+   "app": "iProperty Malaysia (iOS)",
+   "version": "2026.9.11",
+   "date": "2026-09-14",
+   "notes": "We’ve updated the app with new features, bug fixes, and performance improvements. Please send your feedback to customerc…"
+  },
+  {
+   "app": "iProperty Malaysia (iOS)",
+   "version": "2026.9.4",
+   "date": "2026-09-07",
+   "notes": "We’ve updated the app with new features, bug fixes, and performance improvements. Please send your feedback to customerc…"
+  },
+  {
+   "app": "iProperty Malaysia (iOS)",
+   "version": "2026.8.31",
+   "date": "2026-09-03",
+   "notes": "We’ve updated the app with new features, bug fixes, and performance improvements. Please send your feedback to customerc…"
+  },
+  {
+   "app": "iProperty PRO (iOS)",
+   "version": "2026.11.11",
+   "date": "2026-11-16",
+   "notes": "We fixed bugs and improved app performance. We are always working hard to improve our apps, so it better serve your busi…"
+  },
+  {
+   "app": "iProperty PRO (iOS)",
+   "version": "2026.10.30",
+   "date": "2026-11-02",
+   "notes": "Bug fixes and performance improvements"
+  },
+  {
+   "app": "iProperty PRO (iOS)",
+   "version": "2026.10.26",
+   "date": "2026-10-28",
+   "notes": "Bug fixes and performance improvements"
+  },
+  {
+   "app": "iProperty PRO (iOS)",
+   "version": "2026.10.15",
+   "date": "2026-10-19",
+   "notes": "Bug fixes and performance improvements"
+  },
+  {
+   "app": "iProperty PRO (iOS)",
+   "version": "2026.9.11",
+   "date": "2026-09-14",
+   "notes": "Bug fixes and performance improvements"
+  },
+  {
+   "app": "iProperty PRO (iOS)",
+   "version": "2026.8.28",
+   "date": "2026-08-31",
+   "notes": "Bug fixes and performance improvements"
+  },
+  {
+   "app": "iProperty PRO (iOS)",
+   "version": "2026.8.13",
+   "date": "2026-08-17",
+   "notes": "Bug fixes and performance improvements"
+  },
+  {
+   "app": "iProperty PRO (iOS)",
+   "version": "2026.7.24",
+   "date": "2026-07-27",
+   "notes": "Bug fixes and performance improvements"
+  },
+  {
+   "app": "iProperty PRO (iOS)",
+   "version": "2026.7.3",
+   "date": "2026-07-06",
+   "notes": "Bug fixes and performance improvements"
+  }
+ ]
+}

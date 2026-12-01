@@ -1,0 +1,12 @@
+{
+  "merge": [
+    { "from": "shell.askguru", "into": "ask" },
+    { "from": "sell.track", "into": "tools.value.track" }
+  ],
+  "reparent": [
+    { "id": "listing.history", "p": "listing.insights" },
+    { "id": "search.dropdown", "p": "search.suggest" },
+    { "id": "search.pickers", "p": "search.dropdown" },
+    { "id": "search.results.appgate", "p": "search.results.map" }
+  ]
+}

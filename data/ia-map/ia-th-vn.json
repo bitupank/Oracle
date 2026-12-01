@@ -1,0 +1,6681 @@
+{
+ "agent": "ia-th-vn",
+ "brands": [
+  "dd-th",
+  "bds-vn"
+ ],
+ "asOf": "2026-12-01",
+ "nodes": [
+  {
+   "id": "shell.header",
+   "brand": "dd-th",
+   "m": "oro----",
+   "route": "/",
+   "mods": [
+    "Logo (DDproperty by PropertyGuru on desktop)",
+    "Main menu (see shell.menu)",
+    "ลงโฆษณากับเรา (desktop dropdown)",
+    "ดาวน์โหลดแอป with QR; mobile: ติดตั้งแอปฯ",
+    "TH and EN locale switch",
+    "Notifications bell",
+    "เข้าสู่ระบบ button; logged in: ออกจากระบบ",
+    "Header post button ลงประกาศ (/ppp/post-a-listing), disabled in the data",
+    "Mobile: logo, ติดตั้งแอปฯ and a Toggle navigation hamburger"
+   ],
+   "ev": [
+    "dd-header-actions-th",
+    "dd-header-actions-en",
+    "dd-mweb-drawer-th",
+    "dd-f13",
+    "dd-f16",
+    "dd-home-th-web"
+   ],
+   "note": "24 Oct 2026. Right-hand order: install app, language, notifications, login. The post button ลงประกาศ is flagged disabled (isEnabled false). Phone layout is from data and class names, not a screenshot. iOS Home header: logo mark, title Home, profile icon.",
+   "c": "h"
+  },
+  {
+   "id": "shell.menu",
+   "brand": "dd-th",
+   "m": "oru----",
+   "l": "ซื้อ / เช่า / โครงการใหม่ / พาณิชย์ / คู่มือซื้อขาย / ลงโฆษณากับเรา",
+   "mods": [
+    "ซื้อ: ทำเล, โครงการคอนโด, บ้านและที่ดิน, เพิ่มเติม; footer link ดูประกาศขายทั้งหมด",
+    "เช่า: ทำเล, โครงการคอนโด, บ้านและที่ดิน, เพิ่มเติม; footer link ดูประกาศให้เช่าทั้งหมด",
+    "โครงการใหม่: โครงการในทำเลยอดนิยม (5 regions), โครงการตามปีที่สร้างเสร็จ",
+    "พาณิชย์ and คู่มือซื้อขาย: single links without a dropdown",
+    "ลงโฆษณากับเรา (desktop only) > ลงประกาศ > เข้าสู่ระบบ Pay Per Post, เข้าระบบเอเจนท์เน็ต, แพ็คเกจสำหรับเอเจนท์",
+    "ค้นหานายหน้า and เครื่องมือคำนวณดอกเบี้ย & สินเชื่อ sit inside the เพิ่มเติม column of ซื้อ and เช่า",
+    "English: Buy, Rent, New Projects, Commercial, Guides, Advertise with us",
+    "Mobile drawer adds กิจกรรม, ข้อมูลสมาชิก, ลงประกาศ, การตั้งค่า"
+   ],
+   "ev": [
+    "dd-mega-menu-th",
+    "dd-mega-menu-en",
+    "dd-f1",
+    "dd-f2",
+    "dd-mweb-drawer-th",
+    "dd-home-th-web",
+    "dd-home-en-web"
+   ],
+   "note": "24 Oct 2026 data; Thai and English trees match (51 labelled nodes each). No Sell tab and no top-level Find an Agent. Pay Per Post login is in the menu but disabled in the data (conflict); the 28 Aug English menu lacked it. The เพิ่มเติม dropdown is not rendered.",
+   "c": "h"
+  },
+  {
+   "id": "shell.tabbar",
+   "brand": "dd-th",
+   "m": "--u----",
+   "lab": {
+    "app": "Home | My Activities | More"
+   },
+   "mods": [
+    "Home (tab 1, active in the frames)",
+    "My Activities (tab 2, four-square icon)",
+    "More (tab 3, three-line icon)",
+    "Home header: logo mark, title Home, round profile icon at top right"
+   ],
+   "ev": [
+    "dd-ios-tab-bar",
+    "dd-f10",
+    "dd-f11",
+    "dd-f12",
+    "dd-ios-frames",
+    "dd-android-old-drawer",
+    "dd-android-frames",
+    "app-v"
+   ],
+   "note": "iOS store frames (1 Dec 2026) show three tabs with English labels. The 17 Android Play frames show only an old hamburger drawer (January 2016 listings); the current Android layout is unconfirmed, so app takes the weaker letter.",
+   "c": "m"
+  },
+  {
+   "id": "shell.footer",
+   "brand": "dd-th",
+   "m": "oi-----",
+   "mods": [
+    "DDproperty: คู่มือซื้อขาย, คู่มือซื้อขายที่น่าสนใจ, โครงการคอนโด ในประเทศไทย, ถาม-ตอบ ทุกเรืองอสังหาฯ, คำนวณสินเชื่อ ดอกเบี้ยบ้าน, พร็อพเพอร์ตี้กูรู ไฟแนนซ์",
+    "อสังหาฯ ประกาศขาย; อสังหาฯ สำหรับเช่า",
+    "บ้านโครงการใหม่ ในประเทศไทย (reviews and 10 popular projects)",
+    "ประกาศขายยอดนิยม; ประกาศให้เช่ายอดนิยม (price caps, bedrooms, BTS/MRT stations)",
+    "ทำเล ที่น่าสนใจ (12 provinces)",
+    "เครื่องมือ: เข้าสู่ระบบ AgentNet, ลงประกาศ ขาย-ให้เช่า, RSS Feeds, แผนที่เว็บไซต์",
+    "Base row: PropertyGuru Group links, legal links, เว็บไซต์ในเครือ, Try our mobile apps, Follow us, network logos, copyright",
+    "English twin: DDproperty, Properties For Sale, Properties For Rent, Thailand New Homes, Popular Properties For Sale / For Rent, Thailand Popular Areas, Tools"
+   ],
+   "ev": [
+    "dd-footer-th",
+    "dd-footer-th-utility",
+    "dd-footer-en",
+    "dd-f7",
+    "dd-home-th-web"
+   ],
+   "note": "24 Oct 2026: eight sitemap columns plus a base row; columns 2 to 7 are SEO link lists. Older pages (mortgage hub, 27 Feb 2026) still show a legacy footer: Try our Mobile Apps, Follow Us, Change Country.",
+   "c": "h"
+  },
+  {
+   "id": "shell.install",
+   "brand": "dd-th",
+   "m": "or-----",
+   "lab": {
+    "web": "ดาวน์โหลดแอป",
+    "mweb": "ติดตั้งแอปฯ"
+   },
+   "mods": [
+    "ดาวน์โหลดแอป (desktop header) with a QR tooltip: สแกน QR เพื่อดาวน์โหลดแอป",
+    "ติดตั้งแอปฯ (mobile header) linking an AppsFlyer OneLink",
+    "English header: Install app (desktop), Get app (mobile width)",
+    "Footer: Try our mobile apps - Android, IOS"
+   ],
+   "ev": [
+    "dd-header-actions-th",
+    "dd-header-actions-en",
+    "dd-mweb-drawer-th",
+    "dd-footer-th-utility"
+   ],
+   "note": "The desktop control is first in the right-hand header section. The mobile button is named in data and markup but was not seen on a phone screen.",
+   "c": "h"
+  },
+  {
+   "id": "shell.country",
+   "brand": "dd-th",
+   "m": "oi-----",
+   "lab": {
+    "web": "เว็บไซต์ในเครือ"
+   },
+   "mods": [
+    "เว็บไซต์ในเครือ: Singapore, Malaysia, Vietnam (current: Thailand)",
+    "Network logos: Think of Living Logo, Award Logo, Asia Real Estate Summit Logo, Asia Property Reports Logo, iProperty Logo",
+    "Legacy footer (27 Feb 2026): Change Country"
+   ],
+   "ev": [
+    "dd-footer-th-utility",
+    "dd-f7",
+    "dd-mortgage-en-web"
+   ],
+   "note": "Links go by country name; Vietnam points to batdongsan.com.vn. Batdongsan's own switcher lists Singapore, Malaysia and Thailand the same way.",
+   "c": "h"
+  },
+  {
+   "id": "shell.consent",
+   "brand": "dd-th",
+   "m": "ri-----",
+   "lab": {
+    "web": "ยอมรับ"
+   },
+   "mods": [
+    "Cookie banner with button ยอมรับ",
+    "Banner links the privacy policy (นโยบายความเป็นส่วนตัว)"
+   ],
+   "ev": [
+    "dd-legal-help",
+    "dd-home-th-web"
+   ],
+   "note": "From the page-type record of legal and cookie copy; the banner was not seen rendered.",
+   "c": "m"
+  },
+  {
+   "id": "shell.askguru",
+   "brand": "dd-th",
+   "m": "oiu----",
+   "l": "ถามกูรู",
+   "mods": [
+    "Home block ถามกูรู",
+    "Buttons ตั้งคำถาม and ค้นหาคำถาม",
+    "หมวดหมู่ที่น่าสนใจ: ซื้ออสังหาริมทรัพย์, คำถามเกี่ยวกับคอนโด, คำถามทั่วไป, ขายอสังหาริมทรัพย์",
+    "Footer: ถาม-ตอบ ทุกเรืองอสังหาฯ"
+   ],
+   "ev": [
+    "dd-home-th-web",
+    "dd-askguru-th-web",
+    "dd-home",
+    "dd-ask-guru-web"
+   ],
+   "note": "Community Q&A, not an assistant widget; the full board is ask.hub. Header data also lists ถามกูรู under a เพิ่มเติม dropdown that is not rendered in Oct 2026.",
+   "c": "m"
+  },
+  {
+   "id": "shell.sitemap",
+   "brand": "dd-th",
+   "m": "ou-----",
+   "route": "/sitemap",
+   "lab": {
+    "web": "แผนที่เว็บไซต์"
+   },
+   "mods": [
+    "DDproperty Sitemap",
+    "โครงการใหม่",
+    "อสังหาริมทรัพย์ ประกาศขาย",
+    "อสังหาริมทรัพย์ ประกาศขาย ตามทำเล",
+    "อสังหาริมทรัพย์ ประกาศให้เช่า",
+    "อสังหาริมทรัพย์ ประกาศให้เช่า ตามทำเล",
+    "DDproperty Directories",
+    "แหล่งข้อมูล ข่าวอสังหาฯ คำนวณสินเชื่อ"
+   ],
+   "ev": [
+    "dd-sitemap-th-web",
+    "dd-sitemap-page",
+    "dd-footer-th"
+   ],
+   "note": "7 May 2026 capture; only the H3 headings were read. Linked from the footer as แผนที่เว็บไซต์. Mobile web unknown.",
+   "c": "m"
+  },
+  {
+   "id": "shell.error",
+   "brand": "dd-th",
+   "m": "oi-----",
+   "mods": [
+    "500: Something Went Wrong",
+    "We're experiencing server issues. Don't worry! We are working on it.",
+    "Error Code 500; button Try Again",
+    "Guides 404: Oops! The page you're looking for has been moved or deleted."
+   ],
+   "ev": [
+    "dd-error-pages",
+    "dd-guides-en-web",
+    "dd-f8"
+   ],
+   "note": "The guides 404 links to a homepage that points at propertyguru.com.my: shared code across countries.",
+   "c": "m"
+  },
+  {
+   "id": "shell.drawer",
+   "brand": "dd-th",
+   "m": "-r-----",
+   "mods": [
+    "ติดตั้งแอปฯ",
+    "เข้าสู่ระบบ / Create Account (Personalize your search & get unlimited access to features)",
+    "กิจกรรม (logged in)",
+    "ข้อมูลสมาชิก > โพรไฟล์, เปลี่ยนรหัสผ่าน, ตั้งค่าการรับอีเมลต่าง ๆ, ถามกูรู คำถามที่มีอยู่, แนะนำติชม, ออกจากระบบ",
+    "ลงประกาศ > เข้าสู่ระบบ Pay Per Post, เข้าระบบเอเจนท์เน็ต, แพ็คเกจสำหรับเอเจนท์",
+    "การตั้งค่า",
+    "Shared entries: ซื้อ, เช่า, โครงการใหม่, พาณิชย์, คู่มือซื้อขาย"
+   ],
+   "ev": [
+    "dd-mweb-drawer-th",
+    "dd-f16",
+    "dd-home-th-web"
+   ],
+   "note": "From isMobileOnly flags in the page data, not a phone screenshot (confidence medium). The desktop-only ลงโฆษณากับเรา becomes ลงประกาศ on mobile.",
+   "c": "m"
+  },
+  {
+   "id": "shell.accountmenu",
+   "brand": "dd-th",
+   "m": "rr-----",
+   "mods": [
+    "กิจกรรม",
+    "บันทึกประกาศ",
+    "บันทึกสิ่งที่ค้นหา",
+    "ข้อมูลสมาชิก: โพรไฟล์, เปลี่ยนรหัสผ่าน, ตั้งค่าการรับอีเมลต่าง ๆ, ถามกูรู คำถามที่มีอยู่, แนะนำติชม, ออกจากระบบ"
+   ],
+   "ev": [
+    "dd-account-menu-th",
+    "dd-account-areas",
+    "dd-mweb-drawer-th"
+   ],
+   "note": "From headerConfig (myActivityConfig, quickLinks, myAccountLinks). The logged-in dropdown is not rendered in logged-out HTML, so grouping is inferred; labels and routes are exact.",
+   "c": "m"
+  },
+  {
+   "id": "home",
+   "brand": "dd-th",
+   "m": "oio----",
+   "route": "/ (Thai); /en (English)",
+   "mods": [
+    "Header: install app, language, notifications, เข้าสู่ระบบ",
+    "Search card: tabs ซื้อ and เช่า; ค้นหา; quick filters อสังหาฯ เพื่ออยู่อาศัยทั้งหมด, ราคา, ห้องนอน",
+    "Campaign video and headline จากบ้านของเรา...สู่บ้านของคุณ",
+    "Callout cards คู่มืออสังหา and เอเจนต์อสังหา, each with ดูเลย",
+    "โครงการใหม่ล่าสุด (badge โครงการใหม่, link รายละเอียดเพิ่มเติม)",
+    "ซื้อคอนโดใกล้ BTS/MRT; โครงการใกล้โรงเรียน & มหาวิทยาลัย",
+    "ส่วนกลางเอาใจคนรักสัตว์; บ้านหรู; คอนโดหรู & ที่พักอาศัยที่ร่วมกับแบรนด์ชั้นนำ (badge ใหม่)",
+    "ซื้อรีสอร์ต วิลล่า; เป็นมิตรต่อสิ่งแวดล้อม (badge ใหม่)",
+    "ถามกูรู: ตั้งคำถาม, ค้นหาคำถาม, หมวดหมู่ที่น่าสนใจ",
+    "Pre-footer รวมประกาศขาย-เช่า (text links)",
+    "Footer (8 columns)"
+   ],
+   "ev": [
+    "dd-home-th-web",
+    "dd-home-en-web",
+    "dd-home",
+    "dd-app-home-ios",
+    "dd-app-old-android",
+    "dd-ios-frames",
+    "dd-f1"
+   ],
+   "note": "24 Oct 2026 HTML. Only ซื้อ and เช่า tabs render; homeSellerTab and homeValueTab exist as data keys but no Sell or Home Value tab shows. iOS Home has a search field, hero banner and promo card; the Android Play home frames are the old interface.",
+   "c": "h"
+  },
+  {
+   "id": "home.search",
+   "brand": "dd-th",
+   "m": "oio----",
+   "mods": [
+    "Tabs ซื้อ and เช่า",
+    "Location input with rotating prompts: ค้นหา ด้วยจังหวัด Bangkok; จากสถานีรถไฟฟ้า Chit Lom; จากโครงการคอนโด Ivy Thonglor",
+    "Button ค้นหา",
+    "Quick filters อสังหาฯ เพื่ออยู่อาศัยทั้งหมด, ราคา, ห้องนอน",
+    "Dropdown tabs Recent, Saved, Search by",
+    "iOS: search field Search Condos like Metris Pattanakarn",
+    "Old Android: BUY / RENT toggle; field Enter District, Area, BTS station or Proper..."
+   ],
+   "ev": [
+    "dd-home-th-web",
+    "dd-home",
+    "dd-app-home-ios",
+    "dd-android-old-home-tiles",
+    "dd-ios-home-and-results-toolbar"
+   ],
+   "note": "Two modes, not four: no Sell or Home Value tab renders on 24 Oct 2026 (config keys only), unlike Singapore, which links Sell and Home Value from the card. The prompts rotate, so examples differ between captures.",
+   "c": "h"
+  },
+  {
+   "id": "home.quick",
+   "brand": "dd-th",
+   "m": "oiu----",
+   "mods": [
+    "อสังหาฯ เพื่ออยู่อาศัยทั้งหมด",
+    "ราคา",
+    "ห้องนอน",
+    "Old Android selectors: Residential, Any price, Any beds"
+   ],
+   "ev": [
+    "dd-home",
+    "dd-home-th-web",
+    "dd-android-old-home-tiles"
+   ],
+   "note": "Three quick filters only; full facets are on the results page. No quick filters appear in the iOS Home frames.",
+   "c": "m"
+  },
+  {
+   "id": "home.projects",
+   "brand": "dd-th",
+   "m": "oiu----",
+   "mods": [
+    "โครงการใหม่ล่าสุด",
+    "Badge โครงการใหม่ on cards",
+    "Link รายละเอียดเพิ่มเติม"
+   ],
+   "ev": [
+    "dd-home",
+    "dd-home-th-web"
+   ],
+   "note": "Thai home 24 Oct 2026. Leads into the New Projects hub (launch.hub).",
+   "c": "m"
+  },
+  {
+   "id": "home.guides",
+   "brand": "dd-th",
+   "m": "oiu----",
+   "mods": [
+    "Callout card คู่มืออสังหา with ดูเลย",
+    "Callout card เอเจนต์อสังหา with ดูเลย"
+   ],
+   "ev": [
+    "dd-home",
+    "dd-home-th-web",
+    "dd-guides-hub"
+   ],
+   "note": "Two callouts, one to the guides hub and one to the agent directory, rather than a row of article cards.",
+   "c": "m"
+  },
+  {
+   "id": "home.banner",
+   "brand": "dd-th",
+   "m": "--u----",
+   "mods": [
+    "Hero banner",
+    "Heading We'll See You Home",
+    "Promo card: Introducing our first H.O.M.E. ... Enjoy additional incentives when you purchase, exclusively fr..."
+   ],
+   "ev": [
+    "dd-app-home-ios",
+    "dd-ios-itunes",
+    "dd-ios-frames"
+   ],
+   "note": "iOS store frames 2 and 5 (sample data); release notes 2026.11.25 name a new home-screen banner. Android home frames are the old interface, so app takes the weaker letter.",
+   "c": "m"
+  },
+  {
+   "id": "search.dropdown",
+   "brand": "dd-th",
+   "m": "oiu----",
+   "mods": [
+    "Search Location (placeholder)",
+    "Tabs Recent, Saved, Search by",
+    "Saved: No saved searches; Log in to view saved searches; Access your saved searches anytime, across devices.; button Login",
+    "Thai label ค้นหาตาม for Search by"
+   ],
+   "ev": [
+    "dd-srp-sale-en-web",
+    "dd-search-by-web",
+    "dd-modal-save-search",
+    "dd-ios-home-and-results-toolbar"
+   ],
+   "note": "From the results page data (20 Oct 2026). The iOS frames show a Search Location field with a red map icon; no dropdown is visible in them.",
+   "c": "m"
+  },
+  {
+   "id": "search.pickers",
+   "brand": "dd-th",
+   "m": "oiu----",
+   "mods": [
+    "Search by Province: Filter By Province, Search Province, Search District, All Districts, Select All",
+    "Search by BTS/MRT: Search By MRT, Select Line or Train Station, Future Line",
+    "Buttons Apply, Clear; result button Show {count} Properties",
+    "Thai label ค้นหาตาม"
+   ],
+   "ev": [
+    "dd-search-by-web",
+    "dd-srp-buy",
+    "dd-srp-sale-en-web"
+   ],
+   "note": "Two pickers only: province > district > area, and a line and station chosen on the transit map. Whether they exist in the apps is not shown.",
+   "c": "m"
+  },
+  {
+   "id": "search.results",
+   "brand": "dd-th",
+   "m": "oio----",
+   "route": "/รวมประกาศขาย (th); /en/property-for-sale (en)",
+   "lab": {
+    "web": "ซื้อ / เช่า",
+    "mweb": "ซื้อ / เช่า",
+    "app": "Search Results"
+   },
+   "mods": [
+    "Breadcrumb Home > Property for Sale",
+    "Search Location box with dropdown tabs Recent, Saved, Search by",
+    "Save Search",
+    "Filters with a count badge",
+    "Quick filters: property type, Price, Bedroom, then New, Low-rise, Pet friendly, Near schools, Luxury, Sustainable living",
+    "Heading with count, e.g. 112,128 Houses for Sale",
+    "Map View toggle with tabs List and Map",
+    "Sort select, default Recommended",
+    "Listing cards (regular and Featured Agent), ad slots between cards",
+    "Pagination: First, Previous, 1..5607, Next, Last",
+    "Featured agents block, featured listings block, link Agent Directory",
+    "Description block and SEO link blocks"
+   ],
+   "ev": [
+    "dd-srp-sale-en-web",
+    "dd-srp-sale-th-web",
+    "dd-srp-rent-en-web",
+    "dd-srp-buy",
+    "dd-srp-rent",
+    "dd-ios-frames",
+    "dd-android-frames",
+    "dd-f5"
+   ],
+   "note": "20 Oct 2026 HTML and page data; rent uses the same template (77,086 Houses for Rent). iOS frame: Search Results with chips Filter (1), Sort By, Property Type and a red map icon. Android frames show the old interface (red toolbar, SORT).",
+   "c": "h"
+  },
+  {
+   "id": "search.results.filters",
+   "brand": "dd-th",
+   "m": "oir----",
+   "mods": [
+    "Property type (EN): All Residential, Condo, Single Detached House, Semi-Detached House, Villa, Townhouse, Land, Apartment, Commercial Property",
+    "Property type (TH): อสังหาฯ เพื่ออยู่อาศัยทั้งหมด, คอนโด, บ้านเดี่ยว, บ้านแฝด, วิลล่า, ทาวน์เฮ้าส์, ที่ดิน, อพาร์ทเมนท์, เชิงพาณิชย์",
+    "Price ราคา (min and max lists in ฿); Bedroom ห้องนอน: Studio, 1, 2, 3, 4, 5+; Bathroom ห้องน้ำ: 1, 2, 3, 4, 5+",
+    "พื้นที่ใช้สอย; ขนาดที่ดิน; ราคาต่อตร.ม. (PSM)",
+    "ระยะทางจากสถานีรถไฟฟ้า (tag ใหม่): Any, < 250 m, < 500 m, < 750 m, < 1 km, < 1.5 km",
+    "การถือครอง: Freehold, Leasehold, 30/60/90/99-year Leasehold; ระดับชั้น: Ground, Low, Mid, High, Penthouse",
+    "จุดเด่น: Aircon, Balcony, Bath tub, Corner unit, Helper’s room, Private pool, Renovated, Terrace; สิ่งอำนวยความสะดวก: Gym, Parking, Swimming pool, Tennis court",
+    "เฟอร์นิเจอร์; เงื่อนไข; คีย์เวิร์ด; ลงประกาศเมื่อ: Any date, Within 3 days, Within 1 week, Within 2 weeks, Within 1 month",
+    "ฟีเจอร์เพิ่มเติมของประกาศ: With videos / VirtualTour, Verified agent listings, Low-rise, Near schools, Luxury, Sustainable living",
+    "Rent only: Lease term 1 year, 2 years, 3 years, 4 years, 5 or more years, Short Term, Flexible",
+    "Buttons Apply, Clear, Show {n} Properties"
+   ],
+   "ev": [
+    "dd-srp-sale-en-web",
+    "dd-srp-sale-th-web",
+    "dd-srp-buy",
+    "dd-f5",
+    "dd-f6",
+    "dd-ios-frames",
+    "dd-app-old-android"
+   ],
+   "note": "25 filter definitions in page data (20 Oct 2026), shared with rent. Some Thai labels look like source typos and are kept as shown (กี่งกลาง for Mid; ไม่มีไม่มีการตกแต่ง); some Thai lists still show English strings. iOS shows only the Filter (n) chip.",
+   "c": "h"
+  },
+  {
+   "id": "search.results.pills",
+   "brand": "dd-th",
+   "m": "oiu----",
+   "mods": [
+    "Property type (default All Residential)",
+    "Price",
+    "Bedroom",
+    "New / โครงการใหม่",
+    "Low-rise / โลว์ไรส์",
+    "Pet friendly / ส่วนกลางเอาใจคนรักสัตว์",
+    "Near schools / โครงการใกล้โรงเรียน",
+    "Luxury / หรู",
+    "Sustainable living / เป็นมิตรต่อสิ่งแวดล้อม",
+    "iOS chips: Filter (n), Sort By, Property Type"
+   ],
+   "ev": [
+    "dd-srp-sale-en-web",
+    "dd-srp-buy",
+    "dd-f5",
+    "dd-ios-frames"
+   ],
+   "note": "Nine quick controls in one row (20 Oct 2026); the other facets sit behind Filters. The disabled tab strip held the same themes (see search.results.tabs). iOS shows different chips.",
+   "c": "h"
+  },
+  {
+   "id": "search.results.tabs",
+   "brand": "dd-th",
+   "m": "a------",
+   "mods": [
+    "Defined for sale: All, New Projects, Pet-Friendly, Sustainable Living, Near Schools, Luxury",
+    "Defined for rent: All, Sustainable Living, Near Schools, Luxury",
+    "enabled: false in the 20 Oct 2026 data"
+   ],
+   "ev": [
+    "dd-srp-sale-en-web",
+    "dd-f5",
+    "dd-srp-buy",
+    "dd-ios-frames"
+   ],
+   "note": "Not rendered on 20 Oct 2026: the same themes show as quick-filter toggles. No tab strip or All | New Project switch is visible in the five Thai iOS frames, unlike the Oracle's mobile-app audit (evidence conflict); frame 4 is a New Launches view.",
+   "c": "m"
+  },
+  {
+   "id": "search.results.sort",
+   "brand": "dd-th",
+   "m": "oio----",
+   "mods": [
+    "Recommended (default)",
+    "Newest",
+    "Lowest Price",
+    "Highest Price",
+    "PSF (low-high)",
+    "PSF (high-low)",
+    "Size (high-low)",
+    "Size (low-high)"
+   ],
+   "ev": [
+    "dd-srp-buy",
+    "dd-f5",
+    "dd-ios-frames",
+    "dd-android-frames"
+   ],
+   "note": "Eight options (20 Oct 2026), including price per area and size. iOS has a Sort By chip; the old Android toolbar shows SORT.",
+   "c": "h"
+  },
+  {
+   "id": "search.results.view",
+   "brand": "dd-th",
+   "m": "oiu----",
+   "mods": [
+    "Map View toggle",
+    "Tabs List and Map",
+    "iOS: red map icon beside the Search Location field"
+   ],
+   "ev": [
+    "dd-srp-buy",
+    "dd-ios-frames",
+    "dd-app-search-ios",
+    "dd-ios-home-and-results-toolbar"
+   ],
+   "note": "The iOS icon is seen in store frames; the map screen is not shown.",
+   "c": "m"
+  },
+  {
+   "id": "search.results.map",
+   "brand": "dd-th",
+   "m": "riu----",
+   "mods": [
+    "Map View shortcut tile and toggle",
+    "robots.txt disallows /property-map-search"
+   ],
+   "ev": [
+    "dd-srp-buy",
+    "dd-robots-web",
+    "dd-f14",
+    "dd-app-search-ios"
+   ],
+   "note": "Map content is client-rendered and was not captured. iOS flow text says the red map icon switches to a map; no frame shows it.",
+   "c": "l"
+  },
+  {
+   "id": "search.results.save",
+   "brand": "dd-th",
+   "m": "oir----",
+   "lab": {
+    "web": "Save Search"
+   },
+   "mods": [
+    "Button Save Search with popover You can create a search alert from here!",
+    "Gate: ยินดีต้อนรับสู่ Property Guru / กรุณาเข้าสู่ระบบหรือลงทะเบียนเพื่อบันทึกการค้นหาและสร้างการแจ้งเตือนทางอีเมล",
+    "Toasts: New Search Alert Created; Can`t save more than 10 searches; Failed to create an alert. Please Retry.",
+    "A second control Save Watchlist / Saved Watchlist exists in the data"
+   ],
+   "ev": [
+    "dd-modal-save-search",
+    "dd-save-search-web",
+    "dd-f4",
+    "dd-ios-itunes"
+   ],
+   "note": "Cap of 10 searches; alerts go by email per the gate copy. Store text for iOS and Android promises saved searches (reported); the old Android form has Create Alert.",
+   "c": "h"
+  },
+  {
+   "id": "search.results.card",
+   "brand": "dd-th",
+   "m": "oio----",
+   "mods": [
+    "Agent avatar, name, agency, link View Profile",
+    "Photo carousel with arrows; photo count e.g. 21 Photos; videos and floor plans buttons",
+    "Badge Featured Agent on featured cards",
+    "Hide Property (eye) and Shortlist Property (heart)",
+    "Headline, price, price per sqm, title, address",
+    "Bedrooms, bathrooms, area, unit type, tenure, Built year",
+    "Nearest BTS/MRT/BRT with distance and walk time",
+    "Listed on {date} ({n}w ago)",
+    "Contact Agent: enquiry, phone, WhatsApp, Line buttons",
+    "New-project cards: More unit types rows and Contact Developer",
+    "iOS: photo count, QR on photo, eye and heart, tags (Detached House, Freehold), strip Listed by {agent name}",
+    "Old Android: heart, PREMIUM and Exclusive tags, price, price per sqm"
+   ],
+   "ev": [
+    "dd-srp-sale-en-web",
+    "dd-listing-card",
+    "dd-f3",
+    "dd-ios-frames",
+    "dd-android-frames"
+   ],
+   "note": "Contact options in the app are reported only: no Contact Agent button is visible in the five Thai iOS frames (cards end with Listed by {agent name}), which differs from the Oracle's mobile-app audit (see the evidence conflicts).",
+   "c": "h"
+  },
+  {
+   "id": "search.new",
+   "brand": "dd-th",
+   "m": "oio----",
+   "mods": [
+    "Quick filter toggle New / โครงการใหม่",
+    "iOS frame 4: the Search Results screen titled 594 New Launches, badge NEW PROJECT, Starting from, More Unit Types",
+    "Dedicated hub: launch.hub"
+   ],
+   "ev": [
+    "dd-srp-sale-en-web",
+    "dd-new-launch",
+    "dd-ios-frames",
+    "dd-f5",
+    "dd-android-frames"
+   ],
+   "note": "On the web the New Projects tab is disabled (20 Oct 2026); New is a toggle and the hub is a separate page. Old Android frames show New Launches and New Projects lists.",
+   "c": "m"
+  },
+  {
+   "id": "search.verified",
+   "brand": "dd-th",
+   "m": "oiu----",
+   "mods": [
+    "Listing features / ฟีเจอร์เพิ่มเติมของประกาศ: With videos / VirtualTour; Verified agent listings / เอเจนต์ที่ยืนยันตัวตนแล้ว",
+    "Same group: Low-rise; Near schools; Luxury; Sustainable living"
+   ],
+   "ev": [
+    "dd-srp-buy",
+    "dd-srp-sale-en-web",
+    "dd-f5"
+   ],
+   "note": "A facet inside Filters that selects verified agents, not a quick chip or a listing badge. Batdongsan shows Tin xác thực as a chip and a sort option.",
+   "c": "m"
+  },
+  {
+   "id": "search.seo",
+   "brand": "dd-th",
+   "m": "riu----",
+   "mods": [
+    "Menu level-3 links: /ขายคอนโด, /ขายอพาร์ทเมนท์, /ขายทาวน์เฮ้าส์, /ขายบ้านเดี่ยว, /ขายที่ดิน",
+    "Place: /รวมประกาศขาย/ในกรุงเทพ-th10",
+    "Price cap: /ขายคอนโด/ราคาต่ำกว่า-1-ล้านบาท",
+    "Bedrooms: /ขายคอนโด/2-ห้องนอน",
+    "Station: /ขายคอนโด/ใกล้-bts-อโศก-2159",
+    "Footer columns 5 to 7 list popular sale, rent and place searches"
+   ],
+   "ev": [
+    "dd-srp-landing",
+    "dd-footer-th",
+    "dd-footer-en",
+    "dd-sitemap-xml",
+    "dd-f14"
+   ],
+   "note": "Routes are exact from menu and footer data; no landing page was captured, so modules are inferred. The 2024 sitemap index names srp-gene-list, srp-prop-list and seo-catalog-* families.",
+   "c": "m"
+  },
+  {
+   "id": "search.ai",
+   "brand": "dd-th",
+   "m": "a------",
+   "mods": [
+    "isAiSearchEnabled false (24 Oct 2026)",
+    "isNewSearchFlowEnabled false",
+    "isMarketWatchEnabled false"
+   ],
+   "ev": [
+    "dd-home",
+    "dd-home-th-web"
+   ],
+   "note": "Shared PropertyGuru code ships an AI search flag; it is off in the Thai page data, so no AI search entry renders on the home page.",
+   "c": "m"
+  },
+  {
+   "id": "launch.hub",
+   "brand": "dd-th",
+   "m": "oio----",
+   "route": "/รวมโครงการใหม่ (th); /en/new-property-launch (en)",
+   "lab": {
+    "web": "โครงการใหม่"
+   },
+   "mods": [
+    "Breadcrumb Home > New Projects",
+    "Top banner: H1 Discover New Launch Projects in Thailand, carousel",
+    "Search Location with button Search",
+    "Quick filters: Property Type, Price, Bedroom, Completion Year, Tenure, Filters",
+    "Heading {n} Projects for Sale (86 on 28 Aug 2026)",
+    "Project cards: image, address, name, bedrooms, tenure, type, Completion in {year}, BTS distance, Starting From ฿ or a price range",
+    "Menu regions: ?region_code=TH10, TH50, TH83, TH77, TH20; ?completionYear=completed"
+   ],
+   "ev": [
+    "dd-newlaunch-en-web",
+    "dd-new-launch",
+    "dd-f9",
+    "dd-f2",
+    "dd-ios-frames",
+    "dd-android-frames"
+   ],
+   "note": "28 Aug 2026 capture (nearest to 22 Oct). Same project object as the Condo Directory. iOS frame 4 (594 New Launches) and old Android New Launches and New Projects frames show the list in the apps.",
+   "c": "h"
+  },
+  {
+   "id": "launch.landing",
+   "brand": "dd-th",
+   "m": "ri-----",
+   "mods": [
+    "New Property Launches (/en/new-property-launch/1)",
+    "New Condos (/en/new-condominium-launch/1); New Houses (/en/new-house-launch/1)",
+    "New Condos in Bangkok, Chiang Mai, Chon Buri & Pattaya, Hua Hin, Phuket",
+    "New Houses in Bangkok"
+   ],
+   "ev": [
+    "dd-footer-en",
+    "dd-footer-th"
+   ],
+   "note": "Footer links of the English Thailand New Homes column (24 Oct 2026); the landing pages were not opened.",
+   "c": "l"
+  },
+  {
+   "id": "launch.reviews",
+   "brand": "dd-th",
+   "m": "ri-----",
+   "mods": [
+    "Property Reviews (/en/new-property-launch/reviews)",
+    "รีวิวคอนโด (/รวมโครงการใหม่/รีวิวโครงการใหม่)",
+    "รีวิวโครงการบ้าน; รีวิวทาวน์โฮม"
+   ],
+   "ev": [
+    "dd-footer-en",
+    "dd-footer-th"
+   ],
+   "note": "Footer links only (24 Oct 2026); the review pages were not opened. The Thai footer routes the three review links under the new-projects path.",
+   "c": "l"
+  },
+  {
+   "id": "dir.condo",
+   "brand": "dd-th",
+   "m": "oiu----",
+   "route": "/โครงการ-คอนโด (th); /en/condo-directory (en)",
+   "lab": {
+    "web": "โครงการคอนโด"
+   },
+   "mods": [
+    "Breadcrumb Home > Condo Directory",
+    "H1 Thailand Project and Condo Directory; H2 Discover Condos and Landed in Thailand",
+    "Search locations or projects",
+    "Quick filters Property Type, Tenure",
+    "Project cards: name, district and province, bedrooms, Freehold, type, Completion, badge 1 for Sale, Starting from ฿ or Price on ask",
+    "Pagination (1,956 pages on 1 Mar 2026)",
+    "Province directories /en/condo-directory/in-{province}-th{code}"
+   ],
+   "ev": [
+    "dd-condo-dir-en-web",
+    "dd-condo-directory",
+    "dd-f9",
+    "dd-android-old-home-tiles"
+   ],
+   "note": "1 Mar 2026 capture (no later one found). The old Android tile home has a Condo Directory tile; no iOS frame shows the directory.",
+   "c": "h"
+  },
+  {
+   "id": "dir.area",
+   "brand": "dd-th",
+   "m": "r------",
+   "route": "/areainsider",
+   "mods": [
+    "Header data: เพิ่มเติม > AreaInsider (/areainsider)",
+    "2024 sitemap index names area-insider families"
+   ],
+   "ev": [
+    "dd-more-agent-links-th",
+    "dd-f13",
+    "dd-f14"
+   ],
+   "note": "Named in headerConfig (24 Oct 2026) but not in the rendered header (conflict); the one capture found of /areainsider is a 2017 home page, so no current page is evidenced.",
+   "c": "l"
+  },
+  {
+   "id": "listing.condo",
+   "brand": "dd-th",
+   "m": "oiu----",
+   "route": "/โครงการ/{id}-{slug} (th); /en/project/{id}-{slug} (en)",
+   "mods": [
+    "Breadcrumb Home > Condo Directory > Chon Buri (Pattaya) > Bang Lamung (Pattaya) > Layan Chak Nok",
+    "Type badge, name, address, Share; shortcut tile Map View",
+    "Property details: Villa, Freehold Tenure, Completion in 2026, ฿ 15,133 - 46,580 PSM",
+    "Residential Listings: Sale price starting from, Rental price starting from, For Sale (14), For Rent (0)",
+    "About Layan Chak Nok; Common facilities",
+    "Building details table: Building, # Floors, # Units",
+    "Map with points of interest",
+    "Customer reviews: 0.0 out of 5, Write a Review",
+    "FAQs accordion; Residential Listings strip repeated; Footer"
+   ],
+   "ev": [
+    "dd-project-en-web",
+    "dd-project-page",
+    "dd-f9",
+    "dd-modal-developer"
+   ],
+   "note": "8 Oct 2026 capture of a villa project. One project object feeds both the Condo Directory and New Projects. No enquiry form or Contact Developer button in this HTML; the developer modal sits on results cards.",
+   "c": "h"
+  },
+  {
+   "id": "listing.detail",
+   "brand": "dd-th",
+   "m": "ruu----",
+   "route": "/en/property/{slug}-for-{sale|rent}-{listingId}",
+   "mods": [
+    "Not captured on the web: no Wayback capture of any /en/property/ page for 2026",
+    "Old Android detail: gallery with share and heart, price band, title, address, table Asking Price, Tenure, Beds, Baths, Sqft, Price/sqft, Type",
+    "Old Android: Facilities; Map and Nearby; Mortgage Affordability donut; Mortgage Calculation",
+    "Old Android sticky footer: Call, SMS, Email",
+    "robots.txt disallows /photo-viewer, /print_listing_detail, /pdf/listing/, /similar-listing, /contact-ajax and share by SMS and email"
+   ],
+   "ev": [
+    "dd-listing-detail",
+    "dd-f15",
+    "dd-robots-web",
+    "dd-android-frames"
+   ],
+   "note": "Route is exact from card links, so web is reported, not observed; modules are not evidenced on web or iOS. Android frames are the old interface (January 2016 listings). Flag isLdpTinderEnabled false hints at a swipe-style detail test (name only).",
+   "c": "l"
+  },
+  {
+   "id": "listing.hide",
+   "brand": "dd-th",
+   "m": "oiu----",
+   "mods": [
+    "Eye button Hide Property on cards",
+    "Gate: เข้าสู่ระบบ หรือ ลงทะเบียน (hide copy keeps the source typo กรุุณา)",
+    "Title Why did you hide listing ?",
+    "Reasons: Misleading; Problem with listing; Problem with agent; Other (Describe the issue)",
+    "Sub-reasons: Inaccurate price, size, location, photo, details; No longer available, Duplicate, Unauthorized, Fake, Discrimination; Uncontactable, Discrimination",
+    "Button Submit; error Failed to send your feedback. Please retry."
+   ],
+   "ev": [
+    "dd-modal-hide-report",
+    "dd-hide-report-web",
+    "dd-f4",
+    "dd-ios-frames"
+   ],
+   "note": "The same reason list serves hide and report. No Not relevant to me or Already viewed option was seen. iOS frames show the eye icon; the reason sheet is not seen in the app.",
+   "c": "h"
+  },
+  {
+   "id": "trust.report",
+   "brand": "dd-th",
+   "m": "ri-----",
+   "mods": [
+    "Login gate copy for reportListing: เข้าสู่ระบบ หรือ ลงทะเบียน",
+    "กรุุณาล็อกอินเข้าไปยังบัญชีของคุณ หรือลงทะเบียนเพื่อสร้างบัญชีใหม่เพื่อดำเนินการร้องเรียนเกี่ยวกับประกาศนี้",
+    "reportConcernFormConfig is null in the captured data"
+   ],
+   "ev": [
+    "dd-modal-hide-report",
+    "dd-login-modal-th",
+    "dd-f4"
+   ],
+   "note": "Only the gate string exists; a separate report form was not seen (config null), and the hide reasons double as the report reasons (listing.hide).",
+   "c": "m"
+  },
+  {
+   "id": "contact.enquiry",
+   "brand": "dd-th",
+   "m": "oir----",
+   "mods": [
+    "Title Send Enquiry",
+    "{agentName} will contact you about your interest in {listingName}",
+    "Your contact details: First name, Last name, Email address, Mobile number (+66), read-only from the profile",
+    "Prefilled message: I am interested in this property. Please contact me, thanks! {listingUrl}",
+    "Link Manage personal details (/user/profile)",
+    "Button Submit",
+    "By continuing, you agree to the Terms & Privacy Policy",
+    "Error: All fields are required. Please update on your profile.",
+    "Toast: Enquiry sent to {agentName}! / Agent will contact you shortly"
+   ],
+   "ev": [
+    "dd-modal-enquiry",
+    "dd-contact-agent-web",
+    "dd-f4",
+    "dd-ios-itunes"
+   ],
+   "note": "20 Oct 2026 data; isEnquiryV3Enabled is false. A login gate may come before or after the modal (order not confirmed). iOS text names call, email and SMS; no form appears in any iOS frame.",
+   "c": "h"
+  },
+  {
+   "id": "contact.sent",
+   "brand": "dd-th",
+   "m": "oiu----",
+   "mods": [
+    "Enquiry sent to {agentName}!",
+    "Agent will contact you shortly",
+    "Developer: Thank you! The developer will contact you soon.",
+    "Developer: If you can't wait to talk, here's their contact info below",
+    "Developer: Explore project details; WhatsApp"
+   ],
+   "ev": [
+    "dd-modal-enquiry",
+    "dd-modal-developer",
+    "dd-contact-agent-web",
+    "dd-contact-developer-web"
+   ],
+   "note": "A toast for agent enquiries; a thank-you view with direct contact options for developer enquiries.",
+   "c": "m"
+  },
+  {
+   "id": "contact.call",
+   "brand": "dd-th",
+   "m": "oir----",
+   "mods": [
+    "Phone button on each results card",
+    "First call asks to verify a mobile number (see contact.otp)",
+    "Number saved for 60 days on this device and shared with the agent when you call",
+    "Old Android: Call button in the sticky footer (Call, SMS, Email)"
+   ],
+   "ev": [
+    "dd-call-agent-web",
+    "dd-modal-phone-verify",
+    "dd-ios-itunes",
+    "dd-android-frames",
+    "dd-listing-card"
+   ],
+   "note": "The call hand-off itself is not in the data. iOS text: One-click contact to connect with agents by call, email or SMS (reported); the old Android footer shows Call.",
+   "c": "m"
+  },
+  {
+   "id": "contact.whatsapp",
+   "brand": "dd-th",
+   "m": "oiu--o-",
+   "mods": [
+    "WhatsApp button under Contact Agent on each results card",
+    "Developer thank-you view: WhatsApp deep link (wa.me) prefilled with Hi {developerName}, I am interested in: {propertyName} {listingUrl} Thanks"
+   ],
+   "ev": [
+    "dd-f3",
+    "dd-listing-card",
+    "dd-modal-developer",
+    "dd-srp-sale-en-web"
+   ],
+   "note": "WhatsApp sits beside a Line button on every card (contact.line). The chat is off-platform; no WhatsApp button appears in the iOS frames.",
+   "c": "h"
+  },
+  {
+   "id": "contact.otp",
+   "brand": "dd-th",
+   "m": "oou--r-",
+   "mods": [
+    "เพิ่มหมายเลขมือถือ; เอเจนต์ตอบกลับเร็วขึ้น 4 เท่า ถ้าสามารถโทรหาคุณได้; field หมายเลขโทรศัพท์; button ยืนยัน",
+    "ยืนยัน OTP: เราส่งรหัสทาง SMS ไปยัง ...; buttons ส่ง, กลับ; ส่งรหัสอีกครั้ง",
+    "English: Submit your OTP; We sent an OTP via SMS to {maskedPhoneNumber}. Enter below to verify your number.",
+    "Resend OTP in {seconds}s; Back; Submit; Didn't receive?",
+    "Errors: Please enter a valid OTP.; Invalid code. Try again or request a new OTP.",
+    "Errors: This code has expired. Please request a new OTP.; Oops! That's too many tries. Try again after 1 hour.",
+    "Success: Mobile number verified! Your number is saved for 60 days on this device. Got it",
+    "Delete later: Menu > Settings > Manage Number (mobile); Settings > Manage Number (desktop)"
+   ],
+   "ev": [
+    "dd-modal-phone-verify",
+    "dd-otp-modal-th",
+    "dd-call-agent-web",
+    "dd-login-modal-th"
+   ],
+   "note": "Gates the phone button (calling), not the enquiry. The code goes by SMS; resend timer 60 s. Experiment plm-7680_pgth_web_waotp_login (no treatment) hints at a WhatsApp code route; it was not observed.",
+   "c": "h"
+  },
+  {
+   "id": "agents.find",
+   "brand": "dd-th",
+   "m": "oir----",
+   "route": "/นายหน้า (th); /en/agent-directory (en)",
+   "lab": {
+    "web": "ค้นหานายหน้า"
+   },
+   "mods": [
+    "H1 Find an Agent",
+    "Filters: Region button; Featured Agent button (Any, Condo, Condo District, House & Villa District, Land District, Transit)",
+    "Search by Agent or Agency name; Show Filter Hide Options; link Agency Directory",
+    "H2 Featured Property Agents; H3 Condo Featured Agents (View All); AskGuru - Most Active Agents; AskGuru - Most Voted Agents",
+    "Agent cards: name, agency, phone (e.g. +66 97 989 4465)",
+    "Contact modal Send Message",
+    "AskGuru modal (question form)"
+   ],
+   "ev": [
+    "dd-agent-dir-en-web",
+    "dd-agent-directory",
+    "dd-f1",
+    "dd-f7",
+    "dd-ios-itunes",
+    "dd-android-play"
+   ],
+   "note": "20 Oct 2026, older template with the new header. Not a top-level menu item: ค้นหานายหน้า sits in the เพิ่มเติม column of ซื้อ and เช่า; the home callout เอเจนต์อสังหา also leads here. App is reported from store text; the old Android drawer has Find Agent.",
+   "c": "h"
+  },
+  {
+   "id": "agents.profile",
+   "brand": "dd-th",
+   "m": "ruu----",
+   "route": "/en/agent/{name}-{agentId}",
+   "mods": [
+    "Not captured: the route and the card link View Profile are exact; modules unknown"
+   ],
+   "ev": [
+    "dd-agent-profile",
+    "dd-f15",
+    "dd-srp-sale-en-web",
+    "dd-agent-dir-en-web"
+   ],
+   "note": "No 2026 capture of any profile page was found, so web is reported from card links, not observed.",
+   "c": "l"
+  },
+  {
+   "id": "agents.specialist",
+   "brand": "dd-th",
+   "m": "oiu----",
+   "mods": [
+    "H2 Featured Property Agents",
+    "H3 Condo Featured Agents with View All",
+    "Featured Agent filter: Any, Condo, Condo District, House & Villa District, Land District, Transit"
+   ],
+   "ev": [
+    "dd-agent-dir-en-web",
+    "dd-agent-directory"
+   ],
+   "note": "Featured Agent is also a badge on results cards.",
+   "c": "m"
+  },
+  {
+   "id": "agents.askguru",
+   "brand": "dd-th",
+   "m": "oiu----",
+   "mods": [
+    "AskGuru - Most Active Agents",
+    "AskGuru - Most Voted Agents",
+    "AskGuru modal (question form) on the directory"
+   ],
+   "ev": [
+    "dd-agent-dir-en-web",
+    "dd-agent-directory"
+   ],
+   "note": "Both blocks sit under Featured Property Agents on the directory.",
+   "c": "m"
+  },
+  {
+   "id": "tools.hub",
+   "brand": "dd-th",
+   "m": "oir----",
+   "route": "/property-mortgages-calculator (th); /en/property-mortgages-calculator (en)",
+   "lab": {
+    "web": "เครื่องมือคำนวณดอกเบี้ย & สินเชื่อ"
+   },
+   "mods": [
+    "H1 Thailand Mortgage Calculators and Home Loan Tools",
+    "Intro: Use these mortgage calculators and tools from DDproperty.com to help you determine how much you can borrow and afford...",
+    "Five cards, each with Calculate Now: Mortgage Repayment Calculator, Affordability Calculator, Refinancing Calculator",
+    "Cards 4 and 5: Interest Only Home Loan Calculator; Interest Rate & Loan Term Sensitivity Calculator",
+    "Thai footer: คำนวณวงเงินกู้สูงสุด, คำนวณสินเชื่อ รีไฟแนนซ์, คำนวณยอดผ่อนต่อเดือน, คำนวณอัตราดอกเบี้ยรายเดือน, คำนวณยอดผ่อนตามระยะเวลา",
+    "Entry: menu link Home Loan Tools in the Buy and Rent resource columns",
+    "Legacy footer: Try our Mobile Apps, Follow Us, Change Country"
+   ],
+   "ev": [
+    "dd-mortgage-en-web",
+    "dd-mortgage-tools",
+    "dd-mortgage-web",
+    "dd-footer-th",
+    "dd-ios-itunes",
+    "dd-android-frames"
+   ],
+   "note": "27 Feb 2026 capture, older server-rendered template with a More button. Calculator pages were not captured. iOS text: Estimate your loans with our easy-to-use Mortgage Calculator (reported); old Android has a Home Loan Calculator drawer item.",
+   "c": "h"
+  },
+  {
+   "id": "tools.mortgage",
+   "brand": "dd-th",
+   "m": "riu----",
+   "route": "/mortgage_calc_monthly",
+   "lab": {
+    "web": "คำนวณยอดผ่อนต่อเดือน"
+   },
+   "mods": [
+    "Card Mortgage Repayment Calculator with Calculate Now",
+    "Thai footer: คำนวณยอดผ่อนต่อเดือน",
+    "Guides hub tool block: Mortgage Repayment Calculator"
+   ],
+   "ev": [
+    "dd-mortgage-en-web",
+    "dd-mortgage-tools",
+    "dd-footer-th",
+    "dd-guides-en-web",
+    "dd-mortgage-web"
+   ],
+   "note": "The monthly repayment calculator, matched to its card by order; the page was not captured. The hub is tools.hub. Old Android detail frames show a Mortgage Calculation block.",
+   "c": "m"
+  },
+  {
+   "id": "tools.afford",
+   "brand": "dd-th",
+   "m": "riu----",
+   "route": "/mortgage_affordability_calculator",
+   "lab": {
+    "web": "คำนวณวงเงินกู้สูงสุด"
+   },
+   "mods": [
+    "Card Affordability Calculator with Calculate Now",
+    "Thai footer: คำนวณวงเงินกู้สูงสุด",
+    "Guides hub tool block: Affordability Calculator"
+   ],
+   "ev": [
+    "dd-mortgage-en-web",
+    "dd-footer-th",
+    "dd-guides-en-web",
+    "dd-mortgage-tools"
+   ],
+   "note": "Page not captured. Old Android detail frames show a Mortgage Affordability donut based on a 10% deposit and a 30-year mortgage at 6.0%.",
+   "c": "m"
+  },
+  {
+   "id": "tools.refi",
+   "brand": "dd-th",
+   "m": "riu----",
+   "route": "/mortgage_refinancing_calculator",
+   "lab": {
+    "web": "คำนวณสินเชื่อ รีไฟแนนซ์"
+   },
+   "mods": [
+    "Card Refinancing Calculator with Calculate Now",
+    "Thai footer: คำนวณสินเชื่อ รีไฟแนนซ์",
+    "Guides hub tool block: Refinancing Calculator"
+   ],
+   "ev": [
+    "dd-mortgage-en-web",
+    "dd-footer-th",
+    "dd-guides-en-web",
+    "dd-mortgage-tools"
+   ],
+   "note": "Page not captured.",
+   "c": "m"
+  },
+  {
+   "id": "finance",
+   "brand": "dd-th",
+   "m": "r------",
+   "mods": [
+    "Footer column DDproperty: พร็อพเพอร์ตี้กูรู ไฟแนนซ์ (https://www.propertyguru.com.sg/mortgage)",
+    "2024 sitemap index names a pg-finance family"
+   ],
+   "ev": [
+    "dd-footer-th",
+    "dd-f14",
+    "dd-sitemap-xml"
+   ],
+   "note": "The Thai footer sends the finance link to PropertyGuru Singapore's mortgage page, not to a Thai lender hub. The pg-finance sitemap family was not opened.",
+   "c": "l"
+  },
+  {
+   "id": "content.guides",
+   "brand": "dd-th",
+   "m": "oir----",
+   "route": "/คู่มือซื้อขาย (th); /en/property-guides (en)",
+   "lab": {
+    "web": "คู่มือซื้อขาย"
+   },
+   "mods": [
+    "Header with Advertise with us, EN, Login",
+    "Search: Enter keywords and press Enter to search property guides",
+    "H1 Property Guidebook with four highlighted articles",
+    "H2 Categories: Guides Home, Buying, Selling, Renting, Legal & Tax, Home Financing, Home Improvement, Property Insights, Your Home Journeys",
+    "H2 Latest Guides with Load More; H2 Popular Reading",
+    "Stay Informed: Sign up to DDproperty to receive the latest guides — delivered monthly; button Sign Up Now",
+    "Tool blocks: Agent Finder (Find An Agent) and four calculators, each with Calculate Now",
+    "Audience hubs: Expats, First Home Buyers, Home Owners, Investors, Landlords, Property Explorers, Sellers, Tenants / Renters, Upgraders"
+   ],
+   "ev": [
+    "dd-guides-en-web",
+    "dd-guides-hub",
+    "dd-f7",
+    "dd-f8",
+    "dd-ios-itunes"
+   ],
+   "note": "20 Oct 2026. A separate Next.js app (/[market]/[language]/guides), as in Singapore; its 404 copy still links to propertyguru.com.my. Apps: reported from store text.",
+   "c": "h"
+  },
+  {
+   "id": "content.guides.article",
+   "brand": "dd-th",
+   "m": "iiu----",
+   "route": "/en/property-guides/{slug}-{id}",
+   "mods": [
+    "Not opened. Strings from the hub translation table: by {authorName}; Last updated; {min} min read",
+    "Share targets: Facebook, WhatsApp, X, LINE, LinkedIn, copy link",
+    "Explore more articles in (tags); Properties You May Like with For Sale and For Rent; Search For More Properties",
+    "Subscribe box and disclaimer"
+   ],
+   "ev": [
+    "dd-guide-article",
+    "dd-guides-en-web"
+   ],
+   "note": "Two article URLs exist in the Oct 2026 CDX index but were not opened; modules come from the hub translation table.",
+   "c": "l"
+  },
+  {
+   "id": "content.news",
+   "brand": "dd-th",
+   "m": "riu----",
+   "mods": [
+    "Sitemap heading แหล่งข้อมูล ข่าวอสังหาฯ คำนวณสินเชื่อ",
+    "2024 sitemap index families: news, newsdirectory",
+    "Old Android drawer: News; feed Property News: Latest News, Property, ไลฟ์สไตล์"
+   ],
+   "ev": [
+    "dd-sitemap-th-web",
+    "dd-sitemap-xml",
+    "dd-android-frames",
+    "dd-footer-th"
+   ],
+   "note": "No news page was opened in 2026 and the Oct 2026 menu and footer carry no News link. The Android news feed is from the old interface.",
+   "c": "l"
+  },
+  {
+   "id": "content.resources",
+   "brand": "dd-th",
+   "m": "ri-----",
+   "route": "/en/thailand-property-resources",
+   "mods": [
+    "Footer English column DDproperty: Property Resources"
+   ],
+   "ev": [
+    "dd-footer-en"
+   ],
+   "note": "Footer link only; not opened.",
+   "c": "l"
+  },
+  {
+   "id": "ask.hub",
+   "brand": "dd-th",
+   "m": "oiu----",
+   "route": "/ถามกูรู (th); /en/property-investment-questions (en footer)",
+   "lab": {
+    "web": "ถามกูรู"
+   },
+   "mods": [
+    "Search ค้นหาคำถาม หรือคีย์เวิร์ด",
+    "หัวข้อที่กำลังได้รับความนิยม",
+    "พบกับกูรูของเรา",
+    "หน้าที่คุณอาจสนใจ",
+    "กูรูดาวเด่น",
+    "Ask form and confirmation (see ask.modal)",
+    "Voice question input"
+   ],
+   "ev": [
+    "dd-askguru-th-web",
+    "dd-askguru",
+    "dd-f7",
+    "dd-home-th-web"
+   ],
+   "note": "20 Oct 2026 Thai page, an older server-rendered template with the new header; title เว็บบอร์ด กระทู้สนทนาเกี่ยวกับอสังหาฯ | DDproperty. The English footer link is /en/property-investment-questions.",
+   "c": "m"
+  },
+  {
+   "id": "ask.modal",
+   "brand": "dd-th",
+   "m": "oiu----",
+   "mods": [
+    "Question text with hint ลองเริ่มต้นค้นหาด้วย “วิธี”, “อะไร”, “ที่ไหน”, “ทำไม” ฯลฯ",
+    "Category, project name, province, screen name, anonymous checkbox, email",
+    "Examples ตัวอย่าง ดีคอนโด รามอินทรา; ตัวอย่าง นาย สมชาย ยิ่งใหญ่; email@example.com",
+    "Button ส่งข้อมูล",
+    "Confirmation ขอบคุณสำหรับคำถามค่ะ คุณจะได้รับอีเมลแจ้งเตือนเมื่อได้รับคำตอบจากกูรู",
+    "Voice input: คุณอยากรู้เกี่ยวกับเรื่องอะไรคะ? เมื่อพร้อมแล้ว เริ่มต้นพูดคำถามได้ค่ะ; Done"
+   ],
+   "ev": [
+    "dd-askguru-th-web",
+    "dd-ask-guru-web",
+    "dd-agent-dir-en-web"
+   ],
+   "note": "The same form opens from the agent directory. The answer is announced by email.",
+   "c": "m"
+  },
+  {
+   "id": "account.questions",
+   "brand": "dd-th",
+   "m": "rru----",
+   "route": "/ถามกูรู-คำถามของฉัน (th); /myquestions (en)",
+   "mods": [
+    "Account menu: ถามกูรู คำถามที่มีอยู่ (/ถามกูรู-คำถามของฉัน)",
+    "robots.txt disallows /myquestions"
+   ],
+   "ev": [
+    "dd-account-menu-th",
+    "dd-account-areas",
+    "dd-robots-web"
+   ],
+   "note": "Menu label and route only; the page needs login and was not opened.",
+   "c": "m"
+  },
+  {
+   "id": "account.login",
+   "brand": "dd-th",
+   "m": "rru----",
+   "lab": {
+    "web": "เข้าสู่ระบบ",
+    "mweb": "เข้าสู่ระบบ / Create Account"
+   },
+   "mods": [
+    "Header button เข้าสู่ระบบ; logged in: ออกจากระบบ",
+    "Drawer: เข้าสู่ระบบ / Create Account (Personalize your search & get unlimited access to features)",
+    "Gate titles: เข้าสู่ระบบ หรือ ลงทะเบียน; ยินดีต้อนรับสู่ DDproperty; ยินดีต้อนรับสู่ Property Guru",
+    "Toast after a password reset: เราได้ส่งรหัสผ่านใหม่ไปยังอีเมลของคุณเรียบร้อยแล้ว",
+    "Link AgentNet login (agentLoginUrl in the modal config)"
+   ],
+   "ev": [
+    "dd-login-modal-th",
+    "dd-login-web",
+    "dd-header-actions-th",
+    "dd-mweb-drawer-th"
+   ],
+   "note": "The modal body is the shared PropertyGuru login component, rendered client-side, and was not seen. Header button and gate copy are in the data; see account.login.methods for what stays unconfirmed.",
+   "c": "m"
+  },
+  {
+   "id": "account.login.methods",
+   "brand": "dd-th",
+   "m": "uuu----",
+   "mods": [
+    "Not visible in the captured data: email, Google, Facebook, Apple, LINE and WhatsApp sign-in are all unconfirmed",
+    "Experiment plm-7680_pgth_web_waotp_login is present with no treatment assigned"
+   ],
+   "ev": [
+    "dd-login-modal-th",
+    "dd-login-web",
+    "dd-f4"
+   ],
+   "note": "Sign-in methods are rendered client-side by the shared component. The experiment key hints at a WhatsApp code login; that is a guess from the name, not an observation.",
+   "c": "l"
+  },
+  {
+   "id": "account.login.gate",
+   "brand": "dd-th",
+   "m": "rru----",
+   "mods": [
+    "Hide a listing: เข้าสู่ระบบ หรือ ลงทะเบียน",
+    "Contact an agent (lead gating): เข้าสู่ระบบ หรือ ลงทะเบียน",
+    "กรุณายืนยันตัวตนของคุณ ด้วยการเข้าสู่ระบบหรือสร้างบัญชีกับเรา ซึ่งจะช่วยเพิ่มโอกาสให้คุณได้รับคำตอบจากบรรดาเอเจนต์อีกด้วย",
+    "Report a listing: เข้าสู่ระบบ หรือ ลงทะเบียน",
+    "Shortlist: ยินดีต้อนรับสู่ DDproperty",
+    "Save a search: ยินดีต้อนรับสู่ Property Guru"
+   ],
+   "ev": [
+    "dd-login-modal-th",
+    "dd-f4",
+    "dd-contact-agent-web",
+    "dd-shortlist-web",
+    "dd-hide-report-web",
+    "dd-save-search-web"
+   ],
+   "note": "Five contexts in loginModalWrapperData (20 and 24 Oct 2026). Brand naming differs between gates: DDproperty on shortlist, Property Guru on save search. Strings are read from page data; the modal was not seen rendered.",
+   "c": "m"
+  },
+  {
+   "id": "account.saved",
+   "brand": "dd-th",
+   "m": "rru----",
+   "route": "/shortlist",
+   "lab": {
+    "web": "บันทึกประกาศ"
+   },
+   "mods": [
+    "Heart Shortlist Property on cards (gate: ยินดีต้อนรับสู่ DDproperty)",
+    "Quick link บันทึกประกาศ (/shortlist)",
+    "iOS cards show a heart",
+    "Old Android drawer: Saved Properties"
+   ],
+   "ev": [
+    "dd-shortlist-web",
+    "dd-account-menu-th",
+    "dd-ios-frames",
+    "dd-android-old-drawer"
+   ],
+   "note": "The heart is observed on web and iOS; the /shortlist page is named in header data and was not opened.",
+   "c": "m"
+  },
+  {
+   "id": "account.activity",
+   "brand": "dd-th",
+   "m": "rru----",
+   "route": "/myactivities/enquiries",
+   "lab": {
+    "web": "กิจกรรม",
+    "mweb": "กิจกรรม",
+    "app": "My Activities"
+   },
+   "mods": [
+    "Menu item กิจกรรม (/myactivities/enquiries), logged in",
+    "Mobile drawer: กิจกรรม (mobile web only)",
+    "iOS tab bar: My Activities (second tab, four-square icon)"
+   ],
+   "ev": [
+    "dd-account-menu-th",
+    "dd-mweb-drawer-th",
+    "dd-ios-tab-bar",
+    "dd-account-areas"
+   ],
+   "note": "The iOS tab is seen in store frames; its content is not, and it matches the web route by label only (inferred). Current Android layout unconfirmed, so app takes the weaker letter.",
+   "c": "m"
+  },
+  {
+   "id": "account.alerts",
+   "brand": "dd-th",
+   "m": "rrr----",
+   "route": "/alerts",
+   "lab": {
+    "web": "บันทึกสิ่งที่ค้นหา"
+   },
+   "mods": [
+    "Quick link บันทึกสิ่งที่ค้นหา (/alerts), login required",
+    "Search dropdown tab Saved: No saved searches; Log in to view saved searches",
+    "Alerts by email per the gate copy; cap of 10 saved searches",
+    "Old Android: drawer My Alerts; form button Create Alert"
+   ],
+   "ev": [
+    "dd-account-menu-th",
+    "dd-save-search-web",
+    "dd-modal-save-search",
+    "dd-android-old-drawer",
+    "dd-ios-itunes"
+   ],
+   "note": "The list is the Saved tab of the search dropdown plus a quick link; the page was not opened. Store text promises saved searches in the apps.",
+   "c": "m"
+  },
+  {
+   "id": "account.notify",
+   "brand": "dd-th",
+   "m": "oiu----",
+   "mods": [
+    "Bell button Notifications",
+    "Panel header การแจ้งเตือน",
+    "Empty state ไม่มีอัปเดตสำหรับวันนี้",
+    "เราจะแจ้งเตือนคุณ เมื่อมีอัปเดตที่เหมาะสมกับคุณ"
+   ],
+   "ev": [
+    "dd-notification-panel-th",
+    "dd-header-actions-th",
+    "dd-header-actions-en"
+   ],
+   "note": "Only the empty state is in the logged-out data; a populated list was not captured.",
+   "c": "m"
+  },
+  {
+   "id": "account.profile",
+   "brand": "dd-th",
+   "m": "rru----",
+   "route": "/user/profile",
+   "lab": {
+    "web": "โพรไฟล์"
+   },
+   "mods": [
+    "ข้อมูลสมาชิก > โพรไฟล์ (/user/profile)",
+    "เปลี่ยนรหัสผ่าน (/user/security-preferences)",
+    "ตั้งค่าการรับอีเมลต่าง ๆ (/subscriptions)",
+    "แนะนำติชม (/feedback); ออกจากระบบ",
+    "Mobile drawer: การตั้งค่า",
+    "Link Manage personal details in the enquiry modal"
+   ],
+   "ev": [
+    "dd-account-menu-th",
+    "dd-mweb-drawer-th",
+    "dd-modal-enquiry",
+    "dd-ios-frames"
+   ],
+   "note": "Labels and routes from header data; the pages need login and were not opened. iOS Home shows a round profile icon at top right.",
+   "c": "m"
+  },
+  {
+   "id": "account.number",
+   "brand": "dd-th",
+   "m": "rru----",
+   "mods": [
+    "Mobile web: Menu > Settings > Manage Number",
+    "Desktop: Settings > Manage Number",
+    "Mobile drawer item การตั้งค่า",
+    "Number saved for 60 days on this device"
+   ],
+   "ev": [
+    "dd-modal-phone-verify",
+    "dd-call-agent-web",
+    "dd-mweb-drawer-th",
+    "dd-f16"
+   ],
+   "note": "Named in the success text of the phone-verification modal; the setting itself was not opened.",
+   "c": "m"
+  },
+  {
+   "id": "trust.legal",
+   "brand": "dd-th",
+   "m": "rru----",
+   "route": "/ข้อตกลงและเงื่อนไขการใช้บริการเว็บไซต์ (th); /en/terms-of-service (en)",
+   "mods": [
+    "นโยบายการใช้งานที่ยอมรับได้ (/นโยบายการใช้งานที่ยอมรับได้)",
+    "ข้อตกลงและเงื่อนไข (/ข้อตกลงและเงื่อนไขการใช้บริการเว็บไซต์)",
+    "นโยบายความเป็นส่วนตัว (/นโยบายความเป็นส่วนตัว)",
+    "เงื่อนไขการซื้อขาย (/เงื่อนไขการซื้อขาย)",
+    "Cookie banner ยอมรับ linking the privacy policy",
+    "English: /en/terms-of-service, /en/privacy"
+   ],
+   "ev": [
+    "dd-footer-th-utility",
+    "dd-legal-help",
+    "dd-home-th-web"
+   ],
+   "note": "Footer links are seen; page bodies were not read (the terms capture found is from Feb 2024).",
+   "c": "m"
+  },
+  {
+   "id": "trust.help",
+   "brand": "dd-th",
+   "m": "a-u----",
+   "mods": [
+    "No consumer help centre among the footer or header links (24 Oct 2026)",
+    "Old Android drawer: Help & Support"
+   ],
+   "ev": [
+    "dd-legal-help",
+    "dd-footer-th",
+    "dd-android-old-drawer"
+   ],
+   "note": "The footer has company, legal, feedback and sitemap links but no help centre. The old Android drawer had Help & Support; the current app is unconfirmed.",
+   "c": "m"
+  },
+  {
+   "id": "trust.contact",
+   "brand": "dd-th",
+   "m": "r------",
+   "mods": [
+    "Footer PropertyGuru Group links: ติดต่อเรา (propertygurugroup.com/contact-us)",
+    "แสดงความคิดเห็น (/feedback)"
+   ],
+   "ev": [
+    "dd-footer-th-utility"
+   ],
+   "note": "The contact link leads to the PropertyGuru Group corporate site, not to a DDproperty support page; not opened.",
+   "c": "m"
+  },
+  {
+   "id": "trust.feedback",
+   "brand": "dd-th",
+   "m": "rr-----",
+   "route": "/feedback",
+   "mods": [
+    "Footer: แสดงความคิดเห็น (/feedback)",
+    "Account menu and mobile drawer: แนะนำติชม (/feedback)"
+   ],
+   "ev": [
+    "dd-footer-th-utility",
+    "dd-account-menu-th",
+    "dd-mweb-drawer-th"
+   ],
+   "note": "Labels and route only; the page was not opened.",
+   "c": "m"
+  },
+  {
+   "id": "msg.whatsapp",
+   "brand": "dd-th",
+   "m": "-----o-",
+   "l": "WhatsApp and Line",
+   "mods": [
+    "WhatsApp button on every results card",
+    "Text button Line on every results card",
+    "wa.me deep link with a prefilled message in the developer thank-you view"
+   ],
+   "ev": [
+    "dd-f3",
+    "dd-modal-developer",
+    "dd-login-modal-th"
+   ],
+   "note": "LINE: only the Line text button was seen, with no link target or chat. A WhatsApp code-login experiment key exists with no treatment.",
+   "c": "m"
+  },
+  {
+   "id": "msg.sms",
+   "brand": "dd-th",
+   "m": "-----r-",
+   "mods": [
+    "We sent an OTP via SMS to {maskedPhoneNumber}",
+    "เราส่งรหัสทาง SMS ไปยัง ..."
+   ],
+   "ev": [
+    "dd-modal-phone-verify",
+    "dd-otp-modal-th",
+    "dd-ios-itunes"
+   ],
+   "note": "Modal copy only; no message was observed. iOS text names SMS as a contact route (reported).",
+   "c": "m"
+  },
+  {
+   "id": "msg.email",
+   "brand": "dd-th",
+   "m": "-----r-",
+   "mods": [
+    "Save-search gate: alerts by email (ทางอีเมล)",
+    "ตั้งค่าการรับอีเมลต่าง ๆ (/subscriptions)",
+    "AskGuru: คุณจะได้รับอีเมลแจ้งเตือนเมื่อได้รับคำตอบจากกูรู",
+    "Guides: Sign up to DDproperty to receive the latest guides — delivered monthly"
+   ],
+   "ev": [
+    "dd-account-menu-th",
+    "dd-login-modal-th",
+    "dd-ask-guru-web",
+    "dd-guides-en-web"
+   ],
+   "note": "Copy and settings names only; no email was observed.",
+   "c": "m"
+  },
+  {
+   "id": "shell.splash",
+   "brand": "dd-th",
+   "m": "--u----",
+   "mods": [
+    "Red background, white chevron-house mark",
+    "DDproperty by PropertyGuru",
+    "Tagline จากบ้านของเรา...สู่บ้านของคุณ",
+    "Thailand"
+   ],
+   "ev": [
+    "dd-ios-frames",
+    "dd-app-splash-ios"
+   ],
+   "note": "iOS store frame. Android is not evidenced, so app takes the weaker letter.",
+   "c": "m"
+  },
+  {
+   "id": "shell.language",
+   "brand": "dd-th",
+   "m": "oiu----",
+   "route": "/en",
+   "mods": [
+    "TH (Thailand flag icon)",
+    "EN (UK flag icon)",
+    "Each page links to its exact counterpart, e.g. /en/property-for-sale",
+    "Old Android drawer: Change Language"
+   ],
+   "ev": [
+    "dd-header-actions-th",
+    "dd-header-actions-en",
+    "dd-home-th-web",
+    "dd-home-en-web",
+    "dd-android-old-drawer"
+   ],
+   "note": "Thai is the default site and English lives under /en with its own slugs, so the Thai and English menu trees are twins (51 labelled nodes each).",
+   "c": "h"
+  },
+  {
+   "id": "shell.tabbar.more",
+   "brand": "dd-th",
+   "m": "--u----",
+   "lab": {
+    "app": "More"
+   },
+   "mods": [
+    "Third tab More (three-line icon)"
+   ],
+   "ev": [
+    "dd-ios-tab-bar",
+    "dd-f10"
+   ],
+   "note": "The label is seen in iOS store frames 2 and 5; the screen behind it is not shown.",
+   "c": "l"
+  },
+  {
+   "id": "home.tiles",
+   "brand": "dd-th",
+   "m": "--u----",
+   "mods": [
+    "Old Android tile home: Residential, New Projects, Condo Directory, Commercial, Overseas, News",
+    "Headed Properties for everyone / Explore properties in Thailand"
+   ],
+   "ev": [
+    "dd-android-old-home-tiles",
+    "dd-app-old-android",
+    "dd-android-frames"
+   ],
+   "note": "Tiles are from the OLD Android interface (January 2016 listings); the iOS Home frames show no tiles. Current Android unconfirmed.",
+   "c": "m"
+  },
+  {
+   "id": "home.seo",
+   "brand": "dd-th",
+   "m": "oi-----",
+   "mods": [
+    "Pre-footer รวมประกาศขาย-เช่า: text links to ประกาศซื้อขาย, บ้าน, คอนโด, ที่ดิน, ประกาศให้เช่า, บ้านเช่า, ..."
+   ],
+   "ev": [
+    "dd-home",
+    "dd-home-th-web"
+   ],
+   "note": "A block of plain text links above the footer feeding the results pages.",
+   "c": "m"
+  },
+  {
+   "id": "search.commercial",
+   "brand": "dd-th",
+   "m": "riu----",
+   "route": "/ขายอสังหาฯ-เชิงพาณิชย์ (th); /en/commercial-property-for-sale (en)",
+   "lab": {
+    "web": "พาณิชย์"
+   },
+   "mods": [
+    "Top-level menu item พาณิชย์ (no dropdown)",
+    "Property type Commercial Property: Retail Space, Office Space, Warehouse / Factory, Business, Shophouse",
+    "Footer: Commercial Properties For Sale; Retail Space; Office Space; Warehouse/ Factory; Shophouses; Business For Sale",
+    "Rent twin: /en/commercial-property-for-rent"
+   ],
+   "ev": [
+    "dd-mega-menu-th",
+    "dd-mega-menu-en",
+    "dd-srp-buy",
+    "dd-footer-en"
+   ],
+   "note": "A top-level menu item and also a link in the Buy and Rent resource columns. The pages were not captured.",
+   "c": "l"
+  },
+  {
+   "id": "shell.header",
+   "brand": "bds-vn",
+   "m": "oru----",
+   "route": "/",
+   "mods": [
+    "Logo link (h1, title Nhà đất)",
+    "Tải ứng dụng (popup with QR code and App Store and Google Play badges)",
+    "Tin đăng đã lưu (heart popup; aria-label Danh sách tin đã lưu)",
+    "Đăng nhập",
+    "Đăng ký (primary solid button)",
+    "Đăng tin (outline button, /nguoi-ban/dang-tin)",
+    "Mobile bar: back arrow, logo, heart link /tin-da-luu, hamburger titled Danh mục"
+   ],
+   "ev": [
+    "bds-header-actions-web",
+    "bds-mweb-pushmenu",
+    "bds-f2",
+    "bds-home-web"
+   ],
+   "note": "17 Oct 2026. DOM order: app popup, saved-listings heart, login and register, post button. Đăng tin is a header button, not a menu item. The same markup serves phones; the mobile layout is from class names, not a screenshot.",
+   "c": "h"
+  },
+  {
+   "id": "shell.menu",
+   "brand": "bds-vn",
+   "m": "oru----",
+   "l": "Nhà đất bán | Nhà đất cho thuê | Dự án | Tin tức | Wiki BĐS | Phân tích đánh giá | Danh bạ",
+   "mods": [
+    "Nhà đất bán: 12 categories, Bán căn hộ chung cư to Bán loại bất động sản khác",
+    "Nhà đất cho thuê: 11 categories, Cho thuê căn hộ chung cư to Cho thuê loại bất động sản khác",
+    "Dự án: 12 types, Căn hộ chung cư to Dự án khác",
+    "Tin tức (leaves for wiki.batdongsan.com.vn/tin-tuc)",
+    "Wiki BĐS: Mua BĐS, Bán BĐS, Thuê BĐS, Tài chính BĐS, Quy hoạch - Pháp lý, Nội - Ngoại thất, Phong tục",
+    "Phân tích đánh giá: Biểu đồ giá, Video đánh giá, Báo cáo thị trường, Góc nhìn chuyên gia, Interkative Story",
+    "Danh bạ: Nhà môi giới, Doanh nghiệp",
+    "Two levels only: no third level and no multi-column mega-menu markup"
+   ],
+   "ev": [
+    "bds-mega-menu-vi",
+    "bds-f2",
+    "bds-sitemap-families",
+    "bds-home-web",
+    "bds-mweb-pushmenu"
+   ],
+   "note": "17 Oct 2026 HTML (li.lv0 and lv1). Seven top-level items; Tin tức, Wiki BĐS and Phân tích đánh giá leave the main domain. No sell entry in the menu. Interkative (header) versus Interaktive (sitemap) is a spelling conflict; header text kept.",
+   "c": "h"
+  },
+  {
+   "id": "shell.tabbar",
+   "brand": "bds-vn",
+   "m": "--u----",
+   "ev": [
+    "bds-app-store-screens",
+    "bds-f7",
+    "bds-ios-frames",
+    "bds-android-frames",
+    "app-v"
+   ],
+   "note": "No store frame (5 iPhone, 5 iPad, 10 Android) shows a tab bar, drawer or home screen. That is a lack of evidence, not proof of absence: the Batdongsan app navigation is unconfirmed.",
+   "c": "l"
+  },
+  {
+   "id": "shell.footer",
+   "brand": "bds-vn",
+   "m": "oi-----",
+   "mods": [
+    "Company block: CÔNG TY CỔ PHẦN PROPERTYGURU VIỆT NAM; Hotline 1900 1881; Hỗ trợ khách hàng; Chăm sóc khách hàng; QR code with store badges",
+    "HƯỚNG DẪN: Về chúng tôi, Báo giá và hỗ trợ, Câu hỏi thường gặp, Góp ý báo lỗi, Sitemap",
+    "QUY ĐỊNH: Quy định đăng tin, Quy chế hoạt động, Điều khoản thỏa thuận, Chính sách bảo mật, Giải quyết khiếu nại",
+    "Chi nhánh: TP. Hồ Chí Minh, Đà Nẵng, Hải Phòng, Nha Trang, Vũng Tàu, Bình Dương; Xem chi nhánh của Batdongsan.com.vn",
+    "QUỐC GIA & NGÔN NGỮ: Singapore, Malaysia, Thailand (current: Việt Nam)",
+    "Copyright © 2007 - 2026 Batdongsan.com.vn",
+    "Social icons: Facebook, YouTube, Zalo"
+   ],
+   "ev": [
+    "bds-footer-web",
+    "bds-f13",
+    "bds-home-web"
+   ],
+   "note": "17 Oct 2026. No SEO column block: place and price link lists sit above the footer as collapsible lists. Legal and help links go to trogiup.batdongsan.com.vn; Về chúng tôi opens a YouTube playlist; Góp ý báo lỗi opens an Airtable form.",
+   "c": "h"
+  },
+  {
+   "id": "shell.install",
+   "brand": "bds-vn",
+   "m": "or-----",
+   "lab": {
+    "web": "Tải ứng dụng",
+    "mweb": "Mở App"
+   },
+   "mods": [
+    "Tải ứng dụng (header popup with QR code and App Store and Google Play badges)",
+    "Mở App (push menu) linking a onelink.me URL",
+    "Footer QR code with store badges"
+   ],
+   "ev": [
+    "bds-header-actions-web",
+    "bds-mweb-pushmenu",
+    "bds-footer-web"
+   ],
+   "note": "Header, push menu and footer all point at the app through onelink.me URLs; the mobile button is from markup and class names, not a phone screen.",
+   "c": "h"
+  },
+  {
+   "id": "shell.country",
+   "brand": "bds-vn",
+   "m": "oi-----",
+   "lab": {
+    "web": "QUỐC GIA & NGÔN NGỮ"
+   },
+   "mods": [
+    "QUỐC GIA & NGÔN NGỮ: Singapore, Malaysia, Thailand (current: Việt Nam)"
+   ],
+   "ev": [
+    "bds-footer-web",
+    "bds-f13"
+   ],
+   "note": "Country links only. The heading also says language, but no language switch was found inside Vietnam. DDproperty's footer lists the sister sites the same way.",
+   "c": "h"
+  },
+  {
+   "id": "shell.language",
+   "brand": "bds-vn",
+   "m": "a------",
+   "mods": [
+    "Footer switcher lists countries only",
+    "No language control in the header or menu"
+   ],
+   "ev": [
+    "bds-footer-web",
+    "bds-f13",
+    "bds-mega-menu-vi"
+   ],
+   "note": "Checked in the 17 Oct 2026 header, menu and footer: no language switch; the footer control is a country list. DDproperty has Thai and English twins.",
+   "c": "m"
+  },
+  {
+   "id": "shell.sitemap",
+   "brand": "bds-vn",
+   "m": "ou-----",
+   "route": "/trang-sitemap",
+   "lab": {
+    "web": "Sitemap"
+   },
+   "mods": [
+    "Trang chủ",
+    "Nhà đất bán (12 categories and 10 provinces)",
+    "Nhà đất cho thuê (11 categories and provinces)",
+    "Dự án (12 types)",
+    "Môi giới nhà đất bán; Môi giới nhà đất cho thuê (by category)",
+    "Doanh nghiệp (7 categories)",
+    "Tin tức (12 market pages); Wiki BĐS (7); Phân tích đánh giá (5)",
+    "Báo giá & hỗ trợ; Câu hỏi thường gặp; Liên hệ; Sitemap; legal links",
+    "Đăng tin Bán/Cho thuê; Đăng ký; Đăng nhập",
+    "Hỗ trợ tiện ích: eight tools",
+    "Popular project and place SEO links"
+   ],
+   "ev": [
+    "bds-sitemap-page-web",
+    "bds-sitemap-page",
+    "bds-sitemap-families"
+   ],
+   "note": "26 Aug 2026 human sitemap. sitemap.xml (1 May 2026) lists categories, wiki, tin-tuc, phan-tich-danh-gia, projects, sellernet and lists per province, ward, street and project.",
+   "c": "h"
+  },
+  {
+   "id": "shell.drawer",
+   "brand": "bds-vn",
+   "m": "-r-----",
+   "mods": [
+    "Danh mục (hamburger title)",
+    "Mở App",
+    "Tin đăng đã lưu",
+    "Seller items: Chuyển sang đăng tin, Tổng quan, Quản lý tin đăng, Quản lý khách hàng, Môi giới chuyên nghiệp",
+    "More seller items: Gói hội viên, Nạp tiền, Cài đặt tài khoản, Đổi mật khẩu",
+    "Main menu entries as on desktop"
+   ],
+   "ev": [
+    "bds-mweb-pushmenu"
+   ],
+   "note": "No separate mobile HTML: the same header holds a mobile bar and a right push menu (re__pushmenu); behaviour is inferred from class names. Seller items are present in a logged-out capture.",
+   "c": "m"
+  },
+  {
+   "id": "shell.accountmenu",
+   "brand": "bds-vn",
+   "m": "rr-----",
+   "mods": [
+    "Chuyển sang đăng tin",
+    "Tổng quan",
+    "Quản lý tin đăng",
+    "Quản lý khách hàng",
+    "Môi giới chuyên nghiệp",
+    "Gói hội viên Tiết kiệm đến -39%",
+    "Nạp tiền",
+    "Cài đặt tài khoản",
+    "Đổi mật khẩu"
+   ],
+   "ev": [
+    "bds-account-menu-web",
+    "bds-f8",
+    "bds-mweb-pushmenu"
+   ],
+   "note": "Read from hidden markup in a logged-out capture (tracking ids click_*_cons_dropdown). Chuyển sang đăng tin moves a consumer into the seller area: one account with a mode switch, not two sites.",
+   "c": "m"
+  },
+  {
+   "id": "home",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "route": "/",
+   "mods": [
+    "Header and menu",
+    "Search card: tabs Mua bán, Cho thuê, Dự án; Trên toàn quốc; VD: Bán nhà Bình Thạnh dưới 5 tỷ; Tìm kiếm",
+    "Master-head banner carousel (ad slots home-web-master-head-1 to 5)",
+    "Tin tức bất động sản (Xem thêm)",
+    "Bất động sản dành cho bạn",
+    "Dự án bất động sản nổi bật",
+    "Bất động sản theo địa điểm: TP. Hồ Chí Minh, Hà Nội, Đà Nẵng, Bình Dương, Đồng Nai, with tin đăng counts",
+    "Tiêu điểm (six numbered articles 01 to 06)",
+    "Hỗ trợ tiện ích: Xem tuổi xây nhà, Chi phí làm nhà, Tính lãi suất, Tư vấn phong thủy",
+    "Doanh nghiệp tiêu biểu; Báo chí nói về Batdongsan.com.vn",
+    "Collapsible SEO link lists (Xem thêm / Thu gọn); Footer"
+   ],
+   "ev": [
+    "bds-home-web",
+    "bds-home",
+    "bds-f10",
+    "bds-f9",
+    "bds-f7"
+   ],
+   "note": "17 Oct 2026 HTML. News comes before listings, unlike DDproperty's Thai home. Flag cplus-10197_extra-era-new-address is on. No store frame shows a home screen, so app is unknown.",
+   "c": "h"
+  },
+  {
+   "id": "home.search",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "mods": [
+    "Tabs Mua bán (type 38), Cho thuê (49), Dự án (351)",
+    "Location text Trên toàn quốc",
+    "Input VD: Bán nhà Bình Thạnh dưới 5 tỷ",
+    "Button Tìm kiếm",
+    "Toggle Tìm theo địa chỉ mới sau sáp nhập",
+    "Guide box Nhập từ khóa bạn muốn tìm. Ví dụ: Bán chung cư Vinhomes giá 5 tỷ; Cho thuê nhà trọ dưới 10 triệu",
+    "Search history block Tiếp tục tìm kiếm"
+   ],
+   "ev": [
+    "bds-home-search-card",
+    "bds-search-web",
+    "bds-home-web",
+    "bds-f9"
+   ],
+   "note": "Three modes: Mua bán, Cho thuê and Dự án (a project search), against Buy and Rent on DDproperty. Hidden form fields (ProductType, CategoryIdsAsString, PriceAsString and so on) carry the whole filter vocabulary.",
+   "c": "h"
+  },
+  {
+   "id": "home.masthead",
+   "brand": "bds-vn",
+   "m": "o------",
+   "l": "Master-head banner carousel",
+   "mods": [
+    "Banner carousel with ad slots home-web-master-head-1 to 5"
+   ],
+   "ev": [
+    "bds-home-web",
+    "bds-home"
+   ],
+   "note": "A banner carousel with ad slots, not a video background.",
+   "c": "m"
+  },
+  {
+   "id": "home.recs",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "mods": [
+    "H2 Bất động sản dành cho bạn"
+   ],
+   "ev": [
+    "bds-home-web",
+    "bds-f10"
+   ],
+   "note": "The finding describes it as personalised listings; the HTML shows the heading and cards but not the personalisation logic.",
+   "c": "m"
+  },
+  {
+   "id": "home.projects",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "mods": [
+    "H2 Dự án bất động sản nổi bật"
+   ],
+   "ev": [
+    "bds-home-web",
+    "bds-f10"
+   ],
+   "note": "Featured projects lead to the project directory (dir.project) and project pages.",
+   "c": "m"
+  },
+  {
+   "id": "home.guides",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "mods": [
+    "H2 Tin tức bất động sản with link Xem thêm to wiki.batdongsan.com.vn/tin-tuc",
+    "H2 Tiêu điểm: six numbered articles 01 to 06"
+   ],
+   "ev": [
+    "bds-home-web",
+    "bds-news-hub",
+    "bds-f10"
+   ],
+   "note": "Editorial content sits directly under the search card, before listings; articles live on the wiki subdomain.",
+   "c": "m"
+  },
+  {
+   "id": "home.tools",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "mods": [
+    "H2 Hỗ trợ tiện ích",
+    "Xem tuổi xây nhà",
+    "Chi phí làm nhà",
+    "Tính lãi suất",
+    "Tư vấn phong thủy"
+   ],
+   "ev": [
+    "bds-home-web",
+    "bds-tools",
+    "bds-f6"
+   ],
+   "note": "Labels differ from the tool pages: Chi phí làm nhà is Dự toán chi tiết in the sitemap, and Tư vấn phong thủy is Xem hướng nhà (conflict). Four of eight tools shown.",
+   "c": "m"
+  },
+  {
+   "id": "home.collections",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "mods": [
+    "H2 Bất động sản theo địa điểm",
+    "TP. Hồ Chí Minh, Hà Nội, Đà Nẵng, Bình Dương, Đồng Nai",
+    "Each place shows sale and rent counts (tin đăng)"
+   ],
+   "ev": [
+    "bds-home-web",
+    "bds-home",
+    "bds-f10"
+   ],
+   "note": "Entry cards by place with live counts, where DDproperty's collections are themes. Also H2 Doanh nghiệp tiêu biểu and Báo chí nói về Batdongsan.com.vn lower on the page.",
+   "c": "m"
+  },
+  {
+   "id": "home.seo",
+   "brand": "bds-vn",
+   "m": "oi-----",
+   "mods": [
+    "Collapsible SEO link lists with Xem thêm and Thu gọn"
+   ],
+   "ev": [
+    "bds-home-web",
+    "bds-home"
+   ],
+   "note": "Link lists near the foot of the page feeding place and category results.",
+   "c": "m"
+  },
+  {
+   "id": "search.dropdown",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "mods": [
+    "Guide box Nhập từ khóa bạn muốn tìm. Ví dụ:",
+    "Examples: Bán chung cư Vinhomes giá 5 tỷ; Bán chung cư Quận Bình Thạnh 2 phòng ngủ; Bán đất nền dự án; Cho thuê nhà trọ dưới 10 triệu",
+    "Search history block Tiếp tục tìm kiếm",
+    "Toggle Tìm theo địa chỉ mới sau sáp nhập"
+   ],
+   "ev": [
+    "bds-home-search-card",
+    "bds-search-web",
+    "bds-home-web"
+   ],
+   "note": "The dropdown teaches phrase search (place, type and price cap in one line) and keeps recent searches; DDproperty's has tabs Recent, Saved and Search by.",
+   "c": "m"
+  },
+  {
+   "id": "search.pickers",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "mods": [
+    "Khu vực & Dự án: Tỉnh/Thành phố (Chọn Tỉnh/Thành phố) > Quận/Huyện > Phường/Xã > Đường/Phố > Dự án",
+    "Toggle Tìm theo địa chỉ mới sau sáp nhập",
+    "Buttons Đặt lại and Tiếp tục",
+    "Confirm dialog: Bạn có chắc muốn thay đổi? Việc chọn tỉnh/thành phố mới sẽ thay thế những lựa chọn trước đó.",
+    "Checkbox Không hiển thị lần sau; buttons Không, Đồng ý"
+   ],
+   "ev": [
+    "bds-srp-sale-web",
+    "bds-filter-web",
+    "bds-f3",
+    "bds-search-web"
+   ],
+   "note": "Five location levels down to project, in the filter modal and the home dropdown. Changing the province asks for confirmation because it replaces earlier choices.",
+   "c": "h"
+  },
+  {
+   "id": "search.results",
+   "brand": "bds-vn",
+   "m": "oir----",
+   "route": "/nha-dat-ban; /{ban-category}; /nha-dat-ban-{province}",
+   "lab": {
+    "web": "Nhà đất bán",
+    "mweb": "Nhà đất bán"
+   },
+   "mods": [
+    "Breadcrumb Bán / Tất cả BĐS trên toàn quốc",
+    "Search box; location line Chọn quận huyện, phường xã, đường phố, dự án; Xem bản đồ; Lọc 0",
+    "Chips Tin xác thực, Loại nhà đất, Khoảng giá, Diện tích, Môi giới chuyên nghiệp",
+    "H1 Mua bán nhà đất trên toàn quốc; Hiện có 131.086 bất động sản.",
+    "Alert block Nhận email tin mới: Email cho tôi khi có tin mới",
+    "Sort select, default Mặc định",
+    "Cards: title, 15 tỷ · 95 m² · 157,9 tr/m², beds and baths, location, snippet, poster, posting day, phone button, heart",
+    "H2 Các câu hỏi thường gặp and market-text SEO headings",
+    "H2 Lọc theo khoảng giá; Lọc theo diện tích",
+    "H2 Mua bán nhà đất: province list with counts (Hồ Chí Minh (48.357), Hà Nội (46.140))",
+    "H2 Bài viết được quan tâm"
+   ],
+   "ev": [
+    "bds-srp-sale-web",
+    "bds-srp-sale",
+    "bds-srp-rent",
+    "bds-srp-rent-web",
+    "bds-srp-apartment-web",
+    "bds-f3",
+    "bds-search-web"
+   ],
+   "note": "14 Oct 2026. Rent uses the same template and modal (Tìm mua and Tìm thuê switch the option lists); 131.086 listings nationwide. App is reported from store text; no store frame shows a results screen.",
+   "c": "h"
+  },
+  {
+   "id": "search.results.filters",
+   "brand": "bds-vn",
+   "m": "oir----",
+   "mods": [
+    "Modal Bộ lọc with tabs Tìm mua and Tìm thuê",
+    "Loại bất động sản: Tất cả nhà đất, Căn hộ chung cư, ... Bất động sản khác (sale and rent lists differ)",
+    "Khu vực & Dự án: five levels plus toggle Tìm theo địa chỉ mới sau sáp nhập",
+    "Khoảng giá: Dưới 500 triệu to Trên 60 tỷ, Thỏa thuận (sale); Dưới 1 triệu to Trên 100 triệu (rent)",
+    "Diện tích: Dưới 30 m² to Trên 500 m²; custom Từ / Đến",
+    "Uy tín & Chất lượng: Tin xác thực; Môi giới chuyên nghiệp",
+    "Số phòng ngủ; Số phòng tắm, vệ sinh; Hướng nhà; Hướng ban công (eight directions)",
+    "Pháp lý: Sổ đỏ/Sổ hồng, Hợp đồng mua bán, Đang chờ sổ, Khác",
+    "Nội thất; Tin có ảnh/video; Số tầng; Đường vào; Mặt tiền",
+    "Rent: Mức giá điện; Thời gian dự kiến vào ở; Mức giá nước; Mức giá internet; Tiện ích",
+    "Trạng thái (project): Đang cập nhật, Sắp mở bán, Đang mở bán, Đã bàn giao",
+    "Buttons Đặt lại, Áp dụng, Xem kết quả"
+   ],
+   "ev": [
+    "bds-srp-sale-web",
+    "bds-srp-sale",
+    "bds-filter-web",
+    "bds-f3",
+    "bds-srp-filter-bar",
+    "bds-ios-itunes"
+   ],
+   "note": "21 filter groups in one modal (14 Oct 2026), the richest vocabulary in this scope. Legal status, house and balcony direction, frontage and access-road width are Vietnam-specific. App is reported from store text (Bộ lọc).",
+   "c": "h"
+  },
+  {
+   "id": "search.results.pills",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "mods": [
+    "Tin xác thực",
+    "Loại nhà đất",
+    "Khoảng giá",
+    "Diện tích",
+    "Môi giới chuyên nghiệp"
+   ],
+   "ev": [
+    "bds-srp-filter-bar",
+    "bds-srp-sale-web",
+    "bds-srp-rent-web"
+   ],
+   "note": "Five chips beside Lọc with an applied-filter counter; two of the five are trust filters (Tin xác thực, Môi giới chuyên nghiệp).",
+   "c": "h"
+  },
+  {
+   "id": "search.results.sort",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "mods": [
+    "Mặc định",
+    "Tin xác thực xếp trước",
+    "Giá thấp đến cao",
+    "Giá cao đến thấp",
+    "Giá/m² thấp đến cao",
+    "Giá/m² cao đến thấp",
+    "Diện tích nhỏ đến lớn",
+    "Diện tích lớn đến nhỏ"
+   ],
+   "ev": [
+    "bds-srp-sale-web",
+    "bds-srp-sale",
+    "bds-f3"
+   ],
+   "note": "Eight options (14 Oct 2026). Tin xác thực xếp trước puts verified listings first, which DDproperty's eight sort options do not include.",
+   "c": "h"
+  },
+  {
+   "id": "search.results.view",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "lab": {
+    "web": "Xem bản đồ"
+   },
+   "mods": [
+    "Button Xem bản đồ"
+   ],
+   "ev": [
+    "bds-srp-filter-bar",
+    "bds-srp-sale-web"
+   ],
+   "note": "A single button beside Lọc; no List and Map segmented control was seen.",
+   "c": "m"
+  },
+  {
+   "id": "search.results.map",
+   "brand": "bds-vn",
+   "m": "riu----",
+   "mods": [
+    "Xem bản đồ opens the map (not captured)"
+   ],
+   "ev": [
+    "bds-srp-filter-bar",
+    "bds-srp-sale-web"
+   ],
+   "note": "Map content is client-rendered and was not captured.",
+   "c": "l"
+  },
+  {
+   "id": "search.results.save",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "lab": {
+    "web": "Nhận email tin mới"
+   },
+   "mods": [
+    "Alert block Nhận email tin mới",
+    "Email cho tôi khi có tin mới",
+    "Nhận thông báo về tin đăng"
+   ],
+   "ev": [
+    "bds-srp-filter-bar",
+    "bds-srp-sale-web",
+    "bds-srp-sale"
+   ],
+   "note": "An email-alert block under the filters rather than a Save Search button. Whether it needs login, and where alerts are managed, was not captured.",
+   "c": "m"
+  },
+  {
+   "id": "search.results.card",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "mods": [
+    "Title",
+    "Price line 15 tỷ · 95 m² · 157,9 tr/m²",
+    "Bedrooms and bathrooms; location; snippet",
+    "Poster and posting day",
+    "Professional-agent avatar with badge Môi giới chuyên nghiệp (link to guru.batdongsan.com.vn/pa/{handle})",
+    "Masked phone button {first digits of the phone number} *** · Hiện số",
+    "Heart with label Bấm để lưu tin"
+   ],
+   "ev": [
+    "bds-srp-sale-web",
+    "bds-srp-sale",
+    "bds-f4",
+    "bds-f5"
+   ],
+   "note": "One masked-number button per card: no enquiry form and no Zalo or chat button seen. Reveal opens an OTP challenge (contact.otp). No store frame shows a results card.",
+   "c": "h"
+  },
+  {
+   "id": "search.results.contactbar",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "lab": {
+    "web": "Hiện số"
+   },
+   "mods": [
+    "{first digits of the phone number} *** · Hiện số (tracking id lead-phone-srp)"
+   ],
+   "ev": [
+    "bds-f4",
+    "bds-contact-phone-web",
+    "bds-srp-sale-web"
+   ],
+   "note": "One channel only. DDproperty's bar has four: enquiry, phone, WhatsApp and Line. No Zalo or chat button was seen on cards.",
+   "c": "h"
+  },
+  {
+   "id": "search.results.seo",
+   "brand": "bds-vn",
+   "m": "oi-----",
+   "mods": [
+    "H2 Lọc theo khoảng giá; Lọc theo diện tích (link lists)",
+    "H2 Mua bán nhà đất: province list with counts",
+    "H2 Bài viết được quan tâm"
+   ],
+   "ev": [
+    "bds-srp-sale-web",
+    "bds-srp-sale"
+   ],
+   "note": "Link lists by price band, area and province, and read-next articles, below the results.",
+   "c": "h"
+  },
+  {
+   "id": "search.results.faq",
+   "brand": "bds-vn",
+   "m": "oi-----",
+   "mods": [
+    "H2 Các câu hỏi thường gặp",
+    "Market-text SEO headings"
+   ],
+   "ev": [
+    "bds-srp-sale-web",
+    "bds-srp-sale"
+   ],
+   "note": "FAQ and market text sit under the result cards.",
+   "c": "m"
+  },
+  {
+   "id": "search.verified",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "l": "Tin xác thực",
+   "lab": {
+    "web": "Tin xác thực"
+   },
+   "mods": [
+    "Quick chip Tin xác thực",
+    "Filter group Uy tín & Chất lượng: Tin xác thực; Môi giới chuyên nghiệp",
+    "Sort option Tin xác thực xếp trước",
+    "Criteria: Có sổ đỏ/hợp đồng mua bán; Đúng địa chỉ, hình ảnh & đặc điểm; Trong khoảng giá thị trường"
+   ],
+   "ev": [
+    "bds-srp-filter-bar",
+    "bds-srp-sale-web",
+    "bds-verified-filter-web",
+    "bds-f5"
+   ],
+   "note": "Verification is a quick chip, a filter group and a sort, not a toggle inside Filters. Two concepts: the listing (Tin xác thực) and the broker (Môi giới chuyên nghiệp).",
+   "c": "h"
+  },
+  {
+   "id": "search.seo",
+   "brand": "bds-vn",
+   "m": "riu----",
+   "route": "/nha-dat-ban-{province}; /nha-dat-ban-quan-11; /ban-can-ho-chung-cu-{project}; /tags/cho-thue/{tag}",
+   "mods": [
+    "Province pages /nha-dat-ban-{province}, /nha-dat-cho-thue-{province}",
+    "Ward and street pages, e.g. /nha-dat-ban-quan-11, /nha-dat-ban-phuong-4-15",
+    "Project pages /ban-can-ho-chung-cu-{project}",
+    "Tag pages /tags/cho-thue/{tag}",
+    "Category by place, e.g. /ban-dat-ninh-kieu-ct"
+   ],
+   "ev": [
+    "bds-srp-geo",
+    "bds-sitemap-page-web",
+    "bds-sitemap-xml",
+    "bds-sitemap-families"
+   ],
+   "note": "Route families come from the human sitemap and the sitemap.xml index (lists per province, ward, street and project); none of these pages was opened, so modules are inferred.",
+   "c": "m"
+  },
+  {
+   "id": "listing.detail",
+   "brand": "bds-vn",
+   "m": "ruo----",
+   "route": "/{category}-{area-or-project}/{slug}-pr{listingId}",
+   "mods": [
+    "Not captured on the web: six listing URLs tried, none archived",
+    "Store frame 2: photo gallery with counter 4/7; back, share and save icons",
+    "Price line 3,5 tỷ · 65,7 m² ~53,27 tr/m²",
+    "Green badge Xác thực with callouts Đúng hình ảnh, Trong khoảng giá thị trường, Đúng địa chỉ, Có sổ đỏ/hợp đồng mua bán",
+    "Title with a small tag Xác thực",
+    "Address Dự án PARCSpring, ..., Phường Bình Trưng Đông, Quận 2, Hồ Chí Minh",
+    "Xem trên bản đồ with a Google Maps thumbnail",
+    "Frame 3: price history card Trong tay biến động giá 5 năm",
+    "Help text: icon báo xấu tin đăng, then a form and button Gửi"
+   ],
+   "ev": [
+    "bds-listing-detail",
+    "bds-f12",
+    "bds-ios-frames",
+    "bds-android-frames",
+    "bds-help-seeker-faq",
+    "bds-ios-itunes"
+   ],
+   "note": "Web is reported from exact card hrefs, not observed; app is observed in store frames (sample data). Where a Zalo, chat or Gọi button sits on the page is unconfirmed. Store text: Gọi điện cho người đăng tin ngay trên ứng dụng.",
+   "c": "m"
+  },
+  {
+   "id": "listing.gallery",
+   "brand": "bds-vn",
+   "m": "uuo----",
+   "mods": [
+    "Photo gallery with counter 4/7",
+    "Back, share and save icons"
+   ],
+   "ev": [
+    "bds-ios-frames",
+    "bds-android-frames",
+    "bds-listing-detail"
+   ],
+   "note": "Store frame 2 (sample data); the web gallery was not captured.",
+   "c": "m"
+  },
+  {
+   "id": "listing.facts",
+   "brand": "bds-vn",
+   "m": "uuo----",
+   "mods": [
+    "Price line 3,5 tỷ · 65,7 m² ~53,27 tr/m²",
+    "Address Dự án PARCSpring, Đường ..., Phường Bình Trưng Đông, Quận 2, Hồ Chí Minh",
+    "Xem trên bản đồ"
+   ],
+   "ev": [
+    "bds-ios-frames",
+    "bds-android-frames",
+    "bds-listing-detail"
+   ],
+   "note": "Store frame 2 (sample data); the web facts block was not captured.",
+   "c": "m"
+  },
+  {
+   "id": "listing.share",
+   "brand": "bds-vn",
+   "m": "uuo----",
+   "mods": [
+    "Back, share and save icons in the gallery header"
+   ],
+   "ev": [
+    "bds-ios-frames",
+    "bds-android-frames",
+    "bds-listing-detail"
+   ],
+   "note": "Store frame 2; the page type names the actions Lưu tin and Chia sẻ. Web not captured.",
+   "c": "m"
+  },
+  {
+   "id": "listing.history",
+   "brand": "bds-vn",
+   "m": "ruo----",
+   "mods": [
+    "Trong tay biến động giá 5 năm",
+    "Segmented control 1 năm | 2 năm | 5 năm (5 năm selected)",
+    "Giá bán phổ biến nhất 101,7 tr/m² (T06/25)",
+    "92,6% So với 5 năm trước (T06/20 - T06/25)",
+    "Giá phổ biến T06/25 đang cao nhất trong 10 năm qua",
+    "Chart with axis tr/m², a line and a grey min-max band"
+   ],
+   "ev": [
+    "bds-app-price-history",
+    "bds-price-history-app",
+    "bds-f7",
+    "bds-ios-itunes"
+   ],
+   "note": "Store frame 3 (sample data); the iOS release notes also name Lịch sử giá. The web counterpart is Phân tích đánh giá > Biểu đồ giá (a link inferred, not compared).",
+   "c": "m"
+  },
+  {
+   "id": "listing.project",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "route": "/du-an-{type}-{district}/{slug}-pj{projectId}",
+   "mods": [
+    "H1 project name with button Chia sẻ",
+    "H2 Tổng quan {project}: tabs Tổng quan, Thông tin dự án, Hạ tầng - Quy hoạch, Vị trí, Hình ảnh; Xem thêm / Thu gọn",
+    "H2 Mặt bằng dự án",
+    "H2 Vị trí dự án {project}",
+    "H3 Ước tính khoản vay mua {project}: loan estimator; button Chi tiết kế hoạch tài chính",
+    "Lead form Liên hệ lại tôi: Họ tên *, Số điện thoại *, Lời nhắn; button Gửi thông tin; confirmation OK",
+    "H2 Dự án liên quan"
+   ],
+   "ev": [
+    "bds-project-detail-web",
+    "bds-project-page",
+    "bds-project-lead-web"
+   ],
+   "note": "28 Feb 2026 capture of a shopping-mall project; other project types may add price charts or reviews. No unit-type table or developer card seen. DDproperty's project page instead has For Sale and For Rent buttons into results.",
+   "c": "h"
+  },
+  {
+   "id": "listing.project.plans",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "mods": [
+    "H2 Mặt bằng dự án"
+   ],
+   "ev": [
+    "bds-project-detail-web",
+    "bds-project-page"
+   ],
+   "note": "Heading only; whether it holds floor plans, a site plan or a brochure was not read.",
+   "c": "l"
+  },
+  {
+   "id": "listing.mortgage",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "mods": [
+    "H3 Ước tính khoản vay mua {project}",
+    "Fields: project amount, loan ratio, loan amount, loan term, interest rate",
+    "Button Chi tiết kế hoạch tài chính"
+   ],
+   "ev": [
+    "bds-project-detail-web",
+    "bds-project-page",
+    "bds-loan-web",
+    "bds-f6"
+   ],
+   "note": "A loan estimator on the project page (28 Feb 2026), separate from the older bank-rate calculator (tools.mortgage). An estimator on listing detail is not evidenced.",
+   "c": "h"
+  },
+  {
+   "id": "contact.enquiry",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "lab": {
+    "web": "Liên hệ lại tôi"
+   },
+   "mods": [
+    "Button Liên hệ lại tôi on the project page",
+    "Fields Họ tên *, Số điện thoại *, Lời nhắn",
+    "Button Gửi thông tin",
+    "Confirmation button OK (text not in the HTML)"
+   ],
+   "ev": [
+    "bds-project-detail-web",
+    "bds-project-lead-web",
+    "bds-project-page"
+   ],
+   "note": "A call-back request on project pages only: name and phone, no email field. Listing cards have no enquiry form.",
+   "c": "m"
+  },
+  {
+   "id": "contact.call",
+   "brand": "bds-vn",
+   "m": "oir----",
+   "lab": {
+    "web": "Hiện số"
+   },
+   "mods": [
+    "Masked button {first digits of the phone number} *** · Hiện số",
+    "Tap opens the OTP challenge (contact.otp); the full number then shows (not captured)",
+    "Sellers often write Liên hệ/Zalo: <number> in listing text",
+    "App text: Gọi điện cho người đăng tin ngay trên ứng dụng"
+   ],
+   "ev": [
+    "bds-contact-phone-web",
+    "bds-modal-phone-reveal",
+    "bds-f4",
+    "bds-ios-itunes"
+   ],
+   "note": "The call or Zalo contact after the reveal happens off the page and was not captured.",
+   "c": "m"
+  },
+  {
+   "id": "contact.otp",
+   "brand": "bds-vn",
+   "m": "oiu--r-",
+   "mods": [
+    "Modal: Bảo đảm riêng tư; Thư giãn tìm nhà; Batdongsan.com.vn cam kết bảo mật thông tin người dùng",
+    "Nhập mã xác thực: Chúng tôi đã gửi mã xác thực gồm 6 chữ số tới tài khoản Zalo - hoặc SMS của bạn",
+    "Six digit boxes",
+    "Mã có hiệu lực trong 4 phút; Gửi lại mã sau 01:00; Không nhận được mã? Gửi lại mã",
+    "Buttons Xác thực (disabled until six digits) and Quay lại"
+   ],
+   "ev": [
+    "bds-modal-phone-reveal",
+    "bds-contact-phone-web",
+    "bds-f4",
+    "bds-help-register"
+   ],
+   "note": "Gates revealing a phone number, not sending an enquiry. The code goes to a Zalo account or by SMS (no message observed); sign-up uses the same channels per the help centre.",
+   "c": "h"
+  },
+  {
+   "id": "contact.directory",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "lab": {
+    "web": "Gửi Email"
+   },
+   "mods": [
+    "Button Gửi Email on broker cards",
+    "Phone numbers shown on the card"
+   ],
+   "ev": [
+    "bds-brokers-web",
+    "bds-broker-find-web",
+    "bds-f11"
+   ],
+   "note": "What the button opens (a form or a mail link) was not captured.",
+   "c": "m"
+  },
+  {
+   "id": "agents.find",
+   "brand": "bds-vn",
+   "m": "oir----",
+   "route": "/nha-moi-gioi",
+   "lab": {
+    "web": "Danh bạ nhà môi giới"
+   },
+   "mods": [
+    "Search Tìm kiếm môi giới (Nhập từ khóa tìm kiếm)",
+    "H1 Danh bạ nhà môi giới",
+    "Tabs Công ty môi giới / Cá nhân môi giới",
+    "Filters: Loại giao dịch (Nhà đất bán, Nhà đất cho thuê), Loại nhà đất, Tỉnh/Thành phố, Quận/Huyện, Dự án; button Tìm kiếm",
+    "Cards: company name, address, phone numbers, Gửi Email, Khu vực công ty môi giới"
+   ],
+   "ev": [
+    "bds-brokers-web",
+    "bds-broker-directory",
+    "bds-broker-find-web",
+    "bds-f11",
+    "bds-ios-itunes"
+   ],
+   "note": "17 Aug 2026. Reached from Danh bạ > Nhà môi giới, not a top-level item; route families moi-gioi-ban-* and moi-gioi-cho-thue-*. App text: Môi giới chuyên nghiệp: Lọc môi giới đã xác thực (reported).",
+   "c": "h"
+  },
+  {
+   "id": "agents.profile",
+   "brand": "bds-vn",
+   "m": "ruu----",
+   "route": "https://guru.batdongsan.com.vn/pa/{handle}",
+   "mods": [
+    "Route from the data-bds-pa-link attribute on a results card (tracking id navigate-pa-detail-from-srp)",
+    "Separate subdomain guru.batdongsan.com.vn"
+   ],
+   "ev": [
+    "bds-broker-profile",
+    "bds-srp-sale-web"
+   ],
+   "note": "Not opened, so its modules are unknown.",
+   "c": "l"
+  },
+  {
+   "id": "agents.verify",
+   "brand": "bds-vn",
+   "m": "oir----",
+   "l": "Môi giới chuyên nghiệp",
+   "mods": [
+    "Badge Môi giới chuyên nghiệp on the agent avatar",
+    "Tooltip: Đây là môi giới chuyên nghiệp đã được xác thực thông tin cá nhân. Có thể tư vấn và hỗ trợ giao dịch nhanh chóng.",
+    "Quick chip and filter option Môi giới chuyên nghiệp",
+    "App text: Môi giới chuyên nghiệp: Lọc môi giới đã xác thực, dày kinh nghiệm"
+   ],
+   "ev": [
+    "bds-f5",
+    "bds-srp-sale-web",
+    "bds-srp-sale",
+    "bds-ios-itunes",
+    "bds-broker-directory"
+   ],
+   "note": "The second trust concept, beside the listing badge Xác thực. Filterable on web; the app is reported from store text.",
+   "c": "h"
+  },
+  {
+   "id": "agents.rating",
+   "brand": "bds-vn",
+   "m": "u------",
+   "mods": [
+    "Broker cards show phone numbers and Gửi Email; no rating was seen on the cards"
+   ],
+   "ev": [
+    "bds-f11",
+    "bds-brokers-web",
+    "bds-broker-profile"
+   ],
+   "note": "Profiles on guru.batdongsan.com.vn were not opened, so ratings there are unknown.",
+   "c": "l"
+  },
+  {
+   "id": "tools.mortgage",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "route": "/ho-tro-tien-ich/ht-tinh-lai-suat",
+   "lab": {
+    "web": "Tính lãi suất"
+   },
+   "mods": [
+    "Heading Tính lãi suất and Tìm lãi suất ngân hàng",
+    "Currency radios VNĐ / USD",
+    "Select Ngân hàng (about 40 banks)",
+    "Thời gian vay (Tháng / Năm); Lãi suất % (Tháng / Năm)",
+    "Loại hình: Dư nợ giảm dần, Trả lãi chia đều, Trả lãi giảm dần (vốn hàng tháng), Trả lãi giảm dần (vốn hàng quý)",
+    "Button Xem kết quả"
+   ],
+   "ev": [
+    "bds-tool-interest-web",
+    "bds-tool-interest",
+    "bds-loan-web",
+    "bds-f6"
+   ],
+   "note": "11 Jul 2026 capture: an older bank-rate calculator whose page title still says 2023. The project page has a separate estimator (listing.mortgage).",
+   "c": "h"
+  },
+  {
+   "id": "tools.trends",
+   "brand": "bds-vn",
+   "m": "riu----",
+   "mods": [
+    "Menu: Phân tích đánh giá > Biểu đồ giá (wiki.batdongsan.com.vn/phan-tich-danh-gia/bieu-do-gia)",
+    "Menu: Báo cáo thị trường (research.batdongsan.com.vn)"
+   ],
+   "ev": [
+    "bds-mega-menu-vi",
+    "bds-analysis-hub",
+    "bds-sitemap-families"
+   ],
+   "note": "Named in the menu and sitemap; neither page was opened. The app shows a five-year price chart on listings (listing.history).",
+   "c": "l"
+  },
+  {
+   "id": "tools.value",
+   "brand": "bds-vn",
+   "m": "a------",
+   "mods": [
+    "No valuation, price-map or stamp-duty tool in the menu or the sitemap (26 Aug 2026)"
+   ],
+   "ev": [
+    "bds-f6",
+    "bds-tools",
+    "bds-sitemap-page-web"
+   ],
+   "note": "Absent from the website menu and sitemap only; the app and the research subdomain were not checked for a valuation tool.",
+   "c": "m"
+  },
+  {
+   "id": "content.guides",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "route": "https://wiki.batdongsan.com.vn/wiki",
+   "lab": {
+    "web": "Wiki BĐS"
+   },
+   "mods": [
+    "Search Nhập từ khóa và nhấn Enter để tìm kiếm",
+    "H1 Wiki BĐS with four highlighted articles",
+    "H2 Chuyên mục: Mua BĐS, Bán BĐS, Thuê BĐS, Tài chính BĐS, Quy hoạch - Pháp lý, Nội - Ngoại thất, Phong tục",
+    "H2 Cẩm nang Wiki BĐS mới nhất",
+    "H2 Bài viết được xem nhiều nhất",
+    "H2 Thị trường BĐS tại các tỉnh / thành sôi động nhất; tại 10 tỉnh / thành phố lớn"
+   ],
+   "ev": [
+    "bds-wiki-web",
+    "bds-wiki-hub",
+    "bds-f1"
+   ],
+   "note": "22 Oct 2026. On a separate subdomain with its own header and search box. Seven sections, including Quy hoạch - Pháp lý and Phong tục. Article pages were not opened.",
+   "c": "h"
+  },
+  {
+   "id": "content.news",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "route": "https://wiki.batdongsan.com.vn/tin-tuc",
+   "lab": {
+    "web": "Tin tức"
+   },
+   "mods": [
+    "Search Nhập từ khóa và nhấn Enter để tìm kiếm",
+    "H1 Tin tức bất động sản mới nhất",
+    "H2 Bài viết được xem nhiều nhất",
+    "H2 Thị trường BĐS tại các tỉnh / thành sôi động nhất (button Xem thêm)",
+    "H2 Thị trường BĐS tại 10 tỉnh / thành phố lớn"
+   ],
+   "ev": [
+    "bds-news-web",
+    "bds-news-hub",
+    "bds-home-web",
+    "bds-ios-itunes"
+   ],
+   "note": "26 Oct 2026. Province market pages /tin-tuc/bat-dong-san-{province} (12 in the sitemap). App text: Nghiên cứu thị trường: Cập nhật tin tức, dữ liệu bất động sản trên một nền tảng (reported for iOS). Article pages were not opened.",
+   "c": "h"
+  },
+  {
+   "id": "account.login",
+   "brand": "bds-vn",
+   "m": "rru----",
+   "route": "/trang-dang-nhap",
+   "lab": {
+    "web": "Đăng nhập",
+    "mweb": "Đăng nhập"
+   },
+   "mods": [
+    "Header buttons Đăng nhập and Đăng ký",
+    "Help: log in with the main phone number or the email used to register",
+    "Pages /sellernet/trang-dang-nhap, /trang-dang-nhap, /dang-ky-nguoi-dung (JavaScript shells in the captures)",
+    "One account per email and per phone number",
+    "Gated actions are not evidenced: the saved page loads logged out"
+   ],
+   "ev": [
+    "bds-login-register",
+    "bds-login-register-web",
+    "bds-login-web",
+    "bds-help-register",
+    "bds-saved-web"
+   ],
+   "note": "Consumer and seller are one account with a mode switch (Chuyển sang đăng tin). The login page is a JavaScript shell: no form, social button or app sign-in screen was seen.",
+   "c": "m"
+  },
+  {
+   "id": "account.login.methods",
+   "brand": "bds-vn",
+   "m": "rru----",
+   "mods": [
+    "Help text: phone number, then an OTP by Zalo (or SMS) from the OA batdongsan.com.vn, then a password",
+    "Login: the main phone number or the email used to register",
+    "Google, Apple, Facebook and Zalo login are not named in the help text"
+   ],
+   "ev": [
+    "bds-help-register",
+    "bds-login-register-web",
+    "bds-register-web",
+    "bds-login-web"
+   ],
+   "note": "Reported from help text (15 Mar 2026), not seen: the login and sign-up pages are JavaScript shells. Any social sign-in is unconfirmed.",
+   "c": "m"
+  },
+  {
+   "id": "account.saved",
+   "brand": "bds-vn",
+   "m": "oor----",
+   "route": "/tin-da-luu",
+   "lab": {
+    "web": "Tin đăng đã lưu",
+    "mweb": "Tin đăng đã lưu"
+   },
+   "mods": [
+    "H1 Tin đăng đã lưu",
+    "Header heart popup: Tin đăng đã lưu, Xem tất cả",
+    "Toasts Lưu tin thành công / Đã bỏ lưu tin",
+    "Heart on cards with label Bấm để lưu tin",
+    "Mobile bar heart link /tin-da-luu"
+   ],
+   "ev": [
+    "bds-saved-web",
+    "bds-saved-listings",
+    "bds-save-listing-web",
+    "bds-ios-itunes"
+   ],
+   "note": "17 May 2026 capture. The page loads for a logged-out visitor (flag cplus-8478_KYC-bookmark-listing is on); whether the list is kept locally is not confirmed. App text: Lưu tin: Theo dõi tin yêu thích, nhận thông báo khi có cập nhật.",
+   "c": "h"
+  },
+  {
+   "id": "account.profile",
+   "brand": "bds-vn",
+   "m": "rru----",
+   "mods": [
+    "Cài đặt tài khoản (/sellernet/thong-tin-ca-nhan)",
+    "Đổi mật khẩu (/sellernet/thong-tin-ca-nhan?tab=mat-khau)",
+    "Thay đổi thông tin cá nhân: name, tax number, province, extra phone numbers, email (help text)"
+   ],
+   "ev": [
+    "bds-account-menu-web",
+    "bds-register-web",
+    "bds-help-register"
+   ],
+   "note": "From hidden dropdown markup and the help centre; the pages are JavaScript shells. A personal account verifies at most 1 main and 4 extra phone numbers.",
+   "c": "m"
+  },
+  {
+   "id": "trust.verified",
+   "brand": "bds-vn",
+   "m": "oio-r--",
+   "l": "Xác thực",
+   "lab": {
+    "web": "Tin xác thực",
+    "app": "Xác thực"
+   },
+   "mods": [
+    "Filter group Uy tín & Chất lượng > Tin xác thực: Batdongsan.com.vn đã xác thực: Có sổ đỏ/hợp đồng mua bán; Đúng địa chỉ, hình ảnh & đặc điểm",
+    "Same group, third criterion: Trong khoảng giá thị trường",
+    "Quick chip Tin xác thực; sort option Tin xác thực xếp trước",
+    "Store frame: badge Xác thực with callouts Đúng hình ảnh, Trong khoảng giá thị trường, Đúng địa chỉ, Có sổ đỏ/hợp đồng mua bán",
+    "Title tag Xác thực on the listing"
+   ],
+   "ev": [
+    "bds-f5",
+    "bds-verified-badge",
+    "bds-srp-sale-web",
+    "bds-ios-frames",
+    "bds-verified-filter-web",
+    "bds-ios-itunes"
+   ],
+   "note": "Listing badge, one of two trust concepts (the other is agents.verify). Web lists three criteria, the store frame four callouts. No standalone Xác thực explanation page found. aweb keeps the seller-side guides recorded in ia-supply.",
+   "c": "h"
+  },
+  {
+   "id": "trust.report",
+   "brand": "bds-vn",
+   "m": "ruu----",
+   "mods": [
+    "Icon báo xấu tin đăng on the listing detail (help text)",
+    "Form: choose the problem, họ tên, số điện thoại/email, button Gửi"
+   ],
+   "ev": [
+    "bds-report-listing-web",
+    "bds-help-seeker-faq",
+    "bds-listing-detail"
+   ],
+   "note": "Help-centre text only (15 Mar 2026); the detail page was not captured.",
+   "c": "l"
+  },
+  {
+   "id": "trust.help",
+   "brand": "bds-vn",
+   "m": "oir----",
+   "route": "https://trogiup.batdongsan.com.vn/",
+   "lab": {
+    "web": "Hỗ trợ khách hàng"
+   },
+   "mods": [
+    "Search Mời bạn nhập câu hỏi hoặc từ khóa (CTRL + K)",
+    "H1 Xin chào! Batdongsan.com.vn có thể giúp gì cho bạn?",
+    "Tiles: Sản phẩm dịch vụ; Thanh toán - Nạp tiền; Hướng dẫn và quy định đăng tin; Tài khoản người dùng; Chương trình khuyến mãi; Quy định & Chính sách",
+    "H3 Câu hỏi thường gặp (five links, one Dành cho người tìm kiếm bất động sản)",
+    "Link Liên hệ (/lien-he)",
+    "Article pages: Was this article helpful? (Yes / No) and a feedback form"
+   ],
+   "ev": [
+    "bds-help-home",
+    "bds-help-centre",
+    "bds-help-centre-tiles",
+    "bds-help-seeker-faq",
+    "bds-footer-web"
+   ],
+   "note": "22 Sep 2026. Help and legal live on this subdomain, not on the main domain (articles under /docs/{slug}). Most tiles address posting, payment and accounts; one FAQ link is for seekers.",
+   "c": "h"
+  },
+  {
+   "id": "trust.contact",
+   "brand": "bds-vn",
+   "m": "oiu----",
+   "mods": [
+    "Footer Hotline 1900 1881 (tel:19001881)",
+    "Hỗ trợ khách hàng (help centre); Chăm sóc khách hàng (email link)",
+    "Company address and phone (024) 3562 5939 - (024) 3562 5940",
+    "Six branch offices, each with a hotline",
+    "Help centre link Liên hệ (/lien-he); sitemap Liên hệ"
+   ],
+   "ev": [
+    "bds-footer-web",
+    "bds-help-centre-tiles",
+    "bds-sitemap-families"
+   ],
+   "note": "17 Oct 2026. Phone and email support in the footer, with six branch offices; the help-centre Liên hệ page was not opened.",
+   "c": "h"
+  },
+  {
+   "id": "trust.legal",
+   "brand": "bds-vn",
+   "m": "rrr----",
+   "route": "https://trogiup.batdongsan.com.vn/docs/{slug}",
+   "mods": [
+    "Quy định đăng tin (/docs/quy-dinh-dang-tin-bat-dong-san)",
+    "Quy chế hoạt động (/docs/quy-che-hoat-dong)",
+    "Điều khoản thỏa thuận (/docs/dieu-khoan-thoa-thuan)",
+    "Chính sách bảo mật (/docs/chinh-sach-bao-mat)",
+    "Giải quyết khiếu nại (/docs/giai-quyet-khieu-nai)",
+    "Store text links Điều khoản thỏa thuận and Chính sách bảo mật"
+   ],
+   "ev": [
+    "bds-footer-web",
+    "bds-legal",
+    "bds-f13",
+    "bds-ios-itunes",
+    "bds-android-play"
+   ],
+   "note": "The main domain carries no legal pages: footer, sitemap and store text point into the help centre. Page bodies were not read.",
+   "c": "m"
+  },
+  {
+   "id": "trust.feedback",
+   "brand": "bds-vn",
+   "m": "r------",
+   "mods": [
+    "Footer HƯỚNG DẪN: Góp ý báo lỗi (Airtable form)"
+   ],
+   "ev": [
+    "bds-footer-web"
+   ],
+   "note": "A feedback and bug-report form hosted on Airtable; not opened.",
+   "c": "m"
+  },
+  {
+   "id": "msg.email",
+   "brand": "bds-vn",
+   "m": "-----r-",
+   "mods": [
+    "Nhận email tin mới: Email cho tôi khi có tin mới",
+    "Nhận thông báo về tin đăng"
+   ],
+   "ev": [
+    "bds-srp-filter-bar",
+    "bds-srp-sale"
+   ],
+   "note": "Alert copy only; no email was observed.",
+   "c": "m"
+  }
+ ],
+ "newNodes": [
+  {
+   "id": "shell.appdrawer",
+   "brand": "dd-th",
+   "p": "shell",
+   "z": "consumer",
+   "k": "module",
+   "l": "Android hamburger drawer (old interface)",
+   "m": "--u----",
+   "s": "Drawer of the OLD Android interface in the Google Play gallery (listing dates January 2016). The current Android layout is unconfirmed; iOS uses a three-tab bar instead (shell.tabbar).",
+   "mods": [
+    "Login or Signup",
+    "Update my app now",
+    "Saved Properties",
+    "My Alerts",
+    "Explore Properties: Residential, Commercial, New Projects, Condo Directory, Overseas",
+    "Find Agent",
+    "News",
+    "Home Loan Calculator",
+    "Change Language",
+    "Help & Support"
+   ],
+   "ev": [
+    "dd-android-old-drawer",
+    "dd-android-old-home-tiles",
+    "dd-app-old-android",
+    "dd-f11",
+    "dd-f12",
+    "dd-android-frames",
+    "dd-android-play"
+   ],
+   "c": "m"
+  },
+  {
+   "id": "home.collections",
+   "brand": "dd-th",
+   "p": "home",
+   "z": "consumer",
+   "k": "module",
+   "l": "Themed collections on the home page",
+   "m": "oiu----",
+   "s": "Row of themed entry cards on the Thai home page: condos near BTS/MRT with counts, near schools, pet-friendly, luxury, brand-partnered condos, resort villas and eco-friendly homes. Several carry a ใหม่ badge.",
+   "mods": [
+    "ซื้อคอนโดใกล้ BTS/MRT: คอนโดใกล้ MRT สายสีน้ำเงิน, คอนโดใกล้แอร์พอร์ต เรล ลิงก์, คอนโดใกล้ BTS สายสุขุมวิท, คอนโดใกล้ MRT สายสีม่วง",
+    "โครงการใกล้โรงเรียน & มหาวิทยาลัย",
+    "ส่วนกลางเอาใจคนรักสัตว์ (badge ใหม่)",
+    "บ้านหรู (badge ใหม่)",
+    "คอนโดหรู & ที่พักอาศัยที่ร่วมกับแบรนด์ชั้นนำ (badge ใหม่)",
+    "ซื้อรีสอร์ต วิลล่า: ภูเก็ต วิลล่า, สุราษฎร์ธานี วิลล่า, ชลบุรี วิลล่า, ประจวบคีรีขันธ์ วิลล่า",
+    "เป็นมิตรต่อสิ่งแวดล้อม (badge ใหม่)"
+   ],
+   "ev": [
+    "dd-home-th-web",
+    "dd-home"
+   ],
+   "c": "h"
+  },
+  {
+   "id": "contact.line",
+   "brand": "dd-th",
+   "p": "contact",
+   "z": "consumer",
+   "k": "action",
+   "l": "Line",
+   "m": "oiu--r-",
+   "s": "A text button Line beside the enquiry, phone and WhatsApp buttons under the label Contact Agent on every results card. The LINE hand-off itself was not captured.",
+   "mods": [
+    "Contact Agent: enquiry button, phone button, WhatsApp button, text button Line",
+    "No contact bar is visible in the five Thai iOS store frames"
+   ],
+   "ev": [
+    "dd-f3",
+    "dd-listing-card",
+    "dd-srp-sale-en-web",
+    "dd-contact-agent-web",
+    "dd-ios-frames"
+   ],
+   "c": "h"
+  },
+  {
+   "id": "contact.developer",
+   "brand": "dd-th",
+   "p": "contact",
+   "z": "consumer",
+   "k": "overlay",
+   "l": "Contact Developer",
+   "m": "oiu----",
+   "s": "Modal opened by Contact Developer on new-project cards in results: name, +66 phone and email, then a thank-you view with Explore project details and a prefilled WhatsApp link.",
+   "mods": [
+    "Fill in your contact info so the developer can reach you. Don't worry! We won't spam you.",
+    "Fields Name, Phone (+66), email; button Contact Developer",
+    "Thank you! The developer will contact you soon.",
+    "If you can't wait to talk, here's their contact info below",
+    "Link Explore project details",
+    "WhatsApp deep link (wa.me) prefilled: Hi {developerName}, I am interested in: {propertyName} {listingUrl} Thanks"
+   ],
+   "ev": [
+    "dd-modal-developer",
+    "dd-contact-developer-web",
+    "dd-srp-sale-en-web"
+   ],
+   "c": "h"
+  },
+  {
+   "id": "contact.directory",
+   "brand": "dd-th",
+   "p": "contact",
+   "z": "consumer",
+   "k": "overlay",
+   "l": "Send Message",
+   "m": "oiu----",
+   "s": "Contact modal on the agent directory: name, mobile, email, message, reason, purchase schedule, contact location and a consent checkbox. Longer than the card enquiry form.",
+   "mods": [
+    "Title Send Message",
+    "Fields Name, Mobile, Email, message",
+    "Reason; purchase schedule; contact location",
+    "Consent checkbox"
+   ],
+   "ev": [
+    "dd-agent-dir-en-web",
+    "dd-agent-directory"
+   ],
+   "c": "m"
+  },
+  {
+   "id": "search.results.contactbar",
+   "brand": "dd-th",
+   "p": "search.results.card",
+   "z": "consumer",
+   "k": "module",
+   "l": "Contact Agent bar",
+   "m": "oiu----",
+   "s": "Contact bar on every results card under the label Contact Agent, with four channels: enquiry, phone, WhatsApp and Line. Batdongsan offers one masked-number button instead.",
+   "mods": [
+    "Label Contact Agent",
+    "Enquiry button (opens Send Enquiry)",
+    "Phone button (mobile number verified once, then the call)",
+    "WhatsApp button",
+    "Text button Line",
+    "New-project cards: Contact Developer"
+   ],
+   "ev": [
+    "dd-f3",
+    "dd-listing-card",
+    "dd-srp-sale-en-web",
+    "dd-call-agent-web",
+    "dd-contact-agent-web"
+   ],
+   "c": "h"
+  },
+  {
+   "id": "listing.condo.reviews",
+   "brand": "dd-th",
+   "p": "listing.condo",
+   "z": "consumer",
+   "k": "module",
+   "l": "Customer reviews",
+   "m": "oiu----",
+   "s": "Project page block: Customer reviews with 0.0 out of 5, Based on 0 reviews and a Write a Review button that needs login. The sample project had no reviews.",
+   "mods": [
+    "Customer reviews",
+    "0.0 out of 5",
+    "Based on 0 reviews",
+    "Button Write a Review"
+   ],
+   "ev": [
+    "dd-project-en-web",
+    "dd-project-page",
+    "dd-f9"
+   ],
+   "c": "m"
+  },
+  {
+   "id": "listing.condo.listings",
+   "brand": "dd-th",
+   "p": "listing.condo",
+   "z": "consumer",
+   "k": "module",
+   "l": "Residential Listings",
+   "m": "oiu----",
+   "s": "Project page block that bridges to results: Sale price starting from, Rental price starting from and buttons For Sale (n) and For Rent (n) that open results filtered to the project. The strip repeats lower on the page.",
+   "mods": [
+    "Residential Listings",
+    "Sale price starting from; Rental price starting from",
+    "Buttons For Sale (14) and For Rent (0)",
+    "Strip repeated below the FAQs",
+    "Exit: results filtered to the project, /property-for-sale/{project}-{id}"
+   ],
+   "ev": [
+    "dd-project-en-web",
+    "dd-project-page",
+    "dd-f9"
+   ],
+   "c": "h"
+  },
+  {
+   "id": "tools.interest-only",
+   "brand": "dd-th",
+   "p": "tools.hub",
+   "z": "consumer",
+   "k": "page",
+   "l": "Interest Only Home Loan Calculator",
+   "m": "riu----",
+   "route": "/mortgage_calc_interest_only",
+   "s": "One of five calculators on the mortgage tools hub; route /mortgage_calc_interest_only (Thai footer: คำนวณอัตราดอกเบี้ยรายเดือน). The calculator page was not captured.",
+   "mods": [
+    "Card Interest Only Home Loan Calculator with Calculate Now",
+    "Thai footer: คำนวณอัตราดอกเบี้ยรายเดือน"
+   ],
+   "ev": [
+    "dd-mortgage-en-web",
+    "dd-mortgage-tools",
+    "dd-footer-th"
+   ],
+   "c": "m"
+  },
+  {
+   "id": "tools.rate-sensitivity",
+   "brand": "dd-th",
+   "p": "tools.hub",
+   "z": "consumer",
+   "k": "page",
+   "l": "Interest Rate & Loan Term Sensitivity Calculator",
+   "m": "riu----",
+   "route": "/mortgage_loan_calculator",
+   "s": "One of five calculators on the mortgage tools hub; route /mortgage_loan_calculator (Thai footer: คำนวณยอดผ่อนตามระยะเวลา), matched to the card by order. Also a tool block on the guides hub. Page not captured.",
+   "mods": [
+    "Card Interest Rate & Loan Term Sensitivity Calculator with Calculate Now",
+    "Tool block on the guides hub",
+    "Thai footer: คำนวณยอดผ่อนตามระยะเวลา"
+   ],
+   "ev": [
+    "dd-mortgage-en-web",
+    "dd-mortgage-tools",
+    "dd-footer-th",
+    "dd-guides-en-web"
+   ],
+   "c": "m"
+  },
+  {
+   "id": "dir.province",
+   "brand": "dd-th",
+   "p": "dir",
+   "z": "consumer",
+   "k": "page",
+   "l": "Province condo directories",
+   "m": "riu----",
+   "route": "/en/condo-directory/in-{province}-th{code}",
+   "s": "Condo Directory pages per province, named as exits of the directory page (/en/condo-directory/in-{province}-th{code}); not opened.",
+   "mods": [
+    "Route family named in the Condo Directory exits",
+    "Province codes follow the menu pattern (th10 for Bangkok)"
+   ],
+   "ev": [
+    "dd-condo-directory",
+    "dd-condo-dir-en-web",
+    "dd-srp-landing"
+   ],
+   "c": "l"
+  },
+  {
+   "id": "agents.agency",
+   "brand": "dd-th",
+   "p": "agents.find",
+   "z": "consumer",
+   "k": "page",
+   "l": "Agency Directory",
+   "m": "riu----",
+   "s": "Link Agency Directory beside the search box on the Find an Agent page. The agency directory page itself was not captured, so only the link is evidenced.",
+   "mods": [
+    "Link Agency Directory on Find an Agent (20 Oct 2026)",
+    "Search by Agent or Agency name on the same page"
+   ],
+   "ev": [
+    "dd-agent-dir-en-web",
+    "dd-agent-directory"
+   ],
+   "c": "l"
+  },
+  {
+   "id": "dir.project",
+   "brand": "bds-vn",
+   "p": "dir",
+   "z": "consumer",
+   "k": "page",
+   "l": "Dự án toàn quốc",
+   "m": "oiu----",
+   "route": "/du-an-bat-dong-san; /du-an-{type}",
+   "s": "Nationwide project directory: search, filters for area, type, price per m² and status (Sắp mở bán, Đang mở bán, Đã bàn giao), sort and project cards. 6.062 projects on 26 Oct 2026.",
+   "mods": [
+    "Project cards strip with status tags Sắp mở bán, Đang mở bán",
+    "Search Tìm kiếm dự án...",
+    "Breadcrumb Dự án / Dự án BĐS Toàn Quốc",
+    "H1 Dự án toàn quốc; Hiện đang có 6.062 dự án",
+    "Sort Mới nhất, Mới cập nhật, Giá cao nhất, Giá thấp nhất",
+    "Filters Khu vực, Loại hình, Khoảng giá, Trạng thái",
+    "Project cards: name, status, photo count, area, units, address, description, developer",
+    "H2 Đánh giá dự án; H2 Tin tức"
+   ],
+   "ev": [
+    "bds-projects-web",
+    "bds-project-directory",
+    "bds-breadcrumbs",
+    "bds-mega-menu-vi"
+   ],
+   "c": "h"
+  },
+  {
+   "id": "dir.enterprise",
+   "brand": "bds-vn",
+   "p": "dir",
+   "z": "consumer",
+   "k": "page",
+   "l": "Doanh nghiệp",
+   "m": "oiu----",
+   "route": "/doanh-nghiep; /ct-{category}",
+   "s": "Directory of real-estate companies in seven category pages: developers, builders, design consultants, brokerages, interior and materials firms. Reached from Danh bạ > Doanh nghiệp and a home module.",
+   "mods": [
+    "Search Nhập từ khóa tìm kiếm",
+    "H1 Các doanh nghiệp, công ty bất động sản uy tín tại Việt Nam",
+    "H2 Chủ đầu tư",
+    "H2 Thi công xây dựng",
+    "H2 Tư vấn thiết kế",
+    "H2 Sàn giao dịch bất động sản (company cards)",
+    "Categories: Chủ đầu tư, Thi công xây dựng, Tư vấn thiết kế, Sàn giao dịch bất động sản, Trang trí nội thất, Vật liệu xây dựng, Các lĩnh vực khác"
+   ],
+   "ev": [
+    "bds-enterprises-web",
+    "bds-enterprise-directory",
+    "bds-sitemap-families",
+    "bds-home-web"
+   ],
+   "c": "h"
+  },
+  {
+   "id": "dir.enterprise.profile",
+   "brand": "bds-vn",
+   "p": "dir.enterprise",
+   "z": "consumer",
+   "k": "page",
+   "l": "Enterprise profile",
+   "m": "riu----",
+   "route": "/dau-tu-du-an/{slug}-ep{id}; /tu-van-moi-gioi-bat-dong-san/{slug}-ep{id}",
+   "s": "Company profile pages under the enterprise directory, in two route families with an -ep{id} suffix. Named in the directory page type; not opened.",
+   "mods": [
+    "Route families /dau-tu-du-an/{slug}-ep{id} and /tu-van-moi-gioi-bat-dong-san/{slug}-ep{id}",
+    "Exit from the company cards of Doanh nghiệp"
+   ],
+   "ev": [
+    "bds-enterprise-directory",
+    "bds-enterprises-web"
+   ],
+   "c": "l"
+  },
+  {
+   "id": "content.analysis",
+   "brand": "bds-vn",
+   "p": "content",
+   "z": "consumer",
+   "k": "page",
+   "l": "Phân tích đánh giá",
+   "m": "oiu----",
+   "route": "https://wiki.batdongsan.com.vn/phan-tich-danh-gia",
+   "s": "Analysis hub on the wiki subdomain with five sections (Biểu đồ giá, Video đánh giá, Báo cáo thị trường, Góc nhìn chuyên gia, Interkative Story), latest articles, most-read articles and province market blocks.",
+   "mods": [
+    "H1 Phân tích đánh giá",
+    "H2 Chuyên mục: Biểu đồ giá, Video đánh giá, Báo cáo thị trường, Góc nhìn chuyên gia, Interkative Story",
+    "H2 Cẩm nang Phân tích đánh giá mới nhất",
+    "H2 Bài viết được xem nhiều nhất",
+    "Province market blocks as on the news page",
+    "Báo cáo thị trường leaves for research.batdongsan.com.vn",
+    "Interkative Story (header) and Interaktive Story (sitemap) share /interaktivestory"
+   ],
+   "ev": [
+    "bds-analysis-web",
+    "bds-analysis-hub",
+    "bds-mega-menu-vi",
+    "bds-sitemap-families",
+    "bds-sitemap-page-web"
+   ],
+   "c": "h"
+  },
+  {
+   "id": "content.news.province",
+   "brand": "bds-vn",
+   "p": "content.news",
+   "z": "consumer",
+   "k": "page",
+   "l": "Province market pages",
+   "m": "riu----",
+   "route": "/tin-tuc/bat-dong-san-{province}",
+   "s": "Province market pages under the news hub: the hub shows province blocks and the sitemap lists 12 market pages. The pages themselves were not opened.",
+   "mods": [
+    "H2 Thị trường BĐS tại các tỉnh / thành sôi động nhất (button Xem thêm)",
+    "H2 Thị trường BĐS tại 10 tỉnh / thành phố lớn",
+    "Sitemap: 12 pages Thị trường BĐS Hà Nội, HCM, Bà Rịa - Vũng Tàu, Bình Dương, Đà Nẵng, Đồng Nai, Hải Phòng, Hưng Yên, Khánh Hòa, Long An, Quảng Nam, Quảng Ninh"
+   ],
+   "ev": [
+    "bds-news-web",
+    "bds-news-hub",
+    "bds-sitemap-families"
+   ],
+   "c": "m"
+  },
+  {
+   "id": "content.research",
+   "brand": "bds-vn",
+   "p": "content.analysis",
+   "z": "consumer",
+   "k": "page",
+   "l": "Báo cáo thị trường",
+   "m": "riu----",
+   "route": "https://research.batdongsan.com.vn/",
+   "s": "Market reports on a separate subdomain, research.batdongsan.com.vn, reached from Phân tích đánh giá > Báo cáo thị trường. Not opened.",
+   "mods": [
+    "Menu item Báo cáo thị trường under Phân tích đánh giá",
+    "Leaves the main site for research.batdongsan.com.vn"
+   ],
+   "ev": [
+    "bds-mega-menu-vi",
+    "bds-analysis-hub",
+    "bds-f1"
+   ],
+   "c": "m"
+  },
+  {
+   "id": "content.interactive",
+   "brand": "bds-vn",
+   "p": "content.analysis",
+   "z": "consumer",
+   "k": "page",
+   "l": "Interkative Story",
+   "m": "riu----",
+   "route": "/interaktivestory",
+   "s": "Fifth section of Phân tích đánh giá, on the main domain (/interaktivestory) rather than the wiki subdomain. The header spells it Interkative Story, the sitemap Interaktive Story. Not opened.",
+   "mods": [
+    "Header label Interkative Story",
+    "Sitemap label Interaktive Story",
+    "Route /interaktivestory"
+   ],
+   "ev": [
+    "bds-mega-menu-vi",
+    "bds-sitemap-families",
+    "bds-analysis-hub",
+    "bds-sitemap-page-web"
+   ],
+   "c": "l"
+  },
+  {
+   "id": "tools.utilities",
+   "brand": "bds-vn",
+   "p": "tools",
+   "z": "consumer",
+   "k": "page",
+   "l": "Hỗ trợ tiện ích",
+   "m": "oiu----",
+   "route": "/ho-tro-tien-ich/{tool}",
+   "s": "Utilities hub with a left list of eight tools: four house-direction and feng shui tools, three construction cost estimators and a loan interest calculator. The home page shows four of them.",
+   "mods": [
+    "List HỖ TRỢ TIỆN ÍCH: Xem hướng nhà, Xem tuổi xây nhà, Phong thủy văn phòng, Chọn màu sơn, Dự toán chi tiết, Khái toán sơ lược, Dự trù vật tư, Tính lãi suất",
+    "Home shows four: Xem tuổi xây nhà, Chi phí làm nhà, Tính lãi suất, Tư vấn phong thủy",
+    "Page header search with a type select: Nhà đất bán, Nhà đất cho thuê, Tin tức, Dự án, Doanh nghiệp, Môi giới",
+    "H2 TIN TỨC MỚI NHẤT"
+   ],
+   "ev": [
+    "bds-tool-interest-web",
+    "bds-tools",
+    "bds-home-web",
+    "bds-sitemap-page-web",
+    "bds-f6"
+   ],
+   "c": "m"
+  },
+  {
+   "id": "tools.fengshui",
+   "brand": "bds-vn",
+   "p": "tools.utilities",
+   "z": "consumer",
+   "k": "page",
+   "l": "House direction and feng shui tools",
+   "m": "riu----",
+   "route": "/ho-tro-tien-ich/ht-xem-huong-nha; ht-xem-tuoi-xay-nha; ht-phong-thuy-van-phong; ht-chon-mau-son",
+   "s": "Four tools named in the sitemap (Xem hướng nhà, Xem tuổi xây nhà, Phong thủy văn phòng, Chọn màu sơn); the home page calls the first one Tư vấn phong thủy. Their forms were not captured.",
+   "mods": [
+    "Xem hướng nhà (home label: Tư vấn phong thủy)",
+    "Xem tuổi xây nhà",
+    "Phong thủy văn phòng",
+    "Chọn màu sơn"
+   ],
+   "ev": [
+    "bds-tools",
+    "bds-sitemap-page-web",
+    "bds-home-web",
+    "bds-f6"
+   ],
+   "c": "m"
+  },
+  {
+   "id": "tools.buildcost",
+   "brand": "bds-vn",
+   "p": "tools.utilities",
+   "z": "consumer",
+   "k": "page",
+   "l": "Construction cost estimators",
+   "m": "riu----",
+   "route": "/ho-tro-tien-ich/ht-du-toan-chi-tiet; ht-khai-toan-so-luoc; ht-du-tru-vat-tu",
+   "s": "Three estimators named in the sitemap: Dự toán chi tiết (the home page calls it Chi phí làm nhà), Khái toán sơ lược and Dự trù vật tư. Their forms were not captured.",
+   "mods": [
+    "Dự toán chi tiết (home label: Chi phí làm nhà)",
+    "Khái toán sơ lược",
+    "Dự trù vật tư"
+   ],
+   "ev": [
+    "bds-tools",
+    "bds-sitemap-page-web",
+    "bds-home-web",
+    "bds-f6"
+   ],
+   "c": "m"
+  },
+  {
+   "id": "search.newaddress",
+   "brand": "bds-vn",
+   "p": "search",
+   "z": "consumer",
+   "k": "module",
+   "l": "Tìm theo địa chỉ mới sau sáp nhập",
+   "m": "oiu----",
+   "s": "Toggle in the home search card, the location dropdown and the filter modal that searches by the new administrative address after the merger of provinces and wards. Flag cplus-10197_extra-era-new-address is on.",
+   "mods": [
+    "Home search card toggle Tìm theo địa chỉ mới sau sáp nhập",
+    "Location dropdown toggle",
+    "Filter modal toggle in Khu vực & Dự án",
+    "Page text mixes old and new names, e.g. quận Đống Đa (nay là phường Láng)"
+   ],
+   "ev": [
+    "bds-f9",
+    "bds-home-search-card",
+    "bds-srp-sale-web",
+    "bds-home-web"
+   ],
+   "c": "h"
+  },
+  {
+   "id": "account.register",
+   "brand": "bds-vn",
+   "p": "account",
+   "z": "consumer",
+   "k": "flow",
+   "l": "Đăng ký",
+   "m": "rru----",
+   "route": "/dang-ky-nguoi-dung",
+   "s": "Personal sign-up from the header button Đăng ký: phone number, an OTP by Zalo (or SMS) from the OA batdongsan.com.vn, then a password. Help-centre text only; the form was not captured.",
+   "mods": [
+    "Header button Đăng ký (primary solid button)",
+    "Step 1: số điện thoại",
+    "Step 2: mã OTP by Zalo (or SMS) from the OA batdongsan.com.vn",
+    "Step 3: mật khẩu (minimum 6 characters, 1 capital letter, 1 digit)",
+    "Account area: Thay đổi thông tin cá nhân (name, tax number, province, extra phone numbers, email)",
+    "One account per email and per phone number; at most 1 main and 4 extra phone numbers"
+   ],
+   "ev": [
+    "bds-register-web",
+    "bds-help-register",
+    "bds-login-register-web",
+    "bds-header-actions-web"
+   ],
+   "c": "m"
+  },
+  {
+   "id": "sell.ai",
+   "brand": "bds-vn",
+   "p": "sell.list",
+   "z": "owner",
+   "k": "flow",
+   "l": "Tạo nhanh với AI",
+   "m": "uuo----",
+   "s": "AI help inside the app posting form Tạo tin đăng: Tạo nhanh với AI writes the title and description, Tạo lại với AI regenerates, and a counter limits uses. Seen in one store frame with sample data.",
+   "mods": [
+    "Header Tạo tin đăng with preview eye and button Thoát",
+    "Progress Bước 1. Thông tin BĐS",
+    "Section Nội dung tiêu đề & mô tả",
+    "Tạo nhanh với AI; Tạo lại với AI",
+    "Bạn còn 0 lượt sử dụng đến ngày DD/MM/YYYY",
+    "Fields Tiêu đề (99/99) and Mô tả"
+   ],
+   "ev": [
+    "bds-post-listing-app-ai",
+    "bds-ios-frames",
+    "bds-android-frames",
+    "bds-seller-area",
+    "bds-app-store-screens",
+    "bds-f7"
+   ],
+   "c": "m"
+  },
+  {
+   "id": "listing.project.planning",
+   "brand": "bds-vn",
+   "p": "listing.project",
+   "z": "consumer",
+   "k": "module",
+   "l": "Hạ tầng - Quy hoạch",
+   "m": "oiu----",
+   "s": "Project page tab Hạ tầng - Quy hoạch (infrastructure and zoning) beside Tổng quan, Thông tin dự án, Vị trí and Hình ảnh. Only the tab label was read.",
+   "mods": [
+    "Tabs Tổng quan, Thông tin dự án {project}, Hạ tầng - Quy hoạch, Vị trí, Hình ảnh",
+    "Xem thêm / Thu gọn"
+   ],
+   "ev": [
+    "bds-project-detail-web",
+    "bds-project-page"
+   ],
+   "c": "m"
+  }
+ ],
+ "changes": [],
+ "pageTypeMap": {
+  "dd-home": "home",
+  "dd-srp-buy": "search.results",
+  "dd-srp-rent": "search.results",
+  "dd-srp-landing": "search.seo",
+  "dd-listing-card": "search.results.card",
+  "dd-listing-detail": "listing.detail",
+  "dd-new-launch": "launch.hub",
+  "dd-condo-directory": "dir.condo",
+  "dd-project-page": "listing.condo",
+  "dd-agent-directory": "agents.find",
+  "dd-agent-profile": "agents.profile",
+  "dd-guides-hub": "content.guides",
+  "dd-guide-article": "content.guides.article",
+  "dd-mortgage-tools": "tools.hub",
+  "dd-askguru": "ask.hub",
+  "dd-account-areas": "account",
+  "dd-seller-entry": "sell.door",
+  "dd-legal-help": "trust.legal",
+  "dd-sitemap-page": "shell.sitemap",
+  "dd-modal-enquiry": "contact.enquiry",
+  "dd-modal-developer": "contact.developer",
+  "dd-modal-phone-verify": "contact.otp",
+  "dd-modal-hide-report": "listing.hide",
+  "dd-modal-save-search": "search.results.save",
+  "dd-error-pages": "shell.error",
+  "dd-app-home-ios": "home",
+  "dd-app-splash-ios": "shell.splash",
+  "dd-app-old-android": "shell.appdrawer",
+  "bds-home": "home",
+  "bds-srp-sale": "search.results",
+  "bds-srp-rent": "search.results",
+  "bds-srp-geo": "search.seo",
+  "bds-listing-detail": "listing.detail",
+  "bds-verified-badge": "trust.verified",
+  "bds-project-directory": "dir.project",
+  "bds-project-page": "listing.project",
+  "bds-broker-directory": "agents.find",
+  "bds-broker-profile": "agents.profile",
+  "bds-enterprise-directory": "dir.enterprise",
+  "bds-news-hub": "content.news",
+  "bds-wiki-hub": "content.guides",
+  "bds-analysis-hub": "content.analysis",
+  "bds-tools": "tools.utilities",
+  "bds-tool-interest": "tools.mortgage",
+  "bds-saved-listings": "account.saved",
+  "bds-seller-area": "agent.bds",
+  "bds-login-register": "account.login",
+  "bds-modal-phone-reveal": "contact.otp",
+  "bds-help-centre": "trust.help",
+  "bds-legal": "trust.legal",
+  "bds-sitemap-page": "shell.sitemap",
+  "bds-app-price-history": "listing.history"
+ },
+ "navigation": [
+  {
+   "brand": "dd-th",
+   "medium": "web",
+   "title": "Desktop mega menu, Thai (24 Oct 2026)",
+   "status": "o",
+   "ev": [
+    "dd-mega-menu-th",
+    "dd-home-th-web",
+    "dd-f1",
+    "dd-f2"
+   ],
+   "note": "Six top-level items and 51 labelled nodes (Buy and Rent have four columns each); no Sell tab and no top-level ค้นหานายหน้า. Glosses: ซื้อ Buy, เช่า Rent, โครงการใหม่ New Projects, พาณิชย์ Commercial, คู่มือซื้อขาย Guides, ลงโฆษณากับเรา Advertise with us; the เพิ่มเติม column is Buying or Rental Resources in English.",
+   "items": [
+    {
+     "label": "ซื้อ",
+     "to": "search.results",
+     "kids": [
+      {
+       "label": "ทำเล",
+       "kids": [
+        {
+         "label": "กรุงเทพฯ",
+         "to": "search.seo"
+        },
+        {
+         "label": "ชลบุรี (พัทยา)",
+         "to": "search.seo"
+        },
+        {
+         "label": "หัวหิน",
+         "to": "search.seo"
+        }
+       ]
+      },
+      {
+       "label": "โครงการคอนโด",
+       "to": "dir.condo",
+       "kids": [
+        {
+         "label": "คอนโด",
+         "to": "search.seo"
+        },
+        {
+         "label": "อพาร์ทเม้นท์",
+         "to": "search.seo"
+        }
+       ]
+      },
+      {
+       "label": "บ้านและที่ดิน",
+       "kids": [
+        {
+         "label": "ทาวน์เฮ้าส์",
+         "to": "search.seo"
+        },
+        {
+         "label": "บ้านเดี่ยว",
+         "to": "search.seo"
+        },
+        {
+         "label": "ที่ดิน",
+         "to": "search.seo"
+        }
+       ]
+      },
+      {
+       "label": "เพิ่มเติม",
+       "kids": [
+        {
+         "label": "อสังหาฯ เชิงพาณิชย์",
+         "to": "search.commercial"
+        },
+        {
+         "label": "ค้นหานายหน้า",
+         "to": "agents.find"
+        },
+        {
+         "label": "เครื่องมือคำนวณดอกเบี้ย & สินเชื่อ",
+         "to": "tools.hub"
+        }
+       ]
+      },
+      {
+       "label": "ดูประกาศขายทั้งหมด",
+       "to": "search.results"
+      }
+     ]
+    },
+    {
+     "label": "เช่า",
+     "to": "search.results",
+     "kids": [
+      {
+       "label": "ทำเล",
+       "kids": [
+        {
+         "label": "กรุงเทพฯ",
+         "to": "search.seo"
+        },
+        {
+         "label": "ชลบุรี (พัทยา)",
+         "to": "search.seo"
+        },
+        {
+         "label": "หัวหิน",
+         "to": "search.seo"
+        }
+       ]
+      },
+      {
+       "label": "โครงการคอนโด",
+       "to": "dir.condo",
+       "kids": [
+        {
+         "label": "คอนโด",
+         "to": "search.seo"
+        },
+        {
+         "label": "อพาร์ทเม้นท์",
+         "to": "search.seo"
+        }
+       ]
+      },
+      {
+       "label": "บ้านและที่ดิน",
+       "kids": [
+        {
+         "label": "ทาวน์เฮ้าส์",
+         "to": "search.seo"
+        },
+        {
+         "label": "บ้านเดี่ยว",
+         "to": "search.seo"
+        },
+        {
+         "label": "ที่ดิน",
+         "to": "search.seo"
+        }
+       ]
+      },
+      {
+       "label": "เพิ่มเติม",
+       "kids": [
+        {
+         "label": "อสังหาฯ เชิงพาณิชย์",
+         "to": "search.commercial"
+        },
+        {
+         "label": "ค้นหานายหน้า",
+         "to": "agents.find"
+        },
+        {
+         "label": "เครื่องมือคำนวณดอกเบี้ย & สินเชื่อ",
+         "to": "tools.hub"
+        }
+       ]
+      },
+      {
+       "label": "ดูประกาศให้เช่าทั้งหมด",
+       "to": "search.results"
+      }
+     ]
+    },
+    {
+     "label": "โครงการใหม่",
+     "to": "launch.hub",
+     "kids": [
+      {
+       "label": "โครงการในทำเลยอดนิยม",
+       "kids": [
+        {
+         "label": "กรุงเทพฯ",
+         "to": "launch.hub"
+        },
+        {
+         "label": "เชียงใหม่",
+         "to": "launch.hub"
+        },
+        {
+         "label": "ภูเก็ต",
+         "to": "launch.hub"
+        },
+        {
+         "label": "ประจวบคีรีขันธ์ (หัวหิน)",
+         "to": "launch.hub"
+        },
+        {
+         "label": "ชลบุรี (พัทยา)",
+         "to": "launch.hub"
+        }
+       ]
+      },
+      {
+       "label": "โครงการตามปีที่สร้างเสร็จ",
+       "kids": [
+        {
+         "label": "โครงการอยู่ในระหว่างการก่อสร้าง",
+         "to": "launch.hub"
+        },
+        {
+         "label": "โครงการพร้อมอยู่",
+         "to": "launch.hub"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "พาณิชย์",
+     "to": "search.commercial"
+    },
+    {
+     "label": "คู่มือซื้อขาย",
+     "to": "content.guides"
+    },
+    {
+     "label": "ลงโฆษณากับเรา",
+     "to": "sell.door",
+     "kids": [
+      {
+       "label": "ลงประกาศ",
+       "to": "sell.list",
+       "kids": [
+        {
+         "label": "เข้าสู่ระบบ Pay Per Post",
+         "to": "agent.packages.ppp"
+        },
+        {
+         "label": "เข้าระบบเอเจนท์เน็ต",
+         "to": "agent.door"
+        },
+        {
+         "label": "แพ็คเกจสำหรับเอเจนท์",
+         "to": "agent.packages.tiers"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "dd-th",
+   "medium": "web",
+   "title": "Desktop mega menu, English (24 Oct 2026)",
+   "status": "o",
+   "ev": [
+    "dd-mega-menu-en",
+    "dd-home-en-web",
+    "dd-srp-sale-en-web",
+    "dd-newlaunch-en-web",
+    "dd-post-listing-web"
+   ],
+   "note": "Twin of the Thai tree under /en with the same 51 labelled nodes. Find an Agent and Home Loan Tools sit in the Buying Resources and Rental Resources columns, not at top level. Login to Pay Per Post is in the menu but isEnabled false and enable_ppp false in the same data (conflict).",
+   "items": [
+    {
+     "label": "Buy",
+     "to": "search.results",
+     "kids": [
+      {
+       "label": "Locations",
+       "kids": [
+        {
+         "label": "Bangkok",
+         "to": "search.seo"
+        },
+        {
+         "label": "Chon Buri (Pattaya)",
+         "to": "search.seo"
+        },
+        {
+         "label": "Hua Hin",
+         "to": "search.seo"
+        }
+       ]
+      },
+      {
+       "label": "Condo Directory",
+       "to": "dir.condo",
+       "kids": [
+        {
+         "label": "Condominiums",
+         "to": "search.seo"
+        },
+        {
+         "label": "Apartments",
+         "to": "search.seo"
+        }
+       ]
+      },
+      {
+       "label": "Landed",
+       "kids": [
+        {
+         "label": "Townhouses",
+         "to": "search.seo"
+        },
+        {
+         "label": "Detached Houses",
+         "to": "search.seo"
+        },
+        {
+         "label": "Land",
+         "to": "search.seo"
+        }
+       ]
+      },
+      {
+       "label": "Buying Resources",
+       "kids": [
+        {
+         "label": "Commercial Properties",
+         "to": "search.commercial"
+        },
+        {
+         "label": "Find an Agent",
+         "to": "agents.find"
+        },
+        {
+         "label": "Home Loan Tools",
+         "to": "tools.hub"
+        }
+       ]
+      },
+      {
+       "label": "View All Properties for Sale",
+       "to": "search.results"
+      }
+     ]
+    },
+    {
+     "label": "Rent",
+     "to": "search.results",
+     "kids": [
+      {
+       "label": "Locations",
+       "kids": [
+        {
+         "label": "Bangkok",
+         "to": "search.seo"
+        },
+        {
+         "label": "Chon Buri (Pattaya)",
+         "to": "search.seo"
+        },
+        {
+         "label": "Hua Hin",
+         "to": "search.seo"
+        }
+       ]
+      },
+      {
+       "label": "Condo Directory",
+       "to": "dir.condo",
+       "kids": [
+        {
+         "label": "Condominiums",
+         "to": "search.seo"
+        },
+        {
+         "label": "Apartments",
+         "to": "search.seo"
+        }
+       ]
+      },
+      {
+       "label": "Landed",
+       "kids": [
+        {
+         "label": "Townhouses",
+         "to": "search.seo"
+        },
+        {
+         "label": "Detached Houses",
+         "to": "search.seo"
+        },
+        {
+         "label": "Land",
+         "to": "search.seo"
+        }
+       ]
+      },
+      {
+       "label": "Rental Resources",
+       "kids": [
+        {
+         "label": "Commercial Properties",
+         "to": "search.commercial"
+        },
+        {
+         "label": "Find an Agent",
+         "to": "agents.find"
+        },
+        {
+         "label": "Home Loan Tools",
+         "to": "tools.hub"
+        }
+       ]
+      },
+      {
+       "label": "View All Rental Properties",
+       "to": "search.results"
+      }
+     ]
+    },
+    {
+     "label": "New Projects",
+     "to": "launch.hub",
+     "kids": [
+      {
+       "label": "Projects in Locations",
+       "kids": [
+        {
+         "label": "Bangkok",
+         "to": "launch.hub"
+        },
+        {
+         "label": "Chiang Mai",
+         "to": "launch.hub"
+        },
+        {
+         "label": "Phuket",
+         "to": "launch.hub"
+        },
+        {
+         "label": "Prachuap Khiri Khan (Hua Hin)",
+         "to": "launch.hub"
+        },
+        {
+         "label": "Chon Buri (Pattaya)",
+         "to": "launch.hub"
+        }
+       ]
+      },
+      {
+       "label": "Projects by Completion",
+       "kids": [
+        {
+         "label": "Upcoming Projects",
+         "to": "launch.hub"
+        },
+        {
+         "label": "Completed Projects",
+         "to": "launch.hub"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Commercial",
+     "to": "search.commercial"
+    },
+    {
+     "label": "Guides",
+     "to": "content.guides"
+    },
+    {
+     "label": "Advertise with us",
+     "to": "sell.door",
+     "kids": [
+      {
+       "label": "Post a listing",
+       "to": "sell.list",
+       "kids": [
+        {
+         "label": "Login to Pay Per Post",
+         "to": "agent.packages.ppp"
+        },
+        {
+         "label": "Login to AgentNet",
+         "to": "agent.door"
+        },
+        {
+         "label": "Agent Offerings",
+         "to": "agent.packages.tiers"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "dd-th",
+   "medium": "web",
+   "title": "Desktop menu, English, earlier variant (28 Aug 2026)",
+   "status": "o",
+   "ev": [
+    "dd-mega-menu-en",
+    "dd-newlaunch-en-web"
+   ],
+   "note": "Same six top-level labels. Advertise with us listed only Agent Offerings and Login to AgentNet; Login to Pay Per Post appears in the 24 Oct 2026 menu. The grouping under Post a listing is not stated for this capture. Dropdown columns are as in the 24 Oct block.",
+   "items": [
+    {
+     "label": "Buy",
+     "to": "search.results"
+    },
+    {
+     "label": "Rent",
+     "to": "search.results"
+    },
+    {
+     "label": "New Projects",
+     "to": "launch.hub"
+    },
+    {
+     "label": "Commercial",
+     "to": "search.commercial"
+    },
+    {
+     "label": "Guides",
+     "to": "content.guides"
+    },
+    {
+     "label": "Advertise with us",
+     "to": "sell.door",
+     "kids": [
+      {
+       "label": "Agent Offerings",
+       "to": "agent.packages.tiers"
+      },
+      {
+       "label": "Login to AgentNet",
+       "to": "agent.door"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "dd-th",
+   "medium": "mweb",
+   "title": "Mobile web drawer (page data, 24 Oct 2026)",
+   "status": "r",
+   "ev": [
+    "dd-mweb-drawer-th",
+    "dd-f16",
+    "dd-home-th-web"
+   ],
+   "note": "Built from isMobileOnly flags in the page data, not a phone screenshot. The shared entries (ซื้อ, เช่า, โครงการใหม่, พาณิชย์, คู่มือซื้อขาย) also appear. The data nests the last two Pay Per Post items under the first; they are listed as siblings here. The desktop-only ลงโฆษณากับเรา becomes ลงประกาศ.",
+   "items": [
+    {
+     "label": "ติดตั้งแอปฯ",
+     "to": "shell.install"
+    },
+    {
+     "label": "เข้าสู่ระบบ / Create Account",
+     "to": "account.login"
+    },
+    {
+     "label": "กิจกรรม",
+     "to": "account.activity"
+    },
+    {
+     "label": "ข้อมูลสมาชิก",
+     "to": "shell.accountmenu",
+     "kids": [
+      {
+       "label": "โพรไฟล์",
+       "to": "account.profile",
+       "kids": [
+        {
+         "label": "เปลี่ยนรหัสผ่าน",
+         "to": "account.profile"
+        },
+        {
+         "label": "ตั้งค่าการรับอีเมลต่าง ๆ",
+         "to": "account.profile"
+        },
+        {
+         "label": "ถามกูรู คำถามที่มีอยู่",
+         "to": "account.questions"
+        },
+        {
+         "label": "แนะนำติชม",
+         "to": "trust.feedback"
+        },
+        {
+         "label": "ออกจากระบบ"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "ลงประกาศ",
+     "to": "sell.list",
+     "kids": [
+      {
+       "label": "เข้าสู่ระบบ Pay Per Post",
+       "to": "agent.packages.ppp"
+      },
+      {
+       "label": "เข้าระบบเอเจนท์เน็ต",
+       "to": "agent.door"
+      },
+      {
+       "label": "แพ็คเกจสำหรับเอเจนท์",
+       "to": "agent.packages.tiers"
+      }
+     ]
+    },
+    {
+     "label": "การตั้งค่า",
+     "to": "account.number"
+    },
+    {
+     "label": "ซื้อ",
+     "to": "search.results"
+    },
+    {
+     "label": "เช่า",
+     "to": "search.results"
+    },
+    {
+     "label": "โครงการใหม่",
+     "to": "launch.hub"
+    },
+    {
+     "label": "พาณิชย์",
+     "to": "search.commercial"
+    },
+    {
+     "label": "คู่มือซื้อขาย",
+     "to": "content.guides"
+    }
+   ]
+  },
+  {
+   "brand": "dd-th",
+   "medium": "web",
+   "title": "Header actions, Thai (24 Oct 2026)",
+   "status": "o",
+   "ev": [
+    "dd-header-actions-th",
+    "dd-home-th-web",
+    "dd-f13",
+    "dd-post-listing-web"
+   ],
+   "note": "Right-hand header section in DOM order. ลงประกาศ (/ppp/post-a-listing) is in the data but flagged disabled (isEnabled false, isPppEnabled false). Logged-in label: ออกจากระบบ. Glosses: ดาวน์โหลดแอป Install app, เข้าสู่ระบบ Log in, ลงประกาศ Post a listing.",
+   "items": [
+    {
+     "label": "ดาวน์โหลดแอป",
+     "to": "shell.install"
+    },
+    {
+     "label": "TH",
+     "to": "shell.language"
+    },
+    {
+     "label": "EN",
+     "to": "shell.language"
+    },
+    {
+     "label": "Notifications",
+     "to": "account.notify"
+    },
+    {
+     "label": "เข้าสู่ระบบ",
+     "to": "account.login"
+    },
+    {
+     "label": "ลงประกาศ",
+     "to": "sell.list"
+    }
+   ]
+  },
+  {
+   "brand": "dd-th",
+   "medium": "web",
+   "title": "Header actions, English (28 Aug to 20 Oct 2026)",
+   "status": "o",
+   "ev": [
+    "dd-header-actions-en",
+    "dd-srp-sale-en-web",
+    "dd-newlaunch-en-web",
+    "dd-agent-dir-en-web"
+   ],
+   "note": "Rendered English header seen on three pages. Install app on desktop and Get app at mobile width; Toggle navigation (the hamburger aria-label) appears on narrow widths.",
+   "items": [
+    {
+     "label": "Advertise with us",
+     "to": "sell.door"
+    },
+    {
+     "label": "Install app",
+     "to": "shell.install"
+    },
+    {
+     "label": "Get app",
+     "to": "shell.install"
+    },
+    {
+     "label": "EN",
+     "to": "shell.language"
+    },
+    {
+     "label": "Notifications",
+     "to": "account.notify"
+    },
+    {
+     "label": "Login",
+     "to": "account.login"
+    },
+    {
+     "label": "Toggle navigation",
+     "to": "shell.drawer"
+    }
+   ]
+  },
+  {
+   "brand": "dd-th",
+   "medium": "web",
+   "title": "Account menu (logged in; page data, 24 Oct 2026)",
+   "status": "r",
+   "ev": [
+    "dd-account-menu-th",
+    "dd-account-areas",
+    "dd-home-th-web"
+   ],
+   "note": "From headerConfig (myActivityConfig, quickLinks, myAccountLinks). The logged-in dropdown is not rendered in logged-out HTML, so grouping is inferred; labels and routes are exact. Glosses: กิจกรรม My Activities, บันทึกประกาศ Shortlist, บันทึกสิ่งที่ค้นหา Saved searches, ข้อมูลสมาชิก My Account.",
+   "items": [
+    {
+     "label": "กิจกรรม",
+     "to": "account.activity"
+    },
+    {
+     "label": "บันทึกประกาศ",
+     "to": "account.saved"
+    },
+    {
+     "label": "บันทึกสิ่งที่ค้นหา",
+     "to": "account.alerts"
+    },
+    {
+     "label": "ข้อมูลสมาชิก",
+     "to": "shell.accountmenu",
+     "kids": [
+      {
+       "label": "โพรไฟล์",
+       "to": "account.profile"
+      },
+      {
+       "label": "เปลี่ยนรหัสผ่าน",
+       "to": "account.profile"
+      },
+      {
+       "label": "ตั้งค่าการรับอีเมลต่าง ๆ",
+       "to": "account.profile"
+      },
+      {
+       "label": "ถามกูรู คำถามที่มีอยู่",
+       "to": "account.questions"
+      },
+      {
+       "label": "แนะนำติชม",
+       "to": "trust.feedback"
+      },
+      {
+       "label": "ออกจากระบบ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "dd-th",
+   "medium": "web",
+   "title": "More dropdown and agent links (in data, rendering unconfirmed)",
+   "status": "r",
+   "ev": [
+    "dd-more-agent-links-th",
+    "dd-f13",
+    "dd-mortgage-en-web"
+   ],
+   "note": "navDropdown เพิ่มเติม (More) and agentLinks สำหรับตัวแทน (For agents) exist in the 24 Oct 2026 header data but were not seen rendered; the 27 Feb 2026 legacy template shows a More button (conflict). The calculator label here is เครื่องคำนวณดอกเบี้ย & สินเชื่อ, not the menu wording.",
+   "items": [
+    {
+     "label": "เพิ่มเติม",
+     "kids": [
+      {
+       "label": "เครื่องคำนวณดอกเบี้ย & สินเชื่อ",
+       "to": "tools.hub"
+      },
+      {
+       "label": "AreaInsider",
+       "to": "dir.area"
+      },
+      {
+       "label": "ถามกูรู",
+       "to": "ask.hub"
+      }
+     ]
+    },
+    {
+     "label": "สำหรับตัวแทน",
+     "to": "agent.door",
+     "kids": [
+      {
+       "label": "แพ็คเกจสำหรับตัวแทน",
+       "to": "agent.packages.tiers"
+      },
+      {
+       "label": "AgentNet",
+       "to": "agent.door"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "dd-th",
+   "medium": "web",
+   "title": "Login modal gates (page data, 20 and 24 Oct 2026)",
+   "status": "r",
+   "ev": [
+    "dd-login-modal-th",
+    "dd-f4",
+    "dd-login-web"
+   ],
+   "note": "Titles from loginModalWrapperData, in data order: hide a listing, contact an agent, report a listing, shortlist, save a search, then a password-reset toast and the AgentNet login link. The modal body and its sign-in methods were not seen (see account.login.methods). Gloss of the toast: a new password was sent to your email.",
+   "items": [
+    {
+     "label": "เข้าสู่ระบบ หรือ ลงทะเบียน",
+     "to": "listing.hide"
+    },
+    {
+     "label": "เข้าสู่ระบบ หรือ ลงทะเบียน",
+     "to": "contact.enquiry"
+    },
+    {
+     "label": "เข้าสู่ระบบ หรือ ลงทะเบียน",
+     "to": "trust.report"
+    },
+    {
+     "label": "ยินดีต้อนรับสู่ DDproperty",
+     "to": "account.saved"
+    },
+    {
+     "label": "ยินดีต้อนรับสู่ Property Guru",
+     "to": "search.results.save"
+    },
+    {
+     "label": "เราได้ส่งรหัสผ่านใหม่ไปยังอีเมลของคุณเรียบร้อยแล้ว",
+     "to": "account.login"
+    },
+    {
+     "label": "AgentNet login",
+     "to": "agent.door"
+    }
+   ]
+  },
+  {
+   "brand": "dd-th",
+   "medium": "web",
+   "title": "Mobile number OTP modal (page data, 24 Oct 2026)",
+   "status": "o",
+   "ev": [
+    "dd-otp-modal-th",
+    "dd-modal-phone-verify",
+    "dd-call-agent-web"
+   ],
+   "note": "Two steps: add a number, then confirm an SMS code (otpVerificationCountryEligibility all). Glosses: เพิ่มหมายเลขมือถือ Add mobile number, ยืนยัน OTP Confirm OTP, ส่งรหัสอีกครั้ง Resend code. The English page uses Submit your OTP.",
+   "items": [
+    {
+     "label": "เพิ่มหมายเลขมือถือ",
+     "to": "contact.otp",
+     "kids": [
+      {
+       "label": "หมายเลขโทรศัพท์"
+      },
+      {
+       "label": "ยืนยัน"
+      }
+     ]
+    },
+    {
+     "label": "ยืนยัน OTP",
+     "to": "contact.otp",
+     "kids": [
+      {
+       "label": "ส่ง"
+      },
+      {
+       "label": "กลับ"
+      },
+      {
+       "label": "ส่งรหัสอีกครั้ง"
+      },
+      {
+       "label": "รหัสไม่ถูกต้อง ลองอีกครั้งหรือต้องการรหัสใหม่"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "dd-th",
+   "medium": "web",
+   "title": "Notification panel (empty state, 24 Oct 2026)",
+   "status": "o",
+   "ev": [
+    "dd-notification-panel-th",
+    "dd-header-actions-th"
+   ],
+   "note": "Only the header and the empty state are in the logged-out data; a populated list was not captured. Glosses: การแจ้งเตือน Notifications; ไม่มีอัปเดตสำหรับวันนี้ No updates for today.",
+   "items": [
+    {
+     "label": "การแจ้งเตือน",
+     "to": "account.notify",
+     "kids": [
+      {
+       "label": "ไม่มีอัปเดตสำหรับวันนี้"
+      },
+      {
+       "label": "เราจะแจ้งเตือนคุณ เมื่อมีอัปเดตที่เหมาะสมกับคุณ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "dd-th",
+   "medium": "app",
+   "title": "iOS bottom tab bar (store frames, 1 Dec 2026)",
+   "status": "o",
+   "ev": [
+    "dd-ios-tab-bar",
+    "dd-f10",
+    "dd-ios-frames",
+    "dd-ios-itunes"
+   ],
+   "note": "Three tabs with English labels in store frames 2 and 5 (sample data, not raw captures); release notes 2026.11.25 mention a new look. This is iOS only: the Android Play frames show an old drawer and the current Android layout is unconfirmed (see the Android blocks).",
+   "items": [
+    {
+     "label": "Home",
+     "to": "home"
+    },
+    {
+     "label": "My Activities",
+     "to": "account.activity"
+    },
+    {
+     "label": "More",
+     "to": "shell.tabbar.more"
+    }
+   ]
+  },
+  {
+   "brand": "dd-th",
+   "medium": "app",
+   "title": "iOS Home and Search Results toolbars (store frames)",
+   "status": "o",
+   "ev": [
+    "dd-ios-home-and-results-toolbar",
+    "dd-ios-frames",
+    "dd-app-search-ios"
+   ],
+   "note": "Store frames 2 to 4 (sample data). Home: profile icon, search field, hero banner, heading We'll See You Home, promo card. Results: back arrow, title, location field with a clear x and a red map icon, then chips. Frame 4 is the New Launches view of the same screen.",
+   "items": [
+    {
+     "label": "Search Condos like Metris Pattanakarn",
+     "to": "home.search"
+    },
+    {
+     "label": "Search Results",
+     "to": "search.results"
+    },
+    {
+     "label": "Search Location",
+     "to": "search.dropdown"
+    },
+    {
+     "label": "red map icon",
+     "to": "search.results.view"
+    },
+    {
+     "label": "Filter (1)",
+     "to": "search.results.filters"
+    },
+    {
+     "label": "Sort By",
+     "to": "search.results.sort"
+    },
+    {
+     "label": "Property Type",
+     "to": "search.results.pills"
+    },
+    {
+     "label": "58 residential properties for sale",
+     "to": "search.results"
+    },
+    {
+     "label": "594 New Launches",
+     "to": "search.new"
+    },
+    {
+     "label": "Listed by {agent name}",
+     "to": "search.results.card"
+    }
+   ]
+  },
+  {
+   "brand": "dd-th",
+   "medium": "app",
+   "title": "Android hamburger drawer, OLD interface (Play frames, listings dated January 2016)",
+   "status": "o",
+   "ev": [
+    "dd-android-old-drawer",
+    "dd-f11",
+    "dd-f12",
+    "dd-android-play",
+    "dd-android-frames"
+   ],
+   "note": "Seen in the 17-frame Play gallery (red toolbars, Call / SMS / Email footer). It is not the iOS layout, and whether the build updated on 25 Nov 2026 still looks like this is NOT confirmed; do not read this as the current Android navigation.",
+   "items": [
+    {
+     "label": "Login or Signup",
+     "to": "account.login"
+    },
+    {
+     "label": "Update my app now"
+    },
+    {
+     "label": "Saved Properties",
+     "to": "account.saved"
+    },
+    {
+     "label": "My Alerts",
+     "to": "account.alerts"
+    },
+    {
+     "label": "Explore Properties",
+     "to": "search.results",
+     "kids": [
+      {
+       "label": "Residential",
+       "to": "search.results"
+      },
+      {
+       "label": "Commercial",
+       "to": "search.commercial"
+      },
+      {
+       "label": "New Projects",
+       "to": "launch.hub"
+      },
+      {
+       "label": "Condo Directory",
+       "to": "dir.condo"
+      },
+      {
+       "label": "Overseas",
+       "to": "search.overseas"
+      }
+     ]
+    },
+    {
+     "label": "Find Agent",
+     "to": "agents.find"
+    },
+    {
+     "label": "News",
+     "to": "content.news"
+    },
+    {
+     "label": "Home Loan Calculator",
+     "to": "tools.hub"
+    },
+    {
+     "label": "Change Language",
+     "to": "shell.language"
+    },
+    {
+     "label": "Help & Support",
+     "to": "trust.help"
+    }
+   ]
+  },
+  {
+   "brand": "dd-th",
+   "medium": "app",
+   "title": "Android home, tiles and selectors, OLD interface (Play frames 1 and 5)",
+   "status": "o",
+   "ev": [
+    "dd-android-old-home-tiles",
+    "dd-app-old-android",
+    "dd-android-frames"
+   ],
+   "note": "OLD interface: a BUY / RENT toggle, the field Enter District, Area, BTS station or Proper... (truncated in the frame), selectors Residential, Any price, Any beds, and a tile home headed Properties for everyone / Explore properties in Thailand.",
+   "items": [
+    {
+     "label": "BUY",
+     "to": "search.results"
+    },
+    {
+     "label": "RENT",
+     "to": "search.results"
+    },
+    {
+     "label": "Enter District, Area, BTS station or Proper...",
+     "to": "home.search"
+    },
+    {
+     "label": "Residential",
+     "to": "home.quick"
+    },
+    {
+     "label": "Any price",
+     "to": "home.quick"
+    },
+    {
+     "label": "Any beds",
+     "to": "home.quick"
+    },
+    {
+     "label": "Properties for everyone / Explore properties in Thailand",
+     "to": "home.tiles",
+     "kids": [
+      {
+       "label": "Residential",
+       "to": "search.results"
+      },
+      {
+       "label": "New Projects",
+       "to": "launch.hub"
+      },
+      {
+       "label": "Condo Directory",
+       "to": "dir.condo"
+      },
+      {
+       "label": "Commercial",
+       "to": "search.commercial"
+      },
+      {
+       "label": "Overseas",
+       "to": "search.overseas"
+      },
+      {
+       "label": "News",
+       "to": "content.news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "dd-th",
+   "medium": "app",
+   "title": "Android, current build (updated 25 Nov 2026): navigation unconfirmed",
+   "status": "u",
+   "ev": [
+    "dd-f11",
+    "dd-f12",
+    "dd-android-play",
+    "app-v"
+   ],
+   "note": "No capture of the current Android interface exists in the sources: the Play gallery is old and the What's new text is generic. The iOS description, Android description and release cadence are shared, so Android may have moved to the three-tab bar (inference, unproven). The Android IA must not be drawn from the Play frames.",
+   "items": []
+  },
+  {
+   "brand": "dd-th",
+   "medium": "web",
+   "title": "Footer columns, Thai (24 Oct 2026)",
+   "status": "o",
+   "ev": [
+    "dd-footer-th",
+    "dd-home-th-web",
+    "dd-f7"
+   ],
+   "note": "Eight sitemap columns. Every link that points to a distinct node is shown; SEO link lists are abridged to three examples each (column 4 shows 3 of 10 popular projects; columns 5, 6 and 7 show 3 links of 15, 15 and 12). Column 1 holds the guides, the calculators and a link to PropertyGuru Singapore's finance page.",
+   "items": [
+    {
+     "label": "DDproperty",
+     "to": "home",
+     "kids": [
+      {
+       "label": "คู่มือซื้อขาย",
+       "to": "content.guides"
+      },
+      {
+       "label": "คู่มือซื้อขายที่น่าสนใจ",
+       "to": "content.guides.article",
+       "kids": [
+        {
+         "label": "วิธีคำนวณพื้นที่บ้านหรือคอนโด",
+         "to": "content.guides.article"
+        },
+        {
+         "label": "สิ่งที่ต้องทำเพื่อการกู้บ้านหรือคอนโด",
+         "to": "content.guides.article"
+        },
+        {
+         "label": "อัพเดทราคาประเมินที่ดิน",
+         "to": "content.guides.article"
+        }
+       ]
+      },
+      {
+       "label": "โครงการคอนโด ในประเทศไทย",
+       "to": "dir.condo"
+      },
+      {
+       "label": "ถาม-ตอบ ทุกเรืองอสังหาฯ",
+       "to": "ask.hub"
+      },
+      {
+       "label": "คำนวณสินเชื่อ ดอกเบี้ยบ้าน",
+       "to": "tools.hub",
+       "kids": [
+        {
+         "label": "คำนวณวงเงินกู้สูงสุด",
+         "to": "tools.afford"
+        },
+        {
+         "label": "คำนวณสินเชื่อ รีไฟแนนซ์",
+         "to": "tools.refi"
+        },
+        {
+         "label": "คำนวณยอดผ่อนต่อเดือน",
+         "to": "tools.mortgage"
+        },
+        {
+         "label": "คำนวณอัตราดอกเบี้ยรายเดือน",
+         "to": "tools.interest-only"
+        },
+        {
+         "label": "คำนวณยอดผ่อนตามระยะเวลา",
+         "to": "tools.rate-sensitivity"
+        }
+       ]
+      },
+      {
+       "label": "อัพเดทสินเชื่อบ้าน ล่าสุด",
+       "to": "content.guides.article"
+      },
+      {
+       "label": "อัพเดทดอกเบี้ยบ้าน MRR ล่าสุด",
+       "to": "content.guides.article"
+      },
+      {
+       "label": "รวมเรื่องฮวงจุ้ยบ้าน",
+       "to": "content.guides.article"
+      },
+      {
+       "label": "พร็อพเพอร์ตี้กูรู ไฟแนนซ์",
+       "to": "finance"
+      }
+     ]
+    },
+    {
+     "label": "อสังหาฯ ประกาศขาย",
+     "to": "search.results",
+     "kids": [
+      {
+       "label": "ขายคอนโด คอนโดมือสอง",
+       "to": "search.seo"
+      },
+      {
+       "label": "ขายบ้าน บ้านมือสอง",
+       "to": "search.seo"
+      },
+      {
+       "label": "ขายทาวน์เฮ้าส์ ทาวน์โฮม",
+       "to": "search.seo"
+      },
+      {
+       "label": "ขายที่ดิน ขายที่ดินเปล่า",
+       "to": "search.seo"
+      },
+      {
+       "label": "ขายกิจการอพาร์ทเม้นท์ หอพัก",
+       "to": "search.seo"
+      },
+      {
+       "label": "ขายออฟฟิศ ขายโฮมออฟฟิศ",
+       "to": "search.commercial"
+      },
+      {
+       "label": "ขายตึกแถว ขายอาคารพาณิชย์",
+       "to": "search.commercial"
+      },
+      {
+       "label": "ขายโกดัง ขายโรงงาน",
+       "to": "search.commercial"
+      },
+      {
+       "label": "ขายกิจการ เซ้งกิจการ",
+       "to": "search.commercial"
+      }
+     ]
+    },
+    {
+     "label": "อสังหาฯ สำหรับเช่า",
+     "to": "search.results",
+     "kids": [
+      {
+       "label": "คอนโดให้เช่า เช่าคอนโด",
+       "to": "search.seo"
+      },
+      {
+       "label": "บ้านเช่า",
+       "to": "search.seo"
+      },
+      {
+       "label": "ทาวน์เฮ้าส์ ทาวน์โฮม ให้เช่า",
+       "to": "search.seo"
+      },
+      {
+       "label": "ที่ดิน ที่ดินเปล่า ให้เช่า",
+       "to": "search.seo"
+      },
+      {
+       "label": "อพาร์ทเม้นท์ หอพัก ให้เช่า",
+       "to": "search.seo"
+      },
+      {
+       "label": "ออฟฟิศ โฮมออฟฟิศ ให้เช่า",
+       "to": "search.commercial"
+      },
+      {
+       "label": "ตึกแถว อาคารพาณิชย์ ให้เช่า",
+       "to": "search.commercial"
+      },
+      {
+       "label": "เช่าพื้นที่ขายของ ที่ขายของ",
+       "to": "search.commercial"
+      }
+     ]
+    },
+    {
+     "label": "บ้านโครงการใหม่ ในประเทศไทย",
+     "to": "launch.hub",
+     "kids": [
+      {
+       "label": "รีวิวคอนโด",
+       "to": "launch.reviews"
+      },
+      {
+       "label": "รีวิวโครงการบ้าน",
+       "to": "launch.reviews"
+      },
+      {
+       "label": "รีวิวทาวน์โฮม",
+       "to": "launch.reviews"
+      },
+      {
+       "label": "โครงการยอดนิยม",
+       "kids": [
+        {
+         "label": "นิชดาธานี",
+         "to": "listing.condo"
+        },
+        {
+         "label": "วิลลาจจิโอ บางนา",
+         "to": "listing.condo"
+        },
+        {
+         "label": "บุราสิริ พัฒนาการ",
+         "to": "listing.condo"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "ประกาศขายยอดนิยม",
+     "kids": [
+      {
+       "label": "ขายคอนโด ขายดาวน์ ราคาต่ำกว่าล้าน",
+       "to": "search.seo"
+      },
+      {
+       "label": "ขายคอนโด 2 ห้องนอน",
+       "to": "search.seo"
+      },
+      {
+       "label": "ขายคอนโดใกล้รถไฟฟ้า BTS อโศก",
+       "to": "search.seo"
+      }
+     ]
+    },
+    {
+     "label": "ประกาศให้เช่ายอดนิยม",
+     "kids": [
+      {
+       "label": "คอนโดให้เช่า ราคาถูก",
+       "to": "search.seo"
+      },
+      {
+       "label": "เช่าคอนโด 2 ห้องนอน",
+       "to": "search.seo"
+      },
+      {
+       "label": "เช่าคอนโดใกล้รถไฟฟ้า BTS อโศก",
+       "to": "search.seo"
+      }
+     ]
+    },
+    {
+     "label": "ทำเล ที่น่าสนใจ",
+     "kids": [
+      {
+       "label": "กรุงเทพฯ",
+       "to": "search.seo"
+      },
+      {
+       "label": "นนทบุรี",
+       "to": "search.seo"
+      },
+      {
+       "label": "เชียงใหม่",
+       "to": "search.seo"
+      }
+     ]
+    },
+    {
+     "label": "เครื่องมือ",
+     "kids": [
+      {
+       "label": "เข้าสู่ระบบ AgentNet",
+       "to": "agent.door"
+      },
+      {
+       "label": "ลงประกาศ ขาย-ให้เช่า",
+       "to": "sell.list"
+      },
+      {
+       "label": "RSS Feeds"
+      },
+      {
+       "label": "แผนที่เว็บไซต์",
+       "to": "shell.sitemap"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "dd-th",
+   "medium": "web",
+   "title": "Footer base row, Thai (24 Oct 2026)",
+   "status": "o",
+   "ev": [
+    "dd-footer-th-utility",
+    "dd-home-th-web"
+   ],
+   "note": "Company links, legal links, country switcher, apps, social and network logos, copyright (All Property Media Co., Ltd.) and a search box whose placeholder stays in English on the Thai page. Glosses: เกี่ยวกับเรา About us, บริการของเรา Our services, ร่วมงานกับเรา Join us, ติดต่อเรา Contact us, ห้องข่าว Newsroom, เว็บไซต์ในเครือ Affiliated websites.",
+   "items": [
+    {
+     "label": "PropertyGuru Group (company links)",
+     "kids": [
+      {
+       "label": "PropertyGuru Group"
+      },
+      {
+       "label": "เกี่ยวกับเรา"
+      },
+      {
+       "label": "บริการของเรา"
+      },
+      {
+       "label": "ร่วมงานกับเรา"
+      },
+      {
+       "label": "ติดต่อเรา",
+       "to": "trust.contact"
+      },
+      {
+       "label": "ห้องข่าว"
+      },
+      {
+       "label": "แสดงความคิดเห็น",
+       "to": "trust.feedback"
+      }
+     ]
+    },
+    {
+     "label": "นโยบายการใช้งานที่ยอมรับได้",
+     "to": "trust.legal"
+    },
+    {
+     "label": "ข้อตกลงและเงื่อนไข",
+     "to": "trust.legal"
+    },
+    {
+     "label": "นโยบายความเป็นส่วนตัว",
+     "to": "trust.legal"
+    },
+    {
+     "label": "เงื่อนไขการซื้อขาย",
+     "to": "trust.legal"
+    },
+    {
+     "label": "เว็บไซต์ในเครือ",
+     "to": "shell.country",
+     "kids": [
+      {
+       "label": "Singapore"
+      },
+      {
+       "label": "Malaysia"
+      },
+      {
+       "label": "Vietnam"
+      }
+     ]
+    },
+    {
+     "label": "Try our mobile apps",
+     "to": "shell.install",
+     "kids": [
+      {
+       "label": "Android"
+      },
+      {
+       "label": "IOS"
+      }
+     ]
+    },
+    {
+     "label": "Follow us",
+     "kids": [
+      {
+       "label": "Facebook"
+      },
+      {
+       "label": "Instagram"
+      },
+      {
+       "label": "Youtube"
+      },
+      {
+       "label": "LinkedIn"
+      },
+      {
+       "label": "Twitter"
+      },
+      {
+       "label": "Tiktok"
+      }
+     ]
+    },
+    {
+     "label": "Network logos",
+     "kids": [
+      {
+       "label": "Think of Living Logo"
+      },
+      {
+       "label": "Award Logo"
+      },
+      {
+       "label": "Asia Real Estate Summit Logo"
+      },
+      {
+       "label": "Asia Property Reports Logo"
+      },
+      {
+       "label": "iProperty Logo"
+      }
+     ]
+    },
+    {
+     "label": "© สงวนลิขสิทธิ์ พ.ศ. {{year}} บริษัท ออลพร็อพเพอร์ตี้ มีเดีย จำกัด"
+    },
+    {
+     "label": "Search PropertyGuru",
+     "to": "search.results"
+    }
+   ]
+  },
+  {
+   "brand": "dd-th",
+   "medium": "web",
+   "title": "Footer columns, English (24 Oct 2026)",
+   "status": "o",
+   "ev": [
+    "dd-footer-en",
+    "dd-home-en-web"
+   ],
+   "note": "English twin of the Thai footer under /en, eight columns. Lists are abridged: column 3 shows 6 of 11 links, columns 5 and 6 show 6 of 13 each. Column 7 (Thailand Popular Areas) and column 4 are complete. The Thai footer has no Property Resources link.",
+   "items": [
+    {
+     "label": "DDproperty",
+     "to": "home",
+     "kids": [
+      {
+       "label": "AskGuru",
+       "to": "ask.hub"
+      },
+      {
+       "label": "Property Resources",
+       "to": "content.resources"
+      },
+      {
+       "label": "Property Guides",
+       "to": "content.guides"
+      },
+      {
+       "label": "Condo Directory",
+       "to": "dir.condo"
+      },
+      {
+       "label": "Agent Directory",
+       "to": "agents.find"
+      },
+      {
+       "label": "Mortgage Calculator",
+       "to": "tools.hub"
+      }
+     ]
+    },
+    {
+     "label": "Properties For Sale",
+     "to": "search.results",
+     "kids": [
+      {
+       "label": "Condos for Sale",
+       "to": "search.seo"
+      },
+      {
+       "label": "Houses for Sale",
+       "to": "search.seo"
+      },
+      {
+       "label": "Townhouses For Sale",
+       "to": "search.seo"
+      },
+      {
+       "label": "Lands For Sale",
+       "to": "search.seo"
+      },
+      {
+       "label": "Apartment For Sale",
+       "to": "search.seo"
+      },
+      {
+       "label": "Commercial Properties For Sale",
+       "to": "search.commercial"
+      },
+      {
+       "label": "Retail Space For Sale",
+       "to": "search.commercial"
+      },
+      {
+       "label": "Office Space For Sale",
+       "to": "search.commercial"
+      },
+      {
+       "label": "Warehouse/ Factory For Sale",
+       "to": "search.commercial"
+      },
+      {
+       "label": "Shophouses For Sale",
+       "to": "search.commercial"
+      },
+      {
+       "label": "Business For Sale",
+       "to": "search.commercial"
+      }
+     ]
+    },
+    {
+     "label": "Properties For Rent",
+     "to": "search.results",
+     "kids": [
+      {
+       "label": "Condos for Rent",
+       "to": "search.seo"
+      },
+      {
+       "label": "Houses for Rent",
+       "to": "search.seo"
+      },
+      {
+       "label": "Townhouses For Rent",
+       "to": "search.seo"
+      },
+      {
+       "label": "Lands For Rent",
+       "to": "search.seo"
+      },
+      {
+       "label": "Apartment For Rent",
+       "to": "search.seo"
+      },
+      {
+       "label": "Commercial Properties For Rent",
+       "to": "search.commercial"
+      }
+     ]
+    },
+    {
+     "label": "Thailand New Homes",
+     "to": "launch.hub",
+     "kids": [
+      {
+       "label": "New Property Launches",
+       "to": "launch.landing"
+      },
+      {
+       "label": "New Condos",
+       "to": "launch.landing"
+      },
+      {
+       "label": "New Houses",
+       "to": "launch.landing"
+      },
+      {
+       "label": "Property Reviews",
+       "to": "launch.reviews"
+      },
+      {
+       "label": "New Condos in Bangkok",
+       "to": "launch.landing"
+      },
+      {
+       "label": "New Houses in Bangkok",
+       "to": "launch.landing"
+      },
+      {
+       "label": "New Condos in Chiang Mai",
+       "to": "launch.landing"
+      },
+      {
+       "label": "New Condos in Chon Buri & Pattaya",
+       "to": "launch.landing"
+      },
+      {
+       "label": "New Condos in Hua Hin",
+       "to": "launch.landing"
+      },
+      {
+       "label": "New Condos in Phuket",
+       "to": "launch.landing"
+      }
+     ]
+    },
+    {
+     "label": "Popular Properties For Sale",
+     "to": "search.results",
+     "kids": [
+      {
+       "label": "Condo For Sale in Bangkok",
+       "to": "search.seo"
+      },
+      {
+       "label": "Apartment For Sale in Bangkok",
+       "to": "search.seo"
+      },
+      {
+       "label": "House For Sale in Bangkok",
+       "to": "search.seo"
+      },
+      {
+       "label": "Townhouse For Sale in Bangkok",
+       "to": "search.seo"
+      },
+      {
+       "label": "Condo For Sale in Sukhumvit",
+       "to": "search.seo"
+      },
+      {
+       "label": "Condo For Sale in Chon Buri (Pattaya)",
+       "to": "search.seo"
+      }
+     ]
+    },
+    {
+     "label": "Popular Properties For Rent",
+     "to": "search.results",
+     "kids": [
+      {
+       "label": "Condo For Rent in Bangkok",
+       "to": "search.seo"
+      },
+      {
+       "label": "Apartment For Rent in Bangkok",
+       "to": "search.seo"
+      },
+      {
+       "label": "House For Rent in Bangkok",
+       "to": "search.seo"
+      },
+      {
+       "label": "Townhouse For Rent in Bangkok",
+       "to": "search.seo"
+      },
+      {
+       "label": "Condo For Rent in Sukhumvit",
+       "to": "search.seo"
+      },
+      {
+       "label": "Condo For Rent in Chon Buri (Pattaya)",
+       "to": "search.seo"
+      }
+     ]
+    },
+    {
+     "label": "Thailand Popular Areas",
+     "kids": [
+      {
+       "label": "Properties For Sale in Thailand",
+       "to": "search.results"
+      },
+      {
+       "label": "Properties For Sale in Bangkok",
+       "to": "search.seo"
+      },
+      {
+       "label": "Properties For Sale in Sukhumvit",
+       "to": "search.seo"
+      },
+      {
+       "label": "Properties For Sale in Chon Buri (Pattaya)",
+       "to": "search.seo"
+      },
+      {
+       "label": "Properties For Sale in Phuket",
+       "to": "search.seo"
+      },
+      {
+       "label": "Properties For Sale in Hua Hin",
+       "to": "search.seo"
+      },
+      {
+       "label": "Properties For Sale in Chiang Mai",
+       "to": "search.seo"
+      },
+      {
+       "label": "Properties For Rent in Thailand",
+       "to": "search.results"
+      },
+      {
+       "label": "Properties For Rent in Bangkok",
+       "to": "search.seo"
+      },
+      {
+       "label": "Properties For Rent in Sukhumvit",
+       "to": "search.seo"
+      },
+      {
+       "label": "Properties For Rent in Chon Buri (Pattaya)",
+       "to": "search.seo"
+      },
+      {
+       "label": "Properties For Rent in Phuket",
+       "to": "search.seo"
+      },
+      {
+       "label": "Properties For Rent in Hua Hin",
+       "to": "search.seo"
+      },
+      {
+       "label": "Properties For Rent in Chiang Mai",
+       "to": "search.seo"
+      }
+     ]
+    },
+    {
+     "label": "Tools",
+     "kids": [
+      {
+       "label": "AgentNet Login",
+       "to": "agent.door"
+      },
+      {
+       "label": "Sell/Rent Your Properties",
+       "to": "sell.list"
+      },
+      {
+       "label": "RSS Feeds"
+      },
+      {
+       "label": "Sitemap",
+       "to": "shell.sitemap"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "bds-vn",
+   "medium": "web",
+   "title": "Desktop menu (17 Oct 2026)",
+   "status": "o",
+   "ev": [
+    "bds-mega-menu-vi",
+    "bds-home-web",
+    "bds-f2",
+    "bds-sitemap-page-web"
+   ],
+   "note": "Seven top-level items and two levels only (no third level, no multi-column markup). Tin tức, Wiki BĐS and Phân tích đánh giá leave the main domain for wiki.batdongsan.com.vn (Báo cáo thị trường for research.batdongsan.com.vn). The two mini-apartment labels carry a new tag. No sell item: Đăng tin is a header button. Glosses: Nhà đất bán Properties for sale, Nhà đất cho thuê for rent, Dự án Projects, Tin tức News, Danh bạ Directory.",
+   "items": [
+    {
+     "label": "Nhà đất bán",
+     "to": "search.results",
+     "kids": [
+      {
+       "label": "Bán căn hộ chung cư",
+       "to": "search.results"
+      },
+      {
+       "label": "Bán chung cư mini, căn hộ dịch vụ",
+       "to": "search.results"
+      },
+      {
+       "label": "Bán nhà riêng",
+       "to": "search.results"
+      },
+      {
+       "label": "Bán nhà biệt thự, liền kề",
+       "to": "search.results"
+      },
+      {
+       "label": "Bán nhà mặt phố",
+       "to": "search.results"
+      },
+      {
+       "label": "Bán shophouse, nhà phố thương mại",
+       "to": "search.results"
+      },
+      {
+       "label": "Bán đất nền dự án",
+       "to": "search.results"
+      },
+      {
+       "label": "Bán đất",
+       "to": "search.results"
+      },
+      {
+       "label": "Bán trang trại, khu nghỉ dưỡng",
+       "to": "search.results"
+      },
+      {
+       "label": "Bán condotel",
+       "to": "search.results"
+      },
+      {
+       "label": "Bán kho, nhà xưởng",
+       "to": "search.results"
+      },
+      {
+       "label": "Bán loại bất động sản khác",
+       "to": "search.results"
+      }
+     ]
+    },
+    {
+     "label": "Nhà đất cho thuê",
+     "to": "search.results",
+     "kids": [
+      {
+       "label": "Cho thuê căn hộ chung cư",
+       "to": "search.results"
+      },
+      {
+       "label": "Cho thuê chung cư mini, căn hộ dịch vụ",
+       "to": "search.results"
+      },
+      {
+       "label": "Cho thuê nhà riêng",
+       "to": "search.results"
+      },
+      {
+       "label": "Cho thuê nhà biệt thự, liền kề",
+       "to": "search.results"
+      },
+      {
+       "label": "Cho thuê nhà mặt phố",
+       "to": "search.results"
+      },
+      {
+       "label": "Cho thuê shophouse, nhà phố thương mại",
+       "to": "search.results"
+      },
+      {
+       "label": "Cho thuê nhà trọ, phòng trọ",
+       "to": "search.results"
+      },
+      {
+       "label": "Cho thuê văn phòng",
+       "to": "search.results"
+      },
+      {
+       "label": "Cho thuê, sang nhượng cửa hàng, ki ốt",
+       "to": "search.results"
+      },
+      {
+       "label": "Cho thuê kho, nhà xưởng, đất",
+       "to": "search.results"
+      },
+      {
+       "label": "Cho thuê loại bất động sản khác",
+       "to": "search.results"
+      }
+     ]
+    },
+    {
+     "label": "Dự án",
+     "to": "dir.project",
+     "kids": [
+      {
+       "label": "Căn hộ chung cư",
+       "to": "dir.project"
+      },
+      {
+       "label": "Cao ốc văn phòng",
+       "to": "dir.project"
+      },
+      {
+       "label": "Trung tâm thương mại",
+       "to": "dir.project"
+      },
+      {
+       "label": "Khu đô thị mới",
+       "to": "dir.project"
+      },
+      {
+       "label": "Khu phức hợp",
+       "to": "dir.project"
+      },
+      {
+       "label": "Nhà ở xã hội",
+       "to": "dir.project"
+      },
+      {
+       "label": "Khu nghỉ dưỡng, Sinh thái",
+       "to": "dir.project"
+      },
+      {
+       "label": "Khu công nghiệp",
+       "to": "dir.project"
+      },
+      {
+       "label": "Biệt thự, liền kề",
+       "to": "dir.project"
+      },
+      {
+       "label": "Shophouse",
+       "to": "dir.project"
+      },
+      {
+       "label": "Nhà mặt phố",
+       "to": "dir.project"
+      },
+      {
+       "label": "Dự án khác",
+       "to": "dir.project"
+      }
+     ]
+    },
+    {
+     "label": "Tin tức",
+     "to": "content.news"
+    },
+    {
+     "label": "Wiki BĐS",
+     "to": "content.guides",
+     "kids": [
+      {
+       "label": "Mua BĐS",
+       "to": "content.guides"
+      },
+      {
+       "label": "Bán BĐS",
+       "to": "content.guides"
+      },
+      {
+       "label": "Thuê BĐS",
+       "to": "content.guides"
+      },
+      {
+       "label": "Tài chính BĐS",
+       "to": "content.guides"
+      },
+      {
+       "label": "Quy hoạch - Pháp lý",
+       "to": "content.guides"
+      },
+      {
+       "label": "Nội - Ngoại thất",
+       "to": "content.guides"
+      },
+      {
+       "label": "Phong tục",
+       "to": "content.guides"
+      }
+     ]
+    },
+    {
+     "label": "Phân tích đánh giá",
+     "to": "content.analysis",
+     "kids": [
+      {
+       "label": "Biểu đồ giá",
+       "to": "tools.trends"
+      },
+      {
+       "label": "Video đánh giá",
+       "to": "content.analysis"
+      },
+      {
+       "label": "Báo cáo thị trường",
+       "to": "content.research"
+      },
+      {
+       "label": "Góc nhìn chuyên gia",
+       "to": "content.analysis"
+      },
+      {
+       "label": "Interkative Story",
+       "to": "content.interactive"
+      }
+     ]
+    },
+    {
+     "label": "Danh bạ",
+     "kids": [
+      {
+       "label": "Nhà môi giới",
+       "to": "agents.find"
+      },
+      {
+       "label": "Doanh nghiệp",
+       "to": "dir.enterprise"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "bds-vn",
+   "medium": "web",
+   "title": "Header actions (17 Oct 2026)",
+   "status": "o",
+   "ev": [
+    "bds-header-actions-web",
+    "bds-home-web",
+    "bds-post-listing-web"
+   ],
+   "note": "Right side of the header in DOM order: app popup, saved-listings heart, login and register, post button; the header sits in a push-menu container also used at narrow widths. Glosses: Tải ứng dụng Download the app, Tin đăng đã lưu Saved listings, Đăng nhập Log in, Đăng ký Sign up, Đăng tin Post a listing.",
+   "items": [
+    {
+     "label": "Tải ứng dụng",
+     "to": "shell.install"
+    },
+    {
+     "label": "Tin đăng đã lưu",
+     "to": "account.saved"
+    },
+    {
+     "label": "Đăng nhập",
+     "to": "account.login"
+    },
+    {
+     "label": "Đăng ký",
+     "to": "account.register"
+    },
+    {
+     "label": "Đăng tin",
+     "to": "agent.bds.post"
+    },
+    {
+     "label": "Batdongsan.com.vn",
+     "to": "home"
+    }
+   ]
+  },
+  {
+   "brand": "bds-vn",
+   "medium": "mweb",
+   "title": "Mobile bar and right push menu (HTML class names, 17 Oct 2026)",
+   "status": "r",
+   "ev": [
+    "bds-mweb-pushmenu",
+    "bds-home-web"
+   ],
+   "note": "No separate mobile HTML: the mobile bar (#naga) and the push menu (re__pushmenu) are in the same page; behaviour is inferred from class names, not a phone screenshot. The seven menu groups repeat the desktop menu with identical children (12, 11, 12, 0, 7, 5 and 2). Seller items show in a logged-out capture. Danh mục means Categories.",
+   "items": [
+    {
+     "label": "Danh mục",
+     "to": "shell.drawer"
+    },
+    {
+     "label": "Mở App",
+     "to": "shell.install"
+    },
+    {
+     "label": "Tin đăng đã lưu",
+     "to": "account.saved"
+    },
+    {
+     "label": "Chuyển sang đăng tin",
+     "to": "agent.bds.modeswitch"
+    },
+    {
+     "label": "Tổng quan",
+     "to": "agent.bds"
+    },
+    {
+     "label": "Quản lý tin đăng",
+     "to": "agent.listings"
+    },
+    {
+     "label": "Quản lý khách hàng",
+     "to": "agent.bds.customers"
+    },
+    {
+     "label": "Môi giới chuyên nghiệp",
+     "to": "agent.bds.broker"
+    },
+    {
+     "label": "Gói hội viên Tiết kiệm đến -39%",
+     "to": "agent.packages.tiers"
+    },
+    {
+     "label": "Nạp tiền",
+     "to": "agent.credits"
+    },
+    {
+     "label": "Cài đặt tài khoản",
+     "to": "account.profile"
+    },
+    {
+     "label": "Đổi mật khẩu",
+     "to": "account.profile"
+    },
+    {
+     "label": "Nhà đất bán",
+     "to": "search.results"
+    },
+    {
+     "label": "Nhà đất cho thuê",
+     "to": "search.results"
+    },
+    {
+     "label": "Dự án",
+     "to": "dir.project"
+    },
+    {
+     "label": "Tin tức",
+     "to": "content.news"
+    },
+    {
+     "label": "Wiki BĐS",
+     "to": "content.guides"
+    },
+    {
+     "label": "Phân tích đánh giá",
+     "to": "content.analysis"
+    },
+    {
+     "label": "Danh bạ",
+     "kids": [
+      {
+       "label": "Nhà môi giới",
+       "to": "agents.find"
+      },
+      {
+       "label": "Doanh nghiệp",
+       "to": "dir.enterprise"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "bds-vn",
+   "medium": "web",
+   "title": "Account menu and seller switch (hidden markup, logged-out capture)",
+   "status": "r",
+   "ev": [
+    "bds-account-menu-web",
+    "bds-f8",
+    "bds-home-web"
+   ],
+   "note": "Read from hidden dropdown markup (tracking ids click_*_cons_dropdown). Chuyển sang đăng tin (Switch to posting) moves a consumer into the seller area: one account with a mode switch, not two sites. Other glosses: Tổng quan Overview, Quản lý tin đăng Manage listings, Quản lý khách hàng Manage customers, Gói hội viên Membership packages, Nạp tiền Top up, Cài đặt tài khoản Account settings, Đổi mật khẩu Change password.",
+   "items": [
+    {
+     "label": "Chuyển sang đăng tin",
+     "to": "agent.bds.modeswitch"
+    },
+    {
+     "label": "Tổng quan",
+     "to": "agent.bds"
+    },
+    {
+     "label": "Quản lý tin đăng",
+     "to": "agent.listings"
+    },
+    {
+     "label": "Quản lý khách hàng",
+     "to": "agent.bds.customers"
+    },
+    {
+     "label": "Môi giới chuyên nghiệp",
+     "to": "agent.bds.broker"
+    },
+    {
+     "label": "Gói hội viên Tiết kiệm đến -39%",
+     "to": "agent.packages.tiers"
+    },
+    {
+     "label": "Nạp tiền",
+     "to": "agent.credits"
+    },
+    {
+     "label": "Cài đặt tài khoản",
+     "to": "account.profile"
+    },
+    {
+     "label": "Đổi mật khẩu",
+     "to": "account.profile"
+    }
+   ]
+  },
+  {
+   "brand": "bds-vn",
+   "medium": "web",
+   "title": "Footer (17 Oct 2026)",
+   "status": "o",
+   "ev": [
+    "bds-footer-web",
+    "bds-f13",
+    "bds-home-web"
+   ],
+   "note": "Company block, two link columns, six branch offices, a country list, legal lines and social icons; headings are upper case in the source. Help and legal links go to trogiup.batdongsan.com.vn; Về chúng tôi opens a YouTube playlist; Góp ý báo lỗi opens an Airtable form. The Zalo icon is the official-account link. Glosses: HƯỚNG DẪN Guides, QUY ĐỊNH Regulations, Chi nhánh Branches, QUỐC GIA & NGÔN NGỮ Country and language.",
+   "items": [
+    {
+     "label": "CÔNG TY CỔ PHẦN PROPERTYGURU VIỆT NAM",
+     "kids": [
+      {
+       "label": "Hotline",
+       "to": "trust.contact"
+      },
+      {
+       "label": "Hỗ trợ khách hàng",
+       "to": "trust.help"
+      },
+      {
+       "label": "Chăm sóc khách hàng",
+       "to": "trust.contact"
+      },
+      {
+       "label": "QR code",
+       "to": "shell.install"
+      }
+     ]
+    },
+    {
+     "label": "HƯỚNG DẪN",
+     "kids": [
+      {
+       "label": "Về chúng tôi"
+      },
+      {
+       "label": "Báo giá và hỗ trợ",
+       "to": "trust.help"
+      },
+      {
+       "label": "Câu hỏi thường gặp",
+       "to": "trust.help"
+      },
+      {
+       "label": "Góp ý báo lỗi",
+       "to": "trust.feedback"
+      },
+      {
+       "label": "Sitemap",
+       "to": "shell.sitemap"
+      }
+     ]
+    },
+    {
+     "label": "QUY ĐỊNH",
+     "to": "trust.legal",
+     "kids": [
+      {
+       "label": "Quy định đăng tin",
+       "to": "trust.legal"
+      },
+      {
+       "label": "Quy chế hoạt động",
+       "to": "trust.legal"
+      },
+      {
+       "label": "Điều khoản thỏa thuận",
+       "to": "trust.legal"
+      },
+      {
+       "label": "Chính sách bảo mật",
+       "to": "trust.legal"
+      },
+      {
+       "label": "Giải quyết khiếu nại",
+       "to": "trust.legal"
+      }
+     ]
+    },
+    {
+     "label": "Chi nhánh",
+     "to": "trust.contact",
+     "kids": [
+      {
+       "label": "Chi nhánh TP. Hồ Chí Minh"
+      },
+      {
+       "label": "Chi nhánh Đà Nẵng"
+      },
+      {
+       "label": "Chi nhánh Hải Phòng"
+      },
+      {
+       "label": "Chi nhánh Nha Trang"
+      },
+      {
+       "label": "Chi nhánh Vũng Tàu"
+      },
+      {
+       "label": "Chi nhánh Bình Dương"
+      },
+      {
+       "label": "Xem chi nhánh của Batdongsan.com.vn"
+      }
+     ]
+    },
+    {
+     "label": "QUỐC GIA & NGÔN NGỮ",
+     "to": "shell.country",
+     "kids": [
+      {
+       "label": "Singapore"
+      },
+      {
+       "label": "Malaysia"
+      },
+      {
+       "label": "Thailand"
+      }
+     ]
+    },
+    {
+     "label": "Copyright © 2007 - 2026 Batdongsan.com.vn"
+    },
+    {
+     "label": "Social icons",
+     "kids": [
+      {
+       "label": "Facebook"
+      },
+      {
+       "label": "YouTube"
+      },
+      {
+       "label": "Zalo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "bds-vn",
+   "medium": "web",
+   "title": "Home search card (17 Oct 2026)",
+   "status": "o",
+   "ev": [
+    "bds-home-search-card",
+    "bds-search-web",
+    "bds-f9"
+   ],
+   "note": "Form #boxSearchForm. Hidden fields (ProductType 38, 49 and 351, CategoryIdsAsString, PriceAsString, AreaAsString, VerificationsAsString, AgentVerificationsAsString, IsDisplayNewAddress, CityCode and others) carry the full filter vocabulary. Glosses: Mua bán Buy and sell, Cho thuê For rent, Dự án Projects, Trên toàn quốc Nationwide, Tìm kiếm Search, sau sáp nhập after the merger.",
+   "items": [
+    {
+     "label": "Mua bán",
+     "to": "home.search"
+    },
+    {
+     "label": "Cho thuê",
+     "to": "home.search"
+    },
+    {
+     "label": "Dự án",
+     "to": "home.search"
+    },
+    {
+     "label": "VD: Bán nhà Bình Thạnh dưới 5 tỷ",
+     "to": "home.search"
+    },
+    {
+     "label": "Trên toàn quốc",
+     "to": "search.pickers"
+    },
+    {
+     "label": "Tìm kiếm",
+     "to": "search.results"
+    },
+    {
+     "label": "Tìm theo địa chỉ mới sau sáp nhập",
+     "to": "search.newaddress"
+    },
+    {
+     "label": "Nhập từ khóa bạn muốn tìm. Ví dụ:",
+     "to": "search.dropdown"
+    },
+    {
+     "label": "Tiếp tục tìm kiếm",
+     "to": "search.dropdown"
+    }
+   ]
+  },
+  {
+   "brand": "bds-vn",
+   "medium": "web",
+   "title": "Results toolbar and filter modal (14 and 22 Oct 2026)",
+   "status": "o",
+   "ev": [
+    "bds-srp-filter-bar",
+    "bds-srp-sale",
+    "bds-srp-sale-web",
+    "bds-srp-rent-web"
+   ],
+   "note": "Toolbar read from /nha-dat-ban and /nha-dat-cho-thue. The modal Bộ lọc has tabs Tìm mua and Tìm thuê; option lists differ between sale and rent. Its 21 groups come from the page type. Glosses: Lọc Filter, Xem bản đồ View map, Tin xác thực Verified listings, Môi giới chuyên nghiệp Professional broker, Nhận email tin mới Get new-listing emails.",
+   "items": [
+    {
+     "label": "VD: Bán nhà Bình Thạnh dưới 5 tỷ",
+     "to": "home.search"
+    },
+    {
+     "label": "Tìm kiếm",
+     "to": "search.results"
+    },
+    {
+     "label": "Chọn quận huyện, phường xã, đường phố, dự án",
+     "to": "search.pickers"
+    },
+    {
+     "label": "Xem bản đồ",
+     "to": "search.results.view"
+    },
+    {
+     "label": "Lọc 0",
+     "to": "search.results.filters",
+     "kids": [
+      {
+       "label": "Loại bất động sản"
+      },
+      {
+       "label": "Khu vực & Dự án",
+       "to": "search.pickers"
+      },
+      {
+       "label": "Khoảng giá"
+      },
+      {
+       "label": "Diện tích"
+      },
+      {
+       "label": "Uy tín & Chất lượng",
+       "to": "search.verified"
+      },
+      {
+       "label": "Số phòng ngủ"
+      },
+      {
+       "label": "Số phòng tắm, vệ sinh"
+      },
+      {
+       "label": "Hướng nhà"
+      },
+      {
+       "label": "Hướng ban công"
+      },
+      {
+       "label": "Pháp lý"
+      },
+      {
+       "label": "Nội thất"
+      },
+      {
+       "label": "Tin có ảnh/video"
+      },
+      {
+       "label": "Số tầng"
+      },
+      {
+       "label": "Đường vào"
+      },
+      {
+       "label": "Mặt tiền"
+      },
+      {
+       "label": "Mức giá điện"
+      },
+      {
+       "label": "Thời gian dự kiến vào ở"
+      },
+      {
+       "label": "Mức giá nước"
+      },
+      {
+       "label": "Mức giá internet"
+      },
+      {
+       "label": "Tiện ích"
+      },
+      {
+       "label": "Trạng thái"
+      }
+     ]
+    },
+    {
+     "label": "Tin xác thực",
+     "to": "search.verified"
+    },
+    {
+     "label": "Loại nhà đất",
+     "to": "search.results.pills"
+    },
+    {
+     "label": "Khoảng giá",
+     "to": "search.results.pills"
+    },
+    {
+     "label": "Diện tích",
+     "to": "search.results.pills"
+    },
+    {
+     "label": "Môi giới chuyên nghiệp",
+     "to": "agents.verify"
+    },
+    {
+     "label": "Nhận email tin mới",
+     "to": "search.results.save"
+    }
+   ]
+  },
+  {
+   "brand": "bds-vn",
+   "medium": "web",
+   "title": "Breadcrumbs (14 Oct 2026)",
+   "status": "o",
+   "ev": [
+    "bds-breadcrumbs",
+    "bds-srp-sale-web",
+    "bds-projects-web"
+   ],
+   "note": "Two patterns seen: results page Bán / Tất cả BĐS trên toàn quốc (title Nhà đất bán tại Việt Nam) and project directory Dự án / Dự án BĐS Toàn Quốc (title Dự án bất động sản Toàn Quốc). Bán means Sale.",
+   "items": [
+    {
+     "label": "Bán",
+     "to": "search.results",
+     "kids": [
+      {
+       "label": "Tất cả BĐS trên toàn quốc",
+       "to": "search.results"
+      }
+     ]
+    },
+    {
+     "label": "Dự án",
+     "to": "dir.project",
+     "kids": [
+      {
+       "label": "Dự án BĐS Toàn Quốc",
+       "to": "dir.project"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "bds-vn",
+   "medium": "web",
+   "title": "Sitemap URL families (26 Aug 2026, sitemap.xml 1 May 2026)",
+   "status": "o",
+   "ev": [
+    "bds-sitemap-families",
+    "bds-sitemap-page-web",
+    "bds-sitemap-xml",
+    "bds-robots-web"
+   ],
+   "note": "Families from the human sitemap, sitemap.xml and robots.txt (allows everything except /microservice-architecture-router/ and a UserHandler path). Conflict: the sitemap says Video đánh giá thị trường and Interaktive Story where the header says Video đánh giá and Interkative Story. Hỗ trợ tiện ích means Utilities support.",
+   "items": [
+    {
+     "label": "Nhà đất bán",
+     "to": "search.results"
+    },
+    {
+     "label": "Nhà đất cho thuê",
+     "to": "search.results"
+    },
+    {
+     "label": "Dự án",
+     "to": "dir.project"
+    },
+    {
+     "label": "Môi giới nhà đất bán",
+     "to": "agents.find"
+    },
+    {
+     "label": "Doanh nghiệp",
+     "to": "dir.enterprise"
+    },
+    {
+     "label": "Tin tức",
+     "to": "content.news"
+    },
+    {
+     "label": "Wiki BĐS",
+     "to": "content.guides"
+    },
+    {
+     "label": "Phân tích đánh giá",
+     "to": "content.analysis",
+     "kids": [
+      {
+       "label": "Biểu đồ giá",
+       "to": "tools.trends"
+      },
+      {
+       "label": "Video đánh giá thị trường",
+       "to": "content.analysis"
+      },
+      {
+       "label": "Báo cáo thị trường",
+       "to": "content.research"
+      },
+      {
+       "label": "Góc nhìn chuyên gia",
+       "to": "content.analysis"
+      },
+      {
+       "label": "Interaktive Story",
+       "to": "content.interactive"
+      }
+     ]
+    },
+    {
+     "label": "Hỗ trợ tiện ích",
+     "to": "tools.utilities",
+     "kids": [
+      {
+       "label": "Xem hướng nhà",
+       "to": "tools.fengshui"
+      },
+      {
+       "label": "Xem tuổi xây nhà",
+       "to": "tools.fengshui"
+      },
+      {
+       "label": "Phong thủy văn phòng",
+       "to": "tools.fengshui"
+      },
+      {
+       "label": "Chọn màu sơn",
+       "to": "tools.fengshui"
+      },
+      {
+       "label": "Dự toán chi tiết",
+       "to": "tools.buildcost"
+      },
+      {
+       "label": "Khái toán sơ lược",
+       "to": "tools.buildcost"
+      },
+      {
+       "label": "Dự trù vật tư",
+       "to": "tools.buildcost"
+      },
+      {
+       "label": "Tính lãi suất",
+       "to": "tools.mortgage"
+      }
+     ]
+    },
+    {
+     "label": "Đăng tin Bán/Cho thuê",
+     "to": "agent.bds.post"
+    },
+    {
+     "label": "Đăng ký",
+     "to": "account.register"
+    },
+    {
+     "label": "Đăng nhập",
+     "to": "account.login"
+    },
+    {
+     "label": "Liên hệ",
+     "to": "trust.contact"
+    },
+    {
+     "label": "Sitemap",
+     "to": "shell.sitemap"
+    }
+   ]
+  },
+  {
+   "brand": "bds-vn",
+   "medium": "web",
+   "title": "Help centre home tiles (trogiup.batdongsan.com.vn, 22 Sep 2026)",
+   "status": "o",
+   "ev": [
+    "bds-help-centre-tiles",
+    "bds-help-home",
+    "bds-help-centre"
+   ],
+   "note": "Search Mời bạn nhập câu hỏi hoặc từ khóa (CTRL + K), six tiles and an FAQ list, then Liên hệ and social links; heading Xin chào! Batdongsan.com.vn có thể giúp gì cho bạn? Most tiles address posting, payment and accounts. Tile glosses: Products and services, Payment and top-up, Posting guides and rules, User accounts, Promotions, Rules and policies, FAQ.",
+   "items": [
+    {
+     "label": "Sản phẩm dịch vụ",
+     "to": "trust.help"
+    },
+    {
+     "label": "Thanh toán - Nạp tiền",
+     "to": "trust.help"
+    },
+    {
+     "label": "Hướng dẫn và quy định đăng tin",
+     "to": "trust.help"
+    },
+    {
+     "label": "Tài khoản người dùng",
+     "to": "trust.help"
+    },
+    {
+     "label": "Chương trình khuyến mãi",
+     "to": "trust.help"
+    },
+    {
+     "label": "Quy định & Chính sách",
+     "to": "trust.legal"
+    },
+    {
+     "label": "Câu hỏi thường gặp",
+     "to": "trust.help",
+     "kids": [
+      {
+       "label": "Sản phẩm dịch vụ của Batdongsan.com.vn?"
+      },
+      {
+       "label": "Các phương thức nạp tiền và thời hạn sử dụng tiền?"
+      },
+      {
+       "label": "Các thắc mắc liên quan đến tài khoản người dùng"
+      },
+      {
+       "label": "Cách xử lý các lỗi hay gặp khi sử dụng batdongsan.com.vn"
+      },
+      {
+       "label": "Dành cho người tìm kiếm bất động sản"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "bds-vn",
+   "medium": "web",
+   "title": "Login and register (help text, 15 Mar 2026)",
+   "status": "r",
+   "ev": [
+    "bds-login-register-web",
+    "bds-help-register",
+    "bds-seller-shell-web"
+   ],
+   "note": "From the help centre: Đăng ký starts with a phone number, an OTP by Zalo (or SMS) from the OA batdongsan.com.vn, then a password (6+ characters, one capital, one digit); login uses the main phone number or the email. The login page is a JavaScript shell, so any social sign-in was not seen. One account per email and per phone number.",
+   "items": [
+    {
+     "label": "Đăng ký",
+     "to": "account.register"
+    },
+    {
+     "label": "Zalo",
+     "to": "contact.otp"
+    },
+    {
+     "label": "Đăng nhập",
+     "to": "account.login"
+    },
+    {
+     "label": "Thay đổi thông tin cá nhân",
+     "to": "account.profile"
+    }
+   ]
+  },
+  {
+   "brand": "bds-vn",
+   "medium": "app",
+   "title": "Consumer app (iOS and Android): no navigation chrome seen in store frames",
+   "status": "u",
+   "ev": [
+    "bds-app-store-screens",
+    "bds-f7",
+    "bds-ios-frames",
+    "bds-android-frames",
+    "bds-ios-itunes"
+   ],
+   "note": "Five phone frames (iPad repeats them; Android repeats them again), all Vietnamese with sample data. None shows a tab bar, drawer or home screen, so the app's navigation is NOT evidenced; the items are screens in marketing frames. Store text names Tìm kiếm, Bộ lọc, Lịch sử giá, Tin đăng xác thực, Môi giới chuyên nghiệp, Lưu tin yêu thích.",
+   "items": [
+    {
+     "label": "Ứng dụng số 1 Mua bán & cho thuê bất động sản"
+    },
+    {
+     "label": "Dễ dàng tìm bất động sản ưng ý",
+     "to": "listing.detail"
+    },
+    {
+     "label": "Dễ dàng nắm bắt giá nhà đất chuẩn",
+     "to": "listing.history"
+    },
+    {
+     "label": "Dễ dàng bán và cho thuê bất động sản",
+     "to": "sell"
+    },
+    {
+     "label": "Đăng tin cực dễ với AI",
+     "to": "sell.ai"
+    }
+   ]
+  }
+ ]
+}

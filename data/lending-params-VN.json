@@ -1,0 +1,806 @@
+{
+  "country": "VN",
+  "asOf": "2026-11",
+  "currency": "VND",
+  "currencySymbol": "₫",
+  "headline": "Vietnamese law sets no loan-to-value or debt-service cap for home loans: each bank applies its own credit policy (typically 70-80% of the property value and about 40% of income going to debt payments), while the State Bank steers total lending through annual credit-growth quotas. Home loans are fixed for about 12-24 months and then float on a bank base rate plus a margin; in August-October 2026 promotional rates were about 9-13%, against 5.4-6.5% for social-housing buyers.",
+  "localTerms": {
+    "home loan": "vay mua nhà",
+    "mortgage (security over the property)": "thế chấp",
+    "property certificate (red or pink book)": "Giấy chứng nhận (sổ đỏ, sổ hồng)",
+    "base rate": "lãi suất cơ sở",
+    "floating rate": "lãi suất thả nổi (in the SBV circular: lãi suất cho vay điều chỉnh)",
+    "promotional fixed rate": "lãi suất ưu đãi cố định",
+    "principal grace period": "ân hạn nợ gốc",
+    "prepayment fee": "phí trả nợ trước hạn",
+    "registration fee": "lệ phí trước bạ",
+    "personal income tax": "thuế thu nhập cá nhân",
+    "social housing": "nhà ở xã hội",
+    "deposit": "đặt cọc",
+    "notarisation": "công chứng",
+    "credit bureau": "Trung tâm Thông tin tín dụng Quốc gia Việt Nam (CIC)"
+  },
+  "repayment": {
+    "defaultMethod": "equal-principal",
+    "methodsOffered": ["equal-principal", "annuity", "interest-only"],
+    "interestCalc": "Interest accrues on the actual outstanding principal for the days it is outstanding and is normally collected monthly. If a lender quotes the rate another way, the loan agreement must also state it per year on a 365-day basis (Circular 39/2016/TT-NHNN Art. 13(3)). During a principal grace period (ân hạn nợ gốc, up to 60-120 months at some lenders) only interest is paid.",
+    "dayCount": "actual/365",
+    "paymentFrequency": "monthly",
+    "note": "Principal and interest may be paid in separate periods or together (Circular 39 Art. 18). Equal principal (gốc đều, interest on the declining balance) gives a high first payment that falls every month; annuity (niên kim) gives a level payment. Both are standard; which one is the default varies by lender, so a calculator should show both. Overdue principal bears up to 150% of the in-term rate and late interest is capped at 10% a year on the unpaid interest (Circular 39 Art. 13(4)); from 15 Aug 2026 a lender collects overdue principal before interest (Circular 29/2026/TT-NHNN Art. 4)."
+  },
+  "affordability": {
+    "incomeDefinition": "No statutory definition. Lenders recognise 'stable income' evidenced by payslips and bank statements (salary), business-household or company income, or rental income with a lease. Banks check the applicant's credit history through the Credit Information Centre (CIC). The law only requires a lender to be satisfied that the borrower has the financial capacity to repay (Law on Credit Institutions Art. 102(1); Circular 39/2016 Art. 7(4)). Haircuts on bonus, commission, rental or informal income are lender-specific and were not found in public sources.",
+    "rules": [
+      {
+        "id": "dti-bank-practice",
+        "name": "Debt-to-income limit (bank practice)",
+        "plain": "A bank checks that all monthly debt payments, including the new loan, stay within a share of the income it recognises; no national cap exists in law.",
+        "basis": "bank-practice",
+        "includesOtherDebts": true,
+        "limit": 0.4,
+        "stressRate": null,
+        "typicalStressRate": null,
+        "numerator": "all monthly loan, card and other debt payments including the new loan (principal and interest)",
+        "denominator": "recognised monthly income (salary on payslips and bank statements plus other documented income)",
+        "appliesWhen": { "propertyTypes": ["any"], "residency": ["any"], "lenderTypes": ["bank", "state-bank", "developer-financing"] },
+        "incomeRecognition": { "fixed": 1.0, "variable": null, "rental": null, "note": "Salary paid through a bank account is normally counted in full. Treatment of bonuses, commission, rental and informal cash income is set by each lender and was not found in public sources; calculators should ask for documented income only." },
+        "debtsCounted": ["the new loan", "existing loans and cards visible in the CIC credit report", "other housing loans"],
+        "source": { "title": "Điều kiện, thủ tục vay ngân hàng mua nhà từ A đến Z năm 2026 (borrower guide)", "publisher": "VPBank", "url": "https://www.vpbank.com.vn/bi-kip-va-chia-se/retail-story-and-tips/loans-category/kinh-nghiem-vay-ngan-hang-mua-nha", "date": "2025-08-19" },
+        "note": "40% is the figure in the conditions section of VPBank's published guide; the same guide's tips section (4.4) says total monthly debt payments should stay within 50% of income, so the page is not consistent with itself and the default is a cautious choice that the user can override. Other lenders use their own ratios. The same guide asks for stable income of at least VND 15-20 million a month in cities (VND 10-15 million in rural areas), no bad debt in the last 12 months and collateral worth at least 120% of the loan. It does not say whether the ratio is tested at the promotional rate or at a higher floating rate, so a calculator should also show the payment at a higher post-promotion rate. The State Bank's capital rules (Circular 41/2016/TT-NHNN as amended by Circular 22/2023/TT-NHNN, from 1 Jul 2024) give a completed-home mortgage a lower bank-capital risk weight when the borrower's debt-service ratio (DSC) is 35% or less, and the weights step up as loan-to-value passes 40%, 60%, 80%, 90% and 100%; that is a plausible origin of the 35-40% practice (Inference, read from a secondary summary). The rule is limited to commercial lenders (bank, state-bank, developer-financing); loans from the Vietnam Bank for Social Policies are assessed on repayment capacity and no published ratio was found, so none is applied to them."
+      }
+    ]
+  },
+  "ltv": {
+    "basis": "lower of price and valuation",
+    "tiers": [
+      {
+        "id": "vbsp-social-housing",
+        "label": "Social housing bought with a Vietnam Bank for Social Policies (VBSP) loan",
+        "basis": "government-scheme",
+        "appliesWhen": { "propertyTypes": ["public"], "lenderTypes": ["housing-finance"] },
+        "maxLtv": 0.8,
+        "minCash": 0.2,
+        "conditions": "Up to 80% of the purchase or lease-purchase contract value; for building or renovating a home, up to 70% of the estimate and not more than VND 1 billion. The borrower must meet the social-housing tests (income cap, housing condition), have a sale or lease-purchase contract with the developer, and secure the loan on the asset formed from it (Decree 100/2024/ND-CP Art. 48 as amended by Decree 261/2025/ND-CP).",
+        "source": { "title": "Vay mua nhà ở xã hội năm 2026: thời hạn vay tối đa 25 năm và những điều kiện 'vàng'", "publisher": "hethongphapluat.com (quoting Decree 100/2024 Art. 48 as amended by Decree 261/2025)", "url": "https://hethongphapluat.com/phap-luat/huong-dan-chinh-sach-phap-luat/vay-mua-nha-o-xa-hoi-nam-2026-thoi-han-vay-toi-da-25-nam-va-nhung-dieu-kien-vang-de-hien-thuc-hoa-giac-mo-cu.html", "date": "2026-03-31" },
+        "note": "Commercial banks in the VND 153,000 billion social-housing programme set their own loan-to-value limit; it was not found in the sources read. Use this tier for the VBSP route only: it is tied to lenderTypes 'housing-finance', the type given to the VBSP product, so a social-housing loan from a commercial bank falls through to the typical bank tier. 'public' is used for social housing; the income and housing tests cannot be expressed as selectors (see calculatorNotes and eligibility)."
+      },
+      {
+        "id": "offplan-developer-linked",
+        "label": "Off-plan home with a developer-linked bank package",
+        "basis": "bank-practice",
+        "appliesWhen": { "propertyTypes": ["private", "offplan"], "lenderTypes": ["developer-financing"] },
+        "maxLtv": 0.8,
+        "minCash": 0.2,
+        "reducedLtv": { "value": 0.7, "when": "Some packages stop at 70% of the apartment value (for example with 36 months of principal grace)." },
+        "conditions": "Packages seen in September 2026 lend 70-80% of the contract value with principal grace of 24-60 months and, in some, 24 months of interest paid by the developer. Disbursement follows the payment schedule, which the Law on Real Estate Business caps: first payment 30% including deposit, 70% before handover (50% if the seller is foreign-invested), 95% before the certificate is issued (Art. 25).",
+        "source": { "title": "Nhiều dự án chung cư tại TPHCM tung gói mua nhà 0 đồng: cẩn trọng áp lực trả nợ sau ưu đãi", "publisher": "Báo Nghệ An (reprint, quoting DKRA Group)", "url": "https://baonghean.vn/nhieu-du-an-chung-cu-tai-tphcm-tung-goi-mua-nha-0-dong-can-trong-ap-luc-tra-no-sau-uu-dai-10352074.html", "date": "2026-09-24" },
+        "note": "Illustrative packages in Ho Chi Minh City only. DKRA advises borrowers to keep leverage below 60% even when lenders approve 70-80%."
+      },
+      {
+        "id": "typical-bank-loan",
+        "label": "Typical bank mortgage (owner-occupied or investment)",
+        "basis": "bank-practice",
+        "appliesWhen": {},
+        "maxLtv": 0.8,
+        "minCash": 0.2,
+        "reducedLtv": { "value": 0.7, "when": "Lower end of the 70-80% band that lenders commonly approve; applied at the lender's discretion for weaker files, investment purchases or less liquid collateral." },
+        "conditions": "The law sets no loan-to-value limit. Techcombank's page shows up to 80% of the collateral value (75% for its asset-accumulation product); VPBank's guide asks for collateral worth at least 120% of the loan, which is about 83%. Vietcombank's 'Nhà Mới An Cư' programme advertises up to 100% of the home value for certificated homes in selected projects, for contracts signed from 14 Oct 2026 until 31 Mar 2027 or until VND 20,000 billion is used; treat that as a promotion, not a rule.",
+        "source": { "title": "Vay mua nhà ở đã có Giấy chứng nhận (product page)", "publisher": "Techcombank", "url": "https://techcombank.com/khach-hang-ca-nhan/vay/vay-mua-nha/vay-mua-nha-o", "date": "2026-05-06" },
+        "note": "Banks lend a percentage of the lower of the contract price and their own valuation (VietinBank's page, as reported by an aggregator, says 'capital need or collateral value'). Foreign borrowers: see foreignBorrowers."
+      }
+    ]
+  },
+  "tenure": {
+    "rules": [
+      {
+        "id": "vbsp-social-housing",
+        "label": "Social-housing loan from VBSP",
+        "basis": "government-scheme",
+        "appliesWhen": { "propertyTypes": ["public"], "lenderTypes": ["housing-finance"] },
+        "maxYears": 25,
+        "maxYearsStretch": null,
+        "maxAgeAtMaturity": null,
+        "minAge": 18,
+        "source": { "title": "Vay mua nhà ở xã hội năm 2026: thời hạn vay tối đa 25 năm và những điều kiện 'vàng'", "publisher": "hethongphapluat.com (quoting Decree 100/2024 Art. 48(5))", "url": "https://hethongphapluat.com/phap-luat/huong-dan-chinh-sach-phap-luat/vay-mua-nha-o-xa-hoi-nam-2026-thoi-han-vay-toi-da-25-nam-va-nhung-dieu-kien-vang-de-hien-thuc-hoa-giac-mo-cu.html", "date": "2026-03-31" },
+        "note": "Up to 25 years from the first disbursement. Tied to lenderTypes 'housing-finance', the type given to the VBSP product; social-housing loans from commercial banks use the commercial-bank rule below because their own term was not found."
+      },
+      {
+        "id": "bank-home-loan",
+        "label": "Commercial bank home loan",
+        "basis": "bank-practice",
+        "appliesWhen": {},
+        "maxYears": 30,
+        "maxYearsStretch": 35,
+        "stretchCondition": "Vietcombank's 'Nhà Mới An Cư' allows up to 35 years; Techcombank advertises up to 45 years for customers aged 30 or under (page of 6 May 2026); VietinBank's page, as reported by an aggregator, allows up to 35 years.",
+        "maxAgeAtMaturity": 65,
+        "minAge": 18,
+        "source": { "title": "BIDV triển khai gói vay ưu đãi 'Ngôi nhà đầu tiên' (term up to 30 years)", "publisher": "BIDV", "url": "https://bidvinfo.com.vn/bidv-trien-khai-goi-vay-uu-dai-ngoi-nha-dau-tien-tiep-suc-nhu-cau-an-cu-dich-thuc-10020497.html", "date": "2026-08-27" },
+        "note": "Law: a borrower must be 18 or older with full civil capacity (or 15-17 with capacity not restricted), Circular 39/2016 Art. 7(1); the SBV classes loans of more than 5 years as long-term (Art. 10). Age limits are lender practice: VPBank's guide says 65 at settlement; Techcombank's page says 18 to 70 at the time of the loan. Some programmes require a minimum loan period to keep the promotional rate (BIDV: 36 months for the 12-month option, 60 months for the others)."
+      }
+    ]
+  },
+  "rates": {
+    "benchmarks": [
+      {
+        "id": "sbv-refinancing",
+        "name": "SBV refinancing rate",
+        "plain": "The rate at which the State Bank lends to banks against collateral. It signals policy but home loans are not priced off it. Cut to 4.5% by Decision 1123/QĐ-NHNN of 16 June 2023; the SBV said on 7 October 2026 it had kept its policy rates unchanged.",
+        "latest": 4.5,
+        "unit": "% p.a.",
+        "asOf": "2026-10",
+        "source": { "title": "Ngân hàng Nhà nước tiếp tục điều chỉnh lãi suất điều hành", "publisher": "Government Portal of Vietnam (Báo Chính phủ)", "url": "https://baochinhphu.vn/ngan-hang-nha-nuoc-tiep-tuc-dieu-chinh-lai-suat-dieu-hanh-102230616132756661.htm", "date": "2023-06-16" }
+      },
+      {
+        "id": "sbv-rediscount",
+        "name": "SBV rediscount rate",
+        "plain": "The rate for the State Bank's discounting of valuable papers for banks, set in the same decision as the refinancing rate.",
+        "latest": 3.0,
+        "unit": "% p.a.",
+        "asOf": "2026-10",
+        "source": { "title": "Ngân hàng Nhà nước tiếp tục điều chỉnh lãi suất điều hành", "publisher": "Government Portal of Vietnam (Báo Chính phủ)", "url": "https://baochinhphu.vn/ngan-hang-nha-nuoc-tiep-tuc-dieu-chinh-lai-suat-dieu-hanh-102230616132756661.htm", "date": "2023-06-16" }
+      },
+      {
+        "id": "sbv-overnight",
+        "name": "SBV overnight lending rate in electronic interbank payments",
+        "plain": "The ceiling rate for overnight lending by the State Bank to banks that are short of funds in payment clearing.",
+        "latest": 5.0,
+        "unit": "% p.a.",
+        "asOf": "2026-10",
+        "source": { "title": "Ngân hàng Nhà nước tiếp tục điều chỉnh lãi suất điều hành", "publisher": "Government Portal of Vietnam (Báo Chính phủ)", "url": "https://baochinhphu.vn/ngan-hang-nha-nuoc-tiep-tuc-dieu-chinh-lai-suat-dieu-hanh-102230616132756661.htm", "date": "2023-06-16" }
+      },
+      {
+        "id": "avg-new-deposit",
+        "name": "Average rate on new deposits (all banks)",
+        "plain": "The average interest banks paid on newly taken deposits on 20 September 2026, as reported by the State Bank. Deposit costs drive base rates and therefore floating mortgage rates. The State Bank ordered banks on 18 and 21 October 2026 to cut deposit rates, so the current average is lower; a new average was not found.",
+        "latest": 6.38,
+        "unit": "% p.a.",
+        "asOf": "2026-09",
+        "source": { "title": "Ngân hàng Nhà nước họp báo về kết quả điều hành chính sách tiền tệ và hoạt động ngân hàng 9 tháng", "publisher": "Vietnam Government news (div.gov.vn), reporting the SBV press conference of 7 Oct 2026", "url": "https://www.div.gov.vn/ngan-hang-nha-nuoc-hop-bao-ve-ket-qua-dieu-hanh-chinh-sach-tien-te-va-hoat-dong-ngan-hang-9-thang-thuc-day-ngan-hang-so-bao-dam-quyen-loi-hop-phap-cua-nguoi-gui-tien", "date": "2026-10-07" }
+      },
+      {
+        "id": "big4-deposit-12m",
+        "name": "Big-4 state banks' listed 12-month online deposit rate",
+        "plain": "Agribank, BIDV, Vietcombank and VietinBank all listed 6.8% a year for 12-month online deposits on 4 October 2026 (a CafeF survey of listed online rates). BIDV still listed 6.8% online for 12-13 months on 20 November 2026; the other three banks' November online rates were not checked. Counter rates are lower and fell after the State Bank's order of 18 October (see big4-counter-12m). Used here as a public reference when a lender does not publish its own base rate.",
+        "latest": 6.8,
+        "unit": "% p.a.",
+        "asOf": "2026-10",
+        "source": { "title": "Lãi suất ngân hàng 4/10 tại Agribank, Vietcombank, BIDV, VietinBank, VPBank, MB, Techcombank, Sacombank, HDBank", "publisher": "CafeF", "url": "https://cafef.vn/lai-suat-ngan-hang-4-10-tai-agribank-vietcombank-bidv-vietinbank-vpbank-mb-techcombank-sacombank-hdbank-188261004140827663.chn", "date": "2026-10-04" }
+      },
+      {
+        "id": "big4-counter-12m",
+        "name": "Big-4 state banks' listed 12-month counter deposit rate",
+        "plain": "Vietcombank, VietinBank, Agribank and BIDV all listed 5.4% a year for 12-month deposits taken at the counter on 20 November 2026. Vietcombank and VietinBank cut it from 5.9% on 20 October 2026 after the State Bank's order of 18 October to cut listed deposit rates by at least 0.5 point. It is a different channel from the online rate above, so the two are not comparable. No product uses it; it is shown for context.",
+        "latest": 5.4,
+        "unit": "% p.a.",
+        "asOf": "2026-11",
+        "source": { "title": "Hệ thống ngân hàng tiếp tục giảm lãi suất huy động, tạo dư địa giảm lãi vay", "publisher": "Thị trường Tài chính Tiền tệ", "url": "https://thitruongtaichinhtiente.vn/he-thong-ngan-hang-tiep-tuc-giam-lai-suat-huy-dong-tao-du-dia-giam-lai-vay-87194.html", "date": "2026-11-20" }
+      },
+      {
+        "id": "vcb-base-rate",
+        "name": "Vietcombank base rate for medium and long-term VND loans (lãi suất cơ sở)",
+        "plain": "Vietcombank's published base rate. A floating loan pays this base rate plus a margin written in the contract. Effective 23 March 2026; a later notice was not found.",
+        "latest": 6.5,
+        "unit": "% p.a.",
+        "asOf": "2026-03",
+        "source": { "title": "Vietcombank thông báo lãi suất cơ sở cho vay trung dài hạn VND (hiệu lực từ ngày 23/03/2026)", "publisher": "Vietcombank", "url": "https://www.vietcombank.com.vn/vi-VN/Trang-thong-tin-dien-tu/Articles/2026/03/23/20260323_ALM_Thong-bao-LSTC-lan-2", "date": "2026-03-23" }
+      },
+      {
+        "id": "agribank-ml-floor",
+        "name": "Agribank minimum ordinary medium and long-term lending rate",
+        "plain": "The lowest rate Agribank listed for ordinary medium and long-term loans in its September 2026 disclosure (all purposes, not only home loans).",
+        "latest": 7.8,
+        "unit": "% p.a.",
+        "asOf": "2026-09",
+        "source": { "title": "Lãi suất cho vay bình quân và chênh lệch lãi suất bình quân tháng 9/2026", "publisher": "Agribank", "url": "https://www.agribank.com.vn/vn/lai-suat-cho-vay-agribank/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziff1NPQ1NTAwD3A2MXAzMfD18jEwdzQ383Qz1w8EKjAxdTTxMgg0C_H1NnAwCzSzcDEJcfYzcTQz0o4jRb4ADOBKpH4-CKPzGh-tHgZXg8wEhMwpyQ0MjDDIdAf4Md4I!/", "date": "2026-09" }
+      },
+      {
+        "id": "agribank-avg-lending",
+        "name": "Agribank average lending rate",
+        "plain": "Agribank's average lending rate across all loans in September 2026, published with its average cost of capital (7.43%) and a spread of 0.99 points.",
+        "latest": 8.42,
+        "unit": "% p.a.",
+        "asOf": "2026-09",
+        "source": { "title": "Lãi suất cho vay bình quân và chênh lệch lãi suất bình quân tháng 9/2026", "publisher": "Agribank", "url": "https://www.agribank.com.vn/vn/lai-suat-cho-vay-agribank/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziff1NPQ1NTAwD3A2MXAzMfD18jEwdzQ383Qz1w8EKjAxdTTxMgg0C_H1NnAwCzSzcDEJcfYzcTQz0o4jRb4ADOBKpH4-CKPzGh-tHgZXg8wEhMwpyQ0MjDDIdAf4Md4I!/", "date": "2026-09" }
+      }
+    ],
+    "products": [
+      {
+        "id": "vn-social-housing-bank-programme",
+        "label": "Social-housing credit package for buyers (11 banks, 5-year preferential rate)",
+        "lenderType": "bank",
+        "appliesWhen": { "propertyTypes": ["public"] },
+        "structure": "subsidised",
+        "phases": [
+          { "years": 5, "rateType": "fixed", "rate": 0.065 },
+          { "years": null, "rateType": "floating", "benchmark": "bank-board-rate", "spread": 0 }
+        ],
+        "rateRange": { "low": 0.065, "high": 0.065 },
+        "lockInYears": null,
+        "prepaymentPenalty": "Not published in the sources read.",
+        "fees": [],
+        "asOf": "2026-10",
+        "source": { "title": "Sau 6 lần điều chỉnh, lãi suất vay mua nhà ở xã hội ở mức 6,5%/năm", "publisher": "VnEconomy (reporting the SBV credit department, 7 Oct 2026)", "url": "https://vneconomy.vn/sau-6-lan-dieu-chinh-lai-suat-vay-mua-nha-o-xa-hoi-o-muc-65nam.htm", "date": "2026-10-08" },
+        "note": "Indicative. The programme (Resolution 33/NQ-CP) started at VND 120,000 billion with 4 state banks and now has 11 banks and more than VND 153,000 billion. The rate was adjusted 6 times and is 6.5% for buyers (7% for developers); the buyer's preferential period is 5 years. What the lender charges after the preferential period was not published in the sources read, so the second phase shows the lender's own normal rate with no spread. Buyers must pass the social-housing income and housing tests. On 31 Oct 2026 the Governor said the State Bank is preparing a refinancing package for social-housing loans at the Prime Minister's direction; no terms were published by 24 Nov 2026."
+      },
+      {
+        "id": "vn-social-housing-under35",
+        "label": "Social-housing credit package for buyers under 35 (15-year preferential period)",
+        "lenderType": "bank",
+        "appliesWhen": { "propertyTypes": ["public"], "buyerAge": { "max": 34 } },
+        "structure": "subsidised",
+        "phases": [
+          { "years": 5, "rateType": "fixed", "rate": 0.065 },
+          { "years": 10, "rateType": "fixed", "rate": 0.075 },
+          { "years": null, "rateType": "floating", "benchmark": "bank-board-rate", "spread": 0 }
+        ],
+        "rateRange": { "low": 0.065, "high": 0.065 },
+        "lockInYears": null,
+        "prepaymentPenalty": "Not published in the sources read.",
+        "fees": [],
+        "asOf": "2026-10",
+        "source": { "title": "Sau 6 lần điều chỉnh, lãi suất vay mua nhà ở xã hội ở mức 6,5%/năm", "publisher": "VnEconomy (reporting the SBV credit department, 7 Oct 2026)", "url": "https://vneconomy.vn/sau-6-lan-dieu-chinh-lai-suat-vay-mua-nha-o-xa-hoi-o-muc-65nam.htm", "date": "2026-10-08" },
+        "note": "Indicative. The SBV rule: for buyers under 35, the first 5 years are 2 points below, and the next 10 years 1 point below, the average medium and long-term VND lending rate of the four state banks; the programme has run since 31 May 2025. The 6.5% and 7.5% levels for 1 Jul to 31 Dec 2026 come from a secondary report of an SBV announcement (Baselify, 5 Oct 2026), not from the SBV statement itself."
+      },
+      {
+        "id": "vn-vbsp-social-housing",
+        "label": "VBSP social-housing loan (policy rate, up to 25 years)",
+        "lenderType": "housing-finance",
+        "appliesWhen": { "propertyTypes": ["public"] },
+        "structure": "subsidised",
+        "phases": [
+          { "years": null, "rateType": "fixed", "rate": 0.054 }
+        ],
+        "rateRange": { "low": 0.054, "high": 0.054 },
+        "lockInYears": null,
+        "prepaymentPenalty": "Not found.",
+        "fees": [],
+        "asOf": "2026-03",
+        "source": { "title": "Vay mua nhà ở xã hội năm 2026: thời hạn vay tối đa 25 năm và những điều kiện 'vàng'", "publisher": "hethongphapluat.com (quoting Decree 100/2024 as amended by Decree 261/2025)", "url": "https://hethongphapluat.com/phap-luat/huong-dan-chinh-sach-phap-luat/vay-mua-nha-o-xa-hoi-nam-2026-thoi-han-vay-toi-da-25-nam-va-nhung-dieu-kien-vang-de-hien-thuc-hoa-giac-mo-cu.html", "date": "2026-03-31" },
+        "note": "Indicative. 5.4% a year from 1 Dec 2025 (Prime Minister's Decision 2553/QĐ-TTg, per a secondary report); overdue interest is 130% of the rate. The Prime Minister can change the rate; I found no later change in searches to 24 Nov 2026. VBSP is the State's policy bank; it is given the lender type 'housing-finance' (the state housing loan) so that its 80% and 25-year terms apply only to its own loan and not to social-housing loans from commercial banks."
+      },
+      {
+        "id": "vn-developer-interest-support",
+        "label": "Developer-bank package (off-plan): interest-free first 2 years, then fixed 3 years",
+        "lenderType": "developer-financing",
+        "appliesWhen": { "propertyTypes": ["private", "offplan"] },
+        "structure": "subsidised",
+        "phases": [
+          { "years": 2, "rateType": "fixed", "rate": 0 },
+          { "years": 3, "rateType": "fixed", "rate": 0.099 },
+          { "years": null, "rateType": "floating", "benchmark": "big4-deposit-12m", "spread": 0.035 }
+        ],
+        "rateRange": { "low": 0, "high": 0.07 },
+        "lockInYears": null,
+        "prepaymentPenalty": "Not published; the terms sit in the tripartite agreement between buyer, developer and bank.",
+        "fees": ["Interest support is usually priced into the apartment price (Inference)"],
+        "asOf": "2026-09",
+        "source": { "title": "Nhiều dự án chung cư tại TPHCM tung gói mua nhà 0 đồng: cẩn trọng áp lực trả nợ sau ưu đãi", "publisher": "Báo Nghệ An (reprint, quoting DKRA Group)", "url": "https://baonghean.vn/nhieu-du-an-chung-cu-tai-tphcm-tung-goi-mua-nha-0-dong-can-trong-ap-luc-tra-no-sau-uu-dai-10352074.html", "date": "2026-09-24" },
+        "note": "Illustrative: one Ho Chi Minh City project (name withheld in the source) offers 2 years interest-free, then 9.9% fixed for 3 years and principal grace up to 60 months. Others cap the rate at 7% for 24 months on loans up to 80%, or lend 70% with 36 months of principal grace. The post-package floating phase is an Estimate (Big-4 12-month deposit rate plus a 3.5% margin). The buyer, not the developer, owes the bank from the day the package ends."
+      },
+      {
+        "id": "vn-vcb-nha-moi-an-cu",
+        "label": "State bank, 12-month fixed then floating (Vietcombank 'Nhà Mới An Cư', certificated homes)",
+        "lenderType": "state-bank",
+        "appliesWhen": { "propertyTypes": ["private", "apartment", "landed", "new", "resale"] },
+        "structure": "hybrid",
+        "phases": [
+          { "years": 1, "rateType": "fixed", "rate": 0.09 },
+          { "years": null, "rateType": "floating", "benchmark": "vcb-base-rate", "spread": 0.033 }
+        ],
+        "rateRange": { "low": 0.09, "high": 0.099 },
+        "lockInYears": null,
+        "prepaymentPenalty": "Not published on the programme page; ask for the lender's fee schedule.",
+        "fees": ["Collateral valuation", "Notary fees for the sale and mortgage contracts", "Mortgage registration fee", "Optional loan life insurance"],
+        "asOf": "2026-11",
+        "source": { "title": "Nhà Mới An Cư: vay mua nhà đã có Giấy chứng nhận, lãi suất cố định 9%/năm trong 12 tháng đầu", "publisher": "Vietcombank", "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Truy-cap-nhanh/Tin-noi-bat/Articles/2026/10/15/Nha-moi-an-cu", "date": "2026-10-15" },
+        "note": "Indicative. For loan contracts signed from 14 Oct 2026, homes that already have a certificate in projects chosen by Vietcombank, in Hanoi, Ho Chi Minh City and nearby provinces, until 31 Mar 2027 or until VND 20,000 billion is used; up to 35 years and up to 100% of the home value. Vietcombank does not publish the floating margin: 3.3% is the low end of the 3.3-3.5% margin reported for market floating loans (DKRA and VARS-IRE, via Banker Pro, 7 Oct 2026), so the implied 9.8% floating rate is an Estimate. The 9.9% top of the first-phase range is Vietcombank's Q3 2026 figure in a Dat Xanh Services survey (reported 28 Aug 2026). The programme page was re-read on 24 Nov 2026 and the terms were unchanged."
+      },
+      {
+        "id": "vn-bidv-ngoi-nha-dau-tien",
+        "label": "State bank, 12-24 month fixed then floating (BIDV 'Ngôi nhà đầu tiên')",
+        "lenderType": "state-bank",
+        "appliesWhen": { "purpose": ["owner-occupied"] },
+        "structure": "hybrid",
+        "phases": [
+          { "years": 1, "rateType": "fixed", "rate": 0.09 },
+          { "years": null, "rateType": "floating", "benchmark": "big4-deposit-12m", "spread": 0.033 }
+        ],
+        "rateRange": { "low": 0.09, "high": 0.1 },
+        "lockInYears": 3,
+        "prepaymentPenalty": "Not published on the package page. The 12-month option needs a minimum loan period of 36 months; the 18- and 24-month options need 60 months.",
+        "fees": ["Collateral valuation", "Notary and mortgage registration fees", "Optional loan life insurance"],
+        "asOf": "2026-11",
+        "source": { "title": "BIDV triển khai gói vay ưu đãi 'ngôi nhà đầu tiên' dành cho khách hàng cá nhân", "publisher": "BIDV", "url": "https://bidv.com.vn/bidv/ca-nhan/khuyen-mai/san-pham-vay/bidv-trien-khai-goi-vay-uu-dai-ngoi-nha-dau-tien-danh-cho-khach-hang-ca-nhan", "date": "2026-09-17" },
+        "note": "Indicative. 'From' rates as updated on 17 Sep 2026: 9.0% for 12 months, 9.5% for 18 months, 10% for 24 months, counted from first disbursement. At launch (27 Aug 2026) the options were 9.5%, 10% and 10.5%, so the rates were cut by 0.5 point. One loan per customer (both spouses together); the package also covers refinancing a home loan from another lender and excludes business, investment and flipping purposes. BIDV does not publish its floating margin: the 6.8% Big-4 12-month deposit rate plus the market-reported 3.3% margin gives an implied 10.1%, an Estimate. The package page was re-read on 24 Nov 2026 and still shows the rates updated on 17 Sep. BIDV's own online 12-13 month deposit rate was still 6.8% on 20 Nov 2026, so the estimate holds."
+      },
+      {
+        "id": "vn-private-bank-fixed-12m",
+        "label": "Joint-stock bank, 12-24 month fixed then floating (August 2026 survey)",
+        "lenderType": "bank",
+        "structure": "hybrid",
+        "phases": [
+          { "years": 1, "rateType": "fixed", "rate": 0.109 },
+          { "years": null, "rateType": "floating", "benchmark": "bank-board-rate", "spread": 0.035, "rate": 0.13 }
+        ],
+        "rateRange": { "low": 0.093, "high": 0.132 },
+        "lockInYears": null,
+        "prepaymentPenalty": "Set by each lender. Techcombank states from 1% of the prepaid principal and none from year 6 (its page, 6 May 2026); BaoViet Bank charges nothing once 70% of the term has passed, 0.05% a month (capped at 2%) between 30% and 70%, and 0.1% a month (capped at 3%) below 30% (its schedule of 2 Nov 2026).",
+        "fees": ["Collateral valuation", "Notary and registration fees", "Loan life insurance of 0.5-1% of the loan at some banks (optional)"],
+        "asOf": "2026-08",
+        "source": { "title": "Lãi suất vay mua nhà tiếp tục tăng", "publisher": "VietnamMoi (reprint of a Nhà Đầu Tư report quoting DKRA Consulting)", "url": "https://vietnammoi.vn/lai-suat-vay-mua-nha-tiep-tuc-tang-202682810303949.htm", "date": "2026-08-28" },
+        "note": "Indicative survey figures, not a quote. DKRA: the average fixed rate for 12-24 months at 11 commercial banks was 10.9% in August 2026, from 9.3% (Woori Bank) to 13.2% (VPBank, 12 months); the Q2 2026 VARS-IRE survey of 10 banks showed 8.5-9.2% for 12 months. After the promotion DKRA reports floating rates of 12-16% depending on the bank and formula, and a Banker Pro summary of VARS-IRE puts the margin over the base or reference rate at 3.3-3.5%. The 13% post-promotion rate used here is the low end of the reported 13-15% and is an Estimate. At an industry forum on 11 Nov 2026 speakers quoted 8.5-11% in promotions and 13-15% after them (Hà Nội Mới, 11 Nov 2026), which fits."
+      }
+    ],
+    "sampleDisclosure": "Before the loan agreement is signed the bank must give the borrower the lending rate; the principles, factors and timing for an adjustable rate; the rate on overdue principal (up to 150% of the in-term rate) and on late interest (up to 10% a year on the unpaid interest); the interest calculation method; and the types and amounts of fees (Circular 39/2016/TT-NHNN Art. 16(1)). If the rate is not quoted per year, the agreement must also state it as an annual rate on a 365-day year (Art. 13(3)). Banks must publish deposit rates and service fees (Law on Credit Institutions Art. 10(4) and 100), and on 7 Oct 2026 the SBV asked banks to keep publishing lending rates on their websites; Agribank and Vietcombank post monthly average lending rates. No rule requiring a single all-in annual percentage rate (APR or EIR) was found."
+  },
+  "upfront": {
+    "charges": [
+      {
+        "id": "deposit-offplan",
+        "name": "Deposit on an off-plan home (đặt cọc)",
+        "kind": "deposit",
+        "payer": "buyer",
+        "base": "price",
+        "whenDue": "When the deposit agreement is signed, and only once the project has met the conditions to be sold",
+        "plain": "A developer selling a home that is not yet built may collect at most 5% of the price as a deposit, and only after the project is eligible for sale. The agreement must state the sale price.",
+        "variants": [
+          { "label": "Off-plan home (legal maximum)", "when": { "propertyTypes": ["offplan"] }, "calc": { "type": "flat", "rate": 0.05 } }
+        ],
+        "source": { "title": "Điều 23 Luật Kinh doanh bất động sản 2023 (Law 29/2023/QH15, Art. 23(5))", "publisher": "hethongphapluat.com (statute text)", "url": "https://hethongphapluat.com/luat-kinh-doanh-bat-dong-san-2023/dieu-23", "date": "2023-11-28" },
+        "note": "This is a ceiling, not a fixed amount. Deposits on resale homes are agreed freely between buyer and seller (Civil Code Art. 328: a buyer who backs out forfeits it, a seller who backs out returns it plus an equal sum) and are not modelled."
+      },
+      {
+        "id": "registration-fee",
+        "name": "Registration fee on houses and land (lệ phí trước bạ)",
+        "kind": "tax",
+        "payer": "buyer",
+        "base": "greater-of-price-and-valuation",
+        "whenDue": "Declared when the change of ownership is registered; paid after the tax office issues its notice and before the new certificate is handed over",
+        "plain": "The buyer pays 0.5% of the house or land price. The base is the provincial price table, or the contract price if that is higher.",
+        "variants": [
+          { "label": "Houses, apartments and land (all buyers, including foreigners)", "when": {}, "calc": { "type": "flat", "rate": 0.005 } }
+        ],
+        "source": { "title": "Sửa đổi một số quy định về lệ phí trước bạ (Decree 175/2025/NĐ-CP)", "publisher": "Government Portal of Vietnam (Báo Chính phủ)", "url": "https://baochinhphu.vn/sua-doi-mot-so-quy-dinh-ve-le-phi-truoc-ba-102250630231632764.htm", "date": "2025-07-01" },
+        "note": "The base rule (contract price if higher than the provincial price) is Decree 10/2022 Art. 7(1)(d) as amended by Decree 175/2025 from 1 Jul 2025; the 0.5% rate for houses and land is Decree 10/2022 Art. 8(1), confirmed in the decree text reproduced by quydinh.vn. For an apartment the provincial base is the house price set by the province plus an allocated share of land value (Art. 7(1)(c)). I found no exemption for social-housing buyers in Art. 10 as read; later decrees were not checked, so the tool applies the fee to every home. Annual land price tables apply from 1 Jan 2026. Ask the tax office whether VAT is inside the base for a new home."
+      },
+      {
+        "id": "pit-resale",
+        "name": "Personal income tax on transfer of real estate (thuế thu nhập cá nhân)",
+        "kind": "tax",
+        "payer": "seller",
+        "base": "greater-of-price-and-valuation",
+        "whenDue": "Declared with the transfer dossier; the land registry sends the information slip to the tax office and the tax is paid before the new certificate is issued",
+        "plain": "An individual selling a home or land pays 2% of the transfer price (not of the profit). A contract may make the buyer pay it on the seller's behalf; buying from a developer carries no such tax.",
+        "variants": [
+          { "label": "Resale home or land plot bought from an individual (land plots carry the resale tag)", "when": { "propertyTypes": ["resale"] }, "calc": { "type": "flat", "rate": 0.02 } }
+        ],
+        "source": { "title": "Thuế thu nhập cá nhân đối với thu nhập từ chuyển nhượng bất động sản (Decree 253/2026/NĐ-CP)", "publisher": "Government portal (xaydungchinhsach.chinhphu.vn)", "url": "https://xaydungchinhsach.chinhphu.vn/thue-thu-nhap-ca-nhan-doi-voi-thu-nhap-tu-chuyen-nhuong-bat-dong-san-119260704103908616.htm", "date": "2026-07-04" },
+        "note": "Law 109/2025/QH15 takes effect on 1 Jul 2026 and keeps 2% of the transfer price. Decree 253/2026/NĐ-CP (issued 30 Jun 2026, in force 1 Jul 2026) sets the base: the contract price, but not below the provincial land price table for land, and not below the provincial registration-fee price for the building part. The text read covers resident individuals. Shown as a seller cost; calculators should let the user move it to the buyer."
+      },
+      {
+        "id": "notary-sale-contract",
+        "name": "Notary fee for the sale contract (phí công chứng)",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "price",
+        "whenDue": "At signing in front of the notary",
+        "plain": "Sales of a house or land between individuals must be notarised or authenticated. The fee is a sliding scale on the contract value, capped at VND 70 million. Drafting remuneration is extra.",
+        "variants": [
+          {
+            "label": "Notarised resale or land contract (land plots carry the resale tag)",
+            "when": { "propertyTypes": ["resale"] },
+            "calc": {
+              "type": "progressive",
+              "bands": [
+                { "upTo": 1000000000, "rate": 0.001 },
+                { "upTo": 3000000000, "rate": 0.0006 },
+                { "upTo": 5000000000, "rate": 0.0005 },
+                { "upTo": 10000000000, "rate": 0.0004 },
+                { "upTo": 100000000000, "rate": 0.0003 },
+                { "upTo": null, "rate": 0.0002 }
+              ],
+              "min": 100000,
+              "cap": 70000000
+            }
+          }
+        ],
+        "source": { "title": "Mức phí công chứng mới nhất (Circular 257/2016/TT-BTC as amended by Circular 111/2017/TT-BTC)", "publisher": "LuatVietnam", "url": "https://luatvietnam.vn/hanh-chinh/muc-phi-cong-chung-moi-nhat-570-21497-article.html", "date": "2026-06-17" },
+        "note": "The official table gives VND 50,000 under 50 million, 100,000 from 50 to 100 million, 0.1% to 1 billion, then 1 million + 0.06% of the excess over 1 billion, 2.2 million + 0.05% over 3 billion, 3.2 million + 0.04% over 5 billion, 5.2 million + 0.03% over 10 billion, and 32.2 million + 0.02% over 100 billion. The bands above reproduce that table exactly above VND 100 million; the 100,000 minimum overstates the fee below VND 50 million. If the agreed price is below the State price, the fee is charged on the State price. Sales by a developer need not be notarised (Land Law 2024 Art. 27(3)(b))."
+      },
+      {
+        "id": "notary-mortgage-contract",
+        "name": "Notary fee for the mortgage contract",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "loan",
+        "whenDue": "At signing the mortgage contract in front of the notary",
+        "plain": "A mortgage over land or a home must be notarised or authenticated (Land Law 2024 Art. 27(3)(a)). The fee uses the same sliding scale, applied to the loan amount when the contract states it.",
+        "variants": [
+          {
+            "label": "Mortgage contract (fee on the loan amount)",
+            "when": {},
+            "calc": {
+              "type": "progressive",
+              "bands": [
+                { "upTo": 1000000000, "rate": 0.001 },
+                { "upTo": 3000000000, "rate": 0.0006 },
+                { "upTo": 5000000000, "rate": 0.0005 },
+                { "upTo": 10000000000, "rate": 0.0004 },
+                { "upTo": 100000000000, "rate": 0.0003 },
+                { "upTo": null, "rate": 0.0002 }
+              ],
+              "min": 100000,
+              "cap": 70000000
+            }
+          }
+        ],
+        "source": { "title": "Mức phí công chứng mới nhất (Circular 257/2016/TT-BTC as amended by Circular 111/2017/TT-BTC)", "publisher": "LuatVietnam", "url": "https://luatvietnam.vn/hanh-chinh/muc-phi-cong-chung-moi-nhat-570-21497-article.html", "date": "2026-06-17" },
+        "note": "For a mortgage the fee is based on the asset value, or on the loan value if the contract states it. Whether a mortgage with a bank over a home covered by the Housing Law 2023 needs its own notarisation step was not separately checked."
+      },
+      {
+        "id": "mortgage-registration",
+        "name": "Mortgage registration fee at the land registry",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "fixed",
+        "whenDue": "When the lender files the registration; the registry acts within the same working day, or within 3 working days of a valid dossier",
+        "plain": "Registering the bank's mortgage costs a small fixed fee per dossier. Since 2026 the registry updates the land database instead of stamping the certificate.",
+        "variants": [
+          { "label": "Registration of a mortgage (Ho Chi Minh City rate)", "when": {}, "calc": { "type": "fixed", "amount": 80000 } }
+        ],
+        "source": { "title": "Từ 10/8, áp dụng mức phí đăng ký giao dịch bảo đảm mới (Resolution 72/2026/NQ-HĐND of Ho Chi Minh City)", "publisher": "Luật Nguyễn (law firm news)", "url": "http://www.luatnguyen.vn/tin-tuc/tu-10-8-ap-dung-muc-phi-dang-ky-giao-dich-bao-dam-moi-2897.html", "date": "2026-08-13" },
+        "note": "Provincial People's Councils set this fee (National Public Service Portal). The VND 80,000 figure is Ho Chi Minh City's from 10 Aug 2026; the city also charges VND 60,000 to change a registration and VND 20,000 to delete one. Other provinces may differ and were not checked."
+      },
+      {
+        "id": "valuation-fee",
+        "name": "Collateral valuation or value-advisory fee",
+        "kind": "fee",
+        "payer": "buyer",
+        "base": "fixed",
+        "whenDue": "At appraisal, before approval",
+        "plain": "Some banks charge a small fixed fee to value the property being mortgaged; whether other banks waive or bundle it was not verified.",
+        "variants": [
+          { "label": "Value-advisory fee in one lender's schedule", "when": {}, "calc": { "type": "range", "low": 200000, "high": 400000, "unit": "amount" } }
+        ],
+        "source": { "title": "Biểu phí G: biểu phí dịch vụ khác (Decision 385/QĐ-TGĐ.26)", "publisher": "ABBank", "url": "https://abbank.vn/uploads/files/2026/03/19/466022/phpbnahkd-g-bp-dich-vu-khac-69bbd8dc69916.pdf", "date": "2026-03-28" },
+        "note": "ABBank, excluding VAT: VND 200,000 for collateral in centrally-run cities in the lending area, VND 300,000 in other provinces and VND 400,000 outside the lending area. These amounts were read from a search excerpt of the schedule because the PDF could not be downloaded (three attempts timed out), so confirm them on the lender's own page. This is one lender's schedule; other banks may charge a percentage of the value or nothing, which was not verified."
+      },
+      {
+        "id": "maintenance-fund",
+        "name": "Apartment building maintenance fund (kinh phí bảo trì)",
+        "kind": "other",
+        "payer": "buyer",
+        "base": "price",
+        "whenDue": "Included in the price under the sale contract and paid with the staged payments or at handover",
+        "plain": "A buyer of a new apartment from a developer pays 2% of the apartment value into the building's common maintenance fund. It is separate from the monthly management fee.",
+        "variants": [
+          { "label": "New or off-plan apartment bought from a developer", "when": { "propertyTypes": ["apartment", "new", "offplan"] }, "calc": { "type": "flat", "rate": 0.02 } }
+        ],
+        "source": { "title": "The 2% Apartment Building Maintenance Fund under the 2023 Housing Law", "publisher": "HTIC Law Firm", "url": "https://hticlaw.vn/en/tintuc/kinh-phi-bao-tri-2-phan-tram-nha-chung-cu-luat-nha-o-2023-en/", "date": "2026-06-28" },
+        "note": "Housing Law 2023 Art. 152. The variant is limited to apartments (form tag) bought new or off-plan (stage tags): new landed houses and land plots do not pay it. Check whether the quoted price already includes it."
+      },
+      {
+        "id": "loan-life-insurance",
+        "name": "Loan life or loan-protection insurance (optional)",
+        "kind": "insurance",
+        "optional": true,
+        "payer": "buyer",
+        "base": "loan",
+        "whenDue": "At disbursement and renewal, depending on the lender and insurer",
+        "plain": "Some banks offer insurance that repays the loan on death or disability. It is optional, and a bank may not make it a condition of the loan.",
+        "variants": [
+          { "label": "Optional loan insurance, where taken", "when": {}, "calc": { "type": "range", "low": 0.005, "high": 0.01, "unit": "rate" } }
+        ],
+        "source": { "title": "Lãi suất vay mua nhà tiếp tục tăng", "publisher": "VietnamMoi (reprint of a Nhà Đầu Tư report quoting DKRA Consulting)", "url": "https://vietnammoi.vn/lai-suat-vay-mua-nha-tiep-tuc-tang-202682810303949.htm", "date": "2026-08-28" },
+        "note": "DKRA reports 0.5-1% of the loan value at some banks, depending on the file; whether that is one-off or yearly is not stated. Credit institutions may not tie the sale of non-compulsory insurance to a banking product 'in any form' (Law on Credit Institutions Art. 15(5)). Fire insurance on the collateral may also be requested."
+      }
+    ]
+  },
+  "recurring": [
+    {
+      "id": "management-fee",
+      "name": "Apartment management and operation fee",
+      "plain": "A monthly service charge for the building, separate from the one-off 2% maintenance fund. The maintenance fund may not be used for running the building.",
+      "calc": "Set per building in the service agreement, usually per square metre per month; amounts were not verified.",
+      "source": { "title": "The 2% Apartment Building Maintenance Fund under the 2023 Housing Law", "publisher": "HTIC Law Firm", "url": "https://hticlaw.vn/en/tintuc/kinh-phi-bao-tri-2-phan-tram-nha-chung-cu-luat-nha-o-2023-en/", "date": "2026-06-28" }
+    },
+    {
+      "id": "land-use-tax",
+      "name": "Non-agricultural land-use tax (thuế sử dụng đất phi nông nghiệp)",
+      "plain": "A small yearly tax on residential land. Apartment buildings are taxed at the lowest rate on the land share. A law passed on 20 Nov 2026 adds 0.2% for idle land and 0.15% for land used for the wrong purpose from 1 Jul 2027 (the rest of that law starts 1 Jan 2027); no change to ordinary residential rates was reported (Government portal and VTV, 20 Nov 2026).",
+      "calc": "0.03% of the taxable land value for apartment buildings; for houses 0.03% within the allocation limit, 0.07% for up to three times the limit and 0.15% beyond. Taxable value is the land area times the provincial land price.",
+      "source": { "title": "Mức thuế suất thuế sử dụng đất phi nông nghiệp năm 2026 là bao nhiêu?", "publisher": "ThuVienPhapLuat.vn (read as a search excerpt; the site blocks automated fetch)", "url": "https://thuvienphapluat.vn/phap-luat/muc-thue-suat-thue-su-dung-dat-phi-nong-nghiep-nam-2026-la-bao-nhieu-gia-tinh-thue-duoc-xac-dinh-th-576011-298334.html", "date": "2026-10-27" }
+    },
+    {
+      "id": "rate-reset",
+      "name": "Interest-rate reset after the promotional period",
+      "plain": "When the fixed period ends the payment is recalculated at the lender's base or reference rate plus the contract margin, which is usually well above the promotional rate.",
+      "calc": "New payment = payment on the remaining balance at the floating rate over the remaining term. DKRA reported floating rates of 12-16% in August 2026; show the borrower the payment at the promotional rate and at 2 and 4 points above it.",
+      "source": { "title": "Lãi suất vay mua nhà tiếp tục tăng", "publisher": "VietnamMoi (reprint of a Nhà Đầu Tư report quoting DKRA Consulting)", "url": "https://vietnammoi.vn/lai-suat-vay-mua-nha-tiep-tuc-tang-202682810303949.htm", "date": "2026-08-28" }
+    },
+    {
+      "id": "insurance-renewal",
+      "name": "Loan and property insurance renewals",
+      "plain": "Loan life cover is optional. Fire insurance on the collateral is required by some lenders: Techcombank asks for it before disbursement on a completed apartment, with the bank as beneficiary, and reminds the borrower about two months before it expires. Both renew on the policy's schedule.",
+      "calc": "Premium depends on insurer and lender; DKRA mentions loan insurance of 0.5-1% of the loan and fire-and-explosion cover on the mortgaged property. The fire-insurance premium was not found.",
+      "source": { "title": "Vay mua nhà ở đã có Giấy chứng nhận (product page and FAQ)", "publisher": "Techcombank", "url": "https://techcombank.com/khach-hang-ca-nhan/vay/vay-mua-nha/vay-mua-nha-o", "date": "2026-05-06" }
+    }
+  ],
+  "refinancing": {
+    "typicalLockIn": "No statutory lock-in; the prepayment fee schedule is a contract term (Circular 39/2016 Art. 14(1) lets the bank and borrower agree it). Examples: Techcombank states a fee from 1% of the prepaid principal and none from year 6; BaoViet Bank charges nothing once 70% of the approved term has passed. Some promotions require a minimum loan period to keep the promotional rate (BIDV: 36 or 60 months).",
+    "typicalPenalty": "Examples only: Techcombank from 1% of prepaid principal, free from year 6 (page of 6 May 2026); BaoViet Bank 0.05% a month capped at 2% when 30-70% of the term has passed and 0.1% a month capped at 3% below 30% (schedule of 2 Nov 2026). Press and aggregator ranges of 1-3% in the early years were not verified against lender schedules.",
+    "switchingCostsPlain": "Switching means: the old lender's prepayment fee; a new valuation; a new notarised mortgage contract (fee on the loan amount); registration of the new mortgage and deletion of the old one (Ho Chi Minh City: VND 80,000 and VND 20,000 per dossier); and any new insurance. Legal limits (Circular 39/2016/TT-NHNN Art. 8(5)-(6) as amended): a lender may not lend to repay a credit facility at the same lender, so a same-bank change of rate is made by amending the existing contract, and it may lend to repay a facility at another credit institution only if the new loan term does not exceed the remaining term of the old loan and the old loan has not had its repayment term restructured. BIDV's 'Ngôi nhà đầu tiên' package explicitly accepts a home loan refinanced from another lender, and a lender may also pay out the old loan directly.",
+    "breakEvenNote": "Break-even in months = one-off switching costs divided by the monthly interest saved. Compare the new lender's post-promotion rate, not only its promotional rate, and count only the months left in the term; a lower first-year rate that resets to a higher floating rate can cost more than staying. Do not model a longer term for the new loan: it cannot exceed the old loan's remaining term.",
+    "legalSubsidyCommon": false
+  },
+  "foreignBorrowers": {
+    "canBorrowLocally": "limited",
+    "rules": "The law does not bar foreigners: Circular 39/2016 Art. 2(3)(b) includes individuals of foreign nationality among bank customers. In practice lenders set their own tests: Techcombank's home-loan page requires Vietnamese citizenship, VPBank's guide says foreigners need a visa and a work permit, and a third-party advisory site says most domestic banks rarely lend to non-residents and that foreign banks are more navigable (low-confidence source). Foreigners may own only apartments and landed houses inside approved commercial projects within the 30% and 250-house caps for up to 50 years, so the collateral must be a home they may lawfully own. The amended Housing Law passed on 21 Nov 2026 leaves foreigners with apartments only from 1 Jul 2027. Overseas Vietnamese are allowed to own housing under the Housing Law 2023 Art. 8(1); lenders treat a person who still holds Vietnamese citizenship as a citizen borrower.",
+    "maxLtv": null,
+    "extraRequirements": ["Valid visa or temporary residence card and a work permit (VPBank guide)", "Income evidence the lender accepts; income from abroad is often not recognised (not verified)", "A home in a project open to foreign ownership, within the 30% per-building cap (see the regulations pages)", "Funds sent from abroad are usually proven by bank remittance records (not verified)"],
+    "source": { "title": "Thông tư 39/2016/TT-NHNN về hoạt động cho vay của tổ chức tín dụng (Art. 2(3))", "publisher": "LuatVietnam (mirror of Circular 39/2016)", "url": "https://luatvietnam.vn/tai-chinh/thong-tu-39-2016-tt-nhnn-ve-hoat-dong-cho-vay-cua-to-chuc-tin-dung-112177-d1.html", "date": "2016-12-30" }
+  },
+  "eligibility": [
+    {
+      "id": "foreigner-apartment",
+      "appliesWhen": { "propertyTypes": ["apartment"], "residency": ["foreigner"] },
+      "status": "restricted",
+      "title": "Foreigners may own apartments only in approved projects: 30% per building, up to 50 years",
+      "plain": "A foreign individual who is allowed to enter Vietnam may buy a commercial apartment in a housing project in an area open to foreign ownership. Foreign owners may hold at most 30% of the apartments in one building, and a purchase beyond the cap is not recognised. The ownership term is up to 50 years from the date on the certificate and can be extended once; a foreigner married to a Vietnamese citizen has the same stable, long-term ownership as a citizen. Ask the developer for the current foreign share in writing before paying a deposit. The amended Housing Law passed on 21 Nov 2026 keeps the 30% per-building cap and the 50-year term (one extension) from 1 Jul 2027 (Government portal and Tuoi Tre News, 21-23 Nov 2026).",
+      "basis": "law",
+      "source": { "title": "Can Foreigners Buy and Own Property in Vietnam? Conditions, Caps and Ownership Term under the 2023 Housing Law", "publisher": "HTIC Law Firm", "url": "https://hticlaw.vn/en/tintuc/foreigners-buy-own-property-vietnam/", "date": "2026-06-24" }
+    },
+    {
+      "id": "foreigner-landed-house",
+      "appliesWhen": { "propertyTypes": ["landed"], "residency": ["foreigner"] },
+      "status": "restricted",
+      "title": "Foreigners may own landed houses only in approved projects, up to 250 houses per ward-sized area",
+      "plain": "Villas and townhouses inside commercial housing projects may be owned by foreign individuals, but no more than 250 houses in an area with a population equivalent to a ward (about 10,000 people), and never in areas designated for national defence or security. The 50-year term and the spouse exception are the same as for apartments. A foreigner generally cannot buy a landed house directly from an individual outside a project. The amended Housing Law passed on 21 Nov 2026 removes this right from 1 Jul 2027: reports of its text say foreigners may then own apartments only (Báo Pháp Luật, 23 Nov 2026). Until then the 2023 law applies; transition rules for houses already owned were not found.",
+      "basis": "law",
+      "source": { "title": "Can Foreigners Buy and Own Property in Vietnam? Conditions, Caps and Ownership Term under the 2023 Housing Law", "publisher": "HTIC Law Firm", "url": "https://hticlaw.vn/en/tintuc/foreigners-buy-own-property-vietnam/", "date": "2026-06-24" }
+    },
+    {
+      "id": "foreigner-land-plot",
+      "appliesWhen": { "propertyTypes": ["land"], "residency": ["foreigner"] },
+      "status": "not-allowed",
+      "title": "Foreigners cannot buy a land plot from an individual",
+      "plain": "HTIC explains that foreign owners hold the right to own a house while the land stays under Vietnam's land regime, and that foreign ownership is channelled through commercial housing inside approved projects, not free-market purchases from individuals. A plot of land bought from an individual is therefore outside what a foreign individual may buy. Apartments or landed houses in eligible projects are the lawful route; take legal advice before using any other structure.",
+      "basis": "law",
+      "source": { "title": "Can Foreigners Buy and Own Property in Vietnam? Conditions, Caps and Ownership Term under the 2023 Housing Law", "publisher": "HTIC Law Firm", "url": "https://hticlaw.vn/en/tintuc/foreigners-buy-own-property-vietnam/", "date": "2026-06-24" }
+    },
+    {
+      "id": "overseas-vietnamese",
+      "appliesWhen": { "residency": ["foreigner"] },
+      "status": "conditions",
+      "title": "Overseas Vietnamese (Việt kiều) are a separate category from foreigners",
+      "plain": "The Housing Law 2023 lists overseas Vietnamese (người Việt Nam định cư ở nước ngoài) among the persons who may own housing, according to the nationality law, and lets those who are allowed to enter Vietnam own housing attached to residential land use rights under the land law. The Government sets the papers that prove status. If you are an overseas Vietnamese with a foreign passport, bring proof of your Vietnamese status; whether a bank treats you as a citizen or as a non-resident borrower is the lender's decision.",
+      "basis": "law",
+      "source": { "title": "Điều 8 Luật Nhà ở 2023 (Law 27/2023/QH15)", "publisher": "hethongphapluat.com (statute text, read as a search excerpt)", "url": "https://hethongphapluat.com/luat-nha-o-2023/dieu-8", "date": "2023-11-27" }
+    },
+    {
+      "id": "foreigner-bank-loan",
+      "appliesWhen": { "residency": ["foreigner"] },
+      "status": "conditions",
+      "title": "Foreigners can legally borrow, but domestic banks rarely lend to them",
+      "plain": "Circular 39/2016 counts individuals of foreign nationality as bank customers, so no law bars a loan. In practice VPBank's guide asks foreigners for a visa and a work permit, Techcombank's home-loan page requires Vietnamese citizenship, and one advisory site (low confidence) says domestic banks rarely lend to non-residents and expect 30-50% down. Plan for cash and the developer's staged payments unless a lender confirms a loan in writing.",
+      "basis": "bank-practice",
+      "source": { "title": "Điều kiện, thủ tục vay ngân hàng mua nhà từ A đến Z năm 2026", "publisher": "VPBank", "url": "https://www.vpbank.com.vn/bi-kip-va-chia-se/retail-story-and-tips/loans-category/kinh-nghiem-vay-ngan-hang-mua-nha", "date": "2025-08-19" }
+    },
+    {
+      "id": "social-housing-tests",
+      "appliesWhen": { "propertyTypes": ["public"] },
+      "status": "conditions",
+      "title": "Social housing is only for buyers who pass income and housing tests",
+      "plain": "A buyer must belong to a group listed in the Housing Law 2023 Art. 76 (for example people with merit, poor and near-poor households, low-income urban residents, workers, armed forces, civil servants, students and people with two or more biological children) and pass an income test and a housing test. In a 2026 summary of Decree 100/2024 as amended by Decree 261/2025, the income caps are VND 20 million a month for a single person, VND 40 million for a married couple's combined income and VND 30 million for a single person raising a minor child; another 2026 summary gives VND 25 million and VND 50 million for civil servants and similar groups. The housing test is no home in the province or city of the project, or a home with under 15 square metres of floor area per person. A calculator cannot test these, so ask them first and check the project's announcement.",
+      "basis": "government-scheme",
+      "source": { "title": "Điều kiện mua nhà ở xã hội 2026", "publisher": "LuatVietnam", "url": "https://luatvietnam.vn/dat-dai-nha-o/dieu-kien-mua-nha-o-xa-hoi-2026-567-108011-article.html", "date": "2026-04-04" }
+    },
+    {
+      "id": "foreigner-social-housing",
+      "appliesWhen": { "propertyTypes": ["public"], "residency": ["foreigner"] },
+      "status": "not-allowed",
+      "title": "Foreign individuals cannot buy social housing",
+      "plain": "Foreign individuals may acquire commercial housing (apartments and individual houses) inside approved projects. Social housing is reserved for the Vietnamese groups listed in the Housing Law 2023 Art. 76 and is not among the forms of acquisition open to foreigners. An overseas Vietnamese should ask the project's investor and the local authority whether the Art. 76 groups cover their situation.",
+      "basis": "law",
+      "source": { "title": "Can Foreigners Buy and Own Property in Vietnam? Conditions, Caps and Ownership Term under the 2023 Housing Law", "publisher": "HTIC Law Firm", "url": "https://hticlaw.vn/en/tintuc/foreigners-buy-own-property-vietnam/", "date": "2026-06-24" }
+    },
+    {
+      "id": "offplan-payment-caps",
+      "appliesWhen": { "propertyTypes": ["offplan"] },
+      "status": "conditions",
+      "title": "Off-plan homes: the deposit and the payment schedule are capped by law",
+      "plain": "A developer may take a deposit of at most 5% of the price, and only once the project meets the conditions to be sold. The first payment, including the deposit, is capped at 30%; total payments before handover at 70% (50% if the seller is a foreign-invested organisation); and no more than 95% may be collected before the buyer receives the certificate, so at least 5% is held back until then. Flag any schedule above these limits.",
+      "basis": "law",
+      "source": { "title": "Điều 25 Luật Kinh doanh bất động sản 2023", "publisher": "hethongphapluat.com (statute text)", "url": "https://hethongphapluat.com/luat-kinh-doanh-bat-dong-san-2023/dieu-25", "date": "2023-11-28" }
+    },
+    {
+      "id": "offplan-bank-guarantee",
+      "appliesWhen": { "propertyTypes": ["private", "offplan"] },
+      "status": "conditions",
+      "title": "Off-plan homes: the developer needs a bank guarantee for refunds, which the buyer may waive in writing",
+      "plain": "Before selling a home that is not yet built, the developer must have a bank's approval to guarantee the refund of buyers' advances, and must give each buyer a guarantee letter within 10 working days of the contract. It may collect payments only after the buyer holds the letter, unless the buyer chooses in writing to go without. Waiving is allowed but removes the protection; the rule does not apply to social housing.",
+      "basis": "law",
+      "source": { "title": "Điều 26 Luật Kinh doanh bất động sản 2023", "publisher": "hethongphapluat.com (statute text)", "url": "https://hethongphapluat.com/luat-kinh-doanh-bat-dong-san-2023/dieu-26", "date": "2023-11-28" }
+    },
+    {
+      "id": "resale-notarised-contracts",
+      "appliesWhen": { "propertyTypes": ["resale"] },
+      "status": "conditions",
+      "title": "Resale from an individual: the sale and the mortgage contracts must be notarised",
+      "plain": "A contract to transfer or mortgage land use rights and the assets attached to the land must be notarised or authenticated; notarisation is optional only when a party is a real-estate business, as in a developer sale. Budget the notary fee on the price and on the loan amount.",
+      "basis": "law",
+      "source": { "title": "Điều 27 Luật Đất đai 2024", "publisher": "hethongphapluat.com (statute text)", "url": "https://hethongphapluat.com/luat-dat-dai-2024/dieu-27", "date": "2024-01-18" }
+    },
+    {
+      "id": "mortgaged-home-sale",
+      "appliesWhen": { "propertyTypes": ["resale"] },
+      "status": "conditions",
+      "title": "A home that is still mortgaged cannot be sold without the lender's consent",
+      "plain": "The Civil Code bars a mortgagor from selling or giving away mortgaged property unless the lender agrees or the law allows it. In practice the seller settles the old loan, often from the buyer's payment, and deletes the mortgage before or as part of a sequence the bank agrees. Ask the seller how the mortgage will be released and get it in writing before paying a deposit.",
+      "basis": "law",
+      "source": { "title": "Điều 320 Bộ luật Dân sự 2015", "publisher": "hethongphapluat.com (statute text, read as a search excerpt)", "url": "https://hethongphapluat.com/bo-luat-dan-su-2015/dieu-320", "date": "2015-11-24" }
+    },
+    {
+      "id": "investment-purchases",
+      "appliesWhen": { "purpose": ["investment"] },
+      "status": "conditions",
+      "title": "Investment purchases: some packages exclude them and lenders decide",
+      "plain": "No limit on the number of homes a citizen may own was found in the sources read, and no ban on borrowing for an investment home. Lenders decide: BIDV's 'Ngôi nhà đầu tiên' package excludes business, investment and flipping and allows one loan per customer (both spouses together). Banks must also keep their real-estate credit growth within their overall credit growth in 2026, so investor loans can be harder to get.",
+      "basis": "bank-practice",
+      "source": { "title": "BIDV triển khai gói vay ưu đãi 'ngôi nhà đầu tiên' dành cho khách hàng cá nhân", "publisher": "BIDV", "url": "https://bidv.com.vn/bidv/ca-nhan/khuyen-mai/san-pham-vay/bidv-trien-khai-goi-vay-uu-dai-ngoi-nha-dau-tien-danh-cho-khach-hang-ca-nhan", "date": "2026-09-17" }
+    }
+  ],
+  "schemes": [
+    {
+      "id": "social-housing-credit-programme",
+      "name": "Social-housing credit programme (Resolution 33/NQ-CP): VND 153,000 billion, 11 banks",
+      "plain": "A State Bank-run programme in which participating banks lend to social-housing buyers and developers at below-market rates. Only about VND 14,300 billion was outstanding at 31 Aug 2026, because social-housing supply is limited.",
+      "forWhom": "People who meet the social-housing tests: income of at most VND 20 million a month if single, VND 40 million for a couple and VND 30 million for a single parent with a minor child, and no home in the province or less than 15 square metres of floor area per person.",
+      "terms": "6.5% a year for buyers for 5 years and 7% for developers for 3 years (6 adjustments so far). Commitments of about VND 50,300 billion and disbursements of about VND 17,500 billion at 31 Aug 2026. Loan-to-value and term for commercial banks were not found.",
+      "agency": "State Bank of Vietnam with participating state-owned and joint-stock banks",
+      "source": { "title": "Đẩy nhanh dòng vốn cho nhà ở xã hội", "publisher": "Nhân Dân", "url": "https://nhandan.vn/day-nhanh-dong-von-cho-nha-o-xa-hoi-post993521.html", "date": "2026-10-07" }
+    },
+    {
+      "id": "under-35-social-housing",
+      "name": "Social-housing loans for buyers under 35",
+      "plain": "A 15-year preferential window for buyers under 35: the first 5 years 2 points below, and the next 10 years 1 point below, the state banks' average medium and long-term VND rate. It began on 31 May 2025.",
+      "forWhom": "Social-housing buyers, lessees and lease-purchasers aged under 35 who meet the usual tests.",
+      "terms": "About VND 577 billion disbursed and VND 531 billion outstanding at end-August 2026. For 1 Jul to 31 Dec 2026 a secondary report gives 6.5% for 5 years then 7.5% for 10 years, with 9 participating banks.",
+      "agency": "State Bank of Vietnam with participating banks",
+      "source": { "title": "Sau 6 lần điều chỉnh, lãi suất vay mua nhà ở xã hội ở mức 6,5%/năm", "publisher": "VnEconomy (reporting the SBV credit department, 7 Oct 2026)", "url": "https://vneconomy.vn/sau-6-lan-dieu-chinh-lai-suat-vay-mua-nha-o-xa-hoi-o-muc-65nam.htm", "date": "2026-10-08" }
+    },
+    {
+      "id": "vbsp-social-housing",
+      "name": "Vietnam Bank for Social Policies (VBSP) social-housing loan",
+      "plain": "A policy-bank loan with a government-set rate, for eligible social-housing buyers and lease-purchasers, secured on the home being bought.",
+      "forWhom": "People entitled to social-housing support under the Housing Law 2023 who have income and repayment capacity; priority for people with merit, resettled households, the disabled, families with two or more biological children and women.",
+      "terms": "Up to 80% of the contract value, up to 25 years, 5.4% a year from 1 Dec 2025, overdue interest at 130% of the rate.",
+      "agency": "Vietnam Bank for Social Policies (a policy bank under the Government)",
+      "source": { "title": "Vay mua nhà ở xã hội năm 2026: thời hạn vay tối đa 25 năm và những điều kiện 'vàng'", "publisher": "hethongphapluat.com (quoting Decree 100/2024 as amended by Decree 261/2025)", "url": "https://hethongphapluat.com/phap-luat/huong-dan-chinh-sach-phap-luat/vay-mua-nha-o-xa-hoi-nam-2026-thoi-han-vay-toi-da-25-nam-va-nhung-dieu-kien-vang-de-hien-thuc-hoa-giac-mo-cu.html", "date": "2026-03-31" }
+    },
+    {
+      "id": "social-housing-eligibility",
+      "name": "Social housing: who may buy (income and housing tests)",
+      "plain": "A buyer must be in a listed group, stay under an income cap and not own a home in the province (or own one with under 15 square metres per person).",
+      "forWhom": "Listed groups include people with merit, low-income urban residents, workers, armed forces, civil servants and students.",
+      "terms": "Income caps: VND 20 million a month (single), VND 40 million (married couple, combined), VND 30 million (single parent with a minor child) under Decree 100/2024 Art. 30 as amended by Decree 261/2025. Housing test: Decree 100/2024 Art. 29 as amended by Decree 54/2026/NĐ-CP. Another 2026 summary gives VND 25 million and VND 50 million for civil servants and similar groups, and provinces may apply an adjustment coefficient; check the project announcement.",
+      "agency": "Ministry of Construction and provincial authorities",
+      "source": { "title": "Điều kiện mua nhà ở xã hội 2026", "publisher": "LuatVietnam", "url": "https://luatvietnam.vn/dat-dai-nha-o/dieu-kien-mua-nha-o-xa-hoi-2026-567-108011-article.html", "date": "2026-04-04" }
+    }
+  ],
+  "lenders": [
+    {
+      "name": "Vietcombank",
+      "type": "state-bank",
+      "note": "Large state bank; publishes a monthly base rate and average lending rate; 'Nhà Mới An Cư' programme (VND 20,000 billion, certificated homes only) from 14 Oct 2026.",
+      "source": { "title": "Nhà Mới An Cư: vay mua nhà đã có Giấy chứng nhận, lãi suất cố định 9%/năm trong 12 tháng đầu", "publisher": "Vietcombank", "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Truy-cap-nhanh/Tin-noi-bat/Articles/2026/10/15/Nha-moi-an-cu", "date": "2026-10-15" }
+    },
+    {
+      "name": "BIDV",
+      "type": "state-bank",
+      "note": "'Ngôi nhà đầu tiên' package of VND 30,000 billion for first-time housing loans (9.0-10% fixed for 12-24 months); accepts refinancing of a home loan from another lender.",
+      "source": { "title": "BIDV triển khai gói vay ưu đãi 'ngôi nhà đầu tiên' dành cho khách hàng cá nhân", "publisher": "BIDV", "url": "https://bidv.com.vn/bidv/ca-nhan/khuyen-mai/san-pham-vay/bidv-trien-khai-goi-vay-uu-dai-ngoi-nha-dau-tien-danh-cho-khach-hang-ca-nhan", "date": "2026-09-17" }
+    },
+    {
+      "name": "VietinBank",
+      "type": "state-bank",
+      "note": "Big-4 state bank; Dat Xanh Services' survey showed about 10% for a 12-month fixed home-loan rate in Q3 2026 after 10.5% in May.",
+      "source": { "title": "Lãi suất vay mua nhà tiếp tục tăng", "publisher": "VietnamMoi (reprint of a Nhà Đầu Tư report quoting DKRA Consulting and Dat Xanh Services)", "url": "https://vietnammoi.vn/lai-suat-vay-mua-nha-tiep-tuc-tang-202682810303949.htm", "date": "2026-08-28" }
+    },
+    {
+      "name": "Agribank",
+      "type": "state-bank",
+      "note": "Largest by branches in rural areas; September 2026 disclosure: minimum 7.8% for ordinary medium and long-term loans, average lending rate 8.42%; Q3 survey 9.5% for the first-year fixed home-loan rate.",
+      "source": { "title": "Lãi suất cho vay bình quân và chênh lệch lãi suất bình quân tháng 9/2026", "publisher": "Agribank", "url": "https://www.agribank.com.vn/vn/lai-suat-cho-vay-agribank/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziff1NPQ1NTAwD3A2MXAzMfD18jEwdzQ383Qz1w8EKjAxdTTxMgg0C_H1NnAwCzSzcDEJcfYzcTQz0o4jRb4ADOBKpH4-CKPzGh-tHgZXg8wEhMwpyQ0MjDDIdAf4Md4I!/", "date": "2026-09" }
+    },
+    {
+      "name": "Techcombank",
+      "type": "bank",
+      "note": "Joint-stock bank with long terms (up to 45 years for customers aged 30 or under), principal grace up to 60-120 months and a published prepayment fee from 1% that ends in year 6; requires Vietnamese citizenship for its home-loan product.",
+      "source": { "title": "Vay mua nhà ở đã có Giấy chứng nhận (product page)", "publisher": "Techcombank", "url": "https://techcombank.com/khach-hang-ca-nhan/vay/vay-mua-nha/vay-mua-nha-o", "date": "2026-05-06" }
+    },
+    {
+      "name": "VPBank",
+      "type": "bank",
+      "note": "Publishes borrower criteria (debt payments up to 40% of income, collateral worth 120% of the loan, 7-10 working days to process); the highest 12-month fixed rate in DKRA's August 2026 survey (13.2%).",
+      "source": { "title": "Điều kiện, thủ tục vay ngân hàng mua nhà từ A đến Z năm 2026 (borrower guide)", "publisher": "VPBank", "url": "https://www.vpbank.com.vn/bi-kip-va-chia-se/retail-story-and-tips/loans-category/kinh-nghiem-vay-ngan-hang-mua-nha", "date": "2025-08-19" }
+    },
+    {
+      "name": "ACB, HDBank, Sacombank, TPBank, SeABank, MSB and VIB",
+      "type": "bank",
+      "note": "Other joint-stock banks in DKRA's August 2026 survey: ACB and MSB about 11%, VIB 11.1% (12 months) and 12% (24 months), HDBank 9.8%, Sacombank, TPBank and SeABank 11-13% for 12-18 months.",
+      "source": { "title": "Lãi suất vay mua nhà tiếp tục tăng", "publisher": "VietnamMoi (reprint of a Nhà Đầu Tư report quoting DKRA Consulting and Dat Xanh Services)", "url": "https://vietnammoi.vn/lai-suat-vay-mua-nha-tiep-tuc-tang-202682810303949.htm", "date": "2026-08-28" }
+    },
+    {
+      "name": "Shinhan Bank Vietnam, Standard Chartered Vietnam and Hong Leong Bank Vietnam",
+      "type": "bank",
+      "note": "Foreign-owned banks in the same survey: Shinhan about 10% for 12 months, Standard Chartered from 7.5% to 9.8% and Hong Leong from 8.9% to 10.5% between Q2 and Q3 2026.",
+      "source": { "title": "Lãi suất vay mua nhà tiếp tục tăng", "publisher": "VietnamMoi (reprint of a Nhà Đầu Tư report quoting DKRA Consulting and Dat Xanh Services)", "url": "https://vietnammoi.vn/lai-suat-vay-mua-nha-tiep-tuc-tang-202682810303949.htm", "date": "2026-08-28" }
+    },
+    {
+      "name": "Vietnam Bank for Social Policies (VBSP)",
+      "type": "housing-finance",
+      "note": "Policy bank (not-for-profit) lending for social housing at 5.4% for up to 25 years; shown as the state housing-loan type so its terms are not applied to commercial banks.",
+      "source": { "title": "Vay mua nhà ở xã hội năm 2026: thời hạn vay tối đa 25 năm và những điều kiện 'vàng'", "publisher": "hethongphapluat.com (quoting Decree 100/2024 as amended by Decree 261/2025)", "url": "https://hethongphapluat.com/phap-luat/huong-dan-chinh-sach-phap-luat/vay-mua-nha-o-xa-hoi-nam-2026-thoi-han-vay-toi-da-25-nam-va-nhung-dieu-kien-vang-de-hien-thuc-hoa-giac-mo-cu.html", "date": "2026-03-31" }
+    },
+    {
+      "name": "Developers' partner-bank packages",
+      "type": "developer-financing",
+      "note": "Developers pair a bank with interest support, 0% periods or principal grace for off-plan sales; the bank lends and the developer pays or lends part of the cost.",
+      "source": { "title": "Nhiều dự án chung cư tại TPHCM tung gói mua nhà 0 đồng: cẩn trọng áp lực trả nợ sau ưu đãi", "publisher": "Báo Nghệ An (reprint, quoting DKRA Group)", "url": "https://baonghean.vn/nhieu-du-an-chung-cu-tai-tphcm-tung-goi-mua-nha-0-dong-can-trong-ap-luc-tra-no-sau-uu-dai-10352074.html", "date": "2026-09-24" }
+    }
+  ],
+  "bureaus": [
+    {
+      "name": "Credit Information Centre of Vietnam (CIC, Trung tâm Thông tin tín dụng Quốc gia Việt Nam)",
+      "role": "A State Bank unit that collects borrowers' credit data from banks; lenders must be able to use CIC information in appraisal (Circular 39/2016 Art. 17(1)). Credit information activities are governed by Circular 15/2023/TT-NHNN.",
+      "consumerRights": "Individuals can check their own credit information free of charge online (CIC website or the CIC Connect app, after registering). The procedure to dispute wrong data was not verified; start by asking the lender that reported it. A lender that refuses a loan must give the reason on request (Circular 39 Art. 17(3)).",
+      "url": "https://cic.gov.vn"
+    }
+  ],
+  "regulators": [
+    { "name": "State Bank of Vietnam (SBV, Ngân hàng Nhà nước Việt Nam)", "role": "Central bank and banking supervisor: sets policy rates, lending rules (Circular 39/2016), prudential ratios (Circular 22/2019), annual credit-growth quotas and consumer protection in banking; runs the CIC.", "url": "https://sbv.gov.vn" },
+    { "name": "Ministry of Construction (Bộ Xây dựng)", "role": "Housing and real-estate business policy: Housing Law 2023, Law on Real Estate Business 2023, social housing, project eligibility to sell, broker certificates and sanctions (Decree 339/2026/NĐ-CP).", "url": "https://moc.gov.vn" },
+    { "name": "Ministry of Agriculture and Environment (Bộ Nông nghiệp và Môi trường)", "role": "Land administration under the Land Law 2024; provincial land registry offices (Văn phòng đăng ký đất đai) sit under its provincial departments.", "url": "https://mae.gov.vn" },
+    { "name": "Ministry of Justice (Bộ Tư pháp)", "role": "Registration of secured transactions (Decree 99/2022/NĐ-CP) and notarisation.", "url": "https://moj.gov.vn" },
+    { "name": "Ministry of Finance (Bộ Tài chính)", "role": "Taxes and fees on property transfers: personal income tax, registration fee.", "url": "https://mof.gov.vn" },
+    { "name": "Ministry of Public Security (Bộ Công an)", "role": "Regulator for personal data protection (Law 91/2025/QH15 and Decree 356/2025/NĐ-CP) and cybersecurity.", "url": "https://en.mps.gov.vn" },
+    { "name": "Ministry of Industry and Trade (Bộ Công Thương)", "role": "Consumer-rights protection (Law 19/2023/QH15), standard-form contracts and e-commerce platform rules.", "url": "https://moit.gov.vn" }
+  ],
+  "complaints": [
+    { "body": "The lender's own customer-care or complaints unit (for example BIDV's 24/7 line 1900 9247)", "scope": "First step for any dispute over rates, fees, statements or collection; ask for a written reply.", "url": "https://bidv.com.vn/bidv/ca-nhan/khuyen-mai/san-pham-vay/bidv-trien-khai-goi-vay-uu-dai-ngoi-nha-dau-tien-danh-cho-khach-hang-ca-nhan" },
+    { "body": "State Bank of Vietnam (banking inspection and supervision; provincial branches)", "scope": "Receives petitions and reports about banks; the SBV announced a 2026-2030 consumer-protection action programme on 24 Sep 2026 (Decision 2103/QĐ-NHNN). It handles complaints against SBV decisions under Decision 3107/QĐ-NHNN; individual civil disputes with a bank go to negotiation, mediation, arbitration or court.", "url": "https://sbv.gov.vn" },
+    { "body": "Ministry of Industry and Trade (consumer protection under Law 19/2023/QH15)", "scope": "Consumer-rights complaints about unfair contract terms and misleading information by traders, including online platforms.", "url": "https://moit.gov.vn" },
+    { "body": "Vietnam International Arbitration Centre (VIAC) or the People's Courts", "scope": "Binding resolution of a loan or property dispute if the contract has an arbitration clause (VIAC) or otherwise through the courts; simplified court procedure applies to consumer cases under VND 100 million (Law 19/2023/QH15 Art. 70.2).", "url": "https://viac.vn" }
+  ],
+  "calculatorNotes": [
+    "No national debt-service or loan-to-value rule: label every ratio 'bank practice' and let the user override it. Law only requires the lender to be satisfied about repayment capacity (Law on Credit Institutions Art. 102(1)).",
+    "Model the loan as fixed phase then floating. Never reuse the promotional rate after the fixed period: show the payment at the promotional rate and at +2 and +4 points. Press reported floating rates of 12-16% in August 2026 against promotional rates of about 9-13%.",
+    "Interest accrues on the actual balance on a 365-day year (Circular 39 Art. 13(3)). Offer equal-principal, annuity and interest-only (principal grace) schedules; a grace period of 60-120 months exists at some lenders.",
+    "Overdue principal bears up to 150% of the in-term rate and late interest up to 10% a year on the unpaid interest; from 15 Aug 2026 overdue principal is collected before interest (Circular 29/2026/TT-NHNN).",
+    "Social housing is encoded as propertyTypes 'public'. Its eligibility (income caps VND 20 million single, 40 million couple, 30 million single parent; housing test) cannot be expressed in the 'when' vocabulary: ask those questions before showing the 6.5% commercial-bank package or the 5.4% VBSP loan. The VBSP loan is modelled as lender type 'housing-finance' and carries the 80% and 25-year terms; a social-housing loan from a commercial bank (lender type 'bank') falls back to the typical bank tier and rule because its own loan-to-value and term were not found.",
+    "Describe every home with one tag per kind: sector (private or public), form (apartment, landed or land) and stage (new, resale or off-plan). A land plot is private + land + resale, so the notary fee and the 2% income tax (written for 'resale') match it. The 2% maintenance fund is written for apartment + (new or off-plan) and does not apply to landed houses or plots. Charges of kind 'deposit' are part of the price; the optional loan insurance is not added to the required cash.",
+    "Developer package: its first phase is 0% because the developer pays the interest, so the engine tests the debt-to-income limit at 0% and overstates capacity. Test affordability at the 9.9% fixed rate that follows, or at the floating rate, with the custom-rate input, and model principal grace with the interest-only years input; the buyer owes the bank from the day the package ends.",
+    "Off-plan payments are capped by law: deposit at most 5% (Art. 23(5)); first payment at most 30% including the deposit, at most 70% before handover (50% if the developer is foreign-invested), at most 95% before the certificate is issued (Art. 25, Law on Real Estate Business). Flag any schedule above these. The amended Law on Real Estate Business (passed 21 Nov 2026, in force 1 Jul 2027) repeats the 5%, 30%, 70% and 95% caps in its Art. 18.",
+    "Registration fee is 0.5% of the higher of the contract price and the provincial price; personal income tax is 2% of the transfer price (with a land-price-table floor for land and a registration-fee-price floor for buildings, Decree 253/2026) and by default a seller cost, but the contract can move it to the buyer. Developer sales carry neither the 2% tax nor a notary requirement.",
+    "The 2% maintenance fund applies to new apartments in buildings only (Housing Law 2023 Art. 152), not to landed houses or land. Ask whether the quoted price includes VAT and the fund.",
+    "Mortgage registration is a small fee per dossier set by each province (Ho Chi Minh City: VND 80,000 from 10 Aug 2026). Since 1 Jan 2026 the registry updates the land database rather than stamping the certificate (Resolution 254/2025/QH15).",
+    "Foreign buyers: ownership is capped (30% of apartments per building, 250 landed houses per ward-sized area, up to 50 years), and domestic banks rarely lend; from 1 Jul 2027 landed houses drop out for foreigners (amended Housing Law, passed 21 Nov 2026). Do not default a foreign user into a bank loan, and offer a staged-payment cash path instead.",
+    "Refinancing: a loan from another lender may repay an existing credit facility only if its term does not exceed the old loan's remaining term and the old loan has not had its repayment term restructured (Circular 39 Art. 8(6)); a lender may not lend to repay its own facility (Art. 8(5)). Cap the refinance term at the remaining term, and do not offer a same-bank refinance as a new loan.",
+    "Credit growth is rationed by SBV quotas, so a lender can pause or reprice home loans without a rule change; show 'indicative, confirm with the lender' on every product and the date of the source page."
+  ],
+  "knownGaps": [
+    "No public source states a lender-by-lender debt-to-income test, income haircuts, or a stress-test rate; only VPBank's guide was found, and it cites both 40% (conditions) and 50% (tips). Income recognition for rental, informal or foreign income is not verified.",
+    "Floating-rate margins and base rates are mostly unpublished. Only Vietcombank (6.5% from 23 Mar 2026; no later notice found) and Agribank (7.8% minimum, 8.42% average, Sep 2026) publish figures; the 3.3-3.5% margin and the 12-16% post-promotion rates come from press summaries of DKRA and VARS-IRE.",
+    "Aggregator pages (Calc.vn, CBBank and similar) showed promotional rates of 5-7% that contradict the lenders' own October 2026 pages (9-10%); they were not used. The Batdongsan loan site (vaymuanha.batdongsan.com.vn) was indexed on 17 Oct 2026 with 12-month rates of 5.5-6.0% that do not match lenders' current pages; the live page returned HTTP 403 and was not opened.",
+    "Social housing through commercial banks: loan-to-value, term and the rate after the 5-year preferential period were not found. The VBSP rate of 5.4% is from March 2026 secondary reports; I found no change to 24 Nov 2026, but the State Bank is preparing a social-housing refinancing package (31 Oct 2026) that may change terms.",
+    "The 0.5% registration-fee rate was confirmed in the text of Decree 10/2022 Art. 8(1) as reproduced by quydinh.vn (the official PDF is image-only); whether social-housing buyers are exempt (Art. 10 shows none) and what Decree 175/2025 changed beyond the price base were not checked. The land-use tax and CIC consumer-rights items were read as search excerpts (ThuVienPhapLuat.vn blocks automated fetch; cic.gov.vn returned HTTP 403).",
+    "Provincial fees (mortgage registration, certificate issuance, notarial remuneration) vary by province; only Ho Chi Minh City's registration fee was checked. Certificate-issuance fees were not found.",
+    "Agent commission: in Vietnam it is agreed between the parties and typical levels and who pays were not verified, so it is not modelled. No foreigner-specific transfer surcharge was found.",
+    "Household debt, arrears by product and mortgage-only volumes were not found; the SBV publishes real-estate credit (25.73% of credit at end-May 2026) and the system NPL ratio (3.43%) but no mortgage split was found.",
+    "Prepayment fees: only two lender schedules were verified (Techcombank, BaoViet Bank). The Housing Law 2023 notarisation rules for a bank mortgage over a home, and the 5-year resale rule for social housing, were not checked.",
+    "Circular 39 Art. 8(5)-(6) on refinancing was read from the poor text layers of the official consolidated texts (18/VBHN-NHNN of 12 Jul 2023 and 06/VBHN-NHNN of 7 Jan 2026). The wording agrees across both and with BIDV's September 2026 offer to refinance a home loan from another lender, but confirm the current article text before a refinancing tool launches.",
+    "Circular 50/2026/TT-NHNN (issued 30 Sep 2026, in force 1 Dec 2026) restates the bank safety limits and ratios; its text could not be opened, so whether it changes the 40% short-term-funds limit or the mortgage risk weights is not confirmed. Decree 248/2026/NĐ-CP (E-Commerce Law) was not read either. The final text of the amended Housing Law (passed 21 Nov 2026) was not available; the exclusion of individual houses for foreigners rests on press summaries.",
+    "Debt relief: no temporary State Bank restructuring or interest-waiver circular for home borrowers was found in force at 24 Nov 2026. The Governor said on 31 Oct 2026 that restructuring follows Circular 39/2016 and is the lender's decision. Storm relief in Nov 2025 came as State Bank letters to lenders (9651/NHNN-TD and 10328/NHNN-TD); none was found for 2026."
+  ]
+}

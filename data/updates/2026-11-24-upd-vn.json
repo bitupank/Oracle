@@ -1,0 +1,217 @@
+{
+  "batch": "2026-11-24",
+  "agent": "upd-vn",
+  "scope": "Vietnam delta refresh since 3 November 2026: State Bank rate orders and credit figures, home-loan and deposit rates, the amended Housing and Real Estate Business laws, transfer tax decree, land-use tax law, Circular 50/2026, the debt-relief check, and Q3 market numbers.",
+  "entries": [
+    {
+      "id": "vn-housing-law-amended-passed",
+      "kind": "new",
+      "area": "regulation",
+      "countries": ["VN"],
+      "date": "2026-11-21",
+      "title": "National Assembly passes amended Housing Law; foreigners limited to apartments from 1 July 2027",
+      "plain": "On 21 November 2026 the National Assembly passed the amended Housing Law (467 of 485 votes), in force from 1 July 2027. Reports of the text say foreigners may then own apartments in eligible commercial projects but not individual houses. The 30% cap per building and the 50-year term with one extension stay. Until then the 2023 law applies, including the 250-house landed cap. The 13 September draft is now law.",
+      "why": "Landed projects stop qualifying for foreign buyers after 1 July 2027, so eligibility filters need a date switch (Inference). Transition rules for houses already bought or contracted were not found, and the final text is not yet published.",
+      "pages": ["regulations/vietnam-property-and-agent-rules", "countries/vietnam", "lending/vietnam-lending-rules-and-ratios", "lending/vietnam-home-loan-journeys", "regulations/overview", "regulations/regulatory-watchlist", "regulations/foreign-buyer-rules-compared", "countries/market-trends-2025-2027"],
+      "sources": [
+        { "title": "Thông qua Luật Nhà ở (sửa đổi)", "publisher": "Government portal (xaydungchinhsach.chinhphu.vn)", "url": "https://xaydungchinhsach.chinhphu.vn/thong-qua-luat-nha-o-sua-doi-119261121150950284.htm", "date": "2026-11-23" },
+        { "title": "Foreigners allowed to own up to 30% of apartments in each condominium building in Vietnam", "publisher": "Tuoi Tre News", "url": "https://news.tuoitre.vn/foreigners-allowed-to-own-up-to-30-of-apartments-in-each-condominium-building-in-vietnam-103261121152438446.htm", "date": "2026-11-21" },
+        { "title": "Luật Nhà ở sửa đổi phân định rõ quyền sở hữu chung cư và giới hạn mua nhà của người nước ngoài", "publisher": "Báo Pháp Luật Việt Nam", "url": "https://doanhnhan.baophapluat.vn/luat-nha-o-sua-doi-phan-dinh-ro-quyen-so-huu-chung-cu-va-gioi-han-mua-nha-cua-nguoi-nuoc-ngoai.html", "date": "2026-11-23" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "vn-reb-law-amended-passed",
+      "kind": "new",
+      "area": "regulation",
+      "countries": ["VN"],
+      "date": "2026-11-21",
+      "title": "Amended Law on Real Estate Business passed; 5% deposit cap and 30/70/95% payment steps stay",
+      "plain": "On 21 November 2026 the National Assembly passed the amended Law on Real Estate Business (471 of 479 votes; 10 chapters, 63 articles), in force from 1 July 2027. Article 18 keeps the 5% deposit cap and the 30% first payment, 70% before handover and 95% before the certificate. It adds electronic ID codes for properties and broker certificates and more disclosure duties for developers.",
+      "why": "Off-plan payment checks built on the 2024 caps stay valid into 2027, and portals should plan fields for the new ID codes (Inference). The Government summary does not mention the bank-guarantee duty, so it needs confirming.",
+      "pages": ["regulations/vietnam-property-and-agent-rules", "countries/vietnam", "lending/vietnam-lending-rules-and-ratios", "regulations/overview", "regulations/regulatory-watchlist", "regulations/listing-advertising-rules-compared", "countries/market-trends-2025-2027"],
+      "sources": [
+        { "title": "Luật Kinh doanh bất động sản (sửa đổi): Siết đặt cọc, thanh toán, tăng bảo vệ người mua nhà", "publisher": "Government Portal of Vietnam (Báo Chính phủ)", "url": "https://baochinhphu.vn/luat-kinh-doanh-bat-dong-san-sua-doi-siet-dat-coc-thanh-toan-tang-bao-ve-nguoi-mua-nha-102261121104739579.htm", "date": "2026-11-21" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "vn-land-use-tax-law-amended",
+      "kind": "new",
+      "area": "regulation",
+      "countries": ["VN"],
+      "date": "2026-11-20",
+      "title": "Land-use tax law amended: 0.2% on idle land and 0.15% on land used for the wrong purpose",
+      "plain": "On 20 November 2026 the National Assembly passed a law amending the corporate income tax, non-agricultural land-use tax and personal income tax laws (475 of 477 votes). Idle land will be taxed at 0.2% with no allowance and land used for the wrong purpose at 0.15%, from 1 July 2027. The rest of the law starts on 1 January 2027. No change to ordinary residential rates was reported.",
+      "why": "This mostly affects developers and land banks, not home buyers (Inference). It also adds a three-year corporate-tax exemption for small and medium firms; the start dates of the corporate and personal tax parts were not found.",
+      "pages": ["lending/vietnam-costs-taxes-and-fees", "regulations/vietnam-property-and-agent-rules", "regulations/vietnam-data-tax-and-online-rules"],
+      "sources": [
+        { "title": "Sửa đổi, bổ sung một số điều của các luật về thuế thu nhập doanh nghiệp, thuế sử dụng đất phi nông nghiệp, thuế thu nhập cá nhân", "publisher": "Government Portal of Vietnam (Báo Chính phủ)", "url": "https://baochinhphu.vn/sua-doi-bo-sung-mot-so-dieu-cua-cac-luat-ve-thue-thu-nhap-doanh-nghiep-thue-su-dung-dat-phi-nong-nghiep-thue-thu-nhap-ca-nhan-102261120154433529.htm", "date": "2026-11-20" },
+        { "title": "Quốc hội chốt áp thuế 0,2% với đất bỏ hoang", "publisher": "VTV", "url": "https://vtv.vn/quoc-hoi-chot-ap-thue-02-voi-dat-bo-hoang-100261120180502692.htm", "date": "2026-11-20" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "vn-pit-decree-253-floors",
+      "kind": "correction",
+      "area": "regulation",
+      "countries": ["VN"],
+      "date": "2026-07-01",
+      "title": "Transfer income tax: Decree 253/2026 sets land-table and registration-fee price floors",
+      "plain": "The Oracle said the final decree text on the 2% real-estate transfer tax had not been read. Decree 253/2026/ND-CP (issued 30 June 2026, in force 1 July 2026) sets the base as the contract price, but not below the provincial land price table for land and not below the provincial registration-fee price for the building part. The rate stays 2% of the price. The text read covers resident individuals.",
+      "why": "Understating the contract price does not lower the tax. Inference: the calculator's greater-of-price-and-valuation base approximates both floors. A non-resident rule was reported by a source that could not be opened.",
+      "pages": ["regulations/vietnam-property-and-agent-rules", "lending/vietnam-costs-taxes-and-fees", "countries/vietnam", "lending/fees-and-taxes-explorer"],
+      "sources": [
+        { "title": "Thuế thu nhập cá nhân đối với thu nhập từ chuyển nhượng bất động sản (Decree 253/2026/NĐ-CP)", "publisher": "Government portal (xaydungchinhsach.chinhphu.vn)", "url": "https://xaydungchinhsach.chinhphu.vn/thue-thu-nhap-ca-nhan-doi-voi-thu-nhap-tu-chuyen-nhuong-bat-dong-san-119260704103908616.htm", "date": "2026-07-04" },
+        { "title": "Vietnam: Issue of new personal income tax regulations (Decree 253/2026 and Circular 87/2026)", "publisher": "KPMG Vietnam", "url": "https://kpmg.com/vn/vi/insights/2026/07/vietnam-issue-the-new-personal-income-tax-regulations.html", "date": "2026-07-01" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "vn-deposit-rate-cut-order",
+      "kind": "update",
+      "area": "lending-rates",
+      "countries": ["VN"],
+      "date": "2026-10-20",
+      "title": "State Bank orders deposit-rate cuts; Big-4 12-month counter rate falls from 5.9% to 5.4%",
+      "plain": "On 18 October 2026 the State Bank (letter 9608/NHNN-CSTT) told banks to cut listed deposit rates by at least 0.5 point for terms of six months or more, and lending rates by 1.5 to 2 points for production, business and priority sectors. Vietcombank and VietinBank cut their 12-month counter rate from 5.9% to 5.4% on 20 October; all four listed 5.4% on 20 November. The Oracle's 6.8% was an online rate on 4 October, a different channel.",
+      "why": "The order does not name home loans, and the BIDV and Vietcombank 9.0% offers were unchanged on 24 November. Inference: post-promotion rates are unlikely to fall soon. BIDV's online 12-month rate was still 6.8% on 20 November, so both rates are now shown.",
+      "pages": ["lending/vietnam-mortgage-market-and-lenders", "countries/vietnam", "lending/rates-and-benchmarks", "regulations/mortgage-lending-rules-compared", "countries/market-trends-2025-2027"],
+      "sources": [
+        { "title": "Phải giảm tối thiểu 0,5%/năm lãi suất tiền gửi kỳ hạn từ 6 tháng trở lên", "publisher": "Government Portal of Vietnam (Báo Chính phủ)", "url": "https://baochinhphu.vn/phai-giam-toi-thieu-05-nam-lai-suat-tien-gui-ky-han-tu-6-thang-tro-len-102261018161117229.htm", "date": "2026-10-18" },
+        { "title": "Sáng 20/10, lãi suất tiết kiệm đồng loạt giảm tại Vietcombank, VietinBank và hàng chục ngân hàng tư nhân", "publisher": "CafeF", "url": "https://cafef.vn/sang-20-10-lai-suat-tiet-kiem-dong-loat-giam-tai-vietcombank-vietinbank-va-hang-chuc-ngan-hang-tu-nhan-188261020084623437.chn", "date": "2026-10-20" },
+        { "title": "Hệ thống ngân hàng tiếp tục giảm lãi suất huy động, tạo dư địa giảm lãi vay", "publisher": "Thị trường Tài chính Tiền tệ", "url": "https://thitruongtaichinhtiente.vn/he-thong-ngan-hang-tiep-tuc-giam-lai-suat-huy-dong-tao-du-dia-giam-lai-vay-87194.html", "date": "2026-11-20" },
+        { "title": "Ngân hàng giảm lãi suất: Trách nhiệm và quyền lợi khách hàng (on letter 9736/NHNN-CSTT)", "publisher": "Doanh nhân & Công lý", "url": "https://doanhnhan.congly.vn/ngan-hang-giam-lai-suat-trach-nhiem-va-quyen-loi-khach-hang.html", "date": "2026-10-27" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "vn-governor-credit-figures",
+      "kind": "update",
+      "area": "market",
+      "countries": ["VN"],
+      "date": "2026-10-31",
+      "title": "Governor: real-estate credit up 9.84%, all credit up about 12.27% (31 October 2026)",
+      "plain": "The Governor told the National Assembly on 31 October 2026 that credit growth was about 12.27%, outstanding credit was above VND 20.879 quadrillion and real-estate credit was up 9.84%, below the system rate. The Oracle had 11.59% growth at 30 September and real-estate credit up 9.49% at end-August. The statement gives no cut-off date.",
+      "why": "Real-estate credit still grows more slowly than total credit. The 9.84% and the VND 20.879 quadrillion come from a CafeF report; the official transcript does not print them, so treat them as medium confidence.",
+      "pages": ["lending/vietnam-mortgage-market-and-lenders", "countries/vietnam"],
+      "sources": [
+        { "title": "Thống đốc Ngân hàng Nhà nước Phạm Đức Ấn trả lời kiến nghị của đại biểu Quốc hội về lĩnh vực ngân hàng", "publisher": "State Bank of Vietnam (reprinted by dangcongsan.vn)", "url": "https://dangcongsan.vn/nganhangnhanuoc/tin-tuc-hoat-dong/thong-doc-ngan-hang-nha-nuoc-pham-duc-an-tra-loi-kien-nghi-cua-dai-bieu-quoc-hoi-ve-linh-vuc-ngan-hang.html", "date": "2026-10-31" },
+        { "title": "Thống đốc nói về lãi suất, tín dụng bất động sản và vốn cho doanh nghiệp", "publisher": "CafeF", "url": "https://cafef.vn/thong-doc-noi-ve-lai-suat-tin-dung-bat-dong-san-va-von-cho-doanh-nghiep-188261031143227615.chn", "date": "2026-10-31" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "vn-social-housing-refinancing-package",
+      "kind": "update",
+      "area": "lending-rules",
+      "countries": ["VN"],
+      "date": "2026-10-31",
+      "title": "State Bank is preparing a refinancing package for social-housing loans",
+      "plain": "On 31 October 2026 the Governor told the National Assembly that the State Bank is building a refinancing policy to support social-housing loans, as the Prime Minister directed. No terms had been published by 24 November 2026. The Oracle's social-housing rates (6.5% for buyers at commercial banks, 5.4% at the policy bank) are unchanged for now.",
+      "why": "A refinancing line could make banks readier to lend to social-housing buyers, where uptake is low (Inference). Watch for the circular that sets its terms; the Oracle's social-housing rate data may then change.",
+      "pages": ["lending/vietnam-mortgage-market-and-lenders", "lending/lenders-and-schemes"],
+      "sources": [
+        { "title": "Thống đốc Ngân hàng Nhà nước Phạm Đức Ấn trả lời kiến nghị của đại biểu Quốc hội về lĩnh vực ngân hàng", "publisher": "State Bank of Vietnam (reprinted by dangcongsan.vn)", "url": "https://dangcongsan.vn/nganhangnhanuoc/tin-tuc-hoat-dong/thong-doc-ngan-hang-nha-nuoc-pham-duc-an-tra-loi-kien-nghi-cua-dai-bieu-quoc-hoi-ve-linh-vuc-ngan-hang.html", "date": "2026-10-31" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "vn-home-loan-rates-nov-forum",
+      "kind": "update",
+      "area": "lending-rates",
+      "countries": ["VN"],
+      "date": "2026-11-11",
+      "title": "Industry forum: promotions at 8.5% to 11%, floating rates after promotion at 13% to 15%",
+      "plain": "At the TheLEADER Real Estate Forum on 11 November 2026, speakers said home-loan rates in promotions were 8.5% to 11% and floating rates after the promotion could reach 13% to 15%. The Oracle had 12% to 16% from DKRA for August to October. The BIDV (9.0%, 9.5%, 10%) and Vietcombank (9.0%) pages were unchanged on 24 November.",
+      "why": "From a 9% to 10% promotion, a 13% to 15% reset adds 3 to 6 points (my arithmetic), so tools should show the payment after the promotion. Rates are speaker estimates, not a lender survey.",
+      "pages": ["lending/vietnam-mortgage-market-and-lenders", "countries/vietnam", "lending/rates-and-benchmarks", "regulations/mortgage-lending-rules-compared", "countries/regional-overview", "countries/market-trends-2025-2027", "start/executive-summary"],
+      "sources": [
+        { "title": "Lãi vay mua nhà thả nổi lên 15%/năm, bất động sản tìm hướng đa dạng nguồn vốn", "publisher": "Hà Nội Mới", "url": "https://hanoimoi.vn/lai-vay-mua-nha-tha-noi-len-15-nam-bat-dong-san-tim-huong-da-dang-nguon-von-1765413.html", "date": "2026-11-11" },
+        { "title": "BIDV triển khai gói vay ưu đãi \"ngôi nhà đầu tiên\" dành cho khách hàng cá nhân (rates updated 17 Sep 2026)", "publisher": "BIDV", "url": "https://bidv.com.vn/bidv/ca-nhan/khuyen-mai/san-pham-vay/bidv-trien-khai-goi-vay-uu-dai-ngoi-nha-dau-tien-danh-cho-khach-hang-ca-nhan", "date": "2026-09-17" },
+        { "title": "Nhà Mới An Cư: vay mua nhà đã có Giấy chứng nhận, lãi suất cố định 9%/năm trong 12 tháng đầu", "publisher": "Vietcombank", "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Truy-cap-nhanh/Tin-noi-bat/Articles/2026/10/15/Nha-moi-an-cu", "date": "2026-10-15" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "vn-moc-q3-market-numbers",
+      "kind": "update",
+      "area": "market",
+      "countries": ["VN"],
+      "date": "2026-10-13",
+      "title": "Ministry of Construction Q3 2026: about 92,004 transactions and 51,950 unsold units",
+      "plain": "Presented on 13 October 2026: about 92,004 successful transactions in Q3 (92% of Q2) and about 51,950 unsold units or plots reported by 27 of 34 localities, rising. The Oracle had Q2 figures (about 39,284 unsold units in 25 localities). Also, 947 social-housing projects with 910,933 units, about 91% of the one-million target, are completed, under way or approved.",
+      "why": "Liquidity fell and stock rose in Q3. Coverage changed from 25 to 27 localities, so part of the rise is a reporting effect (Inference). These are developer-reported counts, not an official price index.",
+      "pages": ["countries/vietnam"],
+      "sources": [
+        { "title": "Giao dịch bất động sản giảm, tồn kho có xu hướng gia tăng", "publisher": "Thời báo Tài chính Việt Nam", "url": "https://tapchikinhtetaichinh.vn/giao-dich-bat-dong-san-giam-ton-kho-co-xu-huong-gia-tang-169551.html", "date": "2026-10-14" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "vn-no-temporary-debt-relief-circular",
+      "kind": "correction",
+      "area": "lending-rules",
+      "countries": ["VN"],
+      "date": "2026-11-24",
+      "title": "Checked: no temporary State Bank debt-relief circular found for November 2026",
+      "plain": "The Oracle had not checked whether a temporary State Bank debt-relief circular applied in November 2026. None was found. On 31 October 2026 the Governor said restructuring is covered by Circular 39/2016 and is the lender's decision. Storm relief in November 2025 came as State Bank letters to lenders (9651/NHNN-TD and 10328/NHNN-TD); none was found for 2026.",
+      "why": "A borrower hit by a flood cannot claim a national scheme, so relief depends on the lender (Inference). A portal could prompt users to ask. Not finding a circular is a search result, not proof that none exists.",
+      "pages": ["lending/vietnam-tracking-and-after-completion", "lending/vietnam-consumer-protection-and-complaints", "lending/journeys", "regulations/mortgage-lending-rules-compared", "lending/kit-risks-and-guardrails"],
+      "sources": [
+        { "title": "Thống đốc Ngân hàng Nhà nước Phạm Đức Ấn trả lời kiến nghị của đại biểu Quốc hội về lĩnh vực ngân hàng", "publisher": "State Bank of Vietnam (reprinted by dangcongsan.vn)", "url": "https://dangcongsan.vn/nganhangnhanuoc/tin-tuc-hoat-dong/thong-doc-ngan-hang-nha-nuoc-pham-duc-an-tra-loi-kien-nghi-cua-dai-bieu-quoc-hoi-ve-linh-vuc-ngan-hang.html", "date": "2026-10-31" },
+        { "title": "Ngân hàng Nhà nước yêu cầu khoanh nợ, tăng lực hỗ trợ miền Trung sau bão lũ", "publisher": "Thời báo Tài chính Việt Nam", "url": "https://thoibaotaichinhvietnam.vn/ngan-hang-nha-nuoc-yeu-cau-khoanh-no-tang-luc-ho-tro-mien-trung-sau-bao-lu-187563.html", "date": "2025-11-25" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "vn-circular-50-2026-restructuring-approval",
+      "kind": "correction",
+      "area": "lending-rules",
+      "countries": ["VN"],
+      "date": "2026-11-24",
+      "title": "Circular 50/2026 (in force 1 December 2026) separates loan approval from restructuring approval",
+      "plain": "Circular 50/2026/TT-NHNN on bank safety limits was issued on 30 September 2026 and takes effect on 1 December 2026. Its Article 4 says the person who approved a loan cannot decide its restructuring, and at least two-thirds of a restructuring council must not sit on the lending council, unless the bank's board or members' council approved the loan. The Oracle did not mention it.",
+      "why": "Restructuring approvals may take longer inside banks (Inference), so the 10-day request window is a reason to ask early. The full text was not read, so any change to the 40% short-term-funds limit or risk weights is not confirmed.",
+      "pages": ["lending/vietnam-tracking-and-after-completion", "lending/vietnam-consumer-protection-and-complaints", "lending/vietnam-mortgage-market-and-lenders", "lending/vietnam-lending-rules-and-ratios", "regulations/mortgage-lending-rules-compared", "regulations/regulatory-watchlist", "lending/kit-risks-and-guardrails"],
+      "sources": [
+        { "title": "Người duyệt cho vay không được tự quyết cơ cấu lại nợ cho chính khoản vay đó", "publisher": "Góc Luật", "url": "https://gocluat.com/bai-viet/nguoi-duyet-cho-vay-khong-duoc-tu-quyet-co-cau-lai-no-cho-chinh-khoan-f5942099", "date": "2026-11-12" },
+        { "title": "Thông tư số 50/2026/TT-NHNN (listing: issued 30 Sep 2026, in force 1 Dec 2026)", "publisher": "Government e-Gazette (congbao.chinhphu.vn)", "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2026-tt-nhnn-470632.htm", "date": "2026-09-30" }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "unchanged": [
+    { "item": "BIDV 'Ngôi nhà đầu tiên' home-loan package still shows 9.0% (12 months), 9.5% (18 months) and 10% (24 months), as updated on 17 September 2026. The brief's 9.5% for 12 months was the 27 August launch rate.", "checked": "2026-11-24", "source": { "title": "BIDV triển khai gói vay ưu đãi \"ngôi nhà đầu tiên\" dành cho khách hàng cá nhân", "publisher": "BIDV", "url": "https://bidv.com.vn/bidv/ca-nhan/khuyen-mai/san-pham-vay/bidv-trien-khai-goi-vay-uu-dai-ngoi-nha-dau-tien-danh-cho-khach-hang-ca-nhan", "date": "2026-09-17" } },
+    { "item": "Vietcombank 'Nhà Mới An Cư' still offers 9.0% fixed for 12 months, up to 35 years and 100% of home value, VND 20,000 billion, until 31 March 2027", "checked": "2026-11-24", "source": { "title": "Nhà Mới An Cư: vay mua nhà đã có Giấy chứng nhận, lãi suất cố định 9%/năm trong 12 tháng đầu", "publisher": "Vietcombank", "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Truy-cap-nhanh/Tin-noi-bat/Articles/2026/10/15/Nha-moi-an-cu", "date": "2026-10-15" } }
+  ],
+  "notConfirmed": [
+    { "item": "Circular 50/2026/TT-NHNN: effect on the 40% short-term-funds limit (Circular 25/2026) and on mortgage risk weights", "why": "Only a law-site summary of Article 4 and search extracts were seen; the e-gazette page showed no text. An extract says banks keep the Circular 22/2019 ratios until they adopt the new liquidity ratios." },
+    { "item": "Decree 248/2026/NĐ-CP guiding the E-Commerce Law: whether property classifieds portals are covered", "why": "The decree appears in search results; its 93-page PDF could not be read. Extracts mention registration within 60 days of reaching 100,000 transactions with Vietnamese buyers a year." },
+    { "item": "Final text of the amended Housing Law: exclusion of individual houses for foreigners and any transition rule", "why": "Only press and Government-portal summaries were read. The exclusion is explicit in one source (Báo Pháp Luật); the others say foreigners may own apartments." },
+    { "item": "Whether the bank-guarantee duty for off-plan sales survives in the amended Law on Real Estate Business", "why": "The Government summary lists deposits, payment steps, disclosure and ID codes but does not mention the guarantee." },
+    { "item": "State Bank policy rates (refinancing 4.50%, rediscount 3.00%, overnight 5.00%) after 7 October 2026", "why": "No SBV decision or statement on a change was found; only data-aggregator pages showing 4.5% on 22 to 23 November were seen and were not opened." },
+    { "item": "VAT 8% cut after 31 December 2026", "why": "No extension was found, but the only November source was a law-site Q&A (10 November) that could not be opened; real estate business is excluded from the cut in any case." },
+    { "item": "Social-housing rates: 6.5% for buyers for five years (letter 5341/NHNN-CSTT, 1 July to 31 December 2026) and the policy bank's 5.4%; Vietstock (4 November) on the policy bank's 2026 allocation of VND 6,305 billion, 81% used at 25 September", "why": "Seen only as search extracts; the pages could not be opened. The Oracle's figures were not changed." },
+    { "item": "Any new Batdongsan or Vaymuanha loan or fintech launch in Vietnam after 3 November 2026", "why": "None found in searches, but the portal blocks automated access and the live Vaymuanha page was not opened." },
+    { "item": "VietinBank 5.8% 12-month fixed home loan and Techcombank 3.99% for under-30s, quoted by aggregator pages (Calc.vn, house.com.vn) in November", "why": "No lender page was found for either figure, and the Oracle does not use aggregator rates; the Oracle's VietinBank and Techcombank figures were not changed." },
+    { "item": "Any State Bank relief letter for floods in Central Vietnam in autumn 2026", "why": "None found. A Prime Minister's dispatch on heavy rain for 8 to 11 November 2026 appeared only in a search extract." },
+    { "item": "Start dates of the corporate and personal income tax parts of the law passed on 20 November 2026", "why": "The Government article read does not give them; only the land-use tax part has reported dates (1 January and 1 July 2027)." },
+    { "item": "New HoREA, GSO, CBRE or Savills releases dated after 3 November 2026", "why": "None found in the time box; the Savills Q3 report (15 October) and the Ministry of Construction Q3 figures (13 October) predate the baseline and were already public." }
+  ],
+  "followUps": [
+    { "page": "regulations/foreign-buyer-rules-compared", "what": "Vietnam row: landed houses allowed until 30 June 2027; from 1 July 2027 apartments only (amended Housing Law passed 21 Nov 2026), 30% per building and 50 years plus one extension kept." },
+    { "page": "regulations/overview", "what": "Add the 20 and 21 Nov 2026 laws for Vietnam: amended Housing Law and Law on Real Estate Business (1 Jul 2027), land-use tax law (1 Jan and 1 Jul 2027), and Circular 50/2026 (1 Dec 2026)." },
+    { "page": "regulations/regulatory-watchlist", "what": "Replace the Vietnam housing-law draft item (13 Sep 2026) with the passed law; add the Decree 248/2026 E-Commerce check, Circular 50/2026 from 1 Dec 2026, and the end of the 8% VAT cut on 31 Dec 2026 unless extended." },
+    { "page": "regulations/listing-advertising-rules-compared", "what": "Vietnam: amended Law on Real Estate Business adds electronic ID codes for properties and broker certificates and more developer disclosure from 1 Jul 2027." },
+    { "page": "regulations/mortgage-lending-rules-compared", "what": "Vietnam: add the State Bank orders of 18 and 21 Oct 2026 (deposit-rate cuts, not a home-loan rule), no temporary debt-relief circular, and Circular 50/2026 separating loan and restructuring approval from 1 Dec 2026." },
+    { "page": "lending/rates-and-benchmarks", "what": "Generated from data: Vietnam now has a Big-4 counter deposit rate benchmark (5.4%, Nov 2026) next to the online 6.8% (4 Oct). Check the table labels read clearly." },
+    { "page": "lending/country-comparison", "what": "Vietnam column: floating rates after promotion are quoted at 13% to 15% (11 Nov) alongside 12% to 16% (Aug to Oct); Big-4 counter deposit rate 5.4%." },
+    { "page": "lending/overview", "what": "Vietnam mentions of deposit rates or post-promotion rates need the Nov 2026 values above; no change to the no-LTV-cap statement." },
+    { "page": "lending/kit-risks-and-guardrails", "what": "Vietnam: Decree 248/2026 (E-Commerce Law) scope for portals is unread; no temporary debt-relief scheme exists, so tracker hardship prompts should point to the lender." },
+    { "page": "countries/regional-overview", "what": "Vietnam row: refresh mortgage rate wording (13% to 15% after promotion), Q3 inventory and transactions, and the foreign-ownership change from 1 Jul 2027." },
+    { "page": "countries/market-trends-2025-2027", "what": "Vietnam: Q3 2026 transactions fell to 92% of Q2 while unsold stock rose to about 51,950 units; deposit rates cut after the 18 Oct order; amended housing laws start 1 Jul 2027." },
+    { "page": "competitors/vietnam-competitors", "what": "Portal news for the competitor agent: no new Batdongsan or Vaymuanha loan or fintech launch found between 3 and 24 Nov 2026 (portal blocked to automation)." },
+    { "page": "business/fintech-and-mortgages", "what": "Vaymuanha status is unchanged and unverified; the page still cannot be opened by automation." }
+  ]
+}
