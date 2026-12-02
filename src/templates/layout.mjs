@@ -69,6 +69,7 @@ export function renderLayout(ctx, opts) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escapeHtml(fullTitle)}</title>
 <meta name="description" content="${escapeHtml(description || SITE.tagline)}">
+<meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#c20000">
 <link rel="icon" href="${FAVICON}">
 <link rel="stylesheet" href="${R}assets/css/site.css">

@@ -246,6 +246,7 @@ emit('index.html', renderHome(ctx));
 emit('oracle/index.html', renderOraclePage(ctx));
 emit('sources/index.html', renderSourcesPage(ctx));
 emit('404.html', render404(ctx));
+write('_headers', '/*\n  X-Robots-Tag: noindex, nofollow\n');
 
 // ---------- Assets ----------
 const css = ['fonts.css', 'site.css'].map((f) => fs.readFileSync(path.join(ROOT, 'src/assets/css', f), 'utf8')).join('\n');

@@ -28,6 +28,12 @@ You can also open `dist/index.html` directly from disk for reading; use `npm run
 
 `ORACLE_DEMO_LENDING=1 npm run build` builds with a fake Singapore-style demo dataset from `tests/fixtures/`, for developing the lending tools before real country data exists. Never publish that build.
 
+### Cloudflare Pages
+
+Use production branch `main`, framework preset **None**, and leave the root directory blank (repository root). Set the build command to `npm run build` and the output directory to `dist`. Leave `ORACLE_DEMO_LENDING`, `ORACLE_DATA_DIR` and `ORACLE_SRC` unset to build from the checked-in data and source.
+
+The `/*` rule in `dist/_headers` sends `X-Robots-Tag: noindex, nofollow` for all static files, including non-HTML downloads. Every HTML page repeats the directive in a robots meta tag. Crawlers can fetch the files to read the directive, which asks them not to index the content or follow its links. This is not access control: direct links and the Oracle’s own search still work.
+
 ## What is where
 
 ```
