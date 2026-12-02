@@ -170,6 +170,13 @@ function isPrivateName(name) {
   return PRIVATE_SUFFIXES.some((s) => name.endsWith(s));
 }
 
+// True for loopback and private-range addresses and for internal-looking names: the only places where plain http is tolerable.
+export function isInternalHost(host) {
+  const h = String(host ?? '').toLowerCase();
+  if (h.startsWith('[') || net.isIP(h)) return addressTier(h) === 1;
+  return isPrivateName(h.replace(/\.+$/, ''));
+}
+
 // Parses and vets a URL and returns the normalized URL object: use it (not the original text) for the request.
 // http/https only, no credentials in the address, and no private targets unless allowPrivate.
 // new URL turns '2130706433', '0x7f.1', '127.1' and '[::ffff:7f00:1]' into canonical hosts before the address check.

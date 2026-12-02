@@ -1,0 +1,24 @@
+services:
+  oracle:
+    build: .
+    image: propertyguru-oracle
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:4173:4173"   # change to "4173:4173" to share on your network; put a reverse proxy with https in front for the internet
+    volumes:
+      - oracle-data:/data
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      # Set these for a hosted deployment (see the "Run offline or host it" page):
+      # ORACLE_PUBLIC_URL: https://oracle.example.com
+      # ORACLE_ALLOWED_HOSTS: oracle.example.com
+      # ORACLE_ADMIN_TOKEN: change-me-to-a-long-random-value
+      # ORACLE_OIDC_ISSUER: https://login.microsoftonline.com/<tenant-id>/v2.0
+      # ORACLE_OIDC_CLIENT_ID: <client id>
+      # ORACLE_OIDC_CLIENT_SECRET: <client secret>
+      # OPENAI_API_KEY: sk-...
+      ORACLE_TRUST_PROXY: "0"
+volumes:
+  oracle-data:

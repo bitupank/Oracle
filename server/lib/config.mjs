@@ -35,7 +35,7 @@ export function parseArgs(argv) {
     else if (a.startsWith('--')) {
       const [k, inline] = a.slice(2).split(/=(.*)/s);
       if (inline !== undefined) out.flags[k] = inline;
-      else if (argv[i + 1] && !argv[i + 1].startsWith('--') && !['open', 'no-scheduler', 'no-radar', 'quiet'].includes(k)) out.flags[k] = argv[++i];
+      else if (argv[i + 1] && !argv[i + 1].startsWith('--') && !['open', 'no-scheduler', 'no-radar', 'quiet', 'local-admin'].includes(k)) out.flags[k] = argv[++i];
       else out.flags[k] = true;
     }
   }
@@ -106,10 +106,18 @@ export function loadConfig({ env = process.env, argv = [], root }) {
   if (publicUrl) {
     try { allowedHosts.push(new URL(publicUrl).hostname.toLowerCase()); } catch { /* checked below */ }
   }
-  if (loopback && !allowedHosts.length) allowedHosts.push('localhost', '127.0.0.1', '::1', '*.localhost');
+  // A public address, a proxy switch or a host name other than this computer means other people can reach the server through something on this machine.
+  const LOCAL_NAMES = ['localhost', '127.0.0.1', '::1', '*.localhost'];
+  const trustProxy = truthy(g('ORACLE_TRUST_PROXY'));
+  const exposed = Boolean(publicUrl) || trustProxy || allowedHosts.some((h) => !LOCAL_NAMES.includes(h));
+  if (loopback && !allowedHosts.length) allowedHosts.push(...LOCAL_NAMES);
   else if (loopback) allowedHosts.push('localhost', '127.0.0.1', '::1');
 
   const authConfigured = Boolean(adminToken || oidc || proxyAuth);
+  // "The person at this computer is the admin" has to be asked for. A proxy or tunnel on the same computer reaches the server from
+  // 127.0.0.1 as well, and nothing in a request tells it apart from a browser here, so it is never assumed.
+  const localAdminWanted = truthy(g('ORACLE_LOCAL_ADMIN')) || Boolean(flags['local-admin']);
+  const localAdminPossible = loopback && !authConfigured && !exposed;
   const cfg = {
     root,
     host,
@@ -119,7 +127,8 @@ export function loadConfig({ env = process.env, argv = [], root }) {
     publicUrl,
     distDir,
     dataDir,
-    trustProxy: truthy(g('ORACLE_TRUST_PROXY')),
+    trustProxy,
+    exposed,
     allowedHosts: [...new Set(allowedHosts)],
     allowedOrigins: list(g('ORACLE_ALLOWED_ORIGINS')),
     secureCookies: publicUrl ? publicUrl.startsWith('https:') : truthy(g('ORACLE_SECURE_COOKIES')),
@@ -128,15 +137,23 @@ export function loadConfig({ env = process.env, argv = [], root }) {
     oidc,
     proxyAuth,
     authConfigured,
-    localAdmin: loopback && !authConfigured,
+    localAdmin: localAdminWanted && localAdminPossible,
+    localAdminWanted,
+    localAdminOffer: localAdminPossible && !localAdminWanted,
     sessionTtlSec: Math.round(num(g('ORACLE_SESSION_TTL_HOURS', '8'), 8, 0.25, 24 * 30) * 3600),
-    allowPrivate: g('ORACLE_ALLOW_PRIVATE') ? truthy(g('ORACLE_ALLOW_PRIVATE')) : loopback,
+    allowPrivate: g('ORACLE_ALLOW_PRIVATE') ? truthy(g('ORACLE_ALLOW_PRIVATE')) : loopback && !exposed,
     publicKnowledge: truthy(g('ORACLE_PUBLIC_KNOWLEDGE')),
     limits: {
       uploadBytes: Math.round(num(g('ORACLE_MAX_UPLOAD_MB', '25'), 25, 1, 200) * 1024 * 1024),
       fetchBytes: Math.round(num(g('ORACLE_MAX_FETCH_MB', '25'), 25, 1, 200) * 1024 * 1024),
       relayPerMinute: num(g('ORACLE_RELAY_RPM', '30'), 30, 1, 10000),
+      mcpPerMinute: num(g('ORACLE_MCP_RPM', '240'), 240, 10, 100000),
       sources: num(g('ORACLE_MAX_SOURCES', '500'), 500, 1, 100000),
+      connections: Math.round(num(g('ORACLE_MAX_CONNECTIONS', '1024'), 1024, 16, 100000)),
+      connectionsPerAddress: Math.round(num(g('ORACLE_MAX_CONNECTIONS_PER_IP', '200'), 200, 4, 100000)),
+      // A file or pasted text is read in a separate thread; this is how long and how much memory one reading may use.
+      extractSec: num(g('ORACLE_EXTRACT_TIMEOUT_SEC', '60'), 60, 5, 900),
+      extractMemoryMB: Math.round(num(g('ORACLE_EXTRACT_MEMORY_MB', '768'), 768, 128, 16384)),
     },
     scheduler: {
       enabled: !flags['no-scheduler'] && !falsy(g('ORACLE_SCHEDULER', '1')),
@@ -166,6 +183,11 @@ function validate(c) {
     }
   }
   if (!c.loopback && !c.authConfigured) w.push('This server is reachable from other computers but has no sign-in set up. The site is read-only for visitors and the AI features that need a server account are switched off. Set ORACLE_ADMIN_TOKEN or ORACLE_OIDC_ISSUER and ORACLE_OIDC_CLIENT_ID to turn them on.');
+  if (c.loopback && c.exposed && !c.authConfigured) w.push('This server has a public address or sits behind a proxy, so nobody can use the server-side AI features until sign-in is set up. Set ORACLE_ADMIN_TOKEN or SSO to turn them on.');
+  if (c.localAdminWanted && !c.localAdmin) {
+    const why = !c.loopback ? 'the server listens on a shared address' : c.authConfigured ? 'sign-in is set up, so people sign in instead' : 'a public address, a proxy setting or another host name is set, so other people can reach the server through this computer';
+    w.push(`ORACLE_LOCAL_ADMIN (--local-admin) is ignored because ${why}.`);
+  }
   if (!c.loopback && !c.allowedHosts.length) w.push('ORACLE_ALLOWED_HOSTS is not set. Any host name is accepted. Set it to your domain to block DNS-rebinding tricks.');
   if (!c.loopback && !c.publicUrl && c.oidc) w.push('SSO is configured but ORACLE_PUBLIC_URL is not. Sign-in redirects will be built from the Host header. Set ORACLE_PUBLIC_URL to your public address.');
   if (c.oidc && !/^https:\/\//.test(c.oidc.issuer) && !/^http:\/\/(localhost|127\.)/.test(c.oidc.issuer)) w.push('ORACLE_OIDC_ISSUER should start with https://.');
@@ -191,6 +213,8 @@ Usage: node server/index.mjs [options]
   --data <dir>       Where shared knowledge, radar items and settings are kept (default ./.data)
   --base <path>      Serve under a sub-path such as /oracle
   --open             Open the site in your browser when ready
+  --local-admin      Make whoever is at this computer the admin, with no sign-in. Only for a server that nothing else on this
+                     computer (a reverse proxy, a tunnel) forwards other people's traffic to. Ignored when sign-in is set up.
   --no-scheduler     Do not refresh knowledge or the radar in the background
   --env <file>       Read settings from a .env file (default ./.env)
 
@@ -198,11 +222,12 @@ Settings can also be set with environment variables or a .env file. The most use
 
   ORACLE_PUBLIC_URL        Public address when hosted, e.g. https://oracle.example.com
   ORACLE_ADMIN_TOKEN       Long random secret that unlocks the server-side AI features
+  ORACLE_LOCAL_ADMIN=1     Same as --local-admin
   ORACLE_OIDC_ISSUER, ORACLE_OIDC_CLIENT_ID, ORACLE_OIDC_CLIENT_SECRET    Single sign-on (any OpenID Connect provider)
   ORACLE_ALLOWED_HOSTS     Comma list of host names the server accepts
   OPENAI_API_KEY, ANTHROPIC_API_KEY, GEMINI_API_KEY, OPENROUTER_API_KEY   AI keys held on the server (optional)
 
-Full list: ai/host/ page in the site, or README.md.
+Full list: ai/run-offline-or-host.html in the site, or README.md.
 `;
 }
 
@@ -212,7 +237,9 @@ export function describe(c) {
     address: where,
     bind: `${c.host}:${c.port}`,
     loopbackOnly: c.loopback,
-    signIn: c.localAdmin ? 'This computer is the admin (no sign-in needed)' : [c.oidc ? 'SSO' : '', c.adminToken ? 'admin token' : '', c.proxyAuth ? 'proxy headers' : ''].filter(Boolean).join(', ') || 'none (read-only for visitors)',
+    signIn: c.localAdmin ? 'This computer is the admin (no sign-in needed). Do not put a proxy or tunnel in front of this server.'
+      : [c.oidc ? 'SSO' : '', c.adminToken ? 'admin token' : '', c.proxyAuth ? 'proxy headers' : ''].filter(Boolean).join(', ')
+        || (c.localAdminOffer ? 'none. Reading and your own AI key work. To use the server\'s AI keys and shared knowledge from this computer, start it with --local-admin or set ORACLE_ADMIN_TOKEN' : 'none (read-only for visitors)'),
     dataDir: c.dataDir,
     distDir: c.distDir,
   };

@@ -206,7 +206,7 @@
       var ch = new Uint8Array(46);
       var cv = new DataView(ch.buffer);
       cv.setUint32(0, 0x02014b50, true);
-      cv.setUint16(4, 20, true);
+      cv.setUint16(4, e.mode ? (3 << 8) | 20 : 20, true);
       cv.setUint16(6, 20, true);
       cv.setUint16(8, 0x800, true);
       cv.setUint16(10, method, true);
@@ -216,6 +216,7 @@
       cv.setUint32(20, body.length, true);
       cv.setUint32(24, data.length, true);
       cv.setUint16(28, nameBytes.length, true);
+      if (e.mode) cv.setUint32(38, ((e.mode & 0xffff) << 16) >>> 0, true);
       cv.setUint32(42, localOffset, true);
       central.push(ch, nameBytes);
     }

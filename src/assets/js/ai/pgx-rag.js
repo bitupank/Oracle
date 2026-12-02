@@ -53,7 +53,7 @@
   function radarItems() {
     if (radarCache && Date.now() - radarCache.at < 600000) return Promise.resolve(radarCache.items);
     var p = core.ready().then(function (c) {
-      return c.info && c.info.features && c.info.features.radar ? core.get('api/radar/items?limit=200').then(function (r) { return r.items; }) : fetch(core.root + 'assets/radar-snapshot.json').then(function (r) { return r.ok ? r.json() : { items: [] }; }).then(function (j) { return j.items || []; });
+      return c.info && c.info.features && c.info.features.radar ? core.get('api/radar/items?limit=200').then(function (r) { return r.items; }) : core.radarSnapshot().then(function (j) { return (j && j.items) || []; });
     }).catch(function () { return []; });
     return p.then(function (items) { radarCache = { at: Date.now(), items: items }; return items; });
   }

@@ -4,7 +4,7 @@
 //     that must match the body, plus _meta in params. Methods: server/discover, tools/list, tools/call.
 //   - 2025-11-25 and older: initialize handshake, ping, optional sessions (we never mint one).
 // Public tools need no sign-in. Tools that read shared knowledge need a member token, unless the server makes knowledge public.
-import { HttpError, readBody } from './http.mjs';
+import { HttpError, peerKey, rateLimiter, readBody } from './http.mjs';
 
 export const MODERN = '2026-07-28';
 export const LEGACY = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
@@ -44,6 +44,7 @@ export const TOOLS = [
     description: 'Recent news, competitor, regulation, market and design items collected by the Oracle radar. Titles, links and short summaries only.',
     inputSchema: { type: 'object', properties: { tag: { type: 'string', enum: TAGS }, query: { type: 'string' }, limit: { type: 'integer', minimum: 1, maximum: 30, default: 10 } }, additionalProperties: false },
     public: true,
+    open: true,
   },
   {
     name: 'search_knowledge',
@@ -51,6 +52,7 @@ export const TOOLS = [
     description: 'Search documents and links the team added to this Oracle. Needs an access token on private servers.',
     inputSchema: { type: 'object', properties: { query: { type: 'string' }, limit: { type: 'integer', minimum: 1, maximum: 20, default: 6 } }, required: ['query'], additionalProperties: false },
     public: false,
+    open: true,
   },
   {
     name: 'list_knowledge_sources',
@@ -58,6 +60,7 @@ export const TOOLS = [
     description: 'List the documents and links added to this Oracle, with last refresh time and status.',
     inputSchema: { type: 'object', properties: {}, additionalProperties: false },
     public: false,
+    open: true,
   },
 ];
 export const MCP_TOOL_NAMES = TOOLS.map((t) => t.name);
@@ -71,9 +74,13 @@ function decodeHeaderValue(v) {
   try { return Buffer.from(m[1], 'base64').toString('utf8'); } catch { return null; }
 }
 
-export function createMcp({ search, knowledge, radar, config, version = '1.0.0', audit = () => {} }) {
-  const canReadKnowledge = (auth) => auth.role === 'member' || auth.role === 'admin' || config.publicKnowledge;
-  const visibleTools = (auth) => TOOLS.filter((t) => t.public || canReadKnowledge(auth)).map(({ public: _p, ...t }) => ({ ...t, annotations: { readOnlyHint: true, idempotentHint: true, destructiveHint: false, openWorldHint: false } }));
+export function createMcp({ search, knowledge, radar, config, version = '1.0.0', audit = () => {}, limiter }) {
+  // Anonymous callers are counted per address, signed-in ones per account.
+  const allow = limiter || rateLimiter({ windowMs: 60_000, max: (config.limits && config.limits.mcpPerMinute) || 240 });
+  // Members, admins and any valid API token (including read-only ones) may read shared knowledge.
+  const canReadKnowledge = (auth) => auth.role === 'member' || auth.role === 'admin' || Boolean(auth.token) || config.publicKnowledge;
+  // Radar items and shared knowledge hold text written by third parties, so those tools are "open world": treat what they return as untrusted.
+  const visibleTools = (auth) => TOOLS.filter((t) => t.public || canReadKnowledge(auth)).map(({ public: _p, open, ...t }) => ({ ...t, annotations: { readOnlyHint: true, idempotentHint: true, destructiveHint: false, openWorldHint: Boolean(open) } }));
 
   const text = (s, structured) => ({ content: [{ type: 'text', text: s }], ...(structured ? { structuredContent: structured } : {}) });
   const fail = (s) => ({ content: [{ type: 'text', text: s }], isError: true });
@@ -104,16 +111,16 @@ export function createMcp({ search, knowledge, radar, config, version = '1.0.0',
       }
       case 'radar_latest': {
         if (!radar) return fail('The radar is not enabled on this server.');
-        const items = await radar.items({ tag: TAGS.includes(args.tag) ? args.tag : '', q: str(args.query), limit: clamp(args.limit, 1, 30, 10) });
+        const items = await radar.items({ tag: TAGS.includes(args.tag) ? args.tag : '', q: str(args.query), limit: clamp(args.limit, 1, 30, 10), presetOnly: !(auth.role === 'member' || auth.role === 'admin') });
         const lines = items.map((x, i) => `${i + 1}. [${(x.tags || []).join(', ')}] ${x.title}\n   ${x.source && x.source.name ? `${x.source.name}, ` : ''}${x.publishedAt || ''}\n   ${x.url}${x.summary ? `\n   ${x.summary}` : ''}`);
         return text(lines.length ? lines.join('\n\n') : 'No radar items match.', { items });
       }
       case 'search_knowledge': {
-        const hits = await knowledge.search(str(args.query), { k: clamp(args.limit, 1, 20, 6) });
+        const hits = await knowledge.search(str(args.query), { k: clamp(args.limit, 1, 20, 6), redact: true });
         return text(hits.length ? hits.map((h, i) => `${i + 1}. ${h.source.title}${h.chunk.heading ? ` > ${h.chunk.heading}` : ''}${h.source.url ? `\n   ${h.source.url}` : ''}\n   ${h.chunk.text.slice(0, 700)}`).join('\n\n') : 'No matches in shared knowledge.', { hits: hits.map((h) => ({ source: h.source, heading: h.chunk.heading, text: h.chunk.text })) });
       }
       case 'list_knowledge_sources': {
-        const list = await knowledge.list();
+        const list = await knowledge.list({ redact: true });
         return text(list.length ? list.map((s) => `${s.title} [${s.status}] ${s.url || s.fileName || ''} refreshed ${s.lastFetchedAt || 'never'}`).join('\n') : 'No shared sources yet.', { sources: list.map((s) => ({ id: s.id, title: s.title, url: s.url, status: s.status, lastFetchedAt: s.lastFetchedAt })) });
       }
       default: return fail('Unknown tool.');
@@ -144,7 +151,8 @@ export function createMcp({ search, knowledge, radar, config, version = '1.0.0',
           return ok({ tools: visibleTools(auth), ...(era === 'modern' ? { ttlMs: TTL_MS, cacheScope: scope } : {}) });
         case 'tools/call': {
           const p = msg.params || {};
-          audit('mcp.tool', { tool: str(p.name, 60), role: auth.role, era });
+          // Only signed-in calls to real tools reach the audit trail, so anonymous traffic cannot push real events out of it.
+          if ((auth.role !== 'anonymous' || auth.token) && TOOLS.some((x) => x.name === p.name)) audit('mcp.tool', { tool: p.name, role: auth.token ? 'token' : auth.role, era });
           return ok(await callTool(p.name, p.arguments && typeof p.arguments === 'object' && !Array.isArray(p.arguments) ? p.arguments : {}, auth, base));
         }
         default:
@@ -167,7 +175,8 @@ export function createMcp({ search, knowledge, radar, config, version = '1.0.0',
     if (req.method === 'GET' || req.method === 'DELETE') {
       return send(res, 405, { error: { code: 'method_not_allowed', message: 'This MCP server answers POST requests only (Streamable HTTP with JSON replies).' } }, { allow: 'POST' });
     }
-    if (!/application\/json/i.test(String(req.headers['content-type'] || ''))) throw new HttpError(415, 'Send JSON-RPC with Content-Type: application/json.', 'unsupported_media');
+    if (!/^\s*application\/json\b/i.test(String(req.headers['content-type'] || ''))) throw new HttpError(415, 'Send JSON-RPC with Content-Type: application/json.', 'unsupported_media');
+    if (!allow(auth.user ? auth.user.id : peerKey(req, config.trustProxy))) throw new HttpError(429, 'Too many requests. Wait a minute and try again.', 'rate_limited');
 
     let body;
     try { body = JSON.parse((await readBody(req, { limit: 1 << 20 })).toString('utf8')); } catch (e) {

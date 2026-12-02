@@ -11,11 +11,12 @@
 // client authentication style; by default the form body is tried first, then HTTP Basic.
 import http from 'node:http';
 import https from 'node:https';
+import os from 'node:os';
 import zlib from 'node:zlib';
 import crypto from 'node:crypto';
 import { Buffer } from 'node:buffer';
 import { Transform, Writable, pipeline } from 'node:stream';
-import { assertSafeUrl, createGuardedLookup, SsrfError } from './ssrf.mjs';
+import { assertSafeUrl, createGuardedLookup, isInternalHost, SsrfError } from './ssrf.mjs';
 
 export const DEFAULT_USER_AGENT = 'PropertyGuruOracle/1 (+knowledge-refresh)';
 
@@ -56,10 +57,27 @@ const SAFE_HEADERS = new Set(['accept', 'accept-language', 'user-agent', 'cache-
 const TOKEN_CHARS = /^[!#$%&'*+.^_`|~0-9A-Za-z-]+$/;
 const BAD_VALUE = /[^\t\x20-\x7e\x80-\xff]/;
 
-function checkHeader(name, value) {
+// Servers use these to decide who is calling. A link's credentials must never set them, or a request to a server on the same
+// network (even this one) could pose as the proxy in front of it. Names are compared with "_" read as "-" because many servers
+// (CGI, WSGI, PHP) treat X_Forwarded_User and X-Forwarded-User as the same header.
+const RESERVED_PREFIXES = [
+  'x-forwarded-', 'x-original-', 'x-ms-client-principal', 'x-ms-token-', 'x-auth-request-', 'x-authenticated-', 'x-authentik-', 'x-pomerium-',
+  'x-vouch-', 'x-remote-', 'x-webauth-', 'x-arr-', 'x-goog-authenticated-', 'x-goog-iap-', 'x-amzn-oidc-', 'x-ssl-client-', 'x-envoy-',
+  'cf-access-', 'tailscale-', 'remote-', 'sec-',
+];
+const RESERVED_NAMES = new Set(['forwarded', 'via', 'x-real-ip', 'x-client-ip', 'x-client-cert', 'true-client-ip', 'cf-connecting-ip', 'x-cluster-client-ip', 'origin', 'x-oracle-client']);
+const canonicalHeaderName = (name) => String(name ?? '').trim().toLowerCase().replace(/_/g, '-');
+export function isReservedHeader(name) {
+  const n = canonicalHeaderName(name);
+  return RESERVED_NAMES.has(n) || RESERVED_PREFIXES.some((p) => n.startsWith(p));
+}
+
+// `reserved` holds more names that must not be used, for example the identity headers an operator told the server to trust.
+function checkHeader(name, value, reserved) {
   const n = String(name ?? '').trim().toLowerCase();
   if (!n || n.length > 100 || !TOKEN_CHARS.test(n)) throw new FetchError('unsupported', `"${shorten(name, 40)}" is not a valid header name. Check the header settings for this source.`);
   if (FORBIDDEN_HEADERS.has(n)) throw new FetchError('unsupported', `The "${n}" header is managed by Oracle and cannot be set. Use a different header name.`);
+  if (isReservedHeader(n) || (reserved && reserved.has(canonicalHeaderName(n)))) throw new FetchError('unsupported', `The "${shorten(n, 60)}" header is reserved because servers use it to decide who is calling. Use a different header name for this source.`);
   const v = String(value ?? '');
   if (BAD_VALUE.test(v)) throw new FetchError('unsupported', `The value for the "${n}" header contains characters that cannot be sent, such as a line break. Paste it again without extra lines.`);
   return [n, v];
@@ -84,12 +102,12 @@ export function graphShareUrl(url) {
   return `${GRAPH_ORIGIN}/v1.0/shares/u!${id}/driveItem/content`;
 }
 
-function prepareAuth(auth, urlText) {
+function prepareAuth(auth, urlText, reserved) {
   const plan = { url: urlText, secret: {}, query: null, oauth: null, used: false };
   if (auth === undefined || auth === null) return plan;
   if (typeof auth !== 'object') throw new FetchError('unsupported', 'The saved sign-in settings for this source are not valid. Re-enter them in the source settings.');
   const put = (name, value) => {
-    const [n, v] = checkHeader(name, value);
+    const [n, v] = checkHeader(name, value, reserved);
     plan.secret[n] = v;
     plan.used = true;
   };
@@ -166,11 +184,13 @@ function withQueryParam(url, q) {
   return next;
 }
 
-function publicHref(url, query) {
-  if (!query || !url.searchParams.has(query.name)) return url.href;
-  const copy = new URL(url.href);
-  copy.searchParams.delete(query.name);
-  return copy.href;
+// The URL reported back to callers. Saved query credentials never appear. After an authenticated request was redirected to another origin
+// the target is usually a pre-signed download link, so its query string is withheld too.
+function displayUrl(url, plan, credsDropped) {
+  const out = new URL(url.href);
+  if (credsDropped && plan.used) out.search = '';
+  else if (plan.query && out.searchParams.has(plan.query.name)) out.searchParams.delete(plan.query.name);
+  return out;
 }
 
 // ---------- errors in plain language ----------
@@ -370,9 +390,26 @@ function requestOnce(u, o) {
     }
     req.on('error', (e) => finish(describeNetworkError(e, u)));
     req.on('response', onResponse);
+    if (o.selfPort) {
+      // Whatever the link's name resolved to, the connection that was actually made must not be one back to this server.
+      const refuse = (socket) => {
+        if (socket.remotePort === o.selfPort && isOwnAddress(socket.remoteAddress)) finish(new FetchError('blocked', 'This link points back at the Oracle server itself, so Oracle did not open it.'));
+      };
+      req.on('socket', (socket) => (socket.connecting ? socket.once('connect', () => refuse(socket)) : refuse(socket)));
+    }
     touch();
     return req.end(o.body);
   });
+}
+
+function isOwnAddress(address) {
+  const a = String(address || '').toLowerCase().replace(/^::ffff:/, '');
+  if (!a) return false;
+  if (a === '::1' || a === '::' || a === '0.0.0.0' || a.startsWith('127.')) return true;
+  for (const list of Object.values(os.networkInterfaces())) {
+    for (const i of list || []) if (String(i.address).toLowerCase() === a) return true;
+  }
+  return false;
 }
 
 // Test transport: same result shape as requestOnce, but the request is handed to o.fetchImpl instead of a socket.
@@ -421,9 +458,13 @@ async function fetchCore(startUrl, o) {
   for (let hop = 0; ; hop++) {
     if (Date.now() >= o.deadline) throw totalError(url, o);
     if (o.robots && !(await o.robots.allowed(url.href))) {
-      throw new FetchError('robots', `${url.host} asks automated tools not to fetch this page (in its robots.txt file), so Oracle skipped it. Open the page yourself and use the clipper bookmarklet, or upload the file.`, { url: url.href });
+      throw new FetchError('robots', `${url.host} asks automated tools not to fetch this page (in its robots.txt file), so Oracle skipped it. Open the page yourself and use the clipper bookmarklet, or upload the file.`);
     }
     const target = credsActive && o.query ? withQueryParam(url, o.query) : url;
+    const sending = credsActive && (Object.keys(o.secret).length > 0 || Boolean(o.query));
+    if (sending && url.protocol === 'http:' && !(o.allowPrivate && isInternalHost(url.hostname))) {
+      throw new FetchError('blocked', `${url.host} uses plain http://, so the saved sign-in details would travel unprotected. Oracle only sends them over https://. Use the https:// address if the site offers one.`);
+    }
     const headers = credsActive ? { ...o.headers, ...o.secret } : { ...o.headers };
     const res = await requestOnce(target, { ...o, headers });
     const location = res.headers.location;
@@ -431,17 +472,17 @@ async function fetchCore(startUrl, o) {
       return { ...res, url, redirected, credsDropped, credsSent: credsActive && (Object.keys(o.secret).length > 0 || Boolean(o.query)) };
     }
     if (hop >= o.maxRedirects) {
-      throw new FetchError('status', `${url.host} sent Oracle through more than ${o.maxRedirects} redirects, which usually means a sign-in loop. Open the link in your browser to check it, or add credentials in the source settings.`, { status: res.status, url: url.href });
+      throw new FetchError('status', `${url.host} sent Oracle through more than ${o.maxRedirects} redirects, which usually means a sign-in loop. Open the link in your browser to check it, or add credentials in the source settings.`, { status: res.status });
     }
     let next;
     try {
       next = new URL(location, url);
     } catch {
-      throw new FetchError('status', `${url.host} sent a redirect that Oracle could not follow. Open the link in your browser and use the final address.`, { status: res.status, url: url.href });
+      throw new FetchError('status', `${url.host} sent a redirect that Oracle could not follow. Open the link in your browser and use the final address.`, { status: res.status });
     }
     next.hash = '';
     if (url.protocol === 'https:' && next.protocol === 'http:') {
-      throw new FetchError('blocked', `${url.host} tried to redirect from a secure https:// address to an insecure http:// one, so Oracle stopped. Use the https:// address if the site offers one.`, { url: url.href });
+      throw new FetchError('blocked', `${url.host} tried to redirect from a secure https:// address to an insecure http:// one, so Oracle stopped. Use the https:// address if the site offers one.`);
     }
     next = vet(next.href, o.allowPrivate);
     if (next.origin !== url.origin && credsActive) {
@@ -496,12 +537,13 @@ function tokenError(res, tokenUrl) {
 
 async function requestToken(a, o) {
   const tokenUrl = vet(a.tokenUrl, o.allowPrivate);
-  if (tokenUrl.protocol !== 'https:' && !o.allowPrivate) {
+  // The client secret travels in this request (in the body or as a Basic header), so plain http is allowed only for an internal host.
+  if (tokenUrl.protocol !== 'https:' && !(o.allowPrivate && isInternalHost(tokenUrl.hostname))) {
     throw new FetchError('blocked', 'The sign-in address for this source must start with https:// so the client secret is never sent in clear text. Edit the token address in the source settings.');
   }
   // Auto: send the client credentials in the form body first (what Microsoft Entra documents), then as HTTP Basic if the service refuses.
   const styles = a.style === 'auto' ? ['post', 'basic'] : [a.style];
-  const own = { ...o, signal: undefined, robots: undefined, query: null, method: 'POST', maxRedirects: 0, maxBytes: 256 * 1024, errorBody: true, deadline: Date.now() + o.timeoutMs };
+  const own = { ...o, signal: undefined, robots: undefined, query: null, method: 'POST', maxRedirects: 0, maxBytes: 256 * 1024, errorBody: true };
   let last = null;
   for (const style of styles) {
     const form = new URLSearchParams({ grant_type: 'client_credentials' });
@@ -571,6 +613,8 @@ function normalize(opts) {
     idleMs: clamp(opts.idleTimeoutMs, Math.min(timeoutMs, 15_000), 1, 600_000),
     allowPrivate: opts.allowPrivate === true,
     userAgent: ua,
+    reservedHeaders: new Set((Array.isArray(opts.reservedHeaders) ? opts.reservedHeaders : []).map(canonicalHeaderName).filter(Boolean)),
+    selfPort: Number.isInteger(opts.selfPort) && opts.selfPort > 0 && opts.selfPort < 65536 ? opts.selfPort : 0,
     maxRedirects: Number.isInteger(opts.maxRedirects) ? Math.min(Math.max(opts.maxRedirects, 0), 20) : 5,
     signal: opts.signal && typeof opts.signal.addEventListener === 'function' ? opts.signal : undefined,
     lookup: typeof opts.lookup === 'function' ? opts.lookup : undefined,
@@ -595,12 +639,13 @@ function cleanHeaders(h) {
 // for 2xx and for 304 (when etag/lastModified were sent); everything else rejects with a FetchError.
 export async function fetchResource(url, opts = {}) {
   const o = normalize(opts || {});
-  const plan = prepareAuth(o.auth, String(url ?? ''));
+  const plan = prepareAuth(o.auth, String(url ?? ''), o.reservedHeaders);
   const start = vet(plan.url, o.allowPrivate);
+  start.hash = ''; // fragments are never sent to the server
   const safe = { 'user-agent': o.userAgent, accept: DEFAULT_ACCEPT, 'accept-encoding': 'gzip, deflate, br' };
   const secret = {};
   for (const [k, v] of Object.entries(o.headers)) {
-    const [n, val] = checkHeader(k, v);
+    const [n, val] = checkHeader(k, v, o.reservedHeaders);
     (SAFE_HEADERS.has(n) ? safe : secret)[n] = val;
   }
   Object.assign(secret, plan.secret);
@@ -614,6 +659,7 @@ export async function fetchResource(url, opts = {}) {
     maxRedirects: o.maxRedirects,
     maxBytes: o.maxBytes,
     allowPrivate: o.allowPrivate,
+    selfPort: o.selfPort,
     lookup: o.fetchImpl ? undefined : createGuardedLookup({ allowPrivate: o.allowPrivate, resolve: o.lookup }),
     ca: o.ca,
     fetchImpl: o.fetchImpl,
@@ -632,14 +678,14 @@ export async function fetchResource(url, opts = {}) {
   }
 
   const headers = cleanHeaders(res.headers);
-  const finalUrl = publicHref(res.url, plan.query);
-  const common = { finalUrl, redirected: res.redirected, contentType: headers['content-type'] || '', headers, truncated: false };
+  const shown = displayUrl(res.url, plan, res.credsDropped);
+  const common = { finalUrl: shown.href, redirected: res.redirected, contentType: headers['content-type'] || '', headers, truncated: false };
   if (res.status === 304) {
-    if (!o.etag && !o.lastModified) throw new FetchError('status', `${res.url.host} answered "not modified" although Oracle had not asked for a cached copy. Try again later.`, { status: 304, url: finalUrl });
+    if (!o.etag && !o.lastModified) throw new FetchError('status', `${shown.host} answered "not modified" although Oracle had not asked for a cached copy. Try again later.`, { status: 304, url: shown.href });
     return { ...common, status: 304, notModified: true, bytes: EMPTY, etag: headers.etag || o.etag || null, lastModified: headers['last-modified'] || o.lastModified || null };
   }
   if (res.status >= 200 && res.status < 300) {
     return { ...common, status: res.status, notModified: false, bytes: res.bytes, etag: headers.etag || null, lastModified: headers['last-modified'] || null };
   }
-  throw statusError(res, res.url, { credsDropped: res.credsDropped, authUsed: plan.used });
+  throw statusError(res, shown, { credsDropped: res.credsDropped, authUsed: plan.used });
 }

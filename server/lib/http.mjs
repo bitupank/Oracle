@@ -44,18 +44,37 @@ export function appendSetCookie(res, cookie) {
 }
 
 // ---------- bodies ----------
-export async function readBody(req, { limit = 1 << 20 } = {}) {
+// A body that stops arriving for `idleMs`, or that is far slower than a dial-up line overall, is cut off. Otherwise one open
+// connection could be held for hours by trickling a byte at a time.
+export async function readBody(req, { limit = 1 << 20, idleMs = 30_000 } = {}) {
   const declared = Number(req.headers['content-length'] || 0);
   if (declared > limit) throw new HttpError(413, `The request body is larger than ${limit} bytes.`, 'too_large');
   const chunks = [];
   let total = 0;
-  for await (const c of req) {
-    total += c.length;
-    if (total > limit) {
-      req.destroy();
-      throw new HttpError(413, `The request body is larger than ${limit} bytes.`, 'too_large');
+  let stalled = false;
+  let idle = null;
+  const arm = () => {
+    clearTimeout(idle);
+    idle = setTimeout(() => { stalled = true; req.destroy(); }, idleMs);
+  };
+  const overall = setTimeout(() => { stalled = true; req.destroy(); }, Math.max(60_000, Math.ceil(limit / 51_200) * 1000));
+  arm();
+  try {
+    for await (const c of req) {
+      arm();
+      total += c.length;
+      if (total > limit) {
+        req.destroy();
+        throw new HttpError(413, `The request body is larger than ${limit} bytes.`, 'too_large');
+      }
+      chunks.push(c);
     }
-    chunks.push(c);
+  } catch (e) {
+    if (stalled) throw new HttpError(408, 'The upload stalled, so it was cancelled. Check the connection and try again.', 'request_timeout');
+    throw e;
+  } finally {
+    clearTimeout(idle);
+    clearTimeout(overall);
   }
   return Buffer.concat(chunks);
 }
@@ -157,6 +176,16 @@ export function clientIp(req, trustProxy) {
   return req.socket.remoteAddress || '';
 }
 
+// What a request is counted against for limits. Behind a trusted proxy the last forwarded entry is the one the proxy itself saw,
+// so a visitor cannot dodge a limit by inventing addresses at the front of the header.
+export function peerKey(req, trustProxy) {
+  if (trustProxy) {
+    const last = String(req.headers['x-forwarded-for'] || '').split(',').pop().trim();
+    if (last && last.length <= 64) return last;
+  }
+  return (req.socket && req.socket.remoteAddress) || '';
+}
+
 export function hostName(req) {
   return String(req.headers.host || '').toLowerCase().replace(/:\d+$/, '').replace(/^\[|\]$/g, '');
 }
@@ -214,6 +243,24 @@ export function timingSafeEqual(a, b) {
     return false;
   }
   return crypto.timingSafeEqual(ba, bb);
+}
+
+// Counts the open connections of each remote address and says no once one address holds too many. `exempt(ip)` marks addresses that are
+// never counted.
+export function connectionGuard({ perAddress = 200, exempt = () => false } = {}) {
+  const counts = new Map();
+  return function accept(socket) {
+    const ip = socket.remoteAddress || '';
+    if (exempt(ip)) return true;
+    const n = (counts.get(ip) || 0) + 1;
+    if (n > perAddress) return false;
+    counts.set(ip, n);
+    socket.once('close', () => {
+      const left = (counts.get(ip) || 1) - 1;
+      if (left <= 0) counts.delete(ip); else counts.set(ip, left);
+    });
+    return true;
+  };
 }
 
 // A tiny in-memory token bucket per key, for rate limiting expensive or abusable endpoints.

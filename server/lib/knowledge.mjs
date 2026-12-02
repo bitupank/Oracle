@@ -1,12 +1,39 @@
 // Shared knowledge: sources people add (links, files, pasted text), kept fresh on a schedule, searchable with BM25.
 // Link credentials are encrypted at rest and never sent back to the browser.
 import crypto from 'node:crypto';
+import { isReservedHeader } from './fetcher.mjs';
 
 const newId = () => `src_${crypto.randomBytes(9).toString('base64url')}`;
 const iso = (t) => new Date(t).toISOString();
 const MIN_EVERY = 15;
+const MAX_EVERY = 60 * 24 * 30; // a month
 const MAX_HISTORY = 20;
+const MAX_URL = 2048;
+const MAX_TEXT_CHARS = 10_000_000; // per source; the search index holds every word in memory
 const AUTH_TYPES = ['none', 'bearer', 'basic', 'header', 'cookie', 'query', 'oauth_client_credentials', 'graph_share'];
+
+// What a person who cannot manage sources sees of a link: where it is, never how to get in. A query string, a fragment, a user
+// name or a ";matrix=parameter" can each carry a secret, so none of them is shown (a deny-list of "secret-looking" names always
+// misses some). A link that needs a sign-in shows only its site. An address whose own path is the secret (an "anyone with the
+// link" document) cannot be recognised, so those should not be added to a server whose knowledge is public.
+export function redactUrl(raw, { signedIn = false } = {}) {
+  if (!raw) return raw;
+  try {
+    const u = new URL(raw);
+    if (u.origin === 'null') return '';
+    if (signedIn) return `${u.origin}/`;
+    return u.origin + u.pathname.split('/').map((seg) => seg.split(';')[0]).join('/');
+  } catch { return ''; }
+}
+
+// The address kept with pasted text or a clipped page is only a label. Anything that is not a plain web address is dropped.
+function cleanLabelUrl(raw) {
+  if (typeof raw !== 'string' || !raw.trim() || raw.length > MAX_URL) return undefined;
+  try {
+    const u = new URL(raw.trim());
+    return /^https?:$/.test(u.protocol) && !u.username && !u.password ? u.toString() : undefined;
+  } catch { return undefined; }
+}
 
 // Turns "share" links into the address that returns the real content.
 export function rewriteUrl(raw) {
@@ -26,9 +53,13 @@ export function rewriteUrl(raw) {
   return raw;
 }
 
-export function publicSource(s) {
+export function publicSource(s, { redact = false } = {}) {
   const { auth, ...rest } = s;
-  return rest;
+  if (!redact) return rest;
+  // People who cannot manage sources see what a source is, not how it signs in or any secret in its address.
+  const { authHint, ...safe } = rest;
+  if (safe.url) safe.url = redactUrl(safe.url, { signedIn: Boolean(s.authType && s.authType !== 'none') });
+  return safe;
 }
 
 export function createKnowledge({ store, secretBox, config, fetchResource, extract, chunkLib, log = console, now = Date.now }) {
@@ -37,14 +68,26 @@ export function createKnowledge({ store, secretBox, config, fetchResource, extra
   const chunksCache = new Map();
   let index = chunkLib.createIndex([]);
   let ready = null;
+  // Header names the server itself reads to learn who is calling; a link's credentials may not set them.
+  const proxyHeaders = new Set([config.proxyAuth && config.proxyAuth.userHeader, config.proxyAuth && config.proxyAuth.emailHeader, config.proxyAuth && config.proxyAuth.groupsHeader].filter(Boolean).map((h) => String(h).toLowerCase().replace(/_/g, '-')));
+  // Lets other requests be answered between two slices of work.
+  const tick = () => new Promise((r) => setImmediate(r));
+  // Adds passages to the search index a slice at a time, so indexing a very long text never blocks the server for long.
+  async function addToIndex(chunks) {
+    for (let i = 0; i < chunks.length; i += 400) {
+      index.add(chunks.slice(i, i + 400));
+      if (i + 400 < chunks.length) await tick();
+    }
+  }
 
   async function init() {
     sources = (await store.read('knowledge/sources', [])) || [];
     authMap = (await store.read('knowledge/auth', {})) || {};
+    for (const s of sources) if (s.refresh) s.refresh = clampRefresh(s.refresh, s.refresh.mode === 'auto' ? 'auto' : 'manual');
     index = chunkLib.createIndex([]);
     for (const s of sources) {
       const chunks = await store.read(`knowledge/chunks/${s.id}`, []);
-      if (chunks.length) index.add(chunks);
+      if (chunks.length) await addToIndex(chunks);
     }
   }
   const load = () => (ready ||= init());
@@ -66,7 +109,11 @@ export function createKnowledge({ store, secretBox, config, fetchResource, extra
     const out = { type: a.type };
     if (a.type === 'bearer' || a.type === 'graph_share') out.token = str(a.token, 8192);
     if (a.type === 'basic') Object.assign(out, { username: str(a.username, 256), password: str(a.password, 1024) });
-    if (a.type === 'header') Object.assign(out, { name: str(a.name, 128), value: str(a.value, 4096) });
+    if (a.type === 'header') {
+      const name = str(a.name, 128).trim();
+      if (isReservedHeader(name) || proxyHeaders.has(name.toLowerCase().replace(/_/g, '-'))) throw Object.assign(new Error(`The "${name}" header is reserved because servers use it to decide who is calling. Use a different header name.`), { status: 400 });
+      Object.assign(out, { name, value: str(a.value, 4096) });
+    }
     if (a.type === 'cookie') out.value = str(a.value, 8192);
     if (a.type === 'query') Object.assign(out, { name: str(a.name, 128), value: str(a.value, 4096) });
     if (a.type === 'oauth_client_credentials') Object.assign(out, { tokenUrl: str(a.tokenUrl, 2048), clientId: str(a.clientId, 512), clientSecret: str(a.clientSecret, 2048), scope: str(a.scope, 512), resource: str(a.resource, 512) });
@@ -75,10 +122,12 @@ export function createKnowledge({ store, secretBox, config, fetchResource, extra
 
   const authHint = (a) => (a.type === 'basic' ? a.username : a.type === 'header' || a.type === 'query' ? a.name : a.type === 'oauth_client_credentials' ? a.clientId : '');
 
+  // A refresh interval is always a whole number of minutes between the minimum and a month, whatever was sent.
   function clampRefresh(r, fallbackMode = 'manual') {
     const mode = r && r.mode === 'auto' ? 'auto' : r && r.mode === 'manual' ? 'manual' : fallbackMode;
-    const every = Math.max(MIN_EVERY, Math.round(Number((r && r.everyMin) || config.scheduler.defaultIntervalMin)));
-    return { mode, everyMin: Number.isFinite(every) ? every : config.scheduler.defaultIntervalMin };
+    const asked = Math.round(Number(r && r.everyMin));
+    const every = Number.isFinite(asked) && asked > 0 ? Math.min(MAX_EVERY, Math.max(MIN_EVERY, asked)) : config.scheduler.defaultIntervalMin;
+    return { mode, everyMin: every };
   }
 
   function nameFromUrl(u) {
@@ -86,9 +135,12 @@ export function createKnowledge({ store, secretBox, config, fetchResource, extra
   }
 
   async function storeChunks(src, extracted) {
-    const chunks = extract.toChunks(src.id, extracted);
+    if (extracted.text.length > MAX_TEXT_CHARS) {
+      throw Object.assign(new Error(`This source holds more than ${MAX_TEXT_CHARS / 1_000_000} million characters of text (several thousand pages). Split it into smaller files and add them one by one.`), { status: 422 });
+    }
+    const chunks = await extract.toChunks(src.id, extracted);
     index.removeSource(src.id);
-    index.add(chunks);
+    await addToIndex(chunks);
     await store.write(`knowledge/chunks/${src.id}`, chunks);
     src.chunkCount = chunks.length;
     src.charCount = extracted.text.length;
@@ -110,6 +162,8 @@ export function createKnowledge({ store, secretBox, config, fetchResource, extra
         lastModified: force ? undefined : src.lastModified,
         maxBytes: config.limits.fetchBytes,
         allowPrivate: config.allowPrivate,
+        selfPort: config.listenPort || config.port,
+        reservedHeaders: [...proxyHeaders],
       });
       const at = iso(now());
       src.lastFetchedAt = at;
@@ -154,15 +208,18 @@ export function createKnowledge({ store, secretBox, config, fetchResource, extra
     }
   }
 
+  // Never throws: a source with an odd saved interval must not stop the other sources from refreshing.
   function scheduleNext(src) {
-    if (!src.refresh || src.refresh.mode !== 'auto' || src.kind !== 'link') {
-      delete src.nextDueAt;
-      return;
-    }
-    const base = src.refresh.everyMin * 60_000;
-    const backoff = src.failures ? Math.min(base * 2 ** Math.min(src.failures, 6), 24 * 3_600_000) : base;
-    const jitter = Math.floor(Math.random() * Math.min(base * 0.1, 600_000));
-    src.nextDueAt = iso(now() + backoff + jitter);
+    delete src.nextDueAt;
+    if (!src.refresh || src.refresh.mode !== 'auto' || src.kind !== 'link') return;
+    try {
+      const asked = Math.round(Number(src.refresh.everyMin));
+      const every = Number.isFinite(asked) && asked > 0 ? Math.min(MAX_EVERY, Math.max(MIN_EVERY, asked)) : config.scheduler.defaultIntervalMin;
+      const base = every * 60_000;
+      const backoff = src.failures ? Math.min(base * 2 ** Math.min(src.failures, 6), 24 * 3_600_000) : base;
+      const jitter = Math.floor(Math.random() * Math.min(base * 0.1, 600_000));
+      src.nextDueAt = iso(now() + backoff + jitter);
+    } catch { /* leave it unscheduled; an admin can still refresh it by hand */ }
   }
 
   function assertCapacity() {
@@ -175,6 +232,8 @@ export function createKnowledge({ store, secretBox, config, fetchResource, extra
     let u;
     try { u = new URL(String(url).trim()); } catch { throw Object.assign(new Error('That does not look like a web address. Start it with https://'), { status: 400 }); }
     if (!/^https?:$/.test(u.protocol)) throw Object.assign(new Error('Only http and https links can be added.'), { status: 400 });
+    if (u.username || u.password) throw Object.assign(new Error('This link has a user name or password inside it. Remove them from the address and use the sign-in options instead.'), { status: 400 });
+    if (u.toString().length > MAX_URL) throw Object.assign(new Error('That web address is too long.'), { status: 400 });
     const dup = sources.find((s) => s.kind === 'link' && s.url === u.toString());
     if (dup) throw Object.assign(new Error('This link is already in the knowledge list.'), { status: 409, existingId: dup.id });
     const src = {
@@ -200,11 +259,11 @@ export function createKnowledge({ store, secretBox, config, fetchResource, extra
     assertCapacity();
     const src = {
       id: newId(), kind, scope: 'shared', title: String(title || name || 'Pasted text').slice(0, 200), titleEdited: Boolean(title), fileName: name, mime,
-      url: url || undefined, bytes: bytes ? bytes.length : Buffer.byteLength(text || ''), charCount: 0, chunkCount: 0, tags: (tags || []).map((t) => String(t).slice(0, 40)).slice(0, 12),
+      url: cleanLabelUrl(url), bytes: bytes ? bytes.length : Buffer.byteLength(text || ''), charCount: 0, chunkCount: 0, tags: (tags || []).map((t) => String(t).slice(0, 40)).slice(0, 12),
       notes: notes ? String(notes).slice(0, 1000) : undefined, refresh: { mode: 'manual', everyMin: config.scheduler.defaultIntervalMin }, status: 'pending', addedAt: iso(now()), history: [], authType: 'none',
     };
     try {
-      const ex = bytes ? await extract.fromBytes(bytes, { name, mime, url }) : { kind: 'txt', title: src.title, text: String(text || ''), meta: {} };
+      const ex = bytes ? await extract.fromBytes(bytes, { name, mime, url: src.url }) : { kind: 'txt', title: src.title, text: String(text || ''), meta: {} };
       if (!ex.text || ex.text.trim().length < 5) throw new Error('No readable text was found in this file.');
       if (!title && ex.title) src.title = ex.title.slice(0, 200);
       await storeChunks(src, ex);
@@ -213,7 +272,8 @@ export function createKnowledge({ store, secretBox, config, fetchResource, extra
       src.lastFetchedAt = src.lastChangedAt = iso(now());
       pushHistory(src, { status: 'ok', changed: false, bytes: src.bytes, note: 'Added.' });
     } catch (e) {
-      throw Object.assign(new Error(e.message || 'The file could not be read.'), { status: 422 });
+      // "busy" means the server is reading other files right now, which is not a problem with this file.
+      throw Object.assign(new Error(e.message || 'The file could not be read.'), { status: e && e.code === 'busy' ? 503 : 422 });
     }
     sources.push(src);
     await saveSources();
@@ -262,7 +322,8 @@ export function createKnowledge({ store, secretBox, config, fetchResource, extra
   async function refreshMany(list, opts) {
     const out = { checked: 0, changed: 0, failed: 0 };
     for (const src of list) {
-      const r = await pull(src, opts);
+      let r;
+      try { r = await pull(src, opts); } catch (e) { r = { changed: false, error: (e && e.message) || 'This source could not be refreshed.' }; }
       out.checked++;
       if (r.changed) out.changed++;
       if (r.error) out.failed++;
@@ -280,21 +341,21 @@ export function createKnowledge({ store, secretBox, config, fetchResource, extra
   async function refreshDue() {
     await load();
     const t = now();
-    return refreshMany(sources.filter((s) => s.kind === 'link' && s.refresh.mode === 'auto' && s.nextDueAt && Date.parse(s.nextDueAt) <= t));
+    return refreshMany(sources.filter((s) => s.kind === 'link' && s.refresh && s.refresh.mode === 'auto' && s.nextDueAt && Date.parse(s.nextDueAt) <= t));
   }
 
-  async function search(query, { k = 8, sourceIds } = {}) {
+  async function search(query, { k = 8, sourceIds, redact = false } = {}) {
     await load();
     return index.search(query, { k, sourceIds }).map(({ chunk, score }) => {
       const s = find(chunk.sourceId) || {};
-      return { score, source: { id: s.id, title: s.title, url: s.url, kind: s.kind, fileName: s.fileName }, chunk: { id: chunk.id, text: chunk.text, heading: chunk.heading, page: chunk.page } };
+      return { score, source: { id: s.id, title: s.title, url: redact ? redactUrl(s.url, { signedIn: Boolean(s.authType && s.authType !== 'none') }) : s.url, kind: s.kind, fileName: s.fileName }, chunk: { id: chunk.id, text: chunk.text, heading: chunk.heading, page: chunk.page } };
     });
   }
 
   return {
     load,
-    list: async () => { await load(); return sources.map(publicSource); },
-    get: async (id) => { await load(); const s = find(id); return s ? publicSource(s) : null; },
+    list: async ({ redact = false } = {}) => { await load(); return sources.map((s) => publicSource(s, { redact })); },
+    get: async (id, { redact = false } = {}) => { await load(); const s = find(id); return s ? publicSource(s, { redact }) : null; },
     chunksOf: async (id) => { await load(); return find(id) ? store.read(`knowledge/chunks/${id}`, []) : null; },
     stats: async () => { await load(); return { sources: sources.length, chunks: index.size, errors: sources.filter((s) => s.status === 'error' || s.status === 'blocked').length, auto: sources.filter((s) => s.refresh && s.refresh.mode === 'auto').length }; },
     addLink, addContent, update, remove, refresh, refreshAll, refreshDue, search,

@@ -82,6 +82,8 @@
     a.href = url;
     a.download = filename;
     a.rel = 'noopener';
+    a.hidden = true;
+    a.setAttribute('aria-hidden', 'true');
     document.body.appendChild(a);
     a.click();
     setTimeout(function () { URL.revokeObjectURL(url); a.remove(); }, 4000);
@@ -169,10 +171,20 @@
 
   var info = null;
   var detecting = null;
+  // The Oracle server adds "Server-Timing: oracle" to every page it serves, which a page can read without any request.
+  // On plain static hosting the header is absent, so we skip the probe and keep the console clean (a 404 would be logged).
+  function serverHint() {
+    try {
+      var nav = root.performance && root.performance.getEntriesByType && root.performance.getEntriesByType('navigation')[0];
+      if (nav && nav.serverTiming) return nav.serverTiming.some(function (t) { return t.name === 'oracle'; }) ? 'yes' : 'no';
+    } catch (e) { /* unsupported */ }
+    return 'unknown';
+  }
   function detect(force) {
     if (detecting && !force) return detecting;
     detecting = new Promise(function (resolve) {
       if (isFile || !root.fetch) return resolve(null);
+      if (serverHint() === 'no' && !root.PG_FORCE_API && !force) return resolve(null);
       var ctl = root.AbortController ? new AbortController() : null;
       var timer = setTimeout(function () { if (ctl) ctl.abort(); resolve(null); }, 2500);
       fetch(ROOT + 'api/config', { credentials: 'same-origin', headers: { accept: 'application/json' }, signal: ctl && ctl.signal })
@@ -213,11 +225,15 @@
   // ---------- lazy module loader (classic scripts, works from file://) ----------
   // name -> modules that must be loaded first. Files are assets/js/ai/pgx-<name>.js
   var MODULES = {
-    core: [], store: [], md: [], zip: [], text: [], chunk: [], feed: [],
-    pdf: ['zip'], office: ['zip', 'text'], extract: ['zip', 'text', 'pdf', 'office', 'chunk'], report: ['zip', 'md'],
-    providers: [], oauth: ['providers'], ai: ['store', 'providers', 'oauth'], kb: ['store', 'chunk'], rag: ['chunk', 'kb', 'ai'],
+    core: [], store: [], md: [], zip: [], text: [], chunk: [], feed: [], sse: [],
+    'providers-data': [], 'providers-errors': ['providers-data'], 'providers-explain': ['providers-data', 'providers-errors'],
+    'providers-wire': ['providers-data', 'providers-errors'], 'providers-read': ['providers-wire'],
+    'report-docx': ['zip', 'md'], 'report-html': ['md'],
+    pdf: ['zip', 'pdf-fonts'], 'pdf-fonts': [], office: ['zip', 'text'], extract: ['zip', 'text', 'pdf', 'office', 'chunk'], report: ['zip', 'md', 'report-docx', 'report-html'],
+    providers: ['sse', 'providers-data', 'providers-errors', 'providers-explain', 'providers-wire', 'providers-read'], oauth: ['providers'], ai: ['store', 'providers', 'oauth'], kb: ['store', 'chunk'], rag: ['chunk', 'kb', 'ai'],
     chat: ['md', 'ai', 'rag', 'kb', 'store', 'report'],
-    'ui-connect': ['ai'], 'ui-knowledge': ['kb', 'store', 'ai'], 'ui-reports': ['report', 'store', 'md'], 'ui-radar': ['store', 'feed', 'ai', 'kb'],
+    'ui-connect': ['ai'], 'ui-knowledge': ['kb', 'store', 'ai'], 'ui-reports': ['report', 'store', 'md', 'ai', 'rag'], 'ui-radar': ['store', 'feed', 'ai', 'kb', 'md', 'rag'],
+    'ui-plugin': ['ai'], 'ui-hub': ['ai', 'kb'],
   };
   var loaded = {};
   var pending = {};
@@ -250,6 +266,20 @@
     return list.reduce(function (p, n) { return p.then(function () { return loadOne(n); }); }, Promise.resolve());
   };
   core.modules = MODULES;
+  // The radar snapshot baked at build time. Loaded as a script so it also works when the site is opened from disk (fetch cannot read file://).
+  core.radarSnapshot = function () {
+    if (root.PG_RADAR) return Promise.resolve(root.PG_RADAR);
+    return new Promise(function (resolve) {
+      var s = document.createElement('script');
+      s.src = ROOT + 'assets/js/radar-snapshot.js';
+      s.onload = function () { resolve(root.PG_RADAR || null); };
+      s.onerror = function () { resolve(null); };
+      document.head.appendChild(s);
+    }).then(function (snap) {
+      if (snap || isFile) return snap;
+      return fetch(ROOT + 'assets/radar-snapshot.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+    });
+  };
   // Modules already on the page (loaded with <script> tags) count as loaded.
   ['core', 'store'].forEach(function (n) { if (PGX[n]) loaded[n] = true; });
 

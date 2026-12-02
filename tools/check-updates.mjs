@@ -24,6 +24,7 @@ const generated = new Set([
   'lending/country-comparison', 'lending/persona-loan-matrix', 'lending/data-downloads', 'competitors/directory', 'competitors/feature-heatmap', 'finance/data-explorer',
   'countries/data-explorer', 'regulations/data-tables', 'design/app-store-data', 'users/personas', 'users/journeys', 'infographics/index', 'glossary', 'sources', 'oracle',
   'ia/explorer', 'ia/personas', 'ia/prototypes',
+  'ai/chat', 'ai/connect', 'ai/knowledge', 'ai/reports', 'ai/plug-in', 'radar/sources', 'radar/briefs',
   ...Object.keys(CATEGORIES),
 ]);
 

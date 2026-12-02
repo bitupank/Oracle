@@ -183,7 +183,7 @@ a.chip:hover { filter: brightness(.97); color: var(--tone-fg, var(--ink-2)); }
 .task-box.is-done { background: var(--red); border-color: var(--red); box-shadow: inset 0 0 0 2px #fff; }
 .prose li:has(> .task-box:first-child) { list-style: none; margin-left: -18px; }
 .prose strong { font-weight: 600; }
-.prose code { font-family: var(--font-mono); font-size: .9em; background: var(--grey); padding: 1px 6px; border-radius: 6px; }
+.prose code { font-family: var(--font-mono); font-size: .9em; background: var(--grey); padding: 1px 6px; border-radius: 6px; overflow-wrap: break-word; }
 .prose hr { border: 0; border-top: 1px solid var(--line); margin: 32px 0; }
 .prose .anchor { margin-left: 8px; color: var(--line-2); text-decoration: none; font-weight: 400; opacity: 0; transition: opacity .15s; }
 .prose h2:hover .anchor, .prose h3:hover .anchor, .anchor:focus { opacity: 1; }
@@ -563,7 +563,7 @@ img.avatar { display: block; }
 .f input[type='text'], .f input[type='date'], .f select, .f textarea { font: inherit; font-size: 15px; border: 1px solid var(--line-2); border-radius: var(--r-sm); padding: 9px 11px; background: #fff; width: 100%; box-sizing: border-box; }
 .f input:focus, .f select:focus, .f textarea:focus { outline: none; border-color: var(--red); box-shadow: var(--focus); }
 .f--inline { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-.f--inline select { width: auto; max-width: 100%; }
+.f--inline select { width: auto; max-width: 100%; min-width: 0; }
 .inp { display: flex; align-items: stretch; border: 1px solid var(--line-2); border-radius: var(--r-sm); background: #fff; overflow: hidden; }
 .inp input { border: 0 !important; box-shadow: none !important; flex: 1; min-width: 0; text-align: right; }
 .inp span { display: grid; place-items: center; padding: 0 10px; background: var(--grey); color: var(--muted); font-size: 12.5px; font-weight: 600; white-space: nowrap; }
@@ -929,8 +929,8 @@ section[aria-labelledby^='wn-h-'] > h2 .n { font: 500 13px var(--font-body); col
 /* explorer */
 .ex { margin: 10px 0 26px; }
 .ex-controls { display: flex; flex-wrap: wrap; gap: 12px 22px; align-items: end; margin: 10px 0 6px; }
-.ex-controls .f { margin: 0; }
-.ex-controls select, .ex-controls input[type='search'] { min-width: 220px; }
+.ex-controls .f { margin: 0; min-width: 0; max-width: 100%; }
+.ex-controls select, .ex-controls input[type='search'] { min-width: 220px; max-width: 100%; }
 .ex-chips { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; margin: 8px 0; }
 .ex-chips > div { display: flex; flex-wrap: wrap; gap: 6px; }
 .ex-chips .filter-chip { display: inline-flex; align-items: center; gap: 6px; }

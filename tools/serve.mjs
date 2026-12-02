@@ -11,28 +11,42 @@ const MIME = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': '
 
 http
   .createServer((req, res) => {
-    let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
-    if (p.endsWith('/')) p += 'index.html';
-    const f = path.join(dir, p);
-    if (!f.startsWith(dir) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) {
-      res.writeHead(404, { 'content-type': 'text/plain' });
-      return res.end('not found');
-    }
-    const size = fs.statSync(f).size;
-    const type = MIME[path.extname(f)] || 'application/octet-stream';
-    // Byte ranges let the browser seek inside the video.
-    const m = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range || '');
-    if (m && (m[1] || m[2])) {
-      const start = m[1] ? Number(m[1]) : Math.max(0, size - Number(m[2]));
-      const end = m[1] && m[2] ? Math.min(Number(m[2]), size - 1) : size - 1;
-      if (start > end || start >= size) {
-        res.writeHead(416, { 'content-range': `bytes */${size}` });
-        return res.end();
+    const fail = (status, text) => {
+      if (!res.headersSent) res.writeHead(status, { 'content-type': 'text/plain' });
+      res.end(text);
+    };
+    try {
+      // Only a plain path is served: "//host/x" would be read as another host, and a bad "%" escape must not stop the server.
+      if (!/^\/(?![/\\])/.test(req.url || '')) return fail(400, 'bad request');
+      let p;
+      try { p = decodeURIComponent(new URL(req.url, 'http://x').pathname); } catch { return fail(400, 'bad request'); }
+      if (p.endsWith('/')) p += 'index.html';
+      const f = path.join(dir, p);
+      const rel = path.relative(dir, f);
+      if (rel.startsWith('..') || path.isAbsolute(rel) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) return fail(404, 'not found');
+      const size = fs.statSync(f).size;
+      const type = MIME[path.extname(f)] || 'application/octet-stream';
+      const send = (start, end) => {
+        const stream = fs.createReadStream(f, start === undefined ? {} : { start, end });
+        stream.on('error', () => res.destroy());
+        stream.pipe(res);
+      };
+      // Byte ranges let the browser seek inside the video.
+      const m = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range || '');
+      if (m && (m[1] || m[2])) {
+        const start = m[1] ? Number(m[1]) : Math.max(0, size - Number(m[2]));
+        const end = m[1] && m[2] ? Math.min(Number(m[2]), size - 1) : size - 1;
+        if (start > end || start >= size) {
+          res.writeHead(416, { 'content-range': `bytes */${size}` });
+          return res.end();
+        }
+        res.writeHead(206, { 'content-type': type, 'accept-ranges': 'bytes', 'content-range': `bytes ${start}-${end}/${size}`, 'content-length': end - start + 1, 'cache-control': 'no-store' });
+        return send(start, end);
       }
-      res.writeHead(206, { 'content-type': type, 'accept-ranges': 'bytes', 'content-range': `bytes ${start}-${end}/${size}`, 'content-length': end - start + 1, 'cache-control': 'no-store' });
-      return fs.createReadStream(f, { start, end }).pipe(res);
+      res.writeHead(200, { 'content-type': type, 'accept-ranges': 'bytes', 'content-length': size, 'cache-control': 'no-store' });
+      return send();
+    } catch {
+      return fail(500, 'server error');
     }
-    res.writeHead(200, { 'content-type': type, 'accept-ranges': 'bytes', 'content-length': size, 'cache-control': 'no-store' });
-    fs.createReadStream(f).pipe(res);
   })
   .listen(port, '127.0.0.1', () => console.log(`serving ${dir} at http://127.0.0.1:${port}/`));

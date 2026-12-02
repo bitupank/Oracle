@@ -41,7 +41,7 @@ export function securityHeaders({ csp = true } = {}) {
       "img-src 'self' data: blob:",
       "media-src 'self' blob:",
       "font-src 'self' data:",
-      "connect-src 'self' https: http://localhost:* http://127.0.0.1:* http://[::1]:*",
+      "connect-src 'self' https: http://localhost:* http://127.0.0.1:*",
       "frame-src 'self' blob:",
       "object-src 'none'",
       "base-uri 'self'",
@@ -61,12 +61,30 @@ function resolveSafe(distDir, pathname) {
   const full = path.join(distDir, ...segs);
   const rel = path.relative(distDir, full);
   if (rel.startsWith('..') || path.isAbsolute(rel)) return null;
-  return full;
+  return { full, segs };
 }
 
-export function createStatic({ distDir, cacheBytes = 96 * 1024 * 1024 }) {
+export function createStatic({ distDir, basePath = '', cacheBytes = 96 * 1024 * 1024 }) {
   const cache = new Map();
+  const pending = new Map();
   let cacheSize = 0;
+
+  // Keeps `out` when it is small enough, counting each entry's size exactly once and dropping the oldest entries over the limit.
+  function remember(key, out) {
+    if (out.length >= cacheBytes / 4) return;
+    const old = cache.get(key);
+    if (old) {
+      cacheSize -= old.length;
+      cache.delete(key);
+    }
+    cache.set(key, out);
+    cacheSize += out.length;
+    for (const [k, v] of cache) {
+      if (cacheSize <= cacheBytes) break;
+      cache.delete(k);
+      cacheSize -= v.length;
+    }
+  }
 
   async function compressed(file, st, enc) {
     const key = `${file}|${st.mtimeMs}|${st.size}|${enc}`;
@@ -76,37 +94,39 @@ export function createStatic({ distDir, cacheBytes = 96 * 1024 * 1024 }) {
       cache.set(key, hit);
       return hit;
     }
-    const raw = await fsp.readFile(file);
-    const out = enc === 'br'
-      ? await brotli(raw, { params: { [zlib.constants.BROTLI_PARAM_QUALITY]: 5, [zlib.constants.BROTLI_PARAM_SIZE_HINT]: raw.length } })
-      : await gzip(raw, { level: 6 });
-    if (out.length < cacheBytes / 4) {
-      cache.set(key, out);
-      cacheSize += out.length;
-      for (const [k, v] of cache) {
-        if (cacheSize <= cacheBytes) break;
-        cache.delete(k);
-        cacheSize -= v.length;
-      }
-    }
-    return out;
+    // Requests that arrive while the same file is being compressed wait for that one job instead of starting their own.
+    if (pending.has(key)) return pending.get(key);
+    const job = (async () => {
+      const raw = await fsp.readFile(file);
+      const out = enc === 'br'
+        ? await brotli(raw, { params: { [zlib.constants.BROTLI_PARAM_QUALITY]: 5, [zlib.constants.BROTLI_PARAM_SIZE_HINT]: raw.length } })
+        : await gzip(raw, { level: 6 });
+      remember(key, out);
+      return out;
+    })().finally(() => pending.delete(key));
+    pending.set(key, job);
+    return job;
   }
 
   async function locate(pathname) {
-    const full = resolveSafe(distDir, pathname);
-    if (!full) return { bad: true };
+    const at = resolveSafe(distDir, pathname);
+    if (!at) return { bad: true };
     let st;
-    try { st = await fsp.stat(full); } catch { return { missing: true }; }
+    try { st = await fsp.stat(at.full); } catch { return { missing: true }; }
     if (st.isDirectory()) {
-      if (!pathname.endsWith('/')) return { redirect: `${pathname}/` };
-      const idx = path.join(full, 'index.html');
+      // Built from the cleaned-up segments, so a path such as "//ai" can never produce a protocol-relative Location.
+      if (!pathname.endsWith('/')) {
+        const rel = at.segs.map(encodeURIComponent).join('/');
+        return { redirect: `${basePath}/${rel}${rel ? '/' : ''}` };
+      }
+      const idx = path.join(at.full, 'index.html');
       try { return { file: idx, st: await fsp.stat(idx) }; } catch { return { missing: true }; }
     }
-    return st.isFile() ? { file: full, st } : { missing: true };
+    return st.isFile() ? { file: at.full, st } : { missing: true };
   }
 
   // Returns true when it answered the request.
-  return async function serve(req, res, pathname, search = '', extraHeaders = {}) {
+  async function serve(req, res, pathname, search = '', extraHeaders = {}) {
     if (req.method !== 'GET' && req.method !== 'HEAD') return false;
     const found = await locate(pathname);
     const base = { ...securityHeaders(), ...extraHeaders };
@@ -183,5 +203,8 @@ export function createStatic({ distDir, cacheBytes = 96 * 1024 * 1024 }) {
     if (req.method === 'HEAD') return res.end(), true;
     await pipeline(fs.createReadStream(file), res).catch(() => {});
     return true;
-  };
+  }
+
+  serve.stats = () => ({ entries: cache.size, bytes: cacheSize });
+  return serve;
 }

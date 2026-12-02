@@ -31,6 +31,7 @@ export function createSessions({ secretBox, ttlSec = 28800, secure = false, cook
   if (!/^[A-Za-z0-9_]{1,40}$/.test(cookieName)) throw new Error('The session cookie name may only use letters, digits and underscores.');
   const ttl = Math.max(60, Math.floor(Number(ttlSec) || 28800));
   const cookiePath = !path || path === '/' ? '/' : `/${String(path).replace(/^\/+|\/+$/g, '')}`;
+  if (!/^\/[A-Za-z0-9._~/%-]*$/.test(cookiePath)) throw new Error('The base path may only use letters, digits and - . _ ~ / % (no spaces or semicolons).');
   // The __Host- prefix makes browsers refuse the cookie unless it is Secure, Path=/ and has no Domain.
   const name = `${secure && cookiePath === '/' ? '__Host-' : ''}${cookieName}`;
   const cookieOptions = { path: cookiePath, httpOnly: true, secure: !!secure, sameSite: 'Lax' };

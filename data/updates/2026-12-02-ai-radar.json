@@ -1,0 +1,91 @@
+{
+  "batch": "2026-12-02",
+  "agent": "lead-ai-radar",
+  "scope": "New AI chat, knowledge sources, reports, MCP plug-in and radar sections, and the vendor facts behind them",
+  "entries": [
+    {
+      "id": "ai-chat-knowledge-reports-section",
+      "kind": "new",
+      "area": "other",
+      "countries": [],
+      "date": "2026-12-02",
+      "title": "New section: AI chat, your own knowledge sources and downloadable reports",
+      "plain": "A new AI & knowledge section lets you chat with the Oracle using your own AI, with numbered citations to Oracle pages and to documents and links you add. Links can refresh on a schedule. Any chat or template becomes a Word, PDF, HTML, Markdown, text or JSON report. Reading the site still needs no login.",
+      "why": "People can now ask questions in their own words and keep their own sources beside the built-in knowledge. Answers are AI-written, so each one lists the passages it used for checking.",
+      "pages": ["ai/how-it-works", "ai/knowledge-and-refresh", "ai/chat", "ai/knowledge", "ai/reports"],
+      "sources": [
+        { "title": "LLM01:2025 Prompt Injection", "publisher": "OWASP GenAI Security Project", "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/", "date": "2026-12-02" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ai-login-methods-verified",
+      "kind": "new",
+      "area": "other",
+      "countries": [],
+      "date": "2026-12-02",
+      "title": "Which AI logins really work, checked against vendor documents on 2 December 2026",
+      "plain": "ChatGPT, Claude and Gemini app subscriptions cannot be used to sign in to a website like the Oracle. API keys work with every provider, OpenRouter offers a browser sign-in that creates a key, Azure OpenAI supports Microsoft sign-in for single-page apps, and local models need no key. A team server can hold keys so nobody pastes one.",
+      "why": "The Connect screen only offers methods the vendors document, and it says plainly which ones are impossible, so nobody wastes time on a login that cannot work.",
+      "pages": ["ai/connect-your-ai", "ai/connect", "ai"],
+      "sources": [
+        { "title": "Sign in with ChatGPT: open-source token sharing", "publisher": "OpenAI", "url": "https://developers.openai.com/siwc/token-sharing-open-source.md", "date": "2026-12-02" },
+        { "title": "Claude Code legal and compliance", "publisher": "Anthropic", "url": "https://code.claude.com/docs/en/legal-and-compliance.md", "date": "2026-12-02" },
+        { "title": "OAuth PKCE for apps", "publisher": "OpenRouter", "url": "https://openrouter.ai/docs/guides/overview/auth/oauth.md", "date": "2026-12-02" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "mcp-plug-in-section",
+      "kind": "new",
+      "area": "other",
+      "countries": [],
+      "date": "2026-12-02",
+      "title": "Plug the Oracle into ChatGPT, Claude, GitHub Copilot, Cursor and VS Code",
+      "plain": "When the Oracle server runs it offers a Model Context Protocol endpoint for both the 2026-07-28 and older revisions, a plain HTTP search API, an OpenAPI description and an llms.txt map. A new page shows copy-paste setup for each tool and which ones can reach a server on your own computer or send a token.",
+      "why": "Designers can use the Oracle from the tools they already work in. ChatGPT cannot send a fixed token, so private knowledge needs a tool that can send a header.",
+      "pages": ["ai/plug-into-chatgpt-claude-copilot-cursor", "ai/plug-in"],
+      "sources": [
+        { "title": "Streamable HTTP transport, revision 2026-07-28", "publisher": "Model Context Protocol", "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/streamable-http.md", "date": "2026-07-28" },
+        { "title": "Connect a custom MCP server to ChatGPT", "publisher": "OpenAI", "url": "https://developers.openai.com/plugins/deploy/connect-chatgpt", "date": "2026-12-02" }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "run-offline-or-host",
+      "kind": "new",
+      "area": "other",
+      "countries": [],
+      "date": "2026-12-02",
+      "title": "The Oracle can run offline, on your computer, or on your own domain with team sign-in",
+      "plain": "Open the files directly, run the zero-dependency server with node server/index.mjs, or host it in Docker behind https. Sign-in with Microsoft Entra, Google, Okta, Auth0, Keycloak or an admin token is only needed to unlock server-held AI keys, shared knowledge and refresh. Reading never needs a login.",
+      "why": "Teams can keep everything inside their own network, or share one Oracle, without giving up the plain-files option.",
+      "pages": ["ai/run-offline-or-host", "ai/privacy-and-security"],
+      "sources": [
+        { "title": "OpenID Connect Core 1.0", "publisher": "OpenID Foundation", "url": "https://openid.net/specs/openid-connect-core-1_0.html", "date": "2026-12-02" }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "radar-section",
+      "kind": "new",
+      "area": "other",
+      "countries": [],
+      "date": "2026-12-02",
+      "title": "New Radar: 90 sources for competitor, regulation, market, design and AI signals",
+      "plain": "The Radar collects headlines, app release notes and page changes from 90 sources checked on 2 December 2026: competitors, property markets and rules, design and accessibility, app stores, PropertyGuru and its group, and AI tools. It stores titles, short summaries and links only. It is live when the server runs, and a dated snapshot otherwise.",
+      "why": "Designers can see what changed in the market before it reaches a report, with the source one click away. Items are leads to verify, not conclusions.",
+      "pages": ["radar/how-the-radar-works", "radar", "radar/sources", "radar/briefs"],
+      "sources": [
+        { "title": "RFC 9309: Robots Exclusion Protocol", "publisher": "IETF", "url": "https://www.rfc-editor.org/rfc/rfc9309", "date": "2022-09-01" }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "unchanged": [],
+  "notConfirmed": [
+    { "item": "Which MCP revision ChatGPT, Claude.ai, GitHub Copilot, Cursor and Copilot Studio use in production", "why": "The vendors do not publish it, apart from Claude Code. The Oracle answers both the 2026-07-28 and the older revisions." },
+    { "item": "Microsoft sign-in for Azure OpenAI against a live tenant", "why": "The flow follows Microsoft's documentation for single-page apps but the authors have not tested it with a real tenant." }
+  ],
+  "followUps": []
+}

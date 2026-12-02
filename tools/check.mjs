@@ -15,7 +15,7 @@ const E = (a, m) => errors.push(`${a.cat}/${a.slug}: ${m}`);
 const W = (a, m) => warns.push(`${a.cat}/${a.slug}: ${m}`);
 
 const routes = new Set(articles.map((a) => `${a.cat}/${a.slug}`));
-const extraRoutes = new Set(['oracle', 'sources', 'infographics', 'glossary', 'users/personas', 'users/journeys', 'competitors/directory', 'competitors/feature-heatmap', 'finance/data-explorer', 'countries/data-explorer', 'regulations/data-tables', 'design/app-store-data', 'start/top-hidden-insights', 'start/confidence-ledger', 'start/video-overview', 'start/whats-new', 'infographics/index']);
+const extraRoutes = new Set(['oracle', 'sources', 'infographics', 'glossary', 'users/personas', 'users/journeys', 'competitors/directory', 'competitors/feature-heatmap', 'finance/data-explorer', 'countries/data-explorer', 'regulations/data-tables', 'design/app-store-data', 'start/top-hidden-insights', 'start/confidence-ledger', 'start/video-overview', 'start/whats-new', 'infographics/index', 'ai/chat', 'ai/connect', 'ai/knowledge', 'ai/reports', 'ai/plug-in', 'radar/sources', 'radar/briefs']);
 for (const c of Object.keys(CATEGORIES)) extraRoutes.add(c);
 // Pages generated from data: lending tools and tables, one acronym page per entry, one page per persona.
 for (const r of ['calculators', 'journeys', 'tracker', 'rates-and-benchmarks', 'fees-and-taxes-explorer', 'lenders-and-schemes', 'country-comparison', 'persona-loan-matrix', 'data-downloads']) extraRoutes.add(`lending/${r}`);

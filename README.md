@@ -18,7 +18,11 @@ You can also open `dist/index.html` directly from disk for reading; use `npm run
 | --- | --- |
 | `npm run build` | Generates every page, the search index, the glossary, the acronym pages, infographics and the lending data files into `dist/`. |
 | `npm run check` | Validates front matter, links, footnotes and data files. Must report 0 errors. |
-| `npm test` | Runs the calculator engine tests (`tests/lending-engine.test.mjs`, 26 tests). |
+| `npm test` | Runs every unit and integration test: the calculator engine, the ZIP, document-extraction, markdown and report builders, AI provider adapters, fetcher, auth and the server (`tests/**/*.test.mjs`). |
+| `npm run oracle` | Starts the full server (static site, AI relay, shared knowledge, radar, MCP) at http://127.0.0.1:4173. See "AI, knowledge, radar and hosting". |
+| `npm run radar:refresh` | Collects the radar sources once and writes `data/radar/snapshot.json`, which the next build bakes into the plain files. |
+| `npm run check:radar` | Re-checks every source in `data/radar-presets.json` against the live web. |
+| `npm run package` | Makes `release/propertyguru-oracle-portable.zip` (built site, server, start scripts). Build first. |
 | `npm run check:lending` | Validates `data/lending-params-*.json` and `data/lending-journeys-*.json` against the lending data contract. |
 | `npm run check:acronyms` | Validates `data/acronyms-*.json` (slugs, cross-references, homonyms). |
 | `npm run check:updates` | Validates the change logs in `data/updates/*.json` that feed the What's new page. |
@@ -28,6 +32,30 @@ You can also open `dist/index.html` directly from disk for reading; use `npm run
 
 `ORACLE_DEMO_LENDING=1 npm run build` builds with a fake Singapore-style demo dataset from `tests/fixtures/`, for developing the lending tools before real country data exists. Never publish that build.
 
+## AI, knowledge, radar and hosting
+
+The AI features are optional and need no login to read the site. Login (single sign-on or an admin token) exists only to unlock the AI keys, shared knowledge and refresh that a server holds. The same code runs three ways:
+
+| Way | Command | What works |
+| --- | --- | --- |
+| Plain files | Open `dist/index.html` | Everything that runs in the browser: reading, search, calculators, prototypes, AI chat with your own key, browser-only knowledge, reports, the radar snapshot. |
+| Server on your computer | `node server/index.mjs --open --local-admin` | Adds link fetching (including pages behind a login), scheduled refresh, live radar, relays that avoid browser limits, local models, PDF export, MCP. Listens on 127.0.0.1 only. `--local-admin` makes whoever is at the computer the admin; leave it out (and set `ORACLE_ADMIN_TOKEN`) if a reverse proxy or tunnel on the computer forwards other people to the server, because to the server such a visit looks exactly like you. |
+| Hosted | Docker (`Dockerfile`, `docker-compose.yml`) or Node behind https | Adds sign-in for a team, server-held AI keys, shared knowledge. Set `ORACLE_PUBLIC_URL`, `ORACLE_ALLOWED_HOSTS` and a sign-in method. |
+
+The server has no npm dependencies and needs Node.js 20 or newer. `node server/index.mjs --help` lists the options; every setting is an environment variable or a line in `.env`. The full list, proxy examples and single sign-on recipes are in the site at **AI & knowledge > Run the Oracle offline or host it** (`content/ai/run-offline-or-host.md`).
+
+```
+server/                   index.mjs, app.mjs, routes.mjs and lib/: config, static files, auth (sessions, OIDC, tokens), AI relay,
+                          knowledge manager, fetcher (SSRF guard, robots.txt), radar, MCP, PDF, scheduler
+src/assets/js/ai/         pgx-*.js: modules shared by browser and server (zip, text/PDF/Office extraction, chunking and search,
+                          markdown, reports, feeds, SSE and AI providers) and the browser UI (chat, connect, knowledge, reports, radar)
+src/assets/css/ai/        styles for those screens; the build joins them into assets/css/ai.css
+data/radar-presets.json   The 90 radar sources (verified 2 Dec 2026); data/radar/snapshot.json is written by npm run radar:refresh
+content/ai, content/radar Articles: how the chat works, which AI logins really work, knowledge and refresh, hosting, privacy and security, plugging into ChatGPT, Claude, Copilot and Cursor, how the radar works
+tests/ui/                 A sandbox (tests/ui/dist) and end-to-end scripts for the screens: node tests/ui/serve.mjs, node tests/ui/<name>.e2e.mjs
+```
+
+Plug-in points for other AI tools (server mode): `/mcp` (Model Context Protocol, both the 2026-07-28 and older revisions), `/openapi.json`, `/llms.txt`, `/assets/knowledge-base.md`.
 ### Cloudflare Pages
 
 Use production branch `main`, framework preset **None**, and leave the root directory blank (repository root). Set the build command to `npm run build` and the output directory to `dist`. Leave `ORACLE_DEMO_LENDING`, `ORACLE_DATA_DIR` and `ORACLE_SRC` unset to build from the checked-in data and source.

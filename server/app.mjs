@@ -2,7 +2,7 @@
 import http from 'node:http';
 import path from 'node:path';
 import { createRequire } from 'node:module';
-import { HttpError, Router, externalOrigin, hostAllowed, readJson, rateLimiter, sameSiteOk, sendError, sendJson, sendRedirect } from './lib/http.mjs';
+import { HttpError, Router, connectionGuard, externalOrigin, hostAllowed, readJson, rateLimiter, sameSiteOk, sendError, sendJson, sendRedirect } from './lib/http.mjs';
 import { createStore } from './lib/store.mjs';
 import { createLogger } from './lib/log.mjs';
 import { createStatic, securityHeaders } from './lib/static.mjs';
@@ -18,17 +18,22 @@ import { createOidc } from './lib/oidc.mjs';
 import { createTokenStore } from './lib/tokens.mjs';
 import { createAuth, buildAuthRoutes } from './lib/auth.mjs';
 import { fetchResource } from './lib/fetcher.mjs';
+import { createSafeExtract } from './lib/extract-safe.mjs';
 import { registerRoutes } from './routes.mjs';
 
 const require = createRequire(import.meta.url);
 const VERSION = '1.0.0';
+
+const isLoopbackAddress = (a) => { const s = String(a || '').replace(/^::ffff:/, ''); return s === '::1' || s.startsWith('127.'); };
+// The container health probe runs on this computer and names no particular host or base path, so it is answered before those checks.
+const isLocalProbe = (req) => req.method === 'GET' && /^\/api\/health\/?(\?.*)?$/.test(req.url || '') && isLoopbackAddress(req.socket && req.socket.remoteAddress) && req.headers['x-forwarded-for'] === undefined;
 
 export async function createApp(config, { logger } = {}) {
   const log = logger || createLogger({ dir: config.dataDir, quiet: config.quiet });
   const store = createStore(config.dataDir);
   const loadPgx = () => {
     const base = path.join(config.root, 'src/assets/js/ai');
-    return { extract: require(path.join(base, 'pgx-extract.js')), chunk: require(path.join(base, 'pgx-chunk.js')), report: require(path.join(base, 'pgx-report.js')) };
+    return { extract: require(path.join(base, 'pgx-extract.js')), chunk: require(path.join(base, 'pgx-chunk.js')), report: require(path.join(base, 'pgx-report.js')), text: require(path.join(base, 'pgx-text.js')) };
   };
   const PGX = loadPgx();
 
@@ -39,7 +44,9 @@ export async function createApp(config, { logger } = {}) {
   const auth = createAuth({ config, secretBox, sessions, oidc, tokens });
 
   const search = createOracleSearch({ distDir: config.distDir });
-  const knowledge = createKnowledge({ store, secretBox, config, fetchResource, extract: PGX.extract, chunkLib: PGX.chunk, log });
+  // Files, linked pages and watched web pages are read in a worker thread with a time and memory limit, so one hostile file cannot freeze the server.
+  const extractor = createSafeExtract({ root: config.root, extract: PGX.extract, timeoutSec: config.limits.extractSec, memoryMB: config.limits.extractMemoryMB, log });
+  const knowledge = createKnowledge({ store, secretBox, config, fetchResource, extract: extractor, chunkLib: PGX.chunk, log });
   const providers = createProviders({ store, secretBox, config });
   const relayLimiter = rateLimiter({ windowMs: 60_000, max: config.limits.relayPerMinute });
   const relay = createRelay({ providers, config, limiter: relayLimiter, log, audit: log.audit });
@@ -48,14 +55,17 @@ export async function createApp(config, { logger } = {}) {
   let radar = null;
   try {
     const mod = await import('./lib/radar.mjs');
-    radar = mod.createRadar({ store, fetchResource, config, log, root: config.root, extractText: PGX.extract });
+    // A watched page or feed that points back at this server is refused, like a link is. The port is only known once the server listens.
+    const radarFetch = (url, opts) => fetchResource(url, { ...opts, selfPort: config.listenPort });
+    radar = mod.createRadar({ store, fetchResource: radarFetch, config, log, root: config.root, extractText: { htmlToText: (html, opts) => extractor.htmlToText(html, opts), decodeBytes: PGX.text.decodeBytes } });
   } catch (e) {
-    if (e.code !== 'ERR_MODULE_NOT_FOUND') throw e;
+    // The radar is optional. A problem in it must never stop the rest of the Oracle from starting.
+    if (e.code !== 'ERR_MODULE_NOT_FOUND') log.warn(`The radar could not start and is switched off: ${e && e.message ? e.message : e}`);
   }
 
   const mcp = createMcp({ search, knowledge, radar, config, version: VERSION, audit: log.audit });
   const scheduler = createScheduler({ knowledge, radar, config, log });
-  const staticServe = createStatic({ distDir: config.distDir });
+  const staticServe = createStatic({ distDir: config.distDir, basePath: config.basePath });
 
   const router = new Router();
   buildAuthRoutes(router, { auth, config, sessions, oidc, tokens, log });
@@ -68,7 +78,11 @@ export async function createApp(config, { logger } = {}) {
 
   async function handle(req, res) {
     try {
-      if (!hostAllowed(req, config.allowedHosts)) throw new HttpError(421, 'This host name is not allowed for this server. An admin can add it to ORACLE_ALLOWED_HOSTS.', 'host_not_allowed');
+      if (isLocalProbe(req)) req.url = `${config.basePath}/api/health`;
+      else if (!hostAllowed(req, config.allowedHosts)) throw new HttpError(421, 'This host name is not allowed for this server. An admin can add it to ORACLE_ALLOWED_HOSTS.', 'host_not_allowed');
+      // Only a plain path is served. "//host/x" or "/\host/x" would be read as another host with the path "/x", so a rule in front of
+      // this server that matches the raw path (for example "deny /api/admin") would not see what this server routes.
+      if (!/^\/(?![/\\])/.test(req.url || '')) throw new HttpError(400, 'That address is not valid.', 'bad_request');
       const url = new URL(req.url, 'http://localhost');
       let pathname = url.pathname;
       if (config.basePath) {
@@ -110,20 +124,29 @@ export async function createApp(config, { logger } = {}) {
         return undefined;
       }
 
-      if (await staticServe(req, res, pathname, url.search)) return undefined;
+      if (await staticServe(req, res, pathname, url.search, { 'server-timing': 'oracle;desc="1"' })) return undefined;
       throw new HttpError(404, 'Not found.', 'not_found');
     } catch (e) {
-      if (!(e instanceof HttpError)) log.error(`${req.method} ${req.url} failed: ${e && e.stack ? e.stack.split('\n').slice(0, 3).join(' | ') : e}`);
+      // Errors thrown on purpose with an HTTP status (for example "already added" or "no browser for PDFs") are shown to the user as they are.
+      const known = e instanceof HttpError ? e : e && Number.isInteger(e.status) && e.status >= 400 && e.status < 600 && typeof e.message === 'string' ? new HttpError(e.status, e.message, e.code || (e.status >= 500 ? 'server_error' : 'bad_request'), e.existingId ? { existingId: e.existingId } : undefined) : null;
+      if (!known) log.error(`${req.method} ${req.url} failed: ${e && e.stack ? e.stack.split('\n').slice(0, 3).join(' | ') : e}`);
       if (res.headersSent) return res.destroy();
-      // Browsers asking for a page get the site's own 404 page; API callers get JSON.
-      return sendError(res, e instanceof HttpError ? e : e);
+      return sendError(res, known || e);
     }
   }
 
   const server = http.createServer((req, res) => { handle(req, res); });
-  server.requestTimeout = 0; // streams (chat) can be long; handlers apply their own timeouts
+  // A whole request has to arrive within this time. It follows the upload limit (a slow line still gets through at about 50 KB a second)
+  // and is never shorter than the default five minutes. Bodies also have their own idle limit (readBody). Chat replies stream out
+  // after the request is complete, so they are not affected.
+  server.requestTimeout = Math.min(30 * 60_000, Math.max(5 * 60_000, Math.ceil(config.limits.uploadBytes / 51_200) * 1000));
   server.headersTimeout = 30_000;
   server.keepAliveTimeout = 15_000;
+  server.maxConnections = config.limits.connections || 1024;
+  // One address cannot hold every connection. Connections from this computer are not counted (a reverse proxy on it is the usual
+  // case), and neither are those behind a trusted proxy, where every connection comes from the proxy.
+  const accept = connectionGuard({ perAddress: config.limits.connectionsPerAddress || 200, exempt: (ip) => config.trustProxy || isLoopbackAddress(ip) });
+  server.on('connection', (socket) => { if (!accept(socket)) socket.destroy(); });
 
   return {
     server, handle, router, parts: { store, auth, sessions, tokens, knowledge, providers, radar, search, scheduler, pdf, secretBox },
@@ -132,6 +155,7 @@ export async function createApp(config, { logger } = {}) {
         server.once('error', reject);
         server.listen(config.port, config.host, resolve);
       });
+      config.listenPort = server.address().port; // the fetcher refuses links that lead back to this port
       await knowledge.load();
       scheduler.start();
       return server.address();

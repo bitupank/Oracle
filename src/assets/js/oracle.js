@@ -398,7 +398,13 @@
     return (S.data.cats && S.data.cats[c]) || c || '';
   }
 
+  // Adds an "Ask AI" button to the answer card. The AI chat (assets/js/ai) answers the same question from the same pages.
   function renderAnswer(top, q) {
+    var html = renderAnswerBase(top, q);
+    var btn = '<button class="btn btn--ghost btn--sm" type="button" data-pgx-ask="' + esc(q.raw) + '">Ask AI</button>';
+    return html.replace(/<\/div><\/section>$/, btn + '</div></section>');
+  }
+  function renderAnswerBase(top, q) {
     var d = top.d;
     var url = href(d);
     if (d.t === 'q') {

@@ -3,7 +3,7 @@
 export const SITE = {
   name: 'PropertyGuru Oracle',
   tagline: 'Everything knowable about PropertyGuru, in plain language.',
-  asOf: '1 December 2026',
+  asOf: '2 December 2026',
   baselineAsOf: '3 November 2026',
   disclaimer:
     'Independent case study built from public sources. Not affiliated with, endorsed by or written by PropertyGuru. ' +
@@ -18,6 +18,7 @@ export const NAV_GROUPS = [
   { title: 'The outside world', ids: ['regulations', 'competitors', 'users'] },
   { title: 'Loans & mortgages', ids: ['lending'] },
   { title: 'Product map', ids: ['ia'] },
+  { title: 'AI & live', ids: ['ai', 'radar'] },
   { title: 'Craft', ids: ['design', 'engineering'] },
   { title: 'Explore', ids: ['acronyms', 'infographics', 'glossary', 'sources'] },
 ];
@@ -40,6 +41,11 @@ export const NAV_SUBGROUPS = {
     { title: 'Explore', match: (s) => /^(explorer|personas|prototypes|screens)$/.test(s) },
     { title: 'Maps', match: (s) => /^(mediums-and-navigation|consumer-site-map|owner-and-agent-site-map|country-differences|loans-in-the-architecture)$/.test(s) },
     { title: 'Findings', match: (s) => /^(findings|design-implications)$/.test(s) },
+  ],
+  ai: [
+    { title: 'Use it', match: (s) => /^(chat|connect|knowledge|reports)$/.test(s) },
+    { title: 'Plug in', match: (s) => /^(plug-in|plug-into-chatgpt-claude-copilot-cursor)$/.test(s) },
+    { title: 'How it works', match: (s) => /^(how-it-works|connect-your-ai|knowledge-and-refresh|run-offline-or-host|privacy-and-security)$/.test(s) },
   ],
 };
 
@@ -139,6 +145,18 @@ export const CATEGORIES = {
     icon: 'map',
     tone: 'blue',
     blurb: 'The map of the PropertyGuru website and apps in every medium, seen through each persona, with a 1:1 prototype of every user journey on web, mobile web and app.',
+  },
+  ai: {
+    title: 'AI & knowledge',
+    icon: 'chat',
+    tone: 'purple',
+    blurb: 'Chat with the Oracle using your own AI, add your own documents and links, keep them fresh and download reports. Works offline and on your own domain. Login is only needed to power the AI.',
+  },
+  radar: {
+    title: 'Radar',
+    icon: 'radar',
+    tone: 'orange',
+    blurb: 'Live news, competitor moves, regulation and design signals about PropertyGuru and its markets, with sources, filters and AI briefs.',
   },
   acronyms: {
     title: 'Acronyms',

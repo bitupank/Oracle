@@ -5,24 +5,31 @@ export function createScheduler({ knowledge, radar, config, log }) {
   const state = { enabled: config.scheduler.enabled, lastTickAt: null, lastKnowledge: null, lastRadar: null, startedAt: null };
   let radarNextAt = 0;
 
+  // Each job is isolated: a failure in knowledge refresh must not stop the radar, and the other way round.
   async function tick() {
     if (running) return;
     running = true;
     state.lastTickAt = new Date().toISOString();
     try {
-      const k = await knowledge.refreshDue();
-      if (k.checked) {
-        state.lastKnowledge = { at: new Date().toISOString(), ...k };
-        log.info(`Knowledge refresh: ${k.checked} checked, ${k.changed} changed, ${k.failed} failed`);
+      try {
+        const k = await knowledge.refreshDue();
+        if (k.checked) {
+          state.lastKnowledge = { at: new Date().toISOString(), ...k };
+          log.info(`Knowledge refresh: ${k.checked} checked, ${k.changed} changed, ${k.failed} failed`);
+        }
+      } catch (e) {
+        log.error(`Knowledge refresh failed: ${e.message}`);
       }
       if (radar && config.scheduler.radar && Date.now() >= radarNextAt) {
         radarNextAt = Date.now() + config.scheduler.radarIntervalMin * 60_000;
-        const r = await radar.refresh({});
-        state.lastRadar = { at: new Date().toISOString(), ...r };
-        log.info(`Radar refresh: ${r.sources} sources, ${r.added} new items, ${r.failed} failed`);
+        try {
+          const r = await radar.refresh({});
+          state.lastRadar = { at: new Date().toISOString(), ...r };
+          log.info(`Radar refresh: ${r.sources} sources, ${r.added} new items, ${r.failed} failed`);
+        } catch (e) {
+          log.error(`Radar refresh failed: ${e.message}`);
+        }
       }
-    } catch (e) {
-      log.error(`Scheduler tick failed: ${e.message}`);
     } finally {
       running = false;
     }

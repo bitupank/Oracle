@@ -1,0 +1,29 @@
+/* Hub (setup check) and Plug-in page styles. */
+.pgx-app { margin: 0 0 28px; display: flex; flex-direction: column; gap: 20px; }
+.pgx-page .pgx-cards { margin: 8px 0 28px; }
+.pgx-linkcard { text-decoration: none; color: inherit; display: block; transition: box-shadow .15s, transform .15s; }
+.pgx-linkcard:hover { box-shadow: var(--shadow-md); transform: translateY(-1px); color: inherit; }
+.pgx-linkcard .icon-tile { background: var(--tone-bg); color: var(--tone-fg); }
+.pgx-articles { list-style: none; margin: 0 0 24px; padding: 0; display: grid; gap: 10px; }
+.pgx-articles li { padding: 12px 16px; border: 1px solid var(--line); border-radius: var(--r-sm); background: #fff; }
+.pgx-articles a { font-weight: 600; }
+.pgx-articles__sum { display: block; margin-top: 4px; color: var(--muted); font-size: 14.5px; }
+
+.pgx-setup__list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.pgx-setup__row { display: flex; align-items: center; gap: 12px; padding: 12px 2px; border-bottom: 1px solid var(--line); }
+.pgx-setup__row:last-child { border-bottom: 0; }
+.pgx-setup__row .ai-dot { width: 12px; height: 12px; }
+.pgx-setup__row strong { color: var(--ink); }
+@media (max-width: 640px) { .pgx-setup__row { flex-wrap: wrap; } .pgx-setup__row .btn { margin-left: 24px; } }
+
+.pgx-endpoints, .pgx-tokens { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.pgx-endpoint, .pgx-token { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--grey-2); }
+.pgx-endpoint__url { overflow-wrap: anywhere; margin: 2px 0; color: var(--ink-2); }
+.pgx-token__value { overflow-wrap: anywhere; user-select: all; background: #fff; padding: 8px 10px; border-radius: var(--r-xs); border: 1px solid var(--line-2); }
+.pgx-snippet { margin: 12px 0; border: 1px solid var(--line-2); border-radius: var(--r-sm); overflow: hidden; background: #fff; }
+.pgx-snippet figcaption { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 8px 6px 12px; background: var(--grey); font-size: 13px; font-weight: 600; }
+.pgx-snippet pre { margin: 0; padding: 12px 14px; overflow: auto; background: #14171c; color: #e8ecf1; font-size: 13px; line-height: 1.5; }
+.pgx-snippet pre:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; }
+.pgx-tool h3 { margin: 0 0 4px; }
+.pgx-tool ol { padding-left: 1.3em; margin: 8px 0; }
+.pgx-test__out { margin: 0; padding: 10px 12px; background: var(--grey-2); border: 1px solid var(--line); border-radius: var(--r-sm); white-space: pre-wrap; overflow-wrap: anywhere; font-size: 13.5px; }

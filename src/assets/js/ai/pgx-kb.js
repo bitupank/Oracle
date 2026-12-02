@@ -54,6 +54,8 @@
 
   var kb = {
     ready: ensureIndex,
+    // Forget the in-memory search index so it is rebuilt from storage (call after importing a backup).
+    reset: function () { index = null; building = null; },
 
     // ----- browser scope -----
     listLocal: function () {
@@ -91,7 +93,7 @@
       var url;
       try { url = new URL(String(o.url).trim()); } catch (e) { return Promise.reject(new Error('That does not look like a web address. Start it with https://')); }
       if (!/^https?:$/.test(url.protocol)) return Promise.reject(new Error('Only http and https links can be added.'));
-      var src = newSource({ kind: 'link', url: url.toString(), title: o.title || url.hostname + url.pathname, tags: o.tags || [], refresh: { mode: (o.refresh && o.refresh.mode) || 'auto', everyMin: clampEvery(o.refresh && o.refresh.everyMin) } });
+      var src = newSource({ kind: 'link', url: url.toString(), title: o.title || url.hostname + url.pathname, titleEdited: Boolean(o.title && String(o.title).trim()), tags: o.tags || [], refresh: { mode: (o.refresh && o.refresh.mode) || 'auto', everyMin: clampEvery(o.refresh && o.refresh.everyMin) } });
       return kb.pull(src).then(function (r) {
         if (r.error) throw new Error(r.error);
         return store.put('sources', src);
@@ -208,7 +210,7 @@
 
     // ----- clipper: a bookmarklet on any page opens the Oracle with the page text in window.name -----
     clipperHref: function () {
-      var target = new URL(core.root + 'ai/knowledge/index.html', root.location.href).href;
+      var target = new URL(core.root + 'ai/knowledge.html', root.location.href).href;
       var code = "(function(){var t=(window.getSelection().toString()||document.body.innerText||'').slice(0,2000000);" +
         "window.open(" + JSON.stringify(target) + ",'pgx-clip:'+encodeURIComponent(JSON.stringify({u:location.href,t:document.title,x:t})));})()";
       return 'javascript:' + encodeURIComponent(code);

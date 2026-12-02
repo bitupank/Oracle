@@ -81,7 +81,7 @@ ${head}
   <button class="nav-toggle icon-btn" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar">${icon('menu', { size: 22 })}</button>
   <a class="brand" href="${R}index.html" aria-label="${SITE.name} home">${logoMark(32)}<span class="brand__name">PropertyGuru <span class="brand__oracle">Oracle</span></span></a>
   <button class="search-trigger" type="button" data-open-oracle aria-label="Ask anything about PropertyGuru. Search or ask the Oracle">${icon('search', { size: 18 })}<span class="grow">Ask anything about PropertyGuru…</span><kbd>/</kbd></button>
-  <button class="ai-trigger" type="button" data-pgx-open data-state="none" aria-haspopup="dialog" aria-label="Open the AI chat. Press A">${icon('chat', { size: 18 })}<span class="ai-trigger__label">AI chat</span><span class="ai-dot" data-pgx-status aria-hidden="true"></span></button>
+  <button class="ai-trigger" type="button" data-pgx-open data-state="none" aria-haspopup="dialog" aria-label="Open the AI chat. Shortcut: Alt plus A">${icon('chat', { size: 18 })}<span class="ai-trigger__label">AI chat</span><span class="ai-dot" data-pgx-status aria-hidden="true"></span></button>
   <nav class="header-links" aria-label="Quick links">
     <a href="${R}radar/index.html">Radar</a>
     <a href="${R}lending/index.html">Loans</a>

@@ -18,6 +18,7 @@ import { registerInsightsPage } from './src/templates/insights-page.mjs';
 import { registerVideoPage } from './src/templates/video-page.mjs';
 import { registerLedgerPage } from './src/templates/ledger-page.mjs';
 import { registerWhatsNewPage } from './src/templates/whatsnew-page.mjs';
+import { registerAiPages } from './src/templates/ai-pages.mjs';
 import { mergeAcronyms, groupByLetters, toGlossaryTerm } from './src/lib/acronyms.mjs';
 import { relPath } from './src/templates/layout.mjs';
 
@@ -132,6 +133,7 @@ registerInsightsPage(ctx);
 registerVideoPage(ctx, ROOT);
 registerLedgerPage(ctx);
 registerWhatsNewPage(ctx);
+registerAiPages(ctx);
 // Generated start pages (what's new, insights, ledger, video) also appear as cards on the Start here index.
 for (const g of ctx.generated) {
   if (g.cat !== 'start' || !g.nav || !g.summary) continue;
@@ -237,7 +239,7 @@ function emit(route, html) {
 }
 for (const a of articles) emit(a.route, renderArticle(ctx, a));
 for (const id of Object.keys(CATEGORIES)) {
-  if (['glossary', 'sources', 'infographics', 'lending', 'acronyms'].includes(id) && ctx.generated.some((g) => g.route === `${id}/index.html`)) continue;
+  if (ctx.generated.some((g) => g.route === `${id}/index.html`)) continue;
   if (id === 'sources') continue;
   emit(`${id}/index.html`, renderCategory(ctx, id));
 }
@@ -251,6 +253,12 @@ write('_headers', '/*\n  X-Robots-Tag: noindex, nofollow\n');
 // ---------- Assets ----------
 const css = ['fonts.css', 'site.css'].map((f) => fs.readFileSync(path.join(ROOT, 'src/assets/css', f), 'utf8')).join('\n');
 write('assets/css/site.css', css);
+{
+  // The AI, knowledge and radar screens ship as one stylesheet, loaded only on pages that use them.
+  const dir = path.join(ROOT, 'src/assets/css/ai');
+  const parts = ['base', 'pages', 'chat', 'connect', 'knowledge', 'reports', 'radar'].map((n) => path.join(dir, `${n}.css`)).filter((f) => fs.existsSync(f));
+  write('assets/css/ai.css', parts.map((f) => fs.readFileSync(f, 'utf8')).join('\n'));
+}
 copyDir(path.join(ROOT, 'src/assets/fonts'), path.join(DIST, 'assets/fonts'));
 copyDir(path.join(ROOT, 'src/assets/js'), path.join(DIST, 'assets/js'));
 for (const [rel, content] of Object.entries(ctx.extraAssets || {})) write(rel, content);
@@ -283,6 +291,23 @@ for (const a of articles) {
 for (const part of ctx.exportMd) md.push(`\n\n---\n\n${part}\n`);
 write('assets/knowledge-base.md', md.join(''));
 write('assets/knowledge.json', JSON.stringify({ site: SITE.name, asOf: SITE.asOf, docs: idx.docs.map((d) => ({ type: d.t, url: d.u, page: d.p, category: d.c, heading: d.h, text: d.x })) }));
+
+// ---------- AI-facing files ----------
+{
+  // The radar snapshot is written by tools/radar-refresh.mjs; the plain files show it when no server is running.
+  const snap = path.join(ROOT, 'data/radar/snapshot.json');
+  const snapJson = fs.existsSync(snap) ? fs.readFileSync(snap, 'utf8') : JSON.stringify({ generatedAt: null, items: [], sources: [], groups: [] });
+  write('assets/radar-snapshot.json', snapJson);
+  write('assets/js/radar-snapshot.js', `window.PG_RADAR=${snapJson.trim()};`);
+  // llms.txt with relative links. The server answers /llms.txt itself with absolute addresses.
+  const cats = Object.entries(CATEGORIES)
+    .map(([id, c]) => `- [${c.title}](${id === 'start' ? 'start' : id}/index.html): ${c.blurb}`)
+    .join('\n');
+  write(
+    'llms.txt',
+    `# ${SITE.name}\n\n> ${SITE.tagline} A plain-language knowledge base about PropertyGuru and the property and mortgage markets it serves. Knowledge as of ${SITE.asOf}.\n\n## Ways to use it\n- [Full text in one file](assets/knowledge-base.md): every page as Markdown, best for loading into a model.\n- Search index as JSON: assets/knowledge.json\n\n## Categories\n${cats}\n\n## Notes\n- Figures carry an "as of" date and a confidence label. Prefer the page's own date over general knowledge.\n`,
+  );
+}
 
 // ---------- Report ----------
 const words = articles.reduce((n, a) => n + a.words, 0);

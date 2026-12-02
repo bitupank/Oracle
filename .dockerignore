@@ -1,0 +1,10 @@
+node_modules
+.git
+.data
+.env
+tests
+content
+assets
+tools
+build.mjs
+*.md
