@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-root="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PGX UI sandbox</title>
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<!-- Source CSS files for the AI UI; the real build joins them into assets/css/ai.css. data-pgx-css stops the loader adding it again. -->
+<link rel="stylesheet" href="assets/css/ai/base.css" data-pgx-css>
+<link rel="stylesheet" href="assets/css/ai/pages.css" data-pgx-css>
+<link rel="stylesheet" href="assets/css/ai/chat.css" data-pgx-css>
+<link rel="stylesheet" href="assets/css/ai/connect.css" data-pgx-css>
+<link rel="stylesheet" href="assets/css/ai/knowledge.css" data-pgx-css>
+<link rel="stylesheet" href="assets/css/ai/reports.css" data-pgx-css>
+<link rel="stylesheet" href="assets/css/ai/radar.css" data-pgx-css>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="sandbox.html"><span class="brand__name">PGX sandbox</span></a>
+  <button class="ai-trigger" type="button" data-pgx-open data-state="none" aria-haspopup="dialog" aria-label="Open the AI chat. Shortcut: Alt plus A"><span class="ai-trigger__label">AI chat</span><span class="ai-dot" data-pgx-status aria-hidden="true"></span></button>
+  <nav class="header-links" aria-label="Sandbox pages">
+    <a href="sandbox.html?page=chat">Chat</a>
+    <a href="sandbox.html?page=connect">Connect</a>
+    <a href="sandbox.html?page=knowledge">Knowledge</a>
+    <a href="sandbox.html?page=reports">Reports</a>
+    <a href="sandbox.html?page=radar">Radar</a>
+    <a href="sandbox.html?page=radar-sources">Radar sources</a>
+    <a href="sandbox.html?page=radar-briefs">Briefs</a>
+  </nav>
+</header>
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Site navigation"><p class="sidebar__title">Sandbox</p></nav>
+  <main class="main" id="main" tabindex="-1">
+    <h1 class="visually-hidden">PGX sandbox page</h1>
+    <div id="pgx-app" data-pgx-page="" aria-busy="true"><p>Loading…</p></div>
+  </main>
+</div>
+<script>
+  window.PG_ROOT = '';
+  var page = new URLSearchParams(location.search).get('page') || 'hub';
+  document.getElementById('pgx-app').setAttribute('data-pgx-page', page);
+</script>
+<script src="assets/js/ai/pgx-core.js"></script>
+<script src="assets/js/ai/pgx-launcher.js"></script>
+<script src="assets/js/ai/pgx-page.js"></script>
+</body>
+</html>

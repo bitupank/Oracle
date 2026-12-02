@@ -71,11 +71,22 @@ test('bad input fails with a clear message', async () => {
   await assert.rejects(() => zip.read(good.subarray(0, good.length - 30)), /ZIP|zip/);
 });
 
-test('size limits stop zip bombs', async () => {
-  const bomb = await zip.write([{ name: 'zeros.bin', data: new Uint8Array(3 * 1024 * 1024) }]);
-  assert.ok(bomb.length < 20000);
-  await assert.rejects(() => zip.read(bomb, { maxEntry: 1024 * 1024 }), /larger than the allowed/);
-  await assert.rejects(() => zip.read(bomb, { maxTotal: 1024 * 1024 }), /more than the allowed/);
+test('ZIP reader enforces entry, total and entry-count caps on two small text files', async () => {
+  const bytes = await zip.write([{ name: 'a.txt', data: 'alpha' }, { name: 'b.txt', data: 'beta' }]);
+  assert.equal((await zip.read(bytes, { maxEntry: 5, maxTotal: 9, maxEntries: 2 })).size, 2);
+  await assert.rejects(() => zip.read(bytes, { maxEntry: 4 }), /allowed size/);
+  await assert.rejects(() => zip.read(bytes, { maxTotal: 8 }), /allowed size/);
+  await assert.rejects(() => zip.read(bytes, { maxEntries: 1 }), /too many entries/);
+});
+
+test('entries can carry Unix file modes that unzip honours', { skip: !hasZip }, async () => {
+  const out = await zip.write([{ name: 'start.sh', data: '#!/bin/sh\necho hi\n', mode: 0o755 }, { name: 'plain.txt', data: 'x' }]);
+  const f = path.join(tmp, 'modes.zip');
+  fs.writeFileSync(f, out);
+  const dir = path.join(tmp, 'modes');
+  execFileSync('unzip', ['-q', f, '-d', dir]);
+  assert.equal(fs.statSync(path.join(dir, 'start.sh')).mode & 0o777, 0o755);
+  assert.notEqual(fs.statSync(path.join(dir, 'plain.txt')).mode & 0o111, 0o111);
 });
 
 test.after(() => fs.rmSync(tmp, { recursive: true, force: true }));

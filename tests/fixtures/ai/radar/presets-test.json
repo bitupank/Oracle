@@ -1,0 +1,26 @@
+{
+  "asOf": "2026-12-02",
+  "notes": ["Small presets used by tests/ai-radar.test.mjs. Every address is fake and served by a stub."],
+  "groups": [
+    { "id": "markets", "title": "Markets" },
+    { "id": "design", "title": "Design" },
+    { "id": "product", "title": "Apps" },
+    { "id": "competitors", "title": "Competitors" }
+  ],
+  "keywords": {
+    "design": ["ux", "accessibility"],
+    "competitor": ["99.co", "ohmyhome"],
+    "regulation": ["ltv", "tdsr", "ธปท."],
+    "market": ["property prices", "giá nhà", "คอนโด"]
+  },
+  "sources": [
+    { "id": "bt", "group": "markets", "title": "Business Times property", "kind": "rss", "url": "https://feeds.example/bt.xml", "every": "6h", "tags": ["market", "news"], "region": "sg" },
+    { "id": "ux-blog", "group": "design", "title": "UX blog", "kind": "rss", "url": "https://blog.example/feed.atom", "every": "1d", "tags": ["design", "ux"], "region": "global" },
+    { "id": "vn-news", "group": "markets", "title": "Báo bất động sản", "kind": "rss", "url": "https://news.example.vn/rss.xml", "every": "12h", "tags": ["market", "vietnamese"], "region": "vn" },
+    { "id": "gn-99", "group": "competitors", "title": "99.co news", "kind": "gnews", "query": "\"99.co\" OR SRX", "hl": "en-SG", "gl": "SG", "every": "12h", "tags": ["competitor"], "region": "sg" },
+    { "id": "app-pg", "group": "product", "title": "PropertyGuru app", "kind": "itunes", "appId": "482524585", "country": "sg", "every": "1d", "tags": ["product", "app-store"], "region": "sg" },
+    { "id": "mas-page", "group": "markets", "title": "MAS releases", "kind": "page", "url": "https://pages.example/mas/news", "why": "No feed exists.", "every": "6h", "tags": ["regulation"], "region": "sg" },
+    { "id": "hourly", "group": "design", "title": "Hourly feed", "kind": "rss", "url": "https://feeds.example/hourly.xml", "every": "1h", "tags": ["design"], "region": "apac" },
+    { "id": "weekly", "group": "design", "title": "Weekly feed", "kind": "rss", "url": "https://feeds.example/weekly.xml", "every": "7d", "tags": ["design"], "region": "global" }
+  ]
+}

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Property &amp; Markets Weekly</title>
+    <link>https://news.example.com/</link>
+    <description>Weekly property news</description>
+    <atom:link href="https://news.example.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[MAS tightens LTV limits &amp; keeps TDSR at 55%]]></title>
+      <link>/2026/12/mas-ltv?utm_source=rss&amp;utm_medium=feed&amp;id=42#top</link>
+      <guid isPermaLink="false">mas-ltv-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 09:30:00 +0800</pubDate>
+      <dc:creator>Mei Lin (mei@news.example.com)</dc:creator>
+      <description>&lt;p&gt;The Monetary Authority said on Tuesday that the loan-to-value limit&amp;nbsp;will fall&amp;hellip; &lt;a href="https://news.example.com/x"&gt;Read more&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p>FULL-ARTICLE-MARKER The first paragraph of the complete article is here and it goes on for a while. Lenders will need to recalculate every mortgage offer. FULL-ARTICLE-MARKER Second paragraph. The central bank explained the change in detail, quoted three economists and published a table of examples. FULL-ARTICLE-MARKER Third paragraph with more detail about borrowers, developers, agents and the timing of the rules. FULL-ARTICLE-MARKER Fourth paragraph. FULL-ARTICLE-MARKER Fifth paragraph. FULL-ARTICLE-MARKER Sixth paragraph. FULL-ARTICLE-MARKER Seventh paragraph. FULL-ARTICLE-MARKER Eighth paragraph. FULL-ARTICLE-MARKER Ninth paragraph and the end of the article.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ohmyhome &mdash; new app release &#8211; what&rsquo;s   changed</title>
+      <link>
+        https://news.example.com/2026/11/ohmyhome-app
+      </link>
+      <guid>https://news.example.com/2026/11/ohmyhome-app</guid>
+      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
+      <content:encoded><![CDATA[<h2>Release notes</h2><p>This is the opening of the article body, used only as a short excerpt when a feed has no summary. It carries on with <b>bold</b> text, a <script type="text/plain">sample hidden content</script> script that must vanish, and many more words so that the excerpt has to be cut at a word boundary somewhere before the five hundredth character is reached, which is exactly what the radar promises to do for every long summary it ever sees. Every new rule changes what buyers can borrow, what developers can sell and what agents must explain to clients, which is why designers who build calculators, search filters and alerts need to read the announcement on the day it appears and not weeks later. Beyond this point nothing should be kept at all.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Guid is the only link</title>
+      <guid isPermaLink="true">https://news.example.com/2026/11/guid-only</guid>
+      <pubDate>Fri, 27 Nov 2026 08:00:00 GMT</pubDate>
+      <description>No link element, so the permalink guid is the link.</description>
+    </item>
+    <item>
+      <title>Script link must not survive</title>
+      <link>urn:fixture:unusable-link</link>
+      <pubDate>Thu, 26 Nov 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Dated far in the future</title>
+      <link>https://news.example.com/2026/11/future</link>
+      <pubDate>Mon, 01 Jan 2035 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Date nobody can read</title>
+      <link>https://news.example.com/2026/11/bad-date</link>
+      <pubDate>some time last week</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[MAS tightens LTV limits &amp; keeps TDSR at 55%]]></title>
+      <link>/2026/12/mas-ltv?utm_source=newsletter&amp;id=42</link>
+      <guid isPermaLink="false">mas-ltv-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 09:30:00 +0800</pubDate>
+    </item>
+  </channel>
+</rss>

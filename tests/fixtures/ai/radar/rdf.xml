@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://purl.org/rss/1.0/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel rdf:about="https://rdf.example.org/">
+    <title>Bank Notices (RDF)</title>
+    <link>https://rdf.example.org/</link>
+    <description>Notices</description>
+    <items>
+      <rdf:Seq>
+        <rdf:li rdf:resource="https://rdf.example.org/notice/7"/>
+        <rdf:li rdf:resource="https://rdf.example.org/notice/6"/>
+      </rdf:Seq>
+    </items>
+  </channel>
+  <item rdf:about="https://rdf.example.org/notice/7">
+    <title>Overnight policy rate held at 3.00%</title>
+    <link>https://rdf.example.org/notice/7</link>
+    <description>The Monetary Policy Committee decided to keep the rate unchanged.</description>
+    <dc:date>2026-11-27T14:00:00+08:00</dc:date>
+    <dc:creator>Policy Desk</dc:creator>
+  </item>
+  <item rdf:about="https://rdf.example.org/notice/6">
+    <title>Housing loan guideline update</title>
+    <link>https://rdf.example.org/notice/6</link>
+    <description>Guideline wording was clarified.</description>
+    <dc:date>2026-11-20</dc:date>
+  </item>
+</rdf:RDF>

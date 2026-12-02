@@ -1,0 +1,8 @@
+{
+  "generatedAt": "2026-12-02T00:00:00.000Z",
+  "items": [
+    { "id": "s1", "title": "Sample: Regulator tightens loan-to-value limits for second homes", "url": "https://example.com/news/ltv", "source": { "id": "sample-reg", "name": "Sample Regulator" }, "summary": "A short sample summary used by the UI sandbox.", "publishedAt": "2026-11-30T08:00:00.000Z", "tags": ["regulation"], "country": "SG" },
+    { "id": "s2", "title": "Sample: Competitor app adds mortgage pre-approval", "url": "https://example.com/news/competitor", "source": { "id": "sample-comp", "name": "Sample Competitor Blog" }, "summary": "Another sample item about a competitor feature launch.", "publishedAt": "2026-11-28T08:00:00.000Z", "tags": ["competitor"], "country": "MY" }
+  ],
+  "sources": []
+}

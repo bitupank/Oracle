@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>ข่าวอสังหาริมทรัพย์ และ Tin bất động sản</title>
+    <link>https://news.example.co.th/</link>
+    <item>
+      <title>ธปท. ผ่อนเกณฑ์ LTV ช่วยตลาดคอนโด</title>
+      <link>https://news.example.co.th/ltv-easing</link>
+      <guid>th-1</guid>
+      <pubDate>Mon, 30 Nov 2026 07:00:00 +0700</pubDate>
+      <description>ธนาคารแห่งประเทศไทยประกาศผ่อนปรนเกณฑ์สินเชื่อที่อยู่อาศัยเพื่อกระตุ้นตลาดอสังหาริมทรัพย์ในช่วงปลายปี ผู้ซื้อบ้านหลังแรกและหลังที่สองจะได้รับวงเงินกู้สูงขึ้น ส่วนผู้ประกอบการคาดว่ายอดขายคอนโดจะฟื้นตัวในไตรมาสหน้า โดยเฉพาะโครงการในกรุงเทพฯ และปริมณฑล ซึ่งมีหน่วยเหลือขายจำนวนมาก นักวิเคราะห์ระบุว่ามาตรการนี้จะช่วยลดภาระผู้ซื้อ แต่ยังต้องติดตามอัตราดอกเบี้ยและภาวะเศรษฐกิจอย่างใกล้ชิด เพราะหนี้ครัวเรือนยังอยู่ในระดับสูง และสถาบันการเงินยังคงเข้มงวดในการอนุมัติสินเชื่อสำหรับผู้มีรายได้ไม่แน่นอน ทำให้ตลาดบ้านมือสองและคอนโดมือหนึ่งยังเผชิญแรงกดดันจากต้นทุนการก่อสร้างที่เพิ่มขึ้นอย่างต่อเนื่อง</description>
+    </item>
+    <item>
+      <title>Giá nhà tại TP.HCM tăng mạnh, Ngân hàng Nhà nước siết tín dụng bất động sản</title>
+      <link>https://news.example.co.th/vn-gia-nha</link>
+      <guid>vn-1</guid>
+      <pubDate>Sun, 29 Nov 2026 03:00:00 GMT</pubDate>
+      <description>Giá nhà ở các dự án mới tại TP.HCM tiếp tục tăng, trong khi tiếng nói của người mua về khả năng chi trả ngày càng rõ.</description>
+    </item>
+    <item>
+      <title>Harga rumah naik, BI-Rate ditahan dan suku bunga KPR stabil</title>
+      <link>https://news.example.co.th/id-bi-rate</link>
+      <guid>id-1</guid>
+      <pubDate>Sat, 28 Nov 2026 03:00:00 GMT</pubDate>
+      <description>Bank Indonesia menahan suku bunga acuan.</description>
+    </item>
+  </channel>
+</rss>

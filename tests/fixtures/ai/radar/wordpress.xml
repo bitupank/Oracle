@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Example Property Blog</title>
+    <atom:link href="https://blog.example.com/feed/" rel="self" type="application/rss+xml"/>
+    <link>https://blog.example.com</link>
+    <description>Notes on property and lending</description>
+    <item>
+      <title>Rates stay high</title>
+      <link>https://blog.example.com/2026/12/rates-stay-high/</link>
+      <dc:creator><![CDATA[Mei Lin]]></dc:creator>
+      <pubDate>Tue, 01 Dec 2026 02:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://blog.example.com/?p=101</guid>
+      <description><![CDATA[Interest rates are set to stay high next year, analysts say. [&#8230;]
+<p>The post <a rel="nofollow" href="https://blog.example.com/2026/12/rates-stay-high/">Rates stay high</a> appeared first on <a rel="nofollow" href="https://blog.example.com">Example Property Blog</a>.</p>
+]]></description>
+      <content:encoded><![CDATA[<p>WP-BODY-MARKER the whole article lives here.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Why the cut falls mid-sentence</title>
+      <link>https://blog.example.com/2026/12/mid-sentence/</link>
+      <pubDate>Mon, 30 Nov 2026 02:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://blog.example.com/?p=102</guid>
+      <description><![CDATA[Interest rates are set to stay [&#8230;]
+<p>The post <a rel="nofollow" href="https://blog.example.com/2026/12/mid-sentence/">Why the cut falls mid-sentence</a> appeared first on <a rel="nofollow" href="https://blog.example.com">Example Property Blog</a>.</p>
+]]></description>
+    </item>
+    <item>
+      <title>Mortgage tools get easier</title>
+      <link>https://blog.example.com/2026/11/mortgage-tools/</link>
+      <pubDate>Sun, 29 Nov 2026 02:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://blog.example.com/?p=103</guid>
+      <description><![CDATA[Mortgage tools for first-time buyers are getting easier to use. <a href="https://blog.example.com/2026/11/mortgage-tools/">Read more</a>]]></description>
+    </item>
+    <item>
+      <title>Simpler forms</title>
+      <link>https://blog.example.com/2026/11/simpler-forms/</link>
+      <pubDate>Sat, 28 Nov 2026 02:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://blog.example.com/?p=104</guid>
+      <description><![CDATA[Designers keep asking for simpler loan forms&hellip; <a class="more-link" href="https://blog.example.com/2026/11/simpler-forms/">Continue reading<span class="screen-reader-text"> &#8220;Simpler forms&#8221;</span> <span class="meta-nav">&rarr;</span></a>]]></description>
+    </item>
+    <item>
+      <title>Review of the rule next month</title>
+      <link>https://blog.example.com/2026/11/review/</link>
+      <pubDate>Fri, 27 Nov 2026 02:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://blog.example.com/?p=105</guid>
+      <description>The central bank said it will review the rule next month (more&#8230;)</description>
+    </item>
+    <item>
+      <title>What&#8217;s new in the app</title>
+      <link>https://blog.example.com/2026/11/whats-new/</link>
+      <pubDate>Thu, 26 Nov 2026 02:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://blog.example.com/?p=106</guid>
+      <description><![CDATA[A tour of the redesigned search screen. [&#8230;]
+<p>The post <a rel="nofollow" href="https://blog.example.com/2026/11/whats-new/">What&#8217;s new in the app</a> appeared first on <a rel="nofollow" href="https://blog.example.com">Example Property Blog</a>.</p>
+]]></description>
+    </item>
+    <item>
+      <title>Parcel delays at the property fair</title>
+      <link>https://blog.example.com/2026/11/parcels/</link>
+      <pubDate>Wed, 25 Nov 2026 02:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://blog.example.com/?p=107</guid>
+      <description>The post office said parcels from the property fair appeared first on Tuesday. Readers asked us to read more about lending rules, so here is a guide to the new limits.</description>
+    </item>
+    <item>
+      <title>Title only post</title>
+      <link>https://blog.example.com/2026/11/title-only/</link>
+      <pubDate>Tue, 24 Nov 2026 02:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://blog.example.com/?p=108</guid>
+      <description><![CDATA[<p>The post <a rel="nofollow" href="https://blog.example.com/2026/11/title-only/">Title only post</a> appeared first on <a rel="nofollow" href="https://blog.example.com">Example Property Blog</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Stacked tails</title>
+      <link>https://blog.example.com/2026/11/stacked/</link>
+      <pubDate>Mon, 23 Nov 2026 02:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://blog.example.com/?p=109</guid>
+      <description><![CDATA[Banks are changing how they price home loans for first-time buyers [&#8230;] <a href="https://blog.example.com/2026/11/stacked/">Read more &raquo;</a><p>The post <a rel="nofollow" href="https://blog.example.com/2026/11/stacked/">Stacked tails</a> appeared first on <a rel="nofollow" href="https://blog.example.com">Example Property Blog</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Excerpt from the body</title>
+      <link>https://blog.example.com/2026/11/body-excerpt/</link>
+      <pubDate>Sun, 22 Nov 2026 02:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://blog.example.com/?p=110</guid>
+      <content:encoded><![CDATA[<p>Opening paragraph of the body that stays.</p><p>Second paragraph.</p><p>The post <a href="https://blog.example.com/2026/11/body-excerpt/">Excerpt from the body</a> appeared first on <a href="https://blog.example.com">Example Property Blog</a>.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Continue reading: a guide to loans [...]</title>
+      <link>https://blog.example.com/2026/11/guide/</link>
+      <pubDate>Sat, 21 Nov 2026 02:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://blog.example.com/?p=111</guid>
+      <description>A short guide.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,31 @@
+{
+  "title": "Loan catalog",
+  "updated": "2026-12-01",
+  "banks": [
+    {
+      "name": "Alpha Bank",
+      "rate": 3.1,
+      "tags": [
+        "fixed",
+        "sg"
+      ],
+      "terms": {
+        "tenureYears": 25,
+        "minIncome": 4000
+      }
+    },
+    {
+      "name": "ธนาคารอัลฟา",
+      "rate": 2.95,
+      "tags": [],
+      "note": "ภาษาไทย การกู้ซื้อบ้าน"
+    },
+    {
+      "name": "Ngân hàng Anpha",
+      "rate": 3.1,
+      "note": "vay mua nhà tiếng Việt"
+    }
+  ],
+  "active": true,
+  "nothing": null
+}

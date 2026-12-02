@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:base="https://blog.example.com/" xml:lang="en">
+  <title type="text">Design Systems Blog</title>
+  <subtitle>Notes on tokens and components</subtitle>
+  <link rel="self" type="application/atom+xml" href="/feed.atom"/>
+  <link rel="alternate" type="text/html" href="/"/>
+  <id>tag:blog.example.com,2026:feed</id>
+  <updated>2026-12-01T12:00:00Z</updated>
+  <entry>
+    <title type="html">Design tokens: &lt;em&gt;what&lt;/em&gt; changed in 2.0</title>
+    <link rel="self" type="application/atom+xml" href="/entries/tokens-2.atom"/>
+    <link rel="edit" href="/admin/entries/tokens-2"/>
+    <link rel="alternate" type="text/html" href="/posts/tokens-2?ref=feed&amp;page=2"/>
+    <id>tag:blog.example.com,2026:tokens-2</id>
+    <published>2026-11-25T08:00:00+08:00</published>
+    <updated>2026-11-30T09:00:00Z</updated>
+    <author><name>Ann Lee</name><email>ann@blog.example.com</email></author>
+    <summary type="text">A short summary of the tokens release.</summary>
+    <content type="html">&lt;p&gt;ATOM-BODY-MARKER The long body of the entry must never be returned as a whole. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Accessibility audit checklist</title>
+    <link rel="related" href="https://elsewhere.example.org/related"/>
+    <link href="/posts/a11y-checklist"/>
+    <id>tag:blog.example.com,2026:a11y</id>
+    <updated>2026-11-20T10:30:00Z</updated>
+    <content type="xhtml"><div xmlns="http://www.w3.org/1999/xhtml"><p>An xhtml body with <b>markup</b> and a second paragraph.</p><p>Second paragraph of the body.</p></div></content>
+  </entry>
+  <entry>
+    <title>Entry with only a bare id link</title>
+    <id>https://blog.example.com/posts/id-link</id>
+    <updated>2026-11-18T10:30:00Z</updated>
+  </entry>
+</feed>

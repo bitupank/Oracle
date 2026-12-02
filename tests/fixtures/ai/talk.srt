@@ -1,0 +1,16 @@
+﻿1
+00:00:01,000 --> 00:00:04,000
+Welcome to the session on home loans.
+
+2
+00:00:04,500 --> 00:00:07,000
+We will cover rates
+and tenure.
+
+3
+00:00:12,000 --> 00:00:15,000
+<i>Thanks Anna.</i> {\an8}ภาษาไทย การกู้ซื้อบ้าน
+
+4
+00:00:15,000 --> 00:00:18,000
+vay mua nhà tiếng Việt

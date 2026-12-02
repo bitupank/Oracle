@@ -167,3 +167,15 @@ _scratch/
 *.sqlite
 *.pem
 *.key
+
+# Only these hand-authored UI fixtures belong in a dist directory.
+!/tests/ui/dist/
+/tests/ui/dist/*
+!/tests/ui/dist/index.html
+!/tests/ui/dist/sandbox.html
+!/tests/ui/dist/assets/
+/tests/ui/dist/assets/*
+!/tests/ui/dist/assets/radar-snapshot.json
+
+# Packaged release output
+/release/

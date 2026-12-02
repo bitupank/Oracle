@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+<title>Example Property News</title>
+<link>https://news.example.com/</link>
+<description>Home loan and property updates</description>
+<item>
+<title>Banks cut fixed rates &amp; fees</title>
+<link>https://news.example.com/posts/rate-cut</link>
+<pubDate>Tue, 01 Dec 2026 09:00:00 +0800</pubDate>
+<dc:creator>Lee Tran</dc:creator>
+<description><![CDATA[<p>Two banks <b>cut</b> their fixed rates this week.</p><ul><li>Alpha Bank: 3.10%</li><li>Beta Credit: 3.45%</li></ul>]]></description>
+</item>
+<item>
+<title>สินเชื่อบ้านอัตราใหม่</title>
+<link>https://news.example.com/posts/th-rates</link>
+<pubDate>Mon, 30 Nov 2026 09:00:00 +0800</pubDate>
+<description>ภาษาไทย การกู้ซื้อบ้าน</description>
+</item>
+</channel>
+</rss>

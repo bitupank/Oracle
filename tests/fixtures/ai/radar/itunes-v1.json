@@ -1,0 +1,19 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "trackId": 482524585,
+      "trackName": "PropertyGuru Singapore",
+      "bundleId": "com.propertyguru.app",
+      "sellerName": "PropertyGuru Pte Ltd",
+      "version": "12.3.1",
+      "releaseNotes": "Search is faster &amp; saved searches now sync across devices.\n\n- New map filters\n- Bug fixes",
+      "trackViewUrl": "https://apps.apple.com/sg/app/propertyguru-singapore/id482524585?uo=4",
+      "currentVersionReleaseDate": "2026-11-26T08:12:49Z",
+      "averageUserRating": 4.76543,
+      "userRatingCount": 12345,
+      "averageUserRatingForCurrentVersion": 4.5,
+      "userRatingCountForCurrentVersion": 210
+    }
+  ]
+}
