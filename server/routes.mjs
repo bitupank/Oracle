@@ -111,7 +111,7 @@ export function registerRoutes(router, d) {
   // Only people who can manage sources see how a source signs in and any secret kept in its address.
   const canManage = (auth) => d.auth.hasRole(auth, 'member');
   router.get('/api/knowledge/sources', async ({ auth }) => ({ sources: await knowledge.list({ redact: !canManage(auth) }), stats: await knowledge.stats() }), knowledgeRead);
-  router.get('/api/knowledge/status', async () => ({ stats: await knowledge.stats(), scheduler: scheduler.status() }), knowledgeRead);
+  router.get('/api/knowledge/status', async ({ auth }) => ({ stats: await knowledge.stats(), scheduler: scheduler.status({ detail: canManage(auth) }) }), knowledgeRead);
   router.get('/api/knowledge/search', async ({ query, auth }) => {
     const q = String(query.q || '').trim();
     if (!q) throw new HttpError(400, 'Add a question or keywords with ?q=');
@@ -195,7 +195,7 @@ export function registerRoutes(router, d) {
   router.get('/api/admin/audit', () => ({ events: log.tail(300) }), admin);
   router.get('/api/admin/status', async () => ({
     version, node: process.version, platform: `${os.platform()} ${os.arch()}`, uptimeSec: Math.round((Date.now() - startedAt) / 1000),
-    dataDir: config.dataDir, distDir: config.distDir, scheduler: scheduler.status(), knowledge: await knowledge.stats(), search: await search.stats().catch(() => ({ error: 'The search index was not found. Run "node build.mjs" first.' })),
+    dataDir: config.dataDir, distDir: config.distDir, scheduler: scheduler.status({ detail: true }), knowledge: await knowledge.stats(), search: await search.stats().catch(() => ({ error: 'The search index was not found. Run "node build.mjs" first.' })),
     pdf: { available: pdf.available, browser: pdf.browser }, radar: radar ? radar.status() : null, warnings: config.warnings,
     memoryMB: Math.round(process.memoryUsage().rss / 1048576),
   }), admin);

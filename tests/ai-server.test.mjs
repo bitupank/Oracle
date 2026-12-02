@@ -771,3 +771,45 @@ test('the relay refuses requests that switch on tools the provider runs and bill
     assert.equal(fake.seen.length - before, 3, 'only the allowed requests reached the provider');
   } finally { await s.stop(); await fake.close(); }
 });
+
+test('the last background run reports only counts to people who cannot manage sources: private source names and reasons stay with members', async () => {
+  const token = 'adm-' + 'r'.repeat(30);
+  const s = await startOracle({ env: { ORACLE_ADMIN_TOKEN: token, ORACLE_PUBLIC_KNOWLEDGE: '1' } });
+  try {
+    const at = new Date().toISOString();
+    const radarRun = { at, sources: 3, ok: 1, failed: 2, notModified: 0, added: 4, skipped: 1, durationMs: 12, errors: [
+      { id: 'custom-hr', name: 'Private HR page', error: 'intranet.corp.example:8443 refused the request (HTTP 403).' },
+      { id: 'custom-2', name: 'Roadmap watcher', error: 'wiki.corp.example did not answer in time.' },
+    ] };
+    // The real run would call every built-in source over the network, so the two jobs are replaced. Anything beyond the counts must be dropped.
+    s.app.parts.radar.refresh = async () => radarRun;
+    s.app.parts.knowledge.refreshDue = async () => ({ checked: 2, changed: 1, failed: 1, failures: [{ title: 'Salary bands', error: 'hr.corp.example said no' }] });
+    await s.app.parts.scheduler.runNow();
+
+    const admin = client(s.base, { token });
+    const tokenFor = async (role) => client(s.base, { token: (await admin('POST', '/api/admin/tokens', { name: role, role })).json.token });
+    const reader = await tokenFor('read');
+    const member = await tokenFor('member');
+    const leaked = /Private HR page|Roadmap watcher|custom-hr|custom-2|corp\.example|Salary bands|refused the request|did not answer/;
+    const counts = { radar: { at, sources: 3, ok: 1, failed: 2, notModified: 0, added: 4, skipped: 1, durationMs: 12 }, knowledge: { checked: 2, changed: 1, failed: 1 } };
+
+    for (const [who, call] of [['anonymous', client(s.base)], ['read-only token', reader]]) {
+      const r = await call('GET', '/api/knowledge/status');
+      assert.equal(r.status, 200, who);
+      assert.ok(!leaked.test(r.text), `${who}: ${r.text}`);
+      assert.deepEqual(r.json.scheduler.lastRadar, counts.radar, `${who}: counts only`);
+      const { at: knowledgeAt, ...knowledgeCounts } = r.json.scheduler.lastKnowledge;
+      assert.ok(knowledgeAt, who);
+      assert.deepEqual(knowledgeCounts, counts.knowledge, `${who}: counts only`);
+    }
+
+    // Members manage the sources, so they already see these names and reasons in the radar list.
+    for (const [who, call] of [['member', member], ['admin', admin]]) {
+      const r = await call('GET', '/api/knowledge/status');
+      assert.deepEqual(r.json.scheduler.lastRadar.errors, radarRun.errors, who);
+    }
+    const status = await admin('GET', '/api/admin/status');
+    assert.deepEqual(status.json.scheduler.lastRadar.errors, radarRun.errors, 'the admin status keeps the detail');
+    assert.equal((await reader('GET', '/api/admin/status')).status, 403);
+  } finally { await s.stop(); }
+});

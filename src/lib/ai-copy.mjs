@@ -10,10 +10,11 @@ const hubAfter = [
   section('h-modes', 'Three ways to run the Oracle', table('Ways to run the Oracle', ['Way', 'How', 'What works'], [
     ['Open the files', 'Double-click <code>index.html</code> in the built site folder. Nothing to install. Works offline.', 'Reading, search, calculators and prototypes. AI chat with your own key when your AI provider allows calls from a browser. Documents you upload or paste stay in this browser. The radar shows the snapshot taken at the last build.'],
     ['Run the server on your computer', 'Run <code>node server/index.mjs --local-admin</code>. Needs Node.js 20 or newer. No packages to install.', 'Everything above, plus: fetching links for you (even pages behind a login), refreshing them on a schedule, live radar, local models without browser limits, and PDF export. With <code>--local-admin</code> you are the admin and need no login. Nobody else can reach it unless you choose so.'],
-    ['Host it on a domain', 'Static hosting for reading only, or the server (Node or Docker) behind your domain for the full set, with team sign-in.', 'Visitors read freely. Team members sign in only to use AI that the server holds keys for, shared knowledge and refresh.'],
+    ['Host it on a domain', 'Static hosting works for reading and the built-in model. Use the server (Node or Docker) for shared features.', 'Visitors read and use the built-in AI without signing in. Each device runs the model.'],
   ])),
   section('h-login', 'Who needs to log in, and for what', table('Login rules', ['You want to', 'Login needed?'], [
     ['Read every page, search, use the calculators and prototypes', 'No.'],
+    ['Ask the built-in AI to explain a passage or summarize a note', 'No. Load the Oracle on localhost or HTTPS. The model runs in your browser.'],
     ['Add documents or links to your own browser', 'No.'],
     ['Chat with an AI using your own key', 'Only the key from your AI provider. Nothing is created on the Oracle.'],
     ['Use AI keys, shared knowledge and link refresh held by your team’s Oracle server', 'Yes. Sign in with your company account (SSO) or an admin token.'],
@@ -23,12 +24,13 @@ const hubAfter = [
 
 const chatAfter = [
   section('h-how', 'How an answer is made', `<ol class="steps"><li><strong>Find.</strong> Your question is searched in the built-in Oracle pages, in the documents and links you added, in shared knowledge (if the server has any) and in recent radar items.</li><li><strong>Number.</strong> The best passages become numbered sources.</li><li><strong>Ask.</strong> Your AI gets the question and only those sources, with a rule to cite them as [1], [2] and to say so when the sources do not contain the answer.</li><li><strong>Check.</strong> Click a number to see the passage and open the page. Anything the AI says without a number is general knowledge, not from the Oracle.</li></ol>`),
-  callout('blue', 'No AI connected?', 'The chat still works: it shows the best matching passages with links. Connect an AI to get written answers from the same sources.'),
+  callout('blue', 'Built-in AI or search only', 'The included Qwen model runs on your device. Your first question loads about 398 MB from this Oracle, not from an AI service. For matching passages without loading the model, choose Search only.'),
   callout('orange', 'Be careful', 'AI can still misread a source. Rules and figures change and carry an as-of date. This is design and research support, not financial, legal or tax advice.'),
 ].join('');
 
 const connectAfter = [
   section('h-ways', 'The ways to connect, and what each one needs', table('Ways to connect an AI', ['Way', 'What you do', 'Works from'], [
+    ['Built-in AI', 'Nothing to connect. Open AI chat and ask a short question. Your device runs the included Qwen model.', 'This Oracle on localhost or HTTPS. No AI account, API key, GPU or separate model app.'],
     ['API key', 'Paste a key from OpenAI, Anthropic, Google Gemini, Azure OpenAI, OpenRouter or any OpenAI-compatible host. Usage is billed to your account with that provider.', 'This browser, directly to the provider. Needs the provider to allow browser calls, or the Oracle server relays it.'],
     ['OpenRouter sign-in', 'Click once, approve, and a key is created for you.', 'This browser, when the Oracle is served over https or from localhost.'],
     ['Microsoft sign-in for Azure OpenAI', 'Enter your tenant, app and endpoint once, then sign in with your Microsoft work account.', 'This browser. Needs an app registration in your tenant.'],
@@ -42,7 +44,7 @@ const connectAfter = [
 export const PAGES_A = [
   {
     route: 'ai/index.html', cat: 'ai', mount: 'hub', nav: false, order: 0, icon: 'chat', title: 'AI & knowledge',
-    lede: 'Chat with the Oracle using your own AI, add your own documents and links, keep them fresh and download reports. No login to read anything. You connect an AI only when you want written answers.',
+    lede: 'Ask the built-in AI about an Oracle page or a document you add. It writes answers on your device, without an account or API key. Other AI connections are optional.',
     summary: 'Power the Oracle with ChatGPT, Claude, Gemini, Azure OpenAI or local models: chat with citations, your own knowledge sources with scheduled refresh, downloadable reports, MCP plug-in, offline and hosted modes.',
     keywords: 'ai chat chatgpt openai claude anthropic gemini azure openai openrouter ollama llm connect login sso api key knowledge upload link refresh report download mcp offline host',
     cards: [
@@ -55,8 +57,8 @@ export const PAGES_A = [
     ],
     after: hubAfter, listArticles: true,
     questions: [
-      { q: 'Do I need to log in to use the Oracle?', a: 'No. Reading, search, calculators and prototypes need no login. You only connect an AI, with your own key or a team sign-in, when you want written answers from the chat.' },
-      { q: 'Can I run the Oracle offline?', a: 'Yes. Open the built files directly or run the zero-dependency server with node server/index.mjs. Use a local model such as Ollama for AI without the internet.' },
+      { q: 'Do I need to log in to use the Oracle?', a: 'No. Reading, search, calculators and the built-in AI need no login. Signing in is for shared server features.' },
+      { q: 'Can I run the Oracle offline?', a: 'Yes. Unzip the portable Oracle and run its local start script. The model and runtime are included. Double-clicking an HTML file gives you reading and passage search, not on-device generation.' },
       { q: 'Can I use my ChatGPT or Claude subscription to sign in?', a: 'No. Those consumer subscriptions cannot be used by other websites. Use an API key from the provider, OpenRouter sign-in, Azure OpenAI with Microsoft sign-in, a local model, or a team Oracle server that holds the keys.' },
     ],
   },
@@ -69,7 +71,7 @@ export const PAGES_A = [
   },
   {
     route: 'ai/connect.html', cat: 'ai', mount: 'connect', order: 2, icon: 'key', title: 'Connect an AI',
-    lede: 'Choose how the Oracle reaches an AI. You only need this for written answers; everything else works without it.',
+    lede: 'The built-in model needs no connection. Use this page to switch modes or add another AI if you prefer.',
     summary: 'Connect OpenAI, Anthropic Claude, Google Gemini, Azure OpenAI (Microsoft sign-in), OpenRouter (sign-in), local models or a team SSO server. Honest about what logins exist.',
     keywords: 'connect ai login sso oauth api key openai anthropic claude gemini azure entra openrouter ollama lm studio local model passphrase byok',
     after: connectAfter,

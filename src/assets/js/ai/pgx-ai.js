@@ -11,6 +11,10 @@
   var cryptoKey = null;
   var enc = new TextEncoder();
   var dec = new TextDecoder();
+  var packaged = document.documentElement.hasAttribute('data-local-ai');
+  var local = { id: 'oracle:on-device', via: 'builtin', type: 'builtin', label: 'Built-in AI', model: 'Qwen2.5-0.5B-Instruct', keyMode: 'none' };
+  var passages = { id: 'oracle:search', via: 'passages', type: 'passages', label: 'Search only', model: '', keyMode: 'none' };
+  var canRun = packaged && /^https?:$/.test(root.location.protocol) && typeof root.Worker === 'function' && typeof root.WebAssembly === 'object' && typeof root.TransformStream === 'function' && !!root.crypto?.subtle;
 
   function providers() {
     if (!PGX.providers) throw new Error('The AI provider code has not loaded yet.');
@@ -112,7 +116,10 @@
       });
     },
     list: function () {
-      return Promise.all([ai.listBrowser(), ai.listServer()]).then(function (r) { return r[1].concat(r[0]); });
+      return Promise.all([ai.listBrowser(), ai.listServer()]).then(function (r) {
+        var choices = packaged ? (canRun ? [local, passages] : [passages]) : [];
+        return choices.concat(r[1], r[0]);
+      });
     },
     save: function (conn, secret) {
       conn = Object.assign({ via: 'browser' }, conn);
@@ -150,7 +157,7 @@
         return store.kv.set('connections', list.map(function (c) { return c.id === conn.id ? Object.assign({}, c, { model: model }) : c; }));
       }).then(function () { return conn; });
     },
-    // The connection to use now: the one the person picked, else the first server provider, else the first saved one.
+    // Keep an explicit choice. On a packaged site the fallback is always on-device, never a cloud provider.
     active: function () {
       return ai.list().then(function (list) {
         if (!list.length) return null;
@@ -162,6 +169,8 @@
     status: function () {
       return ai.active().then(function (conn) {
         if (!conn) return { state: 'none', label: 'No AI connected' };
+        if (conn.via === 'passages') return { state: 'none', conn: conn, label: conn.label, detail: canRun ? 'Passages without loading the model.' : 'For the built-in model, open the Oracle via localhost or HTTPS in a current browser.' };
+        if (conn.via === 'builtin') return { state: 'ready', conn: conn, label: conn.label, detail: 'Runs on this device. No account or API key.' };
         if (conn.via === 'browser' && (conn.keyMode === 'device-encrypted') && !cryptoKey) return { state: 'locked', conn: conn, label: conn.label + ' (locked)' };
         var viaText = conn.via === 'server' ? 'through this Oracle server' : 'directly from this browser';
         return { state: 'ready', conn: conn, label: conn.label, detail: (conn.model ? conn.model + ', ' : '') + viaText };
@@ -178,6 +187,10 @@
       return ai.getKey(conn).then(function (key) { base.apiKey = key; return base; });
     },
     chat: function (conn, req, hooks) {
+      if (conn.via === 'builtin') {
+        if (!canRun) return Promise.reject(fail('local_unavailable', 'Open the Oracle via localhost or HTTPS in a current browser.'));
+        return core.load('builtin').then(function () { return PGX.builtin.chat(req, hooks || {}); });
+      }
       if (!conn.model) return Promise.reject(fail('no_model', 'Pick a model first. Open Connect AI, choose the connection and select or type a model name.'));
       return ai.resolve(conn).then(function (c) { return providers().chat(c, req, hooks || {}); });
     },
@@ -188,7 +201,7 @@
     },
     models: function (conn) { return ai.resolve(conn).then(function (c) { return providers().listModels(c, {}); }); },
     test: function (conn) { return ai.resolve(conn).then(function (c) { return providers().test(c, {}); }, function (e) { return { ok: false, message: e.message }; }); },
-    explain: function (err, conn) { return PGX.providers ? providers().explainError(err, conn) : (err && err.message) || 'Something went wrong.'; },
+    explain: function (err, conn) { return conn && conn.via === 'builtin' ? (err && err.message) || 'The model could not run on this device.' : PGX.providers ? providers().explainError(err, conn) : (err && err.message) || 'Something went wrong.'; },
   };
   PGX.ai = ai;
 })(typeof window !== 'undefined' ? window : globalThis);

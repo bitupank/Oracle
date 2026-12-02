@@ -12,6 +12,8 @@ npm run build          # content + data -> dist/
 npm run serve          # http://127.0.0.1:4173 (serves dist/)
 ```
 
+**First build:** With dependencies installed, `npm run build` fetches the [pinned Qwen GGUF](assets/local-ai/NOTICE.txt) from Hugging Face only if the build cache is empty. It checks the byte length (397,808,192) and SHA-256 before keeping the file in `.cache/local-ai/qwen2.5-0.5b-q4_k_m-6eb923e7.gguf` (ignored by Git). A warm build rechecks that file without network access. To use an existing GGUF instead, run `ORACLE_GGUF_PATH=./model.gguf npm run build`; the file is read, not modified. A bad input stops the build. Replace it, or remove a bad cache file to fetch again. Only the built site contains the 19 ordered model parts, each at most 20 MiB; neither the GGUF nor its parts belongs in Git.
+
 You can also open `dist/index.html` directly from disk for reading; use `npm run serve` for the full experience (search, calculators and the video need http).
 
 | Command | What it does |
@@ -22,7 +24,7 @@ You can also open `dist/index.html` directly from disk for reading; use `npm run
 | `npm run oracle` | Starts the full server (static site, AI relay, shared knowledge, radar, MCP) at http://127.0.0.1:4173. See "AI, knowledge, radar and hosting". |
 | `npm run radar:refresh` | Collects the radar sources once and writes `data/radar/snapshot.json`, which the next build bakes into the plain files. |
 | `npm run check:radar` | Re-checks every source in `data/radar-presets.json` against the live web. |
-| `npm run package` | Makes `release/propertyguru-oracle-portable.zip` (built site, server, start scripts). Build first. |
+| `npm run package` | Makes `release/propertyguru-oracle-portable.zip` (built site, server, start scripts). Verifies and includes the built model parts; never fetches weights. Build first. |
 | `npm run check:lending` | Validates `data/lending-params-*.json` and `data/lending-journeys-*.json` against the lending data contract. |
 | `npm run check:acronyms` | Validates `data/acronyms-*.json` (slugs, cross-references, homonyms). |
 | `npm run check:updates` | Validates the change logs in `data/updates/*.json` that feed the What's new page. |
@@ -33,6 +35,8 @@ You can also open `dist/index.html` directly from disk for reading; use `npm run
 `ORACLE_DEMO_LENDING=1 npm run build` builds with a fake Singapore-style demo dataset from `tests/fixtures/`, for developing the lending tools before real country data exists. Never publish that build.
 
 ## AI, knowledge, radar and hosting
+
+**Built-in AI** is the default in a new browser profile. Open AI chat over localhost or HTTPS: Qwen2.5-0.5B-Instruct runs in a CPU WebAssembly worker on the reader's device. The first question loads 398 MB of verified Q4_K_M weights from this Oracle’s own `assets/local-ai/`, not from a model provider. The browser reassembles the parts for wllama and tries to cache the model in site storage. Later sessions can reuse that copy until the browser evicts it or you clear site data. No provider, GPU, API key, sign-in or separate installation is required; external connections remain optional. Reading pages never loads the model. For an offline cold start, serve the unzipped Oracle locally (`node server/index.mjs`); `file://` supports passage search instead. See [the chat guide](content/ai/how-it-works.md) and [model notices](assets/local-ai/NOTICE.txt).
 
 The AI features are optional and need no login to read the site. Login (single sign-on or an admin token) exists only to unlock the AI keys, shared knowledge and refresh that a server holds. The same code runs three ways:
 

@@ -15,7 +15,7 @@ confidence: medium
 
 - **Nothing is stored on the Oracle unless you add it.** Reading, search and calculators keep no data about you. Your conversations, reports and browser knowledge stay in your browser.
 - **Keys are kept only as long as you choose.** The default is until the tab closes. You can keep one on the device, optionally locked with a passphrase. A server that holds keys encrypts them on disk and never sends them back to a browser.
-- **A question sends a few passages to the AI provider you chose, and nothing else.** See "How the AI chat works" for the exact list.
+- **Built-in AI uses your device, not an AI service.** The model and runtime come from this Oracle. An external AI receives your question and supporting passages only if you choose that connection. Searching shared knowledge still sends search terms to your Oracle server. See “How the AI chat works” for the details.
 - **The server is closed by default.** It listens on your computer only, checks the host name and the origin of requests, and keeps its write features off until sign-in is set up.
 - **No safeguard is perfect.** A compromised browser, a malicious document or a provider's own data rules can still expose information. The last section lists what is not covered.
 
@@ -56,7 +56,7 @@ confidence: medium
 | A flood of anonymous tool calls hides real events | The MCP address is rate-limited, anonymous calls are not written to the audit log, and the log keeps three older files when it rotates. |
 | "This computer is the admin" reaches people through a proxy | It is off unless you start the server with `--local-admin`. A reverse proxy or tunnel on the same computer looks exactly like a browser there, so nothing in a request can be trusted to tell them apart: that is why you have to ask for it. Even then it switches itself off when a public address, a proxy setting, another host name, an admin token or single sign-on is configured, and it ignores requests that carry proxy headers or come from another site. |
 | Many connections from one address | At most 200 open connections for each address (not counted for this computer or behind a trusted proxy), 1024 overall, and a request that stops arriving is cut off. Put a reverse proxy with its own limits in front of a public server. |
-| What a member's own radar sources collect | Their items, like their addresses, are shown to signed-in members only. Visitors and AI tools see the built-in sources' items. |
+| What a member's own radar sources collect | Their items, like their addresses, are shown to signed-in members only. Visitors and AI tools see the built-in sources' items. The status of the last background refresh gives visitors counts only; which source failed, and why, is shown to members. |
 | A page tries to run a script from a document | The built-in page headers forbid plug-ins, other sites framing the page and form posts elsewhere. |
 
 ## Safeguards in the pages

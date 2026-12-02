@@ -1,0 +1,27 @@
+PropertyGuru Oracle built-in AI
+
+The model, tokenizer (inside the GGUF), JavaScript and CPU runtime ship with
+the built Oracle. The weights are not in Git. A build without a local GGUF
+fetches the pinned file below and caches it only after verification. The build
+stores its bytes in 19 parts of at most 20 MiB each. On the first AI question
+the browser reads these parts from the Oracle itself, reassembles the original
+GGUF and may cache it on the device. No upstream address is a runtime service.
+
+Qwen2.5-0.5B-Instruct, Qwen Team, Apache License 2.0
+Original model: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct
+Unmodified Q4_K_M quantization by bartowski:
+https://huggingface.co/bartowski/Qwen2.5-0.5B-Instruct-GGUF/blob/41ba88dbac95fed2528c92514c131d73eb5a174b/Qwen2.5-0.5B-Instruct-Q4_K_M.gguf
+Size: 397808192 bytes
+SHA-256: 6eb923e7d26e9cea28811e1a8e852009b21242fb157b26149d3b188f3a8c8653
+License: licenses/qwen-apache-2.0.txt
+
+wllama 2.3.7, Xuan Son NGUYEN, MIT
+https://www.npmjs.com/package/@wllama/wllama/v/2.3.7
+Unmodified esm/index.min.js and esm/single-thread/wllama.wasm.
+License: licenses/wllama-mit.txt
+The browser feature detection includes code from wasm-feature-detect
+(Apache License 2.0). See the Apache license above.
+
+llama.cpp b7179-4abef75, ggml and contributors, MIT
+https://github.com/ggml-org/llama.cpp/tree/4abef75
+License and accompanying third-party notices: licenses/

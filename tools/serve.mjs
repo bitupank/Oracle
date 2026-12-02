@@ -25,7 +25,7 @@ http
       const rel = path.relative(dir, f);
       if (rel.startsWith('..') || path.isAbsolute(rel) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) return fail(404, 'not found');
       const size = fs.statSync(f).size;
-      const type = MIME[path.extname(f)] || 'application/octet-stream';
+      const type = path.extname(f) === '.wasm' ? 'application/wasm' : MIME[path.extname(f)] || 'application/octet-stream';
       const send = (start, end) => {
         const stream = fs.createReadStream(f, start === undefined ? {} : { start, end });
         stream.on('error', () => res.destroy());

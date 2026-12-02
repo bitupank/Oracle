@@ -176,6 +176,8 @@
               ? 'No model is set for this server provider, so the chat cannot write answers. ' + (admin ? 'Set a default model under Team server AI.' : 'Ask an administrator to set a default model.')
               : 'No model is chosen yet, so the chat cannot write answers. Choose Edit under Saved connections and pick one.'));
           }
+        } else if (st.conn && st.conn.via === 'passages') {
+          ai = [h('strong', null, st.label), h('p', { class: 'pgx-muted' }, st.detail)];
         } else if (st.state === 'locked') {
           var unlock = h('button', { type: 'button', class: 'btn btn--ghost btn--sm', onclick: function () { unlockDialog(unlock).then(function (ok) { if (ok) core.toast('Keys unlocked for this visit.', 'ok'); }); } }, icon('unlock', 14), 'Unlock keys');
           ai = [dot('warn'), h('strong', null, st.label), h('p', { class: 'pgx-muted' }, 'Your key is saved on this device and locked with your passphrase. Unlock it to use it.'), unlock];
@@ -1044,6 +1046,15 @@
     }
     function item(conn, activeId, group) {
       var t = (PGX.providers.TYPES || {})[conn.type] || {};
+      var radio = h('input', { type: 'radio', name: group, value: conn.id, checked: conn.id === activeId, onchange: function () {
+        PGX.ai.setActive(conn).then(function () { core.toast('Now using ' + conn.label + '.', 'ok'); });
+      } });
+      if (conn.via === 'builtin' || conn.via === 'passages') {
+        return h('li', { class: 'pgx-conn-item' }, h('label', { class: 'pgx-conn-radio' }, radio, h('strong', null, conn.label)),
+          h('p', { class: 'pgx-muted pgx-small' }, conn.via === 'builtin'
+            ? 'Qwen2.5 runs on this device. The first question loads 398 MB from this Oracle. No provider, API key or sign-in.'
+            : 'Find and read matching passages without loading a model.'));
+      }
       var out = h('div', { class: 'pgx-conn-resultbox', 'aria-live': 'polite' });
       var keyLine = h('div', { class: 'pgx-conn-keyline pgx-small pgx-muted' }, 'Checking the key…');
       keyState(conn).then(function (st) {
@@ -1053,9 +1064,6 @@
         keyLine.appendChild(icon(bad ? 'alert' : 'key', 14));
         keyLine.appendChild(document.createTextNode(' ' + keyText(conn, st)));
       });
-      var radio = h('input', { type: 'radio', name: group, value: conn.id, checked: conn.id === activeId, onchange: function () {
-        PGX.ai.setActive(conn).then(function () { core.toast('Now using ' + conn.label + '.', 'ok'); });
-      } });
       var test = h('button', { type: 'button', class: 'btn btn--ghost btn--sm', 'aria-label': 'Test ' + conn.label, onclick: function () {
         busy(test, function () {
           out.textContent = '';

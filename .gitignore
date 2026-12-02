@@ -179,3 +179,7 @@ _scratch/
 
 # Packaged release output
 /release/
+
+# Built-in AI weights are build inputs/outputs, never source files.
+*.gguf
+*.gguf.part-*

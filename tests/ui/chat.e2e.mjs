@@ -1,3 +1,4 @@
+import { MODEL_PARTS } from '../../assets/local-ai/model.js';
 import { uiDist } from '../helpers/ui-dist.mjs';
 // End-to-end checks for the AI chat (drawer and full page). Run: node tests/ui/chat.e2e.mjs
 // Starts its own servers on random free ports: the UI sandbox (static mode), a scripted fake AI, the mock AI providers
@@ -1102,6 +1103,8 @@ test('built site: the chat page and a content page work with the real search, la
   const open = async (url) => { for (let i = 0; i < 5; i++) { const r = await page.goto(url); if (r && r.ok()) return; await new Promise((x) => setTimeout(x, 1000)); } throw new Error('could not open ' + url); }; // the site may be rebuilt while this runs
   await open(`${built.url}/ai/chat.html`);
   await page.waitForSelector(`${P} .pgx-chat-empty`);
+  await page.getByRole('button', { name: 'Use search only', exact: true }).click();
+  await page.waitForFunction(() => document.querySelector('.pgx-chat-pill__label')?.textContent === 'Search only');
   const first = await page.$eval(`${P} .pgx-chat-starter`, (b) => b.innerText.trim());
   await page.click(`${P} .pgx-chat-starter >> nth=0`);
   await waitDone(page, P, 60000);
@@ -1127,6 +1130,66 @@ test('built site: the chat page and a content page work with the real search, la
   eq((await violations(D)).join(' ;; '), '', 'axe inside the drawer on a built content page');
   const left = problems.filter((p) => !IGNORED.test(p));
   if (left.length) throw new Error('Browser problems: ' + left.slice(0, 3).join(' || '));
+});
+
+test('bundled model: real on-device answers from the Oracle and an attachment, with no external requests or relay', async () => {
+  built = built || await startStatic(path.join(ROOT, 'dist'));
+  const ctx = await browser.newContext({ serviceWorkers: 'block' });
+  const blocked = [], modelReads = [];
+  await ctx.route('**/*', route => {
+    const url = new URL(route.request().url());
+    if (url.origin !== built.url || url.pathname.startsWith('/api/')) { blocked.push(url.pathname); return route.abort(); }
+    if (url.pathname.includes('.gguf')) modelReads.push(url.pathname);
+    return route.continue();
+  });
+  const page = await ctx.newPage();
+  opened.push({ ctx, page, problems: [] });
+  await page.goto(built.url + '/ai/chat.html');
+  await page.getByRole('button', { name: 'Use search only', exact: true }).waitFor();
+  eq(modelReads.length, 0, 'reading the site does not load the weights');
+  await ask(page, 'What does loan-to-value (LTV) mean for a home loan? Answer in one sentence.', P);
+  await waitDone(page, P, 120000);
+  const answer = page.locator(`${P} .pgx-chat-msg--assistant`).last();
+  const body = await answer.locator('.pgx-chat-md').innerText();
+  ok(/(ratio|percent|value of|property.{0,30}value)/i.test(body), 'a generated answer about loan-to-value: ' + body);
+  ok(await answer.locator('.pgx-chat-srclist a').count() > 0, 'the evidence links to actual Oracle pages');
+  eq(modelReads.join(','), MODEL_PARTS.map(p => '/assets/local-ai/' + p.file).join(','), 'every part came from the local site, once and in order');
+  // The text reader is lazy too; open it before disconnecting this already-loaded hosted page.
+  await page.setInputFiles(`${P} input[type="file"]`, { name: 'handover-note.txt', mimeType: 'text/plain', buffer: Buffer.from('Handover note: the sample apartment has a turquoise key pouch. Leave the pouch at reception after the viewing.') });
+  await page.locator(`${P} .pgx-chat-keep`).waitFor();
+  await ctx.setOffline(true);
+  await ask(page, 'Summarize the attached handover note in one sentence including the colour of the key pouch.', P);
+  await waitDone(page, P, 120000);
+  const summary = await answer.locator('.pgx-chat-md').innerText();
+  ok(/turquoise/i.test(summary), 'a generated summary of the attachment while offline: ' + summary);
+  ok(/handover-note\.txt/.test(await answer.locator('.pgx-chat-srclist').textContent()), 'the attachment is a numbered source');
+  eq(blocked.join(', '), '', 'no request attempted an external origin or an Oracle API');
+});
+
+test('bundled model: an incomplete package gives a visible error and search still works without a provider', async () => {
+  built = built || await startStatic(path.join(ROOT, 'dist'));
+  const ctx = await browser.newContext();
+  const blocked = [];
+  await ctx.route('**/*', route => {
+    const u = new URL(route.request().url());
+    if (u.origin !== built.url || u.pathname.startsWith('/api/')) { blocked.push(u.pathname); return route.abort(); }
+    if (u.pathname === '/assets/local-ai/' + MODEL_PARTS[1].file) return route.fulfill({ status: 404, body: '' });
+    return route.continue();
+  });
+  const page = await ctx.newPage();
+  opened.push({ ctx, page, problems: [] });
+  await page.goto(built.url + '/ai/chat.html');
+  await page.getByRole('button', { name: 'Use search only', exact: true }).waitFor();
+  await ask(page, 'Singapore home loan fees', P);
+  await waitDone(page, P, 20000);
+  ok(/model part could not be opened/i.test(await text(page, '.pgx-chat-notes')), 'the error is not presented as a generated answer');
+  await page.click(`${P} .pgx-chat-pill`);
+  await page.getByRole('radio', { name: /Search only/ }).check();
+  await page.click(`${P} .pgx-chat-pill`);
+  await ask(page, 'Singapore stamp duty', P);
+  await waitDone(page, P);
+  ok(/Search only/.test(await page.locator(`${P} .pgx-chat-msg--assistant`).last().innerText()), 'passage search is still usable');
+  eq(blocked.join(', '), '', 'failure never falls back to an AI service');
 });
 
 test('honest about gaps: no matching sources, a long question title, and Stop while the passages are still being searched', async () => {

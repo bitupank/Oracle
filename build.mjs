@@ -21,6 +21,7 @@ import { registerWhatsNewPage } from './src/templates/whatsnew-page.mjs';
 import { registerAiPages } from './src/templates/ai-pages.mjs';
 import { mergeAcronyms, groupByLetters, toGlossaryTerm } from './src/lib/acronyms.mjs';
 import { relPath } from './src/templates/layout.mjs';
+import { acquireModel, writeModelParts, verifyLocalAi } from './tools/verify-local-ai.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.join(ROOT, 'dist');
@@ -52,6 +53,7 @@ function copyDir(src, dest) {
   }
 }
 
+const modelFile = await acquireModel(path.join(ROOT, '.cache/local-ai'), process.env.ORACLE_GGUF_PATH);
 fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(DIST, { recursive: true });
 
@@ -261,6 +263,14 @@ write('assets/css/site.css', css);
 }
 copyDir(path.join(ROOT, 'src/assets/fonts'), path.join(DIST, 'assets/fonts'));
 copyDir(path.join(ROOT, 'src/assets/js'), path.join(DIST, 'assets/js'));
+const aiSource = path.join(ROOT, 'assets/local-ai');
+const aiDist = path.join(DIST, 'assets/local-ai');
+copyDir(path.join(aiSource, 'licenses'), path.join(aiDist, 'licenses'));
+for (const name of ['engine.html', 'engine.js', 'model.js', 'wllama-2.3.7.js', 'wllama-2.3.7.wasm', 'NOTICE.txt']) {
+  fs.copyFileSync(path.join(aiSource, name), path.join(aiDist, name));
+}
+await writeModelParts(modelFile, aiDist);
+await verifyLocalAi(aiDist);
 for (const [rel, content] of Object.entries(ctx.extraAssets || {})) write(rel, content);
 copyDir(path.join(ROOT, 'assets/images'), path.join(DIST, 'assets/images'));
 if (fs.existsSync(path.join(ROOT, 'assets/infographics'))) copyDir(path.join(ROOT, 'assets/infographics'), path.join(DIST, 'assets/infographics'));

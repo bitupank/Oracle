@@ -29,11 +29,13 @@ node server/index.mjs --open --local-admin --port 5000
 
 A portable package is available too: `npm run package` makes `release/propertyguru-oracle-portable.zip`. Unzip it anywhere and double-click `start.command` on macOS or `start.bat` on Windows.
 
-**Offline.** Everything in the site works offline. For AI without the internet, run a local model (Ollama, LM Studio or llama.cpp) and connect it on the Connect page. The server data (shared knowledge, radar items, settings) lives in the `.data` folder next to the server and can be copied to back it up.
+**Offline AI.** Unzip the complete package, run `node server/index.mjs` and open **AI chat** at `http://127.0.0.1:4173/ai/chat.html`. Qwen2.5-0.5B-Instruct and its browser runtime are already included. No model installer, internet access, API key or admin flag is needed. Opening the HTML file directly works for reading and **Search only**, but browsers do not load the model from `file://`. Fetching new news or remote links still needs internet access.
 
 ## Static hosting
 
 Copy `dist/` to any static host. All links are relative, so it also works under a sub-path. You get everything that runs in the browser. To keep the radar snapshot fresh on a static host, run `npm run radar:refresh` and `node build.mjs` on a schedule in your own build pipeline and publish the result.
+
+For on-device AI, serve the whole `assets/local-ai/` directory from the build. It includes the 398 MB model as 19 files, each at most 20 MiB. Serve `.wasm` as `application/wasm`. If you set a content security policy, the model's `engine.html` alone needs `script-src 'self' 'wasm-unsafe-eval'`, `worker-src blob:` and `connect-src 'self'`; other pages do not need wider permissions. Readers can use **Search only** without transferring the model. For offline use from a cold start, keep the full portable copy locally; caching weights does not cache a whole hosted website.
 
 ## Run the server for a team
 

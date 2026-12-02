@@ -38,7 +38,7 @@
   const MAX_FILE_BYTES = 20 * 1048576;
   const PAGE_CONTEXT_CHARS = 12000;
   const ACCEPT = '.pdf,.docx,.pptx,.xlsx,.txt,.md,.csv,.json,.html,.htm,.xml,.vtt,.srt';
-  const PERSIST = ['id', 'role', 'content', 'at', 'sources', 'used', 'scopes', 'query', 'asOf', 'model', 'via', 'provider', 'connId', 'error', 'errorCode', 'stopped', 'cut', 'noAi', 'why', 'attachments'];
+  const PERSIST = ['id', 'role', 'content', 'at', 'sources', 'used', 'scopes', 'query', 'asOf', 'model', 'via', 'provider', 'connId', 'error', 'errorCode', 'stopped', 'cut', 'noAi', 'why', 'unanswered', 'attachments'];
 
   // ---------- small helpers ----------
   const isArr = Array.isArray;
@@ -348,7 +348,7 @@
     // ---------- connection pill ----------
     function paintPill() {
       els.pillDot.className = 'ai-dot' + (ai.state === 'ready' ? ' pgx-dot--ready' : ai.state === 'locked' ? ' pgx-dot--warn' : '');
-      els.pillLabel.textContent = ai.state === 'none' ? 'No AI connected' : ai.label;
+      els.pillLabel.textContent = ai.label;
       els.pillModel.textContent = ai.state === 'ready' && ai.conn && ai.conn.model ? ai.conn.model : '';
       els.pill.title = ai.state === 'ready' ? 'Connected: ' + ai.label + (ai.detail ? ' (' + ai.detail + ')' : '') : ai.state === 'locked' ? 'Your saved keys are locked' : 'No AI connected. The chat still shows the best passages.';
     }
@@ -361,7 +361,7 @@
       if (destroyed) return;
       paintPill();
       if (!els.pop.hidden) paintPop();
-      if (els.empty && els.empty.isConnected && els.empty.dataset.state !== ai.state) { // only when the AI state changed, so nothing typed in the banner is lost
+      if (els.empty && els.empty.isConnected && els.empty.dataset.state !== (ai.conn && ai.conn.id || ai.state)) {
         const had = els.empty.contains(doc.activeElement);
         els.empty.replaceWith(emptyState());
         if (had) els.ta.focus();
@@ -386,7 +386,7 @@
         box.appendChild(h('fieldset', { class: 'pgx-chat-radios' }, h('legend', { class: 'pgx-sr' }, 'Choose the AI to use'),
           conns.map((c) => h('label', { class: 'pgx-chat-radio' },
             h('input', { type: 'radio', name, checked: c.id === active, dataset: { k: 'r:' + c.id }, onchange: guard(() => PGX.ai.setActive(c)) }),
-            h('span', { class: 'pgx-chat-radio__t' }, h('span', null, c.label || c.type), h('small', null, (c.model || 'No model chosen') + ', ' + (c.via === 'server' ? 'through this server' : 'from this browser')))))));
+            h('span', { class: 'pgx-chat-radio__t' }, h('span', null, c.label || c.type), h('small', null, c.via === 'passages' ? 'Matching passages; no model loaded' : c.via === 'builtin' ? 'Qwen on this device; no API key' : (c.model || 'No model chosen') + ', ' + (c.via === 'server' ? 'through this server' : 'from this browser')))))));
         const cur = conns.filter((c) => c.id === active)[0];
         if (cur && isArr(cur.models) && cur.models.length > 1) {
           const sel = h('select', { class: 'pgx-select', dataset: { k: 'model' }, onchange: guard((e) => PGX.ai.setModel(cur, e.target.value).then(refreshStatus)) },
@@ -432,7 +432,14 @@
     // ---------- conversation ----------
     function emptyState() {
       const connect = h('a', { class: 'btn btn--ghost btn--sm', href: core.root + 'ai/connect.html' }, 'Connect an AI');
-      const banner = ai.state === 'none'
+      const where = ai.conn && ai.conn.via;
+      const searchChoice = conns.find(c => c.via === 'passages');
+      const banner = where === 'builtin'
+        ? h('div', { class: 'callout callout--blue pgx-chat-banner' },
+          h('p', null, h('strong', null, 'Runs on your device. '), 'Your first question loads the 398 MB model from this Oracle. No AI account, API key or GPU is needed.'),
+          searchChoice ? h('button', { type: 'button', class: 'btn btn--ghost btn--sm', onclick: guard(() => PGX.ai.setActive(searchChoice)) }, 'Use search only') : null)
+        : where === 'passages' ? h('p', { class: 'pgx-muted' }, 'Search only. ', ai.detail, ' Change modes in the AI menu above.')
+        : ai.state === 'none'
         ? h('div', { class: 'callout callout--blue pgx-chat-banner' },
           h('p', null, h('strong', null, 'No AI is connected. '), 'You still get the best matching passages, with links. Connect an AI for written answers from the same sources.'), connect)
         : ai.state === 'locked'
@@ -448,7 +455,7 @@
         banner,
         h('ul', { class: 'pgx-chat-starters', 'aria-label': 'Example questions' },
           starters().map((q) => h('li', null, h('button', { type: 'button', class: 'pgx-chat-starter', onclick: guard(() => ask(q)) }, h('span', null, q), icon('arrow', 16))))));
-      els.empty.dataset.state = ai.state;
+      els.empty.dataset.state = ai.conn && ai.conn.id || ai.state;
       return els.empty;
     }
     // The site search index is large, so it is loaded once the person shows interest, and only then replaces the default starters.
@@ -498,15 +505,15 @@
       if (!r) return;
       const ph = m._ui && m._ui.phase;
       r.el.setAttribute('aria-busy', live(m) ? 'true' : 'false');
-      r.label.textContent = m.noAi ? (m.why === 'locked' ? 'Oracle said, with the AI locked' : 'Oracle said, with no AI connected') : 'Oracle AI said';
+      r.label.textContent = m.why === 'search' ? 'Oracle search results' : m.noAi ? (m.why === 'locked' ? 'Oracle said, with the AI locked' : 'Oracle said, with no AI connected') : 'Oracle AI said';
       r.name.textContent = m.noAi ? 'Oracle' : 'Oracle AI';
       r.badges.textContent = '';
       const badge = (tone, text) => r.badges.appendChild(h('span', { class: 'pgx-badge pgx-badge--' + tone }, text));
-      if (m.noAi) badge('warn', m.why === 'locked' ? 'Keys locked' : 'No AI connected');
+      if (m.noAi) badge('warn', m.why === 'search' ? 'Search only' : m.why === 'locked' ? 'Keys locked' : 'No AI connected');
       else if (m.model) badge('info', m.model);
       if (m.stopped) badge('warn', 'Stopped');
       if (m.cut) badge('warn', 'Cut short');
-      const text = ph === 'searching' ? 'Searching the Oracle\u2026' : ph === 'writing' && !m.content ? 'Writing the answer\u2026' : '';
+      const text = ph === 'searching' ? 'Searching the Oracle\u2026' : ph === 'writing' && !m.content ? (m._ui.progress || 'Writing the answer\u2026') : '';
       r.status.hidden = !text;
       r.status.textContent = '';
       if (text) r.status.append(h('span', { class: 'pgx-chat-dots', 'aria-hidden': 'true' }, h('i'), h('i'), h('i')), text);
@@ -599,6 +606,7 @@
       const ph = m._ui && m._ui.phase;
       const link = (label, hash) => h('a', { class: 'btn btn--ghost btn--sm', href: core.root + 'ai/connect.html' + (hash || '') }, label);
       if (m.noAi && m.why === 'locked') lead(callout('blue', 'Your saved keys are locked.', 'This is a list of the best matching passages, not a written answer. Unlock your keys on the Connect page or in the menu at the top, then ask again.'));
+      else if (m.why === 'search') lead(callout('blue', 'Search only.', 'These are matching passages. No model was loaded or used for this answer.'));
       else if (m.noAi) lead(callout('blue', 'No AI connected.', 'This is a list of the best matching passages, not a written answer. Connect an AI to get a written answer from the same sources.', link('Connect an AI')));
       if (ph === 'unlock') {
         lead(callout('gold', 'Your saved keys are locked.', 'Enter your passphrase to get a written answer. It never leaves this browser.',
@@ -613,7 +621,10 @@
         add(callout('grey', 'Stopped.', m.content ? 'The answer above is incomplete.' : 'No text was written before you stopped it.'));
       }
       if (m.cut && !m.error) add(callout('gold', 'Cut short.', "The AI stopped because it reached its length limit. Ask it to continue, or ask a narrower question."));
-      if (!m.noAi && !m.error && !live(m) && ph !== 'unlock' && m.content && m.sources && !m.sources.length) {
+      if (m.via === 'builtin' && !m.error && !m.stopped && !live(m) && m.sources?.length && !m.sources.some(s => m.content.includes('[' + s.n + ']'))) {
+        add(h('p', { class: 'pgx-muted' }, 'The model did not cite a passage in this answer. Open Sources to check it.'));
+      }
+      if (!m.unanswered && !m.noAi && !m.error && !live(m) && ph !== 'unlock' && m.content && m.sources && !m.sources.length) {
         add(callout('gold', 'No sources matched.', "This answer comes from the AI's general knowledge, not from the Oracle. Check it before you rely on it."));
       }
       const searched = searchedText(m);
@@ -928,6 +939,7 @@
         paintPill();
         if (st.state === 'none') {
           asst.noAi = true;
+          if (st.conn && st.conn.via === 'passages') asst.why = 'search';
           asst.content = PGX.rag.extractiveAnswer(user.content, asst.sources || []);
           asst._ui = { phase: 'done' };
           return;
@@ -938,9 +950,19 @@
         asst.model = conn.model || '';
         asst._ui = { phase: 'writing' };
         paintAssistant(asst);
-        const built = PGX.rag.buildMessages({ question: user.content, sources: asst.sources || [], history: historyBefore(user), audience: pref('audience', 'general'), country: pref('country', 'all'), attachments: user.attachments, asOf: asst.asOf });
+        const built = PGX.rag.buildMessages({ compact: conn.via === 'builtin', question: user.content, sources: asst.sources || [], history: historyBefore(user), audience: pref('audience', 'general'), country: pref('country', 'all'), attachments: user.attachments, asOf: asst.asOf });
+        if (built.sources) {
+          asst.sources = built.sources;
+          if (!asst.sources.length) {
+            asst.unanswered = true;
+            asst.content = 'I could not find a passage to answer that. Try adding a country or an acronym to your question, or attach the page you want summarized.';
+            asst._ui = { phase: 'done' };
+            return;
+          }
+        }
         let text = '';
         const res = await PGX.ai.chat(conn, { system: built.system, messages: built.messages, signal }, {
+          onProgress: (msg) => { if (!signal.aborted) { asst._ui.progress = msg; paintAssistant(asst); } },
           onToken: (t) => {
             text += t;
             const first = !asst.content;
@@ -969,7 +991,7 @@
           if (ph === 'unlock') announce('Your saved keys are locked. Enter your passphrase to continue.');
           else if (asst.stopped) announce('Stopped.');
           else if (asst.error) announce('The answer could not be completed. ' + asst.error);
-          else if (asst.noAi) announce('Best matching passages ready. No AI is connected.');
+          else if (asst.noAi) announce('Best matching passages ready.');
           else announce('Answer ready.' + (asst.sources && asst.sources.length ? ' ' + plural(asst.sources.length, 'source') + '.' : ''));
         }
         saveChat(owner);

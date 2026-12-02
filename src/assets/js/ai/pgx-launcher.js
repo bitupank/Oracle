@@ -31,9 +31,10 @@
   function paintStatus() {
     var a = active();
     document.querySelectorAll('[data-pgx-open]').forEach(function (b) {
-      b.setAttribute('data-state', a ? 'ready' : 'none');
+      var local = !a && document.documentElement.hasAttribute('data-local-ai') && /^https?:$/.test(location.protocol) && typeof Worker === 'function' && typeof WebAssembly === 'object' && typeof TransformStream === 'function' && !!window.crypto?.subtle;
+      b.setAttribute('data-state', local || (a && a.via !== 'passages') ? 'ready' : 'none');
       var dot = b.querySelector('[data-pgx-status]');
-      if (dot) dot.title = a ? 'AI connected: ' + (a.label || 'your AI') : 'No AI connected yet. The chat still searches the Oracle.';
+      if (dot) dot.title = local ? 'Built-in AI runs on this device.' : a && a.via === 'passages' ? 'Search only' : a ? 'AI connected: ' + (a.label || 'your AI') : 'The chat searches the Oracle.';
     });
   }
 

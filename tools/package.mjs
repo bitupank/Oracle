@@ -5,12 +5,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
+import { verifyLocalAi } from './verify-local-ai.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const require = createRequire(import.meta.url);
 const zip = require(path.join(ROOT, 'src/assets/js/ai/pgx-zip.js'));
 const PREFIX = 'propertyguru-oracle/';
-const STORED = /\.(mp4|webm|mp3|png|jpe?g|webp|avif|gif|woff2?|zip|docx|pdf)$/i;
+const STORED = /\.(mp4|webm|mp3|png|jpe?g|webp|avif|gif|woff2?|zip|docx|pdf|gguf\.part-\d+)$/i;
 
 if (!fs.existsSync(path.join(ROOT, 'dist/index.html'))) {
   console.error('The built site was not found. Run "node build.mjs" first.');
@@ -33,6 +34,7 @@ function addDir(absDir, relDir, filter = () => true) {
 }
 const text = (rel, body, mode) => entries.push({ name: PREFIX + rel, data: body, mode, date });
 
+await verifyLocalAi(path.join(ROOT, 'dist/assets/local-ai'));
 addDir(path.join(ROOT, 'dist'), 'dist');
 addDir(path.join(ROOT, 'server'), 'server', (r) => r.endsWith('.mjs'));
 addDir(path.join(ROOT, 'src/assets/js/ai'), 'src/assets/js/ai', (r) => r.endsWith('.js') || r.endsWith('package.json'));
@@ -56,7 +58,9 @@ Run it
 
 It opens at http://127.0.0.1:4173/ and works offline. Nothing is installed. Node.js 20 or newer is the only requirement.
 
-Just reading? You can also open dist/index.html directly. Search, calculators and prototypes work. For fetching links, refreshing the radar and local AI models, run the server.
+Open AI chat and ask a question. Qwen2.5-0.5B-Instruct runs in your browser, without an account, paid API, GPU or separate AI app. The 398 MB model is included as verified parts in dist/assets/local-ai, alongside its CPU runtime and licenses. Nothing downloads from an AI provider. The browser loads the model on the first question and may cache it on this device. Choose Search only to leave the model unloaded.
+
+Just reading? You can also open dist/index.html directly. Search, calculators and prototypes work. Browsers block the built-in model from file://; use the local start command above for offline AI. No admin rights or sign-in are needed for this model.
 
 Signing in: --local-admin makes whoever is at this computer the admin, so you can use the server's AI keys and the shared knowledge without a login. Use it only on your own computer. If a reverse proxy or a tunnel on this computer passes other people's visits to the server, leave --local-admin out and set ORACLE_ADMIN_TOKEN (a long random secret) instead: to the server, such a visit looks exactly like you.
 

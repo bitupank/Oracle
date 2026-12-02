@@ -1,4 +1,13 @@
 // Background refresh: a one-minute tick that refreshes due knowledge links and due radar sources, one job at a time.
+
+// What the last runs say to anyone who cannot manage sources: counts only. Which source failed, and why, can name a member's private
+// page or an internal host, so that detail goes only to members and admins.
+const COUNT_FIELDS = {
+  lastKnowledge: ['at', 'checked', 'changed', 'failed'],
+  lastRadar: ['at', 'sources', 'ok', 'failed', 'notModified', 'added', 'skipped', 'durationMs'],
+};
+const countsOf = (run, fields) => (run ? Object.fromEntries(fields.filter((f) => f in run).map((f) => [f, run[f]])) : run);
+
 export function createScheduler({ knowledge, radar, config, log }) {
   let timer = null;
   let running = false;
@@ -46,6 +55,11 @@ export function createScheduler({ knowledge, radar, config, log }) {
     },
     stop() { if (timer) clearInterval(timer); timer = null; },
     runNow: tick,
-    status: () => ({ ...state, running }),
+    // Counts only unless the caller asks for detail, so a new caller cannot leak by forgetting to filter.
+    status: ({ detail = false } = {}) => ({
+      ...state,
+      ...(detail ? {} : { lastKnowledge: countsOf(state.lastKnowledge, COUNT_FIELDS.lastKnowledge), lastRadar: countsOf(state.lastRadar, COUNT_FIELDS.lastRadar) }),
+      running,
+    }),
   };
 }

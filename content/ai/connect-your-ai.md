@@ -13,6 +13,7 @@ confidence: high
 
 ## In one minute
 
+- **You do not need any of these logins to start.** Built-in AI is included with the Oracle and runs on your device. Open AI chat over localhost or HTTPS. The connections below are optional alternatives.
 - **Most AI providers let a website use them with an API key you paste, billed to your account with that provider.** That is the way that works for OpenAI, Anthropic Claude, Google Gemini, Azure OpenAI, OpenRouter and most other hosts.[^openai-ref][^claude-auth][^gemini-key]
 - **A ChatGPT, Claude or Gemini app subscription cannot be used as a login here.** OpenAI limits "Sign in with ChatGPT" to open-source tools that run on your own computer. Anthropic says other apps may not offer Claude.ai login or use Free, Pro, Max or Ultra plan credentials. Google documents API keys and a Google Cloud sign-in, but no way to use a Gemini app plan, and bars third-party use of its Gemini CLI sign-in.[^openai-siwc][^claude-legal][^gemini-cli]
 - **Two sign-in flows do work in a browser.** OpenRouter can create a key for this site after one click. Microsoft Entra can sign you in to Azure OpenAI if your organisation registers this site as a single-page app.[^openrouter-oauth][^entra-spa]

@@ -53,6 +53,7 @@
             ? row('ready', 'AI connection', ai.label + (ai.detail ? ' (' + ai.detail + ')' : '') + '.', { href: 'ai/connect.html', label: 'Change' })
             : ai.state === 'locked'
               ? row('warn', 'AI connection', 'Your saved key is locked. Enter your passphrase to use it.', { href: 'ai/connect.html', label: 'Unlock' })
+              : ai.conn && ai.conn.via === 'passages' ? row('ready', 'Search only', ai.detail, { href: 'ai/connect.html', label: 'Change' })
               : row('bad', 'AI connection', 'None yet. The chat still lists the best passages; connect an AI for written answers.', { href: 'ai/connect.html', label: 'Connect an AI' }));
           rows.push(row(local.length ? 'ready' : 'warn', 'Your knowledge (this browser)', local.length + (local.length === 1 ? ' source' : ' sources') + '.', { href: 'ai/knowledge.html', label: 'Manage' }));
           if (shared) {

@@ -63,7 +63,7 @@ export function renderLayout(ctx, opts) {
   const R = rootPrefix(route);
   const fullTitle = route === 'index.html' ? `${SITE.name} — ${SITE.tagline}` : `${title} · ${SITE.name}`;
   return `<!doctype html>
-<html lang="en" data-root="${R}">
+<html lang="en" data-root="${R}" data-local-ai="qwen2.5">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">

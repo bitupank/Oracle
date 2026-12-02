@@ -15,9 +15,17 @@ confidence: high
 
 - **The chat does not answer from memory.** It first searches the Oracle's pages, the documents and links you added, shared knowledge on the server and recent radar items, then asks the AI to answer only from the passages it found.
 - **Every claim should carry a number like [2].** Click it to see the passage and open the page. A sentence without a number is general knowledge from the AI, not from the Oracle, and the AI is told to label it.
-- **Only a few passages leave your browser,** along with your question and the last few turns of the conversation. The AI never sees the rest of the Oracle, your other documents, or your keys.
+- **A free model writes the answer on your device by default.** There is no AI service to connect. Only if you select an external AI do the question, selected passages and recent conversation go to that provider.
 - **It can still be wrong.** The AI can misread a source, a source can be out of date, and text inside a source can try to steer the AI. This is design and research support, not financial, legal or tax advice.[^llm01]
-- **With no AI connected, the chat still works.** It shows the best matching passages with links, so you get an answer to follow even with nothing set up.
+- **Choose Search only** to see matching passages without loading or running a model.
+
+## Use the built-in model
+
+Open **AI chat**, look for **Built-in AI** above the conversation, and try “What does loan-to-value mean?” To summarize a note, attach it and ask for the main point. On an article, open the chat drawer and select **Use this page as context**. If you already chose a different AI, open the AI menu and select **Built-in AI**.
+
+The Oracle includes Qwen2.5-0.5B-Instruct, a small Apache-licensed language model. The first question loads 398 MB of model parts from **the Oracle itself** and checks them before using them as one model. A WebAssembly runtime uses the device's CPU; no GPU, paid API, AI sign-in or separate model app is required. The browser tries to keep a copy for later visits. Clearing site data or running short of storage may mean loading it again.[^qwen][^quant][^wllama]
+
+It works best on short questions and short summaries. It sees excerpts, not a whole long document; inspect the numbered sources before relying on figures or legal rules. It cannot browse the web. If it cannot load, it reports the problem rather than switching to a cloud AI. Choose **Search only** on a slow device.
 
 ## The five steps of an answer
 
@@ -29,7 +37,7 @@ confidence: high
 
 ## What goes to the AI, and what does not
 
-| Goes to the AI provider you chose | Stays in your browser |
+| Goes to the AI provider **if you selected one** | Not sent to that provider |
 | --- | --- |
 | Your question and up to twelve earlier turns (kept under about 9,000 characters) | Your saved conversations and reports |
 | The numbered passages, with their titles and links | The rest of your documents and the Oracle's other pages |
@@ -37,6 +45,8 @@ confidence: high
 | The rules described above | Your settings, such as audience and country |
 
 If you use a team server that holds the keys, the question and passages go to the server, which forwards them to the provider. The server does not store the conversation.
+
+With **Built-in AI**, inference happens entirely on your device. On a hosted Oracle, enabling **Shared knowledge** still sends your search words to that Oracle server to find passages. Turn that scope off to search only browser data and public site content.
 
 ## Where it can go wrong
 
@@ -74,4 +84,7 @@ If you use a team server that holds the keys, the question and passages go to th
 - Is the chat's output financial or legal advice?
 
 [^llm01]: OWASP GenAI Security Project — LLM01:2025 Prompt Injection (read 2 Dec 2026). https://genai.owasp.org/llmrisk/llm01-prompt-injection/
+[^qwen]: Qwen Team — original model card and Apache 2.0 license. https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct
+[^quant]: Bartowski — packaged Q4_K_M weights, pinned revision. https://huggingface.co/bartowski/Qwen2.5-0.5B-Instruct-GGUF/tree/41ba88dbac95fed2528c92514c131d73eb5a174b
+[^wllama]: Wllama — the WebAssembly runtime used for browser inference. https://www.npmjs.com/package/@wllama/wllama/v/2.3.7
 [^openai-ref]: OpenAI — API reference overview: do not expose keys in client-side code (read 2 Dec 2026). https://developers.openai.com/api/reference/overview.md
