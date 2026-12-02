@@ -72,7 +72,7 @@ Settings come from the command line, environment variables or a `.env` file, in 
 | `ORACLE_PROXY_AUTH`, `ORACLE_PROXY_TRUSTED_IPS` and header names | Accept identity headers from a trusted proxy. | Off |
 | `ORACLE_ALLOW_PRIVATE` | Let link fetching reach private network addresses. | On for a server only this computer can reach, off when shared or behind a proxy |
 | `ORACLE_PUBLIC_KNOWLEDGE` | Let anyone read shared knowledge. | Off |
-| `ORACLE_SCHEDULER`, `ORACLE_REFRESH_DEFAULT_MIN`, `ORACLE_RADAR_INTERVAL_MIN` | Background refresh. | On, 1440, 180 |
+| `ORACLE_SCHEDULER`, `ORACLE_REFRESH_DEFAULT_MIN`, `ORACLE_RADAR_INTERVAL_MIN` | Background refresh switch, default wait for knowledge links, and minimum wait between automatic checks of a radar source (minutes). Direct news feeds default to hourly, including on localhost. | On, 1440, 60 |
 | `ORACLE_MAX_UPLOAD_MB`, `ORACLE_MAX_FETCH_MB`, `ORACLE_RELAY_RPM` | Limits. | 25, 25, 30 per minute |
 | `ORACLE_MCP_RPM`, `ORACLE_MAX_CONNECTIONS`, `ORACLE_MAX_CONNECTIONS_PER_IP` | Requests per minute to the MCP address for each caller, open connections, and open connections from one address (not counted for this computer or behind a trusted proxy). | 240, 1024, 200 |
 | `ORACLE_EXTRACT_TIMEOUT_SEC`, `ORACLE_EXTRACT_MEMORY_MB` | Time, and memory growth, one uploaded file, linked page or watched web page may use while its text is read. | 60 seconds, 768 MB |

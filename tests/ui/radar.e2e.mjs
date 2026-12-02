@@ -140,6 +140,7 @@ function fakeRadar(data, opts = {}) {
     const p = url.pathname.replace(/^.*\/api\/radar/, '');
     const body = req.postData() ? JSON.parse(req.postData()) : null;
     st.calls.push({ method: req.method(), path: p, query: url.search, body, headers: req.headers() });
+    if (req.method() === 'GET' && p === '/status') return json(route, status());
     if (req.method() === 'GET' && p === '/items') {
       if (st.itemsFail) return json(route, { error: { code: 'internal', message: 'The radar store could not be read.' } }, 500);
       const limit = Number(url.searchParams.get('limit')) || 50;
@@ -219,7 +220,7 @@ async function newPage(browser, base, opts = {}) {
     const cfg = {
       app: 'propertyguru-oracle', version: '1.0.0', mode: 'server', basePath: '',
       auth: { role: opts.server.role || 'admin', via: 'local', user: null, methods: { oidc: { enabled: false }, adminToken: false, proxy: false, local: true }, localAdmin: true, canSignIn: true },
-      features: { serverAI: false, sharedKnowledge: true, publicKnowledge: false, radar: opts.server.radar !== false, mcp: true, pdf: false, scheduler: false, allowPrivateFetch: false },
+      features: { serverAI: false, sharedKnowledge: true, publicKnowledge: false, radar: opts.server.radar !== false, mcp: true, pdf: false, scheduler: !!opts.server.minutes, radarAutoRefreshMin: opts.server.minutes || null, allowPrivateFetch: false },
       limits: { uploadBytes: 1e7, relayPerMinute: 60 }, endpoints: {},
     };
     await ctx.route('**/api/config', (route) => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(cfg) }));
@@ -502,6 +503,26 @@ const overflow = (page) => page.evaluate(() => document.documentElement.scrollWi
 
 async function groupFeedExtras(browser, base) {
   console.log('\nFeed: paging, empty and error states, server-mode behaviour, phone layout');
+
+  await step('an open feed picks up a scheduled headline without a refresh click and keeps the search filter', async () => {
+    const fake = fakeRadar(radarData());
+    const page = await newPage(browser, base, { server: { fake, role: 'anonymous', minutes: 60 } });
+    try {
+      await page.clock.install();
+      await openSandbox(page, base, 'radar');
+      await page.getByText(/Automatic news checks: every 60 minutes/).waitFor();
+      const search = page.getByRole('searchbox', { name: 'Search titles and summaries' });
+      await search.fill('hourly bulletin');
+      await page.locator('.pgx-radar-empty, .pgx-empty', { hasText: 'No items match' }).waitFor();
+      fake.st.lastRefreshAt = new Date().toISOString();
+      fake.st.items.unshift({ ...fake.st.items[0], id: 'scheduled', title: 'Hourly bulletin on property sales' });
+      await page.clock.fastForward(60_000);
+      await page.getByRole('link', { name: /Hourly bulletin on property sales/ }).first().waitFor();
+      eq(await search.inputValue(), 'hourly bulletin', 'kept the filter');
+      eq(await page.locator('.pgx-radar-item').count(), 1, 'the filter is still applied');
+      assert(!fake.st.calls.some(c => c.method === 'POST'), 'the reader never starts an upstream refresh');
+    } finally { await page.context().close(); }
+  });
 
   await step('paging: 50 at a time, day headings continue, focus lands on the first new item', async () => {
     const page = await openStatic(browser, base, radarData(120))();
@@ -1152,7 +1173,7 @@ async function groupRealServer(browser) {
       const n = await page.locator('li.pgx-radar-src').count();
       assert(n >= 20 && (await page.locator('.pgx-radar h3').count()) >= 3, `presets listed: ${n} sources`);
       eq(await page.locator('li.pgx-radar-src .btn--danger').count(), 0, 'no preset can be removed');
-      const first = page.locator('li.pgx-radar-src').first();
+      const first = page.locator('li.pgx-radar-src').filter({ has: page.locator('select') }).first();
       const id = await first.getAttribute('data-id');
       await first.getByRole('switch').uncheck();
       await first.evaluate((e) => new Promise((r) => { const t = setInterval(() => { if (e.classList.contains('is-off')) { clearInterval(t); r(); } }, 30); }));

@@ -168,6 +168,7 @@
       tags: (Array.isArray(s.tags) ? s.tags : []).map(String),
       group: String(s.group || ''),
       enabled: s.enabled !== false,
+      manualOnly: s.manualOnly === true,
       intervalMin: Number(s.intervalMin) || parseEvery(s.every) || 0,
       preset: s.preset,
       hasPresetField: Object.prototype.hasOwnProperty.call(s, 'preset'),
@@ -249,6 +250,7 @@
   function statusCard(m, o) {
     o = o || {};
     var live = m.mode === 'live';
+    var minutes = core.info && core.info.features && core.info.features.radarAutoRefreshMin;
     var action = null;
     if (live && m.canRefresh && o.refresh) {
       action = h('button', { type: 'button', class: 'btn btn--ghost', onclick: function (e) { o.refresh(e.currentTarget); } }, icon('refresh', 16), 'Refresh now');
@@ -261,7 +263,8 @@
         action),
       m.note ? h('div', { class: 'callout callout--gold', role: 'status' }, h('p', null, h('span', { class: 'callout__label' }, 'Not live'), ' ' + m.note)) : null,
       !live && !m.error ? h('div', { class: 'callout callout--orange' }, h('p', null, h('span', { class: 'callout__label' }, 'Snapshot'), ' You are looking at items saved when this site was built. They can be days or weeks old. News that came out since then is not here.'), howToRefresh()) : null,
-      live && !m.canRefresh ? h('p', { class: 'pgx-help' }, 'Only signed-in members can refresh. ' + (core.info && core.info.features && core.info.features.scheduler ? 'The server also refreshes on a schedule.' : 'The server refreshes when a member asks.')) : null,
+      live ? h('p', { class: 'pgx-help' }, (m.canRefresh ? '' : 'Only signed-in members can refresh manually. ') +
+        (minutes ? 'Automatic news checks: every ' + minutes + ' minutes, even with the browser closed. Some sources have longer waits or are manual only.' : 'Automatic news checks are off on this server.')) : null,
       m.truncated ? h('p', { class: 'pgx-help' }, 'Showing the newest 200 items.') : null,
       o.extra || null);
     return card;
@@ -532,6 +535,38 @@
       if (!m.error) render();
       return m;
     }
+    var pollTimer, checking = false;
+    async function checkForNews() {
+      if (!el.isConnected) { clearInterval(pollTimer); document.removeEventListener('visibilitychange', checkForNews); return; }
+      if (checking || document.hidden) return;
+      var previous = st.m;
+      checking = true;
+      try {
+        var status = await core.get('api/radar/status');
+        if (previous !== st.m) return;
+        if (previous.mode === 'live' && previous.status && status.lastRefreshAt === previous.status.lastRefreshAt) {
+          previous.status = status;
+        } else {
+          var m = await loadModel();
+          if (previous !== st.m) return;
+          if (m.mode !== 'live') throw new Error('The live feed is unavailable.');
+          st.m = m;
+          if (previous.mode !== 'live') render();
+          else {
+            var active = document.activeElement, row = active && active.closest('.pgx-radar-item');
+            var slot = row ? Array.from(row.querySelectorAll('a,button,h4')).indexOf(active) : -1;
+            paintNew(); paintFilters(); renderList(0);
+            if (slot >= 0) {
+              var kept = Array.from(ui.list.querySelectorAll('.pgx-radar-item')).find(function (it) { return it.dataset.id === row.dataset.id; });
+              ((kept && kept.querySelectorAll('a,button,h4')[slot]) || ui.q).focus({ preventScroll: true });
+            }
+          }
+        }
+        el.querySelector('.pgx-radar-data').textContent = dataLine(st.m);
+      } catch {
+        el.querySelector('.pgx-radar-data').textContent = dataLine(st.m) + ' Cannot reach the live feed. Showing the last loaded headlines; will retry.';
+      } finally { checking = false; }
+    }
     async function start() {
       el.textContent = '';
       el.appendChild(h('div', { class: 'pgx-stack', 'aria-busy': 'true' }, h('div', { class: 'pgx-skeleton pgx-radar-skel pgx-radar-skel--a' }), h('div', { class: 'pgx-skeleton pgx-radar-skel pgx-radar-skel--b' })));
@@ -539,6 +574,10 @@
       st.m = r[0]; st.hidden = Array.isArray(r[1]) ? r[1] : []; st.draft = Array.isArray(r[2]) ? r[2] : []; st.prev = r[3]; st.sharedOk = r[4];
       r[5].forEach(function (s) { if (s.url) st.savedUrls[s.url] = true; });
       render();
+      if (!pollTimer && core.info && core.info.features.radar) {
+        pollTimer = setInterval(checkForNews, 60_000);
+        document.addEventListener('visibilitychange', checkForNews);
+      }
     }
     return { start: start };
   }
@@ -568,7 +607,8 @@
       else if (st.m.mode === 'live') bits.push('Never checked');
       else bits.push('Status is only known on a live server');
       if (s.itemCount !== null) bits.push(plural(s.itemCount, 'item'));
-      if (s.intervalMin) bits.push(everyText(s.intervalMin));
+      if (s.manualOnly) bits.push('Manual refresh only');
+      else if (s.intervalMin) bits.push(everyText(s.intervalMin));
       out.push(h('span', { class: 'pgx-small pgx-muted' }, ' ' + bits.join(' · ')));
       if (s.error) out.push(h('p', { class: (s.status === 'error' ? 'pgx-error' : 'pgx-small pgx-muted') + ' pgx-radar-src__err' }, s.error));
       return out;
@@ -588,7 +628,7 @@
         var every = h('select', { class: 'pgx-select', id: 'pgx-radar-ev-' + n, onchange: function () { setInterval_(s, every); } },
           (INTERVALS.indexOf(s.intervalMin) < 0 && s.intervalMin ? [s.intervalMin].concat(INTERVALS) : INTERVALS).map(function (m) { return h('option', { value: m, selected: m === s.intervalMin }, cap(everyText(m))); }));
         var refresh = h('button', { type: 'button', class: 'btn btn--ghost btn--sm pgx-radar-src__refresh', onclick: function () { refreshOne(s, refresh, n); } }, icon('refresh', 15), h('span', null, 'Refresh this source'), h('span', { class: 'pgx-sr' }, ': ' + s.name));
-        ctrl.appendChild(h('div', { class: 'pgx-field pgx-radar-src__every' }, h('label', { for: every.id }, 'How often', h('span', { class: 'pgx-sr' }, ' ' + s.name)), every));
+        if (!s.manualOnly) ctrl.appendChild(h('div', { class: 'pgx-field pgx-radar-src__every' }, h('label', { for: every.id }, 'How often', h('span', { class: 'pgx-sr' }, ' ' + s.name)), every));
         ctrl.appendChild(refresh);
         if (isCustom(s)) ctrl.appendChild(h('button', { type: 'button', class: 'btn btn--danger btn--sm', onclick: function (e) { removeOne(s, e.currentTarget); } }, icon('trash', 15), 'Remove', h('span', { class: 'pgx-sr' }, ': ' + s.name)));
       }
@@ -687,13 +727,15 @@
       var tagErr = h('p', { class: 'pgx-error', id: 'pgx-radar-f-tags-err', role: 'alert' });
       var tagSet = h('fieldset', { class: 'pgx-fieldset', 'aria-describedby': 'pgx-radar-f-tags-err' }, h('legend', null, 'Topics'), h('div', { class: 'pgx-radar-checks' }, TAGS.map(function (t, i) { return h('label', { class: 'pgx-check' }, tagBoxes[i], h('span', null, t[1])); })), tagErr);
       var group = fld('group', 'Group', sel([['mine', 'My sources']].concat(m.groups.filter(function (g) { return g.id !== 'mine'; }).map(function (g) { return [g.id, g.label]; })), 'mine'), '', '');
-      var every = fld('every', 'Check every', sel(INTERVALS.map(function (x) { return [String(x), cap(everyText(x))]; }), '720'), 'Slower is kinder to the site you are watching. The radar never checks a source more than once an hour.', '');
+      var every = fld('every', 'Check every', sel(INTERVALS.map(function (x) { return [String(x), cap(everyText(x))]; }), '60'), 'News feeds default to hourly. Choose a longer wait if the publisher asks for one.', '');
       var name = fld('name', 'Name (optional)', h('input', { class: 'pgx-input', type: 'text', maxlength: '80', autocomplete: 'off', placeholder: 'For example: Mortgage news' }), 'How this source is called in the feed. Leave it empty to use the address or the search words.', '');
       var formErr = h('div', { class: 'callout callout--red pgx-hidden', role: 'alert' });
       var go = h('button', { type: 'submit', class: 'btn btn--primary' }, icon('plus', 16), h('span', null, 'Add source'));
       function kind() { return kindRadios.map(function (d) { return d.firstChild; }).filter(function (r) { return r.checked; })[0].value; }
       function syncKind() {
         var k = kind();
+        inputs.every.value = k === 'rss' ? '60' : '720';
+        every.classList.toggle('pgx-hidden', k === 'gnews');
         fields.forEach(function (f) { f.classList.toggle('pgx-hidden', f.dataset.kind !== k); });
       }
       function fail(id, msg) { errs[id].textContent = msg; inputs[id].setAttribute('aria-invalid', 'true'); }
@@ -719,7 +761,7 @@
           var res = await core.post('api/radar/sources', body);
           st.m = await loadModel();
           render();
-          core.toast('Source added. The server will check it soon.', 'ok');
+          core.toast(res.source && res.source.manualOnly ? 'Source added. Use Refresh this source to check it.' : 'Source added. The server will check it soon.', 'ok');
           announce('Source added.');
           var row = res && res.source && rows[res.source.id];
           if (row) row.li.focus();

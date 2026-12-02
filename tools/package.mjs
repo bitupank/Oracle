@@ -62,6 +62,8 @@ Open AI chat and ask a question. Qwen2.5-0.5B-Instruct runs in your browser, wit
 
 Just reading? You can also open dist/index.html directly. Search, calculators and prototypes work. Browsers block the built-in model from file://; use the local start command above for offline AI. No admin rights or sign-in are needed for this model.
 
+Live news: keep the server running and the computer awake and online. Direct publisher feeds are checked every 60 minutes by default, including with your browser closed. The Radar page shows the time of the last collection. Plain files show a snapshot.
+
 Signing in: --local-admin makes whoever is at this computer the admin, so you can use the server's AI keys and the shared knowledge without a login. Use it only on your own computer. If a reverse proxy or a tunnel on this computer passes other people's visits to the server, leave --local-admin out and set ORACLE_ADMIN_TOKEN (a long random secret) instead: to the server, such a visit looks exactly like you.
 
 Your data (knowledge you share, settings, saved keys) is kept in the .data folder next to this file. Delete it to start fresh.

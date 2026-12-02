@@ -14,6 +14,8 @@ import { fileURLToPath } from 'node:url';
 import { spawn } from 'node:child_process';
 import { performance } from 'node:perf_hooks';
 import { createStore } from '../server/lib/store.mjs';
+import { loadConfig } from '../server/lib/config.mjs';
+import { createScheduler } from '../server/lib/scheduler.mjs';
 import { FetchError, fetchResource } from '../server/lib/fetcher.mjs';
 import { createRadar, LIMITS, USER_AGENT, INTERVALS, backoffMs } from '../server/lib/radar.mjs';
 
@@ -685,6 +687,61 @@ test('radar: a second refresh while one is running gets the running one', async 
   assert.equal(t.radar.status().refreshing, false);
   assert.equal(fetchedCount(t.net), 8, 'one fetch per source');
   assert.notEqual(t.radar.refresh({}), a, 'a later call starts a new run');
+});
+
+test('localhost scheduler ingests a changed news headline after 60 minutes, without a browser or a manual refresh', async (t) => {
+  const dir = scratch('hourly-local');
+  const config = loadConfig({ root: dir, env: {} });
+  assert.equal(config.host, '127.0.0.1');
+  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/radar-presets.json'), 'utf8'));
+  const direct = catalog.sources.find(s => s.id === 'edgeprop-my');
+  const presets = writePresets('hourly-local', [direct]);
+  const xml = n => `<rss><channel><item><title>News ${n}</title><link>https://news.example/${n}</link></item></channel></rss>`;
+  const r = mkRadar({ dir, config, presets, routes: { [direct.url]: { body: xml(1), etag: '"a"' } } });
+  const jobs = [];
+  let finishKnowledge;
+  const log = { info() {}, error(e) { assert.fail(e); } };
+  const scheduler = createScheduler({ config, log, knowledge: { refreshDue: () => new Promise(resolve => { finishKnowledge = resolve; }) },
+    radar: { refresh: opts => { const p = r.radar.refresh(opts); jobs.push(p); return p; } } });
+  t.mock.timers.enable({ apis: ['setTimeout', 'setInterval'] });
+  const advance = async ms => {
+    r.clock.advance(ms); t.mock.timers.tick(ms);
+    await jobs.at(-1);
+    await new Promise(resolve => setImmediate(resolve));
+  };
+  try {
+    scheduler.start();
+    await advance(20_000);
+    assert.equal(r.net.hits(direct.url), 1, 'a pending knowledge job does not block news');
+    r.routes[direct.url] = { body: xml(2), etag: '"b"' };
+    await advance(HOUR - 1);
+    assert.equal(r.net.hits(direct.url), 1, 'not before 60 minutes');
+    await advance(1);
+    assert.equal(r.net.hits(direct.url), 2);
+    assert.equal(r.net.calls.at(-1).opts.etag, '"a"');
+    assert.ok((await r.radar.items()).some(i => i.title === 'News 2'));
+  } finally { scheduler.stop(); finishKnowledge?.({ checked: 0 }); }
+});
+
+test('hourly upgrade shortens old healthy deadlines but preserves Watchlist overrides, Retry-After, disabled and manual-only sources', async () => {
+  const r = mkRadar();
+  const at = delta => new Date(NOW + delta).toISOString();
+  await r.radar.upsertSource({ id: 'bt', every: '7d' });
+  await r.radar.upsertSource({ id: 'weekly', enabled: false });
+  const userFeed = await r.radar.upsertSource({ kind: 'rss', url: 'https://news.example/team.rss' });
+  assert.equal(userFeed.intervalMin, 60);
+  await r.radar.upsertSource({ id: userFeed.id, enabled: false });
+  const gh = await r.radar.upsertSource({ kind: 'rss', url: 'https://github.com/example/project/releases.atom' });
+  const stored = { lastFetchedAt: at(-HOUR), lastAttemptAt: at(-HOUR), nextDueAt: at(5 * HOUR), failures: 0 };
+  await r.store.write('radar/state', { sources: { hourly: stored, bt: { ...stored, nextDueAt: at(6 * DAY) },
+    'vn-news': { ...stored, error: 'Publisher asked us to wait', failures: 1, nextDueAt: at(2 * DAY) } } });
+  assert.equal((await find(r.radar, 'hourly')).nextDueAt, at(0));
+  await r.radar.refresh({ background: true });
+  assert.equal(r.net.hits(U.hourly), 1);
+  for (const url of [U.bt, U.vn, U.weekly, U.gn, gh.url, userFeed.url]) assert.equal(r.net.hits(url), 0, url);
+  assert.equal((await find(r.radar, 'vn-news')).nextDueAt, at(2 * DAY));
+  await r.radar.refresh({ sourceId: 'gn-99' });
+  assert.equal(r.net.hits(U.gn), 1, 'an explicit feed read is still available');
 });
 
 // ============================================================ radar engine: failures, honest errors, pages, App Store

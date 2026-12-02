@@ -38,6 +38,7 @@ export function registerRoutes(router, d) {
         mcp: true,
         pdf: pdf.available,
         scheduler: scheduler.status().enabled,
+        radarAutoRefreshMin: radar && config.scheduler.enabled && config.scheduler.radar ? Math.max(60, config.scheduler.radarIntervalMin) : null,
         allowPrivateFetch: config.allowPrivate,
       },
       limits: { uploadBytes: config.limits.uploadBytes, relayPerMinute: config.limits.relayPerMinute },
@@ -79,6 +80,7 @@ export function registerRoutes(router, d) {
 
   // ---------- radar ----------
   if (radar) {
+    router.get('/api/radar/status', () => radar.status());
     router.get('/api/radar/items', async ({ query, auth }) => ({ items: await radar.items({ tag: String(query.tag || ''), q: String(query.q || ''), sourceId: String(query.source || ''), group: String(query.group || ''), country: String(query.country || ''), limit: num(query.limit, 50, 1, 200), since: String(query.since || ''), presetOnly: !d.auth.hasRole(auth, 'member') }), status: radar.status() }));
     router.get('/api/radar/sources', async ({ auth }) => {
       // Sources a member added are for members to see. Everyone else gets the built-in list.

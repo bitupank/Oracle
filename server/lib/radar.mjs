@@ -106,6 +106,23 @@ function redactUrl(url) {
 
 const badRequest = (message, code = 'invalid_source') => new HttpError(400, message, code);
 
+// These feeds are explicitly designated user-initiated in the source catalogue.
+function manualOnly(def) {
+  if (def.kind === 'gnews') return true;
+  const host = hostOf(def.url);
+  if (host === 'news.google.com') return /^\/rss\/search\/?$/.test(new URL(def.url).pathname);
+  return host === 'github.com' && new URL(def.url).pathname.endsWith('.atom');
+}
+
+function dueTime(def, state, floorMin) {
+  const saved = Date.parse(state?.nextDueAt || '');
+  const last = Date.parse(state?.lastAttemptAt || state?.lastFetchedAt || '');
+  if (!Number.isFinite(saved) || !Number.isFinite(last)) return saved;
+  // A shorter preset interval takes effect on existing installs, but must never shorten error backoff or Retry-After.
+  const due = state.error || state.failures ? saved : Math.min(saved, last + def.intervalMin * 60_000);
+  return floorMin > def.intervalMin ? Math.max(due, last + floorMin * 60_000) : due;
+}
+
 // ---------- presets ----------
 function loadPresets(file, warn) {
   const empty = { asOf: null, notes: [], groups: [], keywords: {}, sources: [] };
@@ -266,7 +283,7 @@ function normalizeCustom(input, base, ctx) {
   if (!REGIONS.includes(region)) throw badRequest(`Pick a region: ${REGIONS.join(', ')}.`);
   rec.region = region;
   const every = has('every') ? input.every : has('intervalMin') ? input.intervalMin : undefined;
-  rec.every = every !== undefined ? parseInterval(every) : base ? base.every : '1d';
+  rec.every = every !== undefined ? parseInterval(every) : base ? base.every : kind === 'rss' && !manualOnly(rec) ? '1h' : '1d';
   if (has('enabled') && typeof input.enabled !== 'boolean') throw badRequest('Enabled must be true or false.');
   rec.enabled = has('enabled') ? input.enabled : base ? base.enabled !== false : true;
   const why = has('why') ? str(input.why, 200) : base ? base.why : '';
@@ -593,7 +610,9 @@ export function createRadar({ store, fetchResource, config, log, root, presetsPa
     if (def.enabled && s.error) rec.error = s.error;
     else if (!def.enabled && s.note) rec.error = s.note;
     rec.lastFetchedAt = s.lastFetchedAt || null;
-    rec.nextDueAt = def.enabled && s.nextDueAt ? s.nextDueAt : null;
+    if (manualOnly(def)) rec.manualOnly = true;
+    const due = dueTime(def, s, config?.scheduler?.radarIntervalMin);
+    rec.nextDueAt = def.enabled && Number.isFinite(due) ? iso(due) : null;
     rec.itemCount = counts.get(def.id) || 0;
     if (def.why) rec.why = def.why;
     if (def.verified) rec.verified = def.verified;
@@ -706,8 +725,8 @@ export function createRadar({ store, fetchResource, config, log, root, presetsPa
     const due = [];
     let skipped = 0;
     for (const d of pool) {
-      const dueAt = Date.parse((st.sources[d.id] || {}).nextDueAt || '');
-      if (!d.enabled || (!force && Number.isFinite(dueAt) && dueAt > startedMs)) skipped++;
+      const dueAt = dueTime(d, st.sources[d.id], opts.background ? config?.scheduler?.radarIntervalMin : 0);
+      if (!d.enabled || (opts.background && manualOnly(d)) || (!force && Number.isFinite(dueAt) && dueAt > startedMs)) skipped++;
       else due.push(d);
     }
     const summary = { at: iso(startedMs), sources: due.length, ok: 0, failed: 0, notModified: 0, added: 0, skipped, durationMs: 0, errors: [] };

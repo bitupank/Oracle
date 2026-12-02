@@ -158,7 +158,7 @@ export function loadConfig({ env = process.env, argv = [], root }) {
     scheduler: {
       enabled: !flags['no-scheduler'] && !falsy(g('ORACLE_SCHEDULER', '1')),
       defaultIntervalMin: num(g('ORACLE_REFRESH_DEFAULT_MIN', '1440'), 1440, 15, 60 * 24 * 30),
-      radarIntervalMin: num(g('ORACLE_RADAR_INTERVAL_MIN', '180'), 180, 15, 60 * 24),
+      radarIntervalMin: num(g('ORACLE_RADAR_INTERVAL_MIN', '60'), 60, 15, 60 * 24),
       radar: !flags['no-radar'] && !falsy(g('ORACLE_RADAR', '1')),
     },
     pdfBrowser: g('ORACLE_PDF_BROWSER'),

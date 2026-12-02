@@ -38,6 +38,8 @@ You can also open `dist/index.html` directly from disk for reading; use `npm run
 
 **Built-in AI** is the default in a new browser profile. Open AI chat over localhost or HTTPS: Qwen2.5-0.5B-Instruct runs in a CPU WebAssembly worker on the reader's device. The first question loads 398 MB of verified Q4_K_M weights from this Oracle’s own `assets/local-ai/`, not from a model provider. The browser reassembles the parts for wllama and tries to cache the model in site storage. Later sessions can reuse that copy until the browser evicts it or you clear site data. No provider, GPU, API key, sign-in or separate installation is required; external connections remain optional. Reading pages never loads the model. For an offline cold start, serve the unzipped Oracle locally (`node server/index.mjs`); `file://` supports passage search instead. See [the chat guide](content/ai/how-it-works.md) and [model notices](assets/local-ai/NOTICE.txt).
 
+**Live news** checks direct publisher feeds every 60 minutes by default, including on localhost with the browser closed. Keep the Oracle server running and the computer awake and online. App and page watches retain their schedules; Google News searches and GitHub release Atom feeds are manual only. Static files show a dated snapshot.
+
 The AI features are optional and need no login to read the site. Login (single sign-on or an admin token) exists only to unlock the AI keys, shared knowledge and refresh that a server holds. The same code runs three ways:
 
 | Way | Command | What works |
